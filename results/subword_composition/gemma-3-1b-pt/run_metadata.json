@@ -1,0 +1,55 @@
+{
+  "repo": "google/gemma-3-1b-pt",
+  "dir_name": "gemma-3-1b-pt",
+  "d_model": 1152,
+  "device": "cuda",
+  "composition_ops": [
+    "sum",
+    "mean",
+    "max",
+    "prod"
+  ],
+  "retrieval_similarity": "cosine",
+  "representation_mode": "raw",
+  "regimes": [
+    "one_to_one",
+    "one_to_many",
+    "many_to_one",
+    "many_to_many"
+  ],
+  "xx_tok_buckets": [
+    "xx_tok_1",
+    "xx_tok_2",
+    "xx_tok_3_4",
+    "xx_tok_5_plus"
+  ],
+  "languages_root": "LexCore",
+  "local_files_only": true,
+  "max_batch_words": 2048,
+  "language_catalog": "53-language LIFT catalog",
+  "notes": "Retrieval is computed on the full candidate pool once per (language, op), then query slicing is done by regime and by XX-token bucket.",
+  "filtering_policy": {
+    "single_word_filter": "keeps only non-empty single-token surface forms for english and target language",
+    "identity_overlap_filter": "drops pairs where target-language word is an exact string match in the per-language English candidate set",
+    "report_file": "language_pair_filtering_summary.csv"
+  },
+  "csv_policy": {
+    "source_of_truth": [
+      "per_language_scores_long.csv",
+      "per_language_xx_tok_bucket_scores_long.csv",
+      "language_pair_filtering_summary.csv"
+    ],
+    "trimmed_outputs": [
+      "overall_languages_avg_by_op.csv",
+      "overall_languages_avg_by_op_and_regime.csv",
+      "xx_tok_overall_languages_avg_by_op.csv",
+      "xx_tok_overall_languages_avg_by_op_and_bucket.csv"
+    ]
+  },
+  "filtering_summary": {
+    "n_languages": 53,
+    "total_pairs_after_single_word_filter": 50123,
+    "total_identity_pairs_removed": 1391,
+    "identity_pairs_removed_rate_overall": 0.027751730742373762
+  }
+}

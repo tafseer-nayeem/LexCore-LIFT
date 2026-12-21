@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "marathi": "म्हणून",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "marathi": "मी",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "marathi": "त्याच्या",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "marathi": "त्या",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "marathi": "तो",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "marathi": "होते",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "marathi": "साठी",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "marathi": "वर",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "marathi": "आहेत",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "marathi": "सह",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "marathi": "ते",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "marathi": "असू",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "marathi": "येथे",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "marathi": "एक",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "marathi": "आहे",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "marathi": "या",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "marathi": "पासून",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "marathi": "द्वारे",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "marathi": "गरम",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "marathi": "शब्द",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "marathi": "परंतु",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "marathi": "काय",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "marathi": "काही",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "marathi": "आहे",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "marathi": "तो",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "marathi": "आपण",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "marathi": "किंवा",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "marathi": "होते",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "marathi": "अगोदर निर्देश",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "marathi": "च्या",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "marathi": "ते",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "marathi": "आणि",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "marathi": "एक",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "marathi": "मध्ये",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "marathi": "आम्ही",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "marathi": "हे करू शकता",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "marathi": "बाहेर",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "marathi": "इतर",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "marathi": "होते",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "marathi": "जे",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "marathi": "करू",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "marathi": "त्यांच्या",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "marathi": "वेळ",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "marathi": "तर",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "marathi": "खाईन",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "marathi": "कसे",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "marathi": "म्हणाला",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "marathi": "एक",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "marathi": "प्रत्येक",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "marathi": "सांगा",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "marathi": "नाही",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "marathi": "संच",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "marathi": "तीन",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "marathi": "इच्छित",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "marathi": "हवा",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "marathi": "तसेच",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "marathi": "देखील",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "marathi": "प्ले",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "marathi": "लहान",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "marathi": "शेवट",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "marathi": "ठेवले",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "marathi": "मुख्य पान",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "marathi": "वाचा",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "marathi": "हात",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "marathi": "पोर्ट",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "marathi": "मोठ्या",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "marathi": "शब्दलेखन",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "marathi": "जोडा",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "marathi": "अगदी",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "marathi": "जमीन",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "marathi": "येथे",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "marathi": "पाहिजे",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "marathi": "मोठा",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "marathi": "उच्च",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "marathi": "अशा",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "marathi": "अनुसरण",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "marathi": "कायदा",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "marathi": "का",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "marathi": "विचारू",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "marathi": "पुरुष",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "marathi": "बदल",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "marathi": "गेला",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "marathi": "प्रकाश",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "marathi": "प्रकारची",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "marathi": "बंद",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "marathi": "गरज",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "marathi": "घर",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "marathi": "चित्र",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "marathi": "प्रयत्न",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "marathi": "आम्हाला",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "marathi": "पुन्हा",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "marathi": "प्राणी",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "marathi": "बिंदू",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "marathi": "आई",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "marathi": "जग",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "marathi": "जवळ",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "marathi": "तयार",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "marathi": "स्वत:",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "marathi": "पृथ्वी",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "marathi": "वडील",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "marathi": "कोणत्याही",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "marathi": "नवीन",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "marathi": "काम",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "marathi": "भाग",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "marathi": "घ्या",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "marathi": "मिळवा",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "marathi": "स्थान",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "marathi": "केले",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "marathi": "राहतात",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "marathi": "जेथे",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "marathi": "नंतर",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "marathi": "परत",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "marathi": "थोडे",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "marathi": "केवळ",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "marathi": "गोल",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "marathi": "मनुष्य",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "marathi": "वर्ष",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "marathi": "आले",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "marathi": "शो",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "marathi": "प्रत्येक",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "marathi": "चांगले",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "marathi": "मला",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "marathi": "देणे",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "marathi": "आमच्या",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "marathi": "अंतर्गत",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "marathi": "नाव",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "marathi": "फार",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "marathi": "द्वारे",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "marathi": "फक्त",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "marathi": "फॉर्म",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "marathi": "वाक्य",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "marathi": "महान",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "marathi": "विचार",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "marathi": "म्हणू",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "marathi": "मदत",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "marathi": "शोधा",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "marathi": "ओळ",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "marathi": "भिन्न",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "marathi": "वळण",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "marathi": "कारण",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "marathi": "पुष्कळ",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "marathi": "अर्थ",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "marathi": "आधी",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "marathi": "हलवा",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "marathi": "योग्य",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "marathi": "मुलगा",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "marathi": "जुन्या",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "marathi": "खूप",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "marathi": "त्याच",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "marathi": "ती",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "marathi": "सर्व",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "marathi": "तेथे",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "marathi": "तेव्हा",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "marathi": "अप",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "marathi": "वापर",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "marathi": "आपल्या",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "marathi": "मार्ग",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "marathi": "बद्दल",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "marathi": "अनेक",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "marathi": "नंतर",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "marathi": "त्यांना",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "marathi": "लेखन",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "marathi": "बरी होईल",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "marathi": "जसे",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "marathi": "त्यामुळे",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "marathi": "या",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "marathi": "तिच्या",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "marathi": "लांब",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "marathi": "करा",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "marathi": "गोष्ट",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "marathi": "पहा",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "marathi": "त्याला",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "marathi": "दोन",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "marathi": "आहे",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "marathi": "पाहण्यासारखे",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "marathi": "अधिक",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "marathi": "दिवस",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "marathi": "शक्य झाले",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "marathi": "जा",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "marathi": "येणे",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "marathi": "केले",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "marathi": "संख्या",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "marathi": "आवाज पातळी",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "marathi": "नाही",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "marathi": "सर्वात",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "marathi": "लोक",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "marathi": "माझा",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "marathi": "प्रती",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "marathi": "माहित",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "marathi": "पाणी",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "marathi": "पेक्षा",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "marathi": "कॉल",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "marathi": "प्रथम",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "marathi": "कोण",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "marathi": "असू शकेल",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "marathi": "खाली",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "marathi": "बाजूला",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "marathi": "केले",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "marathi": "आता",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "marathi": "शोधू",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "marathi": "डोके",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "marathi": "उभे",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "marathi": "स्वत:",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "marathi": "पृष्ठ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "marathi": "पाहिजे",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "marathi": "देश",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "marathi": "आढळले",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "marathi": "उत्तर",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "marathi": "शाळा",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "marathi": "वाढू",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "marathi": "अभ्यास",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "marathi": "अजूनही",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "marathi": "जाणा",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "marathi": "वनस्पती",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "marathi": "कव्हर",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "marathi": "अन्न",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "marathi": "सूर्य",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "marathi": "चार",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "marathi": "दरम्यान",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "marathi": "राज्य",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "marathi": "ठेवा",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "marathi": "डोळा",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "marathi": "कधीही",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "marathi": "गेल्या",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "marathi": "द्या",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "marathi": "विचार",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "marathi": "शहर",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "marathi": "झाड",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "marathi": "ओलांडू",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "marathi": "शेत",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "marathi": "हार्ड",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "marathi": "प्रारंभ",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "marathi": "कदाचित",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "marathi": "कथा",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "marathi": "करवत",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "marathi": "आतापर्यंत",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "marathi": "समुद्र",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "marathi": "काढणे",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "marathi": "बाकी",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "marathi": "उशीरा",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "marathi": "धाव",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "marathi": "करू नाही",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "marathi": "तर",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "marathi": "दाबा",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "marathi": "बंद",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "marathi": "रात्री",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "marathi": "खरा",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "marathi": "जीवन",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "marathi": "काही",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "marathi": "उत्तरेचा",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "marathi": "पुस्तक",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "marathi": "वाहून",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "marathi": "घेतला",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "marathi": "विज्ञान",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "marathi": "खाणे",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "marathi": "खोली",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "marathi": "मित्र",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "marathi": "सुरुवात",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "marathi": "कल्पना",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "marathi": "मासे",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "marathi": "माउंटन",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "marathi": "थांबा",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "marathi": "एकदा",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "marathi": "बेस",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "marathi": "लक्ष देऊन ऐकणे",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "marathi": "घोडा",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "marathi": "कट",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "marathi": "खात्री",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "marathi": "पाहू",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "marathi": "रंग",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "marathi": "चेहरा",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "marathi": "लाकूड",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "marathi": "मुख्य",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "marathi": "उघडा",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "marathi": "वाटते",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "marathi": "एकत्र",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "marathi": "पुढील",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "marathi": "पांढरा",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "marathi": "मुले",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "marathi": "सुरू",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "marathi": "आला",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "marathi": "चालणे",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "marathi": "उदाहरण",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "marathi": "सुखसोयी",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "marathi": "कागद",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "marathi": "गट",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "marathi": "नेहमी",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "marathi": "संगीत",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "marathi": "त्या",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "marathi": "दोन्ही",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "marathi": "खूण",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "marathi": "अनेकदा",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "marathi": "पत्र",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "marathi": "पर्यंत",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "marathi": "मैलाचे",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "marathi": "नदी",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "marathi": "कार",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "marathi": "पाय",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "marathi": "काळजी",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "marathi": "दुसरा",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "marathi": "पुरेशी",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "marathi": "साधा",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "marathi": "मुलगी",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "marathi": "नेहमीच्या",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "marathi": "तरुण",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "marathi": "तयार",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "marathi": "वरील",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "marathi": "कधी",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "marathi": "लाल",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "marathi": "यादी",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "marathi": "तरी",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "marathi": "वाटत",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "marathi": "चर्चा",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "marathi": "पक्षी",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "marathi": "लवकरच",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "marathi": "शरीर",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "marathi": "कुत्रा",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "marathi": "कुटुंब",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "marathi": "थेट",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "marathi": "विशिष्ट प्रकारे (स्थितीत) बसवणे",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "marathi": "सोडा",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "marathi": "गाणे",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "marathi": "मोजण्यासाठी",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "marathi": "दरवाजा",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "marathi": "उत्पादन",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "marathi": "काळा",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "marathi": "लहान",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "marathi": "आकडा",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "marathi": "वर्ग",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "marathi": "वारा",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "marathi": "प्रश्न",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "marathi": "घडू",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "marathi": "पूर्ण",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "marathi": "जहाज",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "marathi": "क्षेत्र",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "marathi": "अर्धा",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "marathi": "रॉक",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "marathi": "ऑर्डर",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "marathi": "आग",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "marathi": "दक्षिण",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "marathi": "समस्या",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "marathi": "तुकडा",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "marathi": "सांगितले",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "marathi": "माहीत",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "marathi": "पास",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "marathi": "पासून",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "marathi": "टॉप",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "marathi": "संपूर्ण",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "marathi": "राजा",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "marathi": "रस्त्यावर",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "marathi": "इंच",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "marathi": "गुणाकार",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "marathi": "काहीही",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "marathi": "अर्थात",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "marathi": "रहा",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "marathi": "चाक",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "marathi": "पूर्ण",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "marathi": "शक्ती",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "marathi": "निळा",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "marathi": "ऑब्जेक्ट",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "marathi": "निर्णय",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "marathi": "पृष्ठभाग",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "marathi": "खोल",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "marathi": "चंद्र",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "marathi": "बेट",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "marathi": "पाऊल",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "marathi": "प्रणाली",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "marathi": "व्यस्त",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "marathi": "चाचणी",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "marathi": "रेकॉर्ड",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "marathi": "बोट",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "marathi": "सामान्य",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "marathi": "सोने",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "marathi": "शक्य",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "marathi": "विमान",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "marathi": "जागा",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "marathi": "कोरडा",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "marathi": "आश्चर्य",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "marathi": "हसणे",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "marathi": "हजार",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "marathi": "पूर्वी",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "marathi": "संपली",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "marathi": "तपासा",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "marathi": "खेळ",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "marathi": "आकार",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "marathi": "बरोबर आहे असे दाखवणे",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "marathi": "गरम",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "marathi": "न सापडणे",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "marathi": "आणले",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "marathi": "उष्णता",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "marathi": "बर्फ",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "marathi": "टायर",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "marathi": "आणणे",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "marathi": "होय",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "marathi": "distant,",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "marathi": "भरा",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "marathi": "पूर्वेला",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "marathi": "रंगविण्यासाठी",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "marathi": "भाषा",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "marathi": "दरम्यान",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "marathi": "एकक",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "marathi": "शक्ती",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "marathi": "शहर",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "marathi": "सुरेख",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "marathi": "काही",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "marathi": "उडता",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "marathi": "पडणे",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "marathi": "आघाडी",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "marathi": "मोठा विरोध",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "marathi": "गडद",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "marathi": "मशीन",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "marathi": "टीप",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "marathi": "प्रतीक्षा",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "marathi": "योजना",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "marathi": "आकृती",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "marathi": "स्टार",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "marathi": "बॉक्स",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "marathi": "नाम",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "marathi": "फील्ड",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "marathi": "विश्रांती",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "marathi": "योग्य",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "marathi": "सक्षम",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "marathi": "पाउंड",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "marathi": "काम झाले",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "marathi": "सौंदर्य",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "marathi": "ड्राइव्ह",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "marathi": "उभा राहिला",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "marathi": "असतात",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "marathi": "समोर",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "marathi": "शिकवले",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "marathi": "आठवडा",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "marathi": "अंतिम",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "marathi": "दिली",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "marathi": "हिरव्या",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "marathi": "बापरे",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "marathi": "जलद",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "marathi": "विकसित",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "marathi": "महासागर",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "marathi": "उबदार",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "marathi": "मोफत",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "marathi": "मिनिट",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "marathi": "मजबूत",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "marathi": "विशेष",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "marathi": "मन",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "marathi": "मागे",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "marathi": "स्पष्ट",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "marathi": "शेपूट",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "marathi": "उत्पादन",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "marathi": "खरं",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "marathi": "जागा",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "marathi": "ऐकले",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "marathi": "सर्वोत्तम",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "marathi": "तास",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "marathi": "चांगले",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "marathi": "खरे",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "marathi": "दरम्यान",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "marathi": "शंभर",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "marathi": "पाच",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "marathi": "लक्षात ठेवा",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "marathi": "पाऊल",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "marathi": "लवकर",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "marathi": "धारण",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "marathi": "पश्चिमेकडे",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "marathi": "ग्राउंड",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "marathi": "व्याज",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "marathi": "पोहोचण्याचा",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "marathi": "जलद",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "marathi": "क्रियापद",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "marathi": "गाणे",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "marathi": "ऐका",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "marathi": "सहा",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "marathi": "टेबल",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "marathi": "प्रवास",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "marathi": "कमी",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "marathi": "सकाळी",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "marathi": "दहा",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "marathi": "साधी",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "marathi": "अनेक",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "marathi": "चालणार",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "marathi": "दिशेने",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "marathi": "युद्ध",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "marathi": "पोवाडा",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "marathi": "विरुद्ध",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "marathi": "नमुना",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "marathi": "मंद",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "marathi": "केंद्र",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "marathi": "प्रेम",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "marathi": "व्यक्ती",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "marathi": "पैसा",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "marathi": "सर्व्ह",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "marathi": "दिसतात",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "marathi": "रस्ता",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "marathi": "नकाशा",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "marathi": "पाऊस",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "marathi": "नियम",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "marathi": "राज्य",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "marathi": "खेचणे",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "marathi": "थंड",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "marathi": "सूचना",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "marathi": "आवाज",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "marathi": "ऊर्जा",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "marathi": "शोधाशोध",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "marathi": "शक्य",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "marathi": "बेड",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "marathi": "भाऊ",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "marathi": "अंडी",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "marathi": "त्यातील",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "marathi": "सेल",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "marathi": "विश्वास",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "marathi": "कदाचित",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "marathi": "निवडा",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "marathi": "अचानक",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "marathi": "मोजणे",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "marathi": "चौरस",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "marathi": "कारण",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "marathi": "लांबी",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "marathi": "प्रतिनिधित्व",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "marathi": "कला",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "marathi": "विषय",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "marathi": "प्रदेश",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "marathi": "आकार",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "marathi": "बदलू",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "marathi": "पुर्तता",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "marathi": "बोलता",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "marathi": "वजन",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "marathi": "सामान्य",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "marathi": "बर्फ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "marathi": "बाब",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "marathi": "मंडळ",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "marathi": "जोडी",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "marathi": "समावेश",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "marathi": "विभागणे",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "marathi": "अक्षर",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "marathi": "वाटले",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "marathi": "ग्रँड",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "marathi": "बॉल",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "marathi": "अद्याप",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "marathi": "लहर",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "marathi": "ड्रॉप",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "marathi": "हृदय",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "marathi": "आहे",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "marathi": "उपस्थित",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "marathi": "जोरदार",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "marathi": "नृत्य",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "marathi": "इंजिन",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "marathi": "स्थान",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "marathi": "हाताने",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "marathi": "रुंद",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "marathi": "शीड",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "marathi": "साहित्य",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "marathi": "अपूर्णांक",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "marathi": "वन",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "marathi": "बसणे",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "marathi": "शर्यत",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "marathi": "विंडो",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "marathi": "स्टोअर",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "marathi": "उन्हाळ्यात",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "marathi": "रेल्वे",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "marathi": "झोप",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "marathi": "सिद्ध",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "marathi": "एकमेव",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "marathi": "पाय",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "marathi": "व्यायाम",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "marathi": "भिंत",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "marathi": "पकडणे",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "marathi": "माउंट",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "marathi": "इच्छा",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "marathi": "आकाश",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "marathi": "बोर्ड",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "marathi": "आनंद",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "marathi": "हिवाळा",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "marathi": "शनि",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "marathi": "लेखी",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "marathi": "वन्य",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "marathi": "इन्स्ट्रुमेंट",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "marathi": "ठेवली",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "marathi": "काच",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "marathi": "गवत",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "marathi": "गाय",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "marathi": "नोकरी",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "marathi": "धार",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "marathi": "साइन",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "marathi": "भेट",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "marathi": "गेल्या",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "marathi": "मऊ",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "marathi": "मजा",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "marathi": "तेजस्वी",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "marathi": "गॅस",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "marathi": "हवामान",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "marathi": "महिना",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "marathi": "दशलक्ष",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "marathi": "सहन",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "marathi": "समाप्त",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "marathi": "आनंदी",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "marathi": "आशा आहे",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "marathi": "फ्लॉवर",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "marathi": "कपडे चढवणे",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "marathi": "विचित्र",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "marathi": "गेला",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "marathi": "व्यापार",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "marathi": "गोडवा",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "marathi": "ट्रिप",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "marathi": "कार्यालय",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "marathi": "प्राप्त",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "marathi": "पंक्ती",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "marathi": "तोंड",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "marathi": "अचूक",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "marathi": "प्रतीक",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "marathi": "मरतात",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "marathi": "किमान",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "marathi": "समस्या",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "marathi": "ओरडणे",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "marathi": "वगळता",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "marathi": "लिहिले",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "marathi": "बी",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "marathi": "टोन",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "marathi": "सामील",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "marathi": "सूचित",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "marathi": "स्वच्छ",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "marathi": "खंड",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "marathi": "महिला",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "marathi": "आवारातील",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "marathi": "वर जाणे",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "marathi": "वाईट",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "marathi": "फोडून टाकणे",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "marathi": "तेल",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "marathi": "रक्त",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "marathi": "स्पर्श",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "marathi": "वाढला",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "marathi": "टक्के",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "marathi": "मिक्स",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "marathi": "संघ",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "marathi": "वायर",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "marathi": "खर्च",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "marathi": "गमावले",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "marathi": "तपकिरी",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "marathi": "बोलता",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "marathi": "बाग",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "marathi": "समान",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "marathi": "पाठविले",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "marathi": "निवडा",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "marathi": "पडले",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "marathi": "फिट",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "marathi": "प्रवाह",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "marathi": "गोरा",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "marathi": "बँक",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "marathi": "गोळा",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "marathi": "जतन",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "marathi": "नियंत्रण",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "marathi": "दशांश",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "marathi": "कान",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "marathi": "आणखी",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "marathi": "जोरदार",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "marathi": "तोडले",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "marathi": "केस",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "marathi": "मध्यम",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "marathi": "मारणे",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "marathi": "मुलगा",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "marathi": "लेक",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "marathi": "क्षण",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "marathi": "स्केल",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "marathi": "मोठा आवाज",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "marathi": "स्प्रिंग",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "marathi": "देखणे",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "marathi": "मुलाला",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "marathi": "सरळ",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "marathi": "जुळता",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "marathi": "राष्ट्र",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "marathi": "शब्दकोश",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "marathi": "दूध",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "marathi": "गती",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "marathi": "पद्धत",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "marathi": "शरीराचा अवयव",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "marathi": "पे",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "marathi": "वय",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "marathi": "विभाग",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "marathi": "ड्रेस",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "marathi": "मेघ",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "marathi": "आश्चर्य",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "marathi": "शांत",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "marathi": "दगड",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "marathi": "लहान",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "marathi": "चढाव",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "marathi": "थंड",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "marathi": "डिझाइन",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "marathi": "गरीब",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "marathi": "भरपूर",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "marathi": "प्रयोग",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "marathi": "तळ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "marathi": "कळ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "marathi": "लोखंड",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "marathi": "एकच",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "marathi": "स्टिक",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "marathi": "फ्लॅट",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "marathi": "वीस",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "marathi": "त्वचा",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "marathi": "स्मित",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "marathi": "घडी",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "marathi": "भोक",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "marathi": "उडी",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "marathi": "बाळ",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "marathi": "आठ",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "marathi": "गावात",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "marathi": "बैठक",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "marathi": "मूळ",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "marathi": "खरेदी",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "marathi": "बढती",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "marathi": "सोडविण्यास",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "marathi": "धातू",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "marathi": "की नाही",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "marathi": "पुश",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "marathi": "सात",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "marathi": "परिच्छेद",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "marathi": "तिसरा",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "marathi": "करील,",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "marathi": "या",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "marathi": "केस",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "marathi": "वर्णन",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "marathi": "कूक",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "marathi": "मजला",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "marathi": "एकतर",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "marathi": "परिणाम",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "marathi": "जाळणे",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "marathi": "हिल",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "marathi": "सुरक्षित",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "marathi": "मांजर",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "marathi": "शतक",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "marathi": "विचार",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "marathi": "प्रकार",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "marathi": "कायदा",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "marathi": "बिट",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "marathi": "किनारपट्टी",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "marathi": "कॉपी",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "marathi": "वाक्यांश",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "marathi": "मूक",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "marathi": "उंच",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "marathi": "वाळू",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "marathi": "माती",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "marathi": "रोल",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "marathi": "तापमान",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "marathi": "हाताचे बोट",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "marathi": "उद्योग",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "marathi": "मूल्य",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "marathi": "लढा",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "marathi": "खोटे बोलणे",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "marathi": "विजय",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "marathi": "जागृत",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "marathi": "नैसर्गिक",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "marathi": "दृश्य",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "marathi": "अर्थ",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "marathi": "भांडवल",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "marathi": "येणार नाही",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "marathi": "चेअर",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "marathi": "धोक्याची",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "marathi": "फळ",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "marathi": "श्रीमंत",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "marathi": "जाड",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "marathi": "सैन्यातील शिपाई",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "marathi": "प्रक्रिया",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "marathi": "ऑपरेट",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "marathi": "सराव",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "marathi": "स्वतंत्र",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "marathi": "कठीण",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "marathi": "डॉक्टर",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "marathi": "कृपया",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "marathi": "संरक्षण",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "marathi": "दुपारी",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "marathi": "पीक",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "marathi": "आधुनिक",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "marathi": "घटक",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "marathi": "दाबा",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "marathi": "विद्यार्थी",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "marathi": "कोपरा",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "marathi": "पक्ष",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "marathi": "पुरवठा",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "marathi": "ज्यांचे",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "marathi": "शोधून काढणे",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "marathi": "अंगठी",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "marathi": "वर्ण",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "marathi": "किटक",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "marathi": "पकडले",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "marathi": "कालावधी",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "marathi": "सूचित",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "marathi": "रेडिओ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "marathi": "बोलले",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "marathi": "अणू",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "marathi": "मानवी",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "marathi": "इतिहास",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "marathi": "परिणाम",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "marathi": "विद्युत",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "marathi": "अपेक्षा",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "marathi": "हाड",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "marathi": "रेल्वे",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "marathi": "कल्पना",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "marathi": "प्रदान",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "marathi": "सहमत",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "marathi": "अशा प्रकारे",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "marathi": "सभ्य",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "marathi": "स्त्री",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "marathi": "कर्णधार",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "marathi": "अंदाज",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "marathi": "आवश्यक",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "marathi": "तीक्ष्ण",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "marathi": "विंग",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "marathi": "तयार",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "marathi": "शेजारी",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "marathi": "वॉश",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "marathi": "फलंदाजी",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "marathi": "ऐवजी",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "marathi": "जमाव",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "marathi": "कॉर्न",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "marathi": "तुलना",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "marathi": "कविता",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "marathi": "स्ट्रिंग",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "marathi": "घंटा",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "marathi": "अवलंबून आहे",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "marathi": "मांस",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "marathi": "घासणे",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "marathi": "नलिका",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "marathi": "प्रसिद्ध",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "marathi": "डॉलर",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "marathi": "प्रवाह",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "marathi": "भीती",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "marathi": "दृष्टी",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "marathi": "पातळ",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "marathi": "त्रिकोण",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "marathi": "ग्रह",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "marathi": "धांदल",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "marathi": "मुख्य",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "marathi": "वसाहत",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "marathi": "घड्याळ",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "marathi": "खाण",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "marathi": "टाय",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "marathi": "प्रविष्ट",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "marathi": "मुख्य",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "marathi": "ताज्या",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "marathi": "शोध",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "marathi": "पाठवा",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "marathi": "पिवळा",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "marathi": "तोफा",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "marathi": "परवानगी",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "marathi": "मुद्रण",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "marathi": "मृत",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "marathi": "स्पॉट",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "marathi": "वाळवंट",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "marathi": "खटला",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "marathi": "चालू",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "marathi": "वर उचलणे",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "marathi": "गुलाब",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "marathi": "पोहोचेल",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "marathi": "मास्टर",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "marathi": "ट्रॅक",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "marathi": "पालक",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "marathi": "किनारा",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "marathi": "विभागणी",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "marathi": "पत्रक",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "marathi": "पदार्थ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "marathi": "मर्जी",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "marathi": "कनेक्ट",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "marathi": "पोस्ट",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "marathi": "खर्च",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "marathi": "जीवा",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "marathi": "चरबी",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "marathi": "आनंद",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "marathi": "मूळ",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "marathi": "शेअर",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "marathi": "स्टेशन",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "marathi": "बाबा",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "marathi": "ब्रेड",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "marathi": "शुल्क आकारू",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "marathi": "योग्य",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "marathi": "बार",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "marathi": "ऑफर",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "marathi": "वर्तुळखंड",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "marathi": "गुलाम",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "marathi": "परतले",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "marathi": "झटपट",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "marathi": "बाजार",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "marathi": "पदवी",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "marathi": "वसाहत",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "marathi": "चिक",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "marathi": "प्रिय",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "marathi": "शत्रू",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "marathi": "प्रत्युत्तर",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "marathi": "पेय",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "marathi": "उद्भवू",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "marathi": "समर्थन",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "marathi": "भाषण",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "marathi": "निसर्ग",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "marathi": "श्रेणी",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "marathi": "वाफ",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "marathi": "गती",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "marathi": "मार्ग",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "marathi": "द्रव",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "marathi": "लॉग इन",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "marathi": "करायचं",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "marathi": "भागाकार",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "marathi": "दात",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "marathi": "शेल",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "marathi": "मान",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "marathi": "ऑक्सिजन",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "marathi": "साखर",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "marathi": "मृत्यू",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "marathi": "खूपच",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "marathi": "कौशल्य",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "marathi": "महिला",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "marathi": "हंगाम",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "marathi": "उपाय",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "marathi": "लोहचुंबक",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "marathi": "चांदी",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "marathi": "आभार",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "marathi": "शाखा",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "marathi": "सामना",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "marathi": "प्रत्यय",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "marathi": "विशेषत:",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "marathi": "अंजीर",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "marathi": "भयभीत",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "marathi": "प्रचंड",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "marathi": "बहीण",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "marathi": "स्टील",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "marathi": "चर्चा",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "marathi": "पुढे",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "marathi": "तत्सम",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "marathi": "मार्गदर्शन",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "marathi": "अनुभव",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "marathi": "धावसंख्या",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "marathi": "सफरचंद",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "marathi": "खरेदी",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "marathi": "नेतृत्व",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "marathi": "खेळपट्टीवर",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "marathi": "डगला",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "marathi": "वस्तुमान",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "marathi": "कार्ड",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "marathi": "बँड",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "marathi": "दोरी",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "marathi": "स्लिप",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "marathi": "विजय",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "marathi": "स्वप्न",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "marathi": "संध्याकाळ",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "marathi": "अट",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "marathi": "फीड",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "marathi": "साधन",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "marathi": "एकूण",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "marathi": "मूलभूत",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "marathi": "वास",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "marathi": "दरी",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "marathi": "किंवा",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "marathi": "दुहेरी",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "marathi": "आसन",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "marathi": "पुढे चालू",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "marathi": "ब्लॉक",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "marathi": "चार्ट",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "marathi": "हॅट",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "marathi": "विक्री",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "marathi": "यश",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "marathi": "कंपनी",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "marathi": "वजाबाकी",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "marathi": "कार्यक्रम",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "marathi": "विशिष्ट",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "marathi": "करार",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "marathi": "पोहणे",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "marathi": "मुदत",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "marathi": "उलट",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "marathi": "पत्नी",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "marathi": "जोडा",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "marathi": "खांदा",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "marathi": "प्रसार",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "marathi": "व्यवस्था",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "marathi": "छावणी",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "marathi": "नवीन शोध लावणे",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "marathi": "कापूस",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "marathi": "जन्मत:",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "marathi": "निर्धारित",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "marathi": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "marathi": "नऊ",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "marathi": "ट्रक",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "marathi": "आवाज",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "marathi": "पातळी",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "marathi": "संधी",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "marathi": "गोळा",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "marathi": "दुकान",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "marathi": "ताणून",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "marathi": "फेकणे",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "marathi": "प्रकाशणे",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "marathi": "मालमत्ता",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "marathi": "स्तंभ",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "marathi": "परमाणू",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "marathi": "निवडा",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "marathi": "चूक",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "marathi": "राखाडी",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "marathi": "पुनरावृत्ती",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "marathi": "आवश्यक",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "marathi": "ब्रॉड",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "marathi": "तयार",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "marathi": "मीठ",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "marathi": "नाक",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "marathi": "अनेकवचन",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "marathi": "राग",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "marathi": "हक्क",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "marathi": "खंड",
+        "english": "continent"
+    }
+]

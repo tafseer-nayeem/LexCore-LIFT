@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "swahili": "kama",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "swahili": "mimi",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "swahili": "yake",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "swahili": "kwamba",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "swahili": "yeye",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "swahili": "mara",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "swahili": "kwa",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "swahili": "juu ya",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "swahili": "wako",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "swahili": "kwa",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "swahili": "wao",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "swahili": "kuwa",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "swahili": "katika",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "swahili": "moja",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "swahili": "na",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "swahili": "hii",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "swahili": "kutoka",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "swahili": "na",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "swahili": "moto",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "swahili": "neno",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "swahili": "lakini",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "swahili": "nini",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "swahili": "baadhi",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "swahili": "ni",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "swahili": "yake",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "swahili": "ninyi",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "swahili": "au",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "swahili": "alikuwa",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "swahili": "akaonekana",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "swahili": "ya",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "swahili": "kwa",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "swahili": "na",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "swahili": "a",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "swahili": "katika",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "swahili": "sisi",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "swahili": "unaweza",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "swahili": "nje",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "swahili": "nyingine",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "swahili": "walikuwa",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "swahili": "ambayo",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "swahili": "kufanya",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "swahili": "yao",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "swahili": "wakati",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "swahili": "kama",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "swahili": "mapenzi",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "swahili": "jinsi",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "swahili": "alisema",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "swahili": "an",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "swahili": "kila",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "swahili": "kuwaambia",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "swahili": "gani",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "swahili": "kuweka",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "swahili": "tatu",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "swahili": "wanataka",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "swahili": "hewa",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "swahili": "vizuri",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "swahili": "pia",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "swahili": "kucheza",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "swahili": "ndogo",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "swahili": "mwisho",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "swahili": "kuweka",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "swahili": "nyumbani",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "swahili": "kusoma",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "swahili": "mkono",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "swahili": "bandari",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "swahili": "kubwa",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "swahili": "Spell",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "swahili": "kuongeza",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "swahili": "hata",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "swahili": "ardhi",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "swahili": "hapa",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "swahili": "lazima",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "swahili": "kubwa",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "swahili": "high",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "swahili": "kama",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "swahili": "kufuata",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "swahili": "tendo",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "swahili": "kwa nini",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "swahili": "kuuliza",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "swahili": "wanaume",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "swahili": "mabadiliko ya",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "swahili": "akaenda",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "swahili": "mwanga",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "swahili": "aina",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "swahili": "mbali",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "swahili": "haja",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "swahili": "nyumba",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "swahili": "picha",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "swahili": "kujaribu",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "swahili": "sisi",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "swahili": "tena",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "swahili": "mnyama",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "swahili": "uhakika",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "swahili": "mama",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "swahili": "dunia",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "swahili": "karibu",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "swahili": "kujenga",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "swahili": "binafsi",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "swahili": "dunia",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "swahili": "baba",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "swahili": "yoyote",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "swahili": "mpya",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "swahili": "kazi",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "swahili": "sehemu",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "swahili": "kuchukua",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "swahili": "kupata",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "swahili": "mahali",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "swahili": "alifanya",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "swahili": "kuishi",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "swahili": "ambapo",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "swahili": "baada ya",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "swahili": "nyuma",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "swahili": "kidogo",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "swahili": "tu",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "swahili": "pande zote",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "swahili": "mtu",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "swahili": "mwaka",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "swahili": "alikuja",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "swahili": "Onyesha",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "swahili": "kila",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "swahili": "nzuri",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "swahili": "mimi",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "swahili": "kutoa",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "swahili": "wetu",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "swahili": "chini ya",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "swahili": "jina",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "swahili": "sana",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "swahili": "kupitia",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "swahili": "tu",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "swahili": "aina",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "swahili": "hukumu",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "swahili": "kubwa",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "swahili": "kufikiri",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "swahili": "kusema",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "swahili": "msaada",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "swahili": "chini",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "swahili": "line",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "swahili": "tofauti",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "swahili": "upande",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "swahili": "sababu",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "swahili": "kiasi",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "swahili": "maana",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "swahili": "kabla ya",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "swahili": "hoja",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "swahili": "haki",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "swahili": "mvulana",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "swahili": "umri wa",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "swahili": "pia",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "swahili": "sawa",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "swahili": "yeye",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "swahili": "kila",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "swahili": "huko",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "swahili": "wakati",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "swahili": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "swahili": "kutumia",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "swahili": "yako",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "swahili": "njia",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "swahili": "kuhusu",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "swahili": "wengi",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "swahili": "kisha",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "swahili": "yao",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "swahili": "kuandika",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "swahili": "ingekuwa",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "swahili": "kama",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "swahili": "hivyo",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "swahili": "haya",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "swahili": "yake",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "swahili": "muda mrefu",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "swahili": "kufanya",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "swahili": "kitu",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "swahili": "kuona",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "swahili": "naye",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "swahili": "mbili",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "swahili": "ina",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "swahili": "kuangalia",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "swahili": "zaidi",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "swahili": "siku",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "swahili": "inaweza",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "swahili": "kwenda",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "swahili": "kuja",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "swahili": "alifanya",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "swahili": "simu",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "swahili": "sauti",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "swahili": "hakuna",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "swahili": "zaidi",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "swahili": "watu",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "swahili": "yangu",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "swahili": "juu ya",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "swahili": "kujua",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "swahili": "maji",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "swahili": "kuliko",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "swahili": "simu",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "swahili": "kwanza",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "swahili": "ambao",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "swahili": "inaweza",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "swahili": "chini",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "swahili": "upande",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "swahili": "imekuwa",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "swahili": "sasa",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "swahili": "kupata",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "swahili": "kichwa",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "swahili": "kusimama",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "swahili": "mwenyewe",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "swahili": "ukurasa",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "swahili": "lazima",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "swahili": "nchi",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "swahili": "kupatikana",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "swahili": "jibu",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "swahili": "shule",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "swahili": "kukua",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "swahili": "utafiti",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "swahili": "bado",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "swahili": "kujifunza",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "swahili": "kupanda",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "swahili": "cover",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "swahili": "chakula",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "swahili": "jua",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "swahili": "nne",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "swahili": "kati ya",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "swahili": "hali",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "swahili": "kuweka",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "swahili": "jicho",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "swahili": "kamwe",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "swahili": "mwisho",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "swahili": "basi",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "swahili": "wazo",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "swahili": "mji",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "swahili": "ya mti",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "swahili": "msalaba",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "swahili": "shamba",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "swahili": "ngumu",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "swahili": "kuanza",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "swahili": "nguvu",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "swahili": "hadithi",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "swahili": "saw",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "swahili": "mbali",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "swahili": "bahari",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "swahili": "kuteka",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "swahili": "kushoto",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "swahili": "marehemu",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "swahili": "kukimbia",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "swahili": "kufanya si",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "swahili": "wakati",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "swahili": "vyombo vya habari",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "swahili": "karibu",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "swahili": "usiku",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "swahili": "halisi",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "swahili": "maisha",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "swahili": "chache",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "swahili": "kaskazini",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "swahili": "kitabu",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "swahili": "kubeba",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "swahili": "alichukua",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "swahili": "sayansi",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "swahili": "kula",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "swahili": "chumba",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "swahili": "rafiki",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "swahili": "alianza",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "swahili": "wazo",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "swahili": "samaki",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "swahili": "mlima",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "swahili": "kuacha",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "swahili": "mara moja",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "swahili": "msingi",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "swahili": "kusikia",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "swahili": "farasi",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "swahili": "kata",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "swahili": "uhakika",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "swahili": "kuangalia",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "swahili": "rangi",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "swahili": "uso",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "swahili": "mbao",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "swahili": "kuu",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "swahili": "wazi",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "swahili": "wanaonekana",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "swahili": "pamoja",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "swahili": "ijayo",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "swahili": "nyeupe",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "swahili": "watoto",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "swahili": "kuanza",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "swahili": "got",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "swahili": "kutembea",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "swahili": "mfano",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "swahili": "kupunguza",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "swahili": "karatasi",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "swahili": "kundi",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "swahili": "daima",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "swahili": "muziki",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "swahili": "wale",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "swahili": "wote wawili",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "swahili": "alama",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "swahili": "mara nyingi",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "swahili": "barua",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "swahili": "mpaka",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "swahili": "maili",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "swahili": "mto",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "swahili": "gari",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "swahili": "miguu",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "swahili": "huduma",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "swahili": "pili",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "swahili": "kutosha",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "swahili": "wazi",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "swahili": "msichana",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "swahili": "kawaida",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "swahili": "vijana",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "swahili": "tayari",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "swahili": "juu",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "swahili": "milele",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "swahili": "nyekundu",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "swahili": "orodha",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "swahili": "ingawa",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "swahili": "kujisikia",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "swahili": "majadiliano",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "swahili": "ndege",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "swahili": "hivi karibuni",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "swahili": "mwili",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "swahili": "mbwa",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "swahili": "familia",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "swahili": "moja kwa moja",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "swahili": "litasababisha",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "swahili": "kuondoka",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "swahili": "wimbo",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "swahili": "kupima",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "swahili": "mlango",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "swahili": "bidhaa",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "swahili": "nyeusi",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "swahili": "mfupi",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "swahili": "numeral",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "swahili": "darasa",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "swahili": "upepo",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "swahili": "swali",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "swahili": "kutokea",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "swahili": "kamili",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "swahili": "meli",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "swahili": "eneo",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "swahili": "nusu",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "swahili": "mwamba",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "swahili": "ili",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "swahili": "moto",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "swahili": "kusini",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "swahili": "tatizo",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "swahili": "kipande",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "swahili": "aliiambia",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "swahili": "alijua",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "swahili": "kupita",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "swahili": "tangu",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "swahili": "juu",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "swahili": "zima",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "swahili": "mfalme",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "swahili": "mitaani",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "swahili": "inchi",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "swahili": "kuzidisha",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "swahili": "chochote",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "swahili": "Bila shaka",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "swahili": "kukaa",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "swahili": "gurudumu",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "swahili": "full",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "swahili": "nguvu",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "swahili": "bluu",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "swahili": "kitu",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "swahili": "kuamua",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "swahili": "uso",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "swahili": "kina",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "swahili": "mwezi",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "swahili": "kisiwa",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "swahili": "mguu",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "swahili": "mfumo",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "swahili": "busy",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "swahili": "mtihani",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "swahili": "rekodi",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "swahili": "mashua",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "swahili": "kawaida",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "swahili": "dhahabu",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "swahili": "iwezekanavyo",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "swahili": "ndege",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "swahili": "badala",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "swahili": "kavu",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "swahili": "ajabu",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "swahili": "kucheka",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "swahili": "elfu",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "swahili": "iliyopita",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "swahili": "mbio",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "swahili": "kuangalia",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "swahili": "mchezo",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "swahili": "sura",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "swahili": "wanalinganisha",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "swahili": "moto",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "swahili": "miss ya",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "swahili": "kuletwa",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "swahili": "joto",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "swahili": "theluji",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "swahili": "tairi",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "swahili": "kuleta",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "swahili": "ndiyo",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "swahili": "mbali",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "swahili": "kujaza",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "swahili": "mashariki",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "swahili": "rangi",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "swahili": "lugha",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "swahili": "kati ya",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "swahili": "kitengo",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "swahili": "nguvu",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "swahili": "mji",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "swahili": "faini",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "swahili": "baadhi ya",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "swahili": "kuruka",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "swahili": "kuanguka",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "swahili": "kusababisha",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "swahili": "kilio",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "swahili": "giza",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "swahili": "mashine",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "swahili": "note",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "swahili": "kusubiri",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "swahili": "mpango",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "swahili": "takwimu",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "swahili": "nyota",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "swahili": "sanduku",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "swahili": "nomino",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "swahili": "shamba",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "swahili": "wengine",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "swahili": "sahihi",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "swahili": "uwezo",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "swahili": "chupa",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "swahili": "kutenda",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "swahili": "uzuri",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "swahili": "gari",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "swahili": "alisimama",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "swahili": "vyenye",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "swahili": "mbele",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "swahili": "kufundisha",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "swahili": "wiki",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "swahili": "mwisho",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "swahili": "alitoa",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "swahili": "kijani",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "swahili": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "swahili": "haraka",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "swahili": "kuendeleza",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "swahili": "bahari",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "swahili": "joto",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "swahili": "bure",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "swahili": "dakika",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "swahili": "nguvu",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "swahili": "maalum",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "swahili": "akili",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "swahili": "nyuma ya",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "swahili": "wazi",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "swahili": "mkia",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "swahili": "kuzalisha",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "swahili": "ukweli",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "swahili": "nafasi",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "swahili": "habari",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "swahili": "bora",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "swahili": "saa",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "swahili": "bora",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "swahili": "kweli",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "swahili": "wakati wa",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "swahili": "mia",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "swahili": "tano",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "swahili": "kumbuka",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "swahili": "hatua",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "swahili": "mapema",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "swahili": "kushikilia",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "swahili": "magharibi",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "swahili": "ardhi",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "swahili": "maslahi",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "swahili": "kufikia",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "swahili": "haraka",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "swahili": "kitenzi",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "swahili": "kuimba",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "swahili": "kusikiliza",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "swahili": "sita",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "swahili": "meza",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "swahili": "usafiri",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "swahili": "chini ya",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "swahili": "asubuhi",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "swahili": "kumi",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "swahili": "rahisi",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "swahili": "kadhaa",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "swahili": "vowel",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "swahili": "kuelekea",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "swahili": "vita",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "swahili": "kuweka",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "swahili": "dhidi ya",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "swahili": "muundo",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "swahili": "polepole",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "swahili": "kituo cha",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "swahili": "upendo",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "swahili": "mtu",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "swahili": "fedha",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "swahili": "kutumika",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "swahili": "itaonekana",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "swahili": "barabara",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "swahili": "ramani",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "swahili": "mvua",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "swahili": "utawala",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "swahili": "serikali",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "swahili": "kuvuta",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "swahili": "baridi",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "swahili": "ilani",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "swahili": "sauti",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "swahili": "nishati",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "swahili": "kuwinda",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "swahili": "kinachowezekana",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "swahili": "kitanda",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "swahili": "ndugu",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "swahili": "yai",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "swahili": "safari",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "swahili": "kiini",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "swahili": "amini",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "swahili": "labda",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "swahili": "kuchukua",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "swahili": "ghafla",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "swahili": "kuhesabu",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "swahili": "mraba",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "swahili": "sababu",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "swahili": "urefu",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "swahili": "kuwakilisha",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "swahili": "sanaa",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "swahili": "somo",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "swahili": "kanda",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "swahili": "ukubwa",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "swahili": "kutofautiana",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "swahili": "kuishi",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "swahili": "kusema",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "swahili": "uzito",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "swahili": "ujumla",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "swahili": "barafu",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "swahili": "jambo",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "swahili": "mzunguko",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "swahili": "jozi",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "swahili": "ni pamoja na",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "swahili": "mgawanyiko",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "swahili": "silabi",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "swahili": "waliona",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "swahili": "kuu",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "swahili": "mpira",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "swahili": "bado",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "swahili": "wimbi",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "swahili": "kuacha",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "swahili": "moyo",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "swahili": "ni",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "swahili": "sasa",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "swahili": "nzito",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "swahili": "ngoma",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "swahili": "injini",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "swahili": "nafasi",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "swahili": "mkono",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "swahili": "pana",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "swahili": "meli",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "swahili": "vifaa",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "swahili": "sehemu",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "swahili": "msitu",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "swahili": "kukaa",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "swahili": "mbio",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "swahili": "dirisha",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "swahili": "kuhifadhi",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "swahili": "majira ya joto",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "swahili": "treni",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "swahili": "usingizi",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "swahili": "kuthibitisha",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "swahili": "ya lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "swahili": "mguu",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "swahili": "zoezi",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "swahili": "ukuta",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "swahili": "kukamata",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "swahili": "mlima",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "swahili": "unataka",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "swahili": "anga",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "swahili": "bodi",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "swahili": "furaha",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "swahili": "majira ya baridi",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "swahili": "ameketi",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "swahili": "imeandikwa",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "swahili": "pori",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "swahili": "chombo",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "swahili": "naendelea",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "swahili": "kioo",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "swahili": "nyasi",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "swahili": "ng’ombe",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "swahili": "kazi",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "swahili": "makali",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "swahili": "ishara",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "swahili": "ziara",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "swahili": "siku za nyuma",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "swahili": "laini",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "swahili": "furaha",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "swahili": "mkali",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "swahili": "gesi",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "swahili": "hali ya hewa",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "swahili": "mwezi",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "swahili": "milioni",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "swahili": "kubeba",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "swahili": "kumaliza",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "swahili": "furaha",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "swahili": "matumaini",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "swahili": "ua",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "swahili": "nguo",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "swahili": "ajabu",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "swahili": "kuondoka",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "swahili": "biashara",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "swahili": "kuimba",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "swahili": "safari",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "swahili": "ofisi",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "swahili": "kupokea",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "swahili": "mstari",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "swahili": "kinywa",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "swahili": "halisi",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "swahili": "ishara",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "swahili": "kufa",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "swahili": "angalau",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "swahili": "shida",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "swahili": "kelele",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "swahili": "ila",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "swahili": "aliandika",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "swahili": "mbegu",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "swahili": "tone",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "swahili": "kujiunga na",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "swahili": "kupendekeza",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "swahili": "safi",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "swahili": "mapumziko",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "swahili": "mwanamke",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "swahili": "yadi",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "swahili": "kupanda",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "swahili": "mbaya",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "swahili": "pigo",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "swahili": "mafuta",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "swahili": "damu",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "swahili": "kugusa",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "swahili": "ilikua",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "swahili": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "swahili": "kuchanganya",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "swahili": "timu",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "swahili": "waya",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "swahili": "gharama",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "swahili": "waliopotea",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "swahili": "kahawia",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "swahili": "kuvaa",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "swahili": "bustani",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "swahili": "sawa",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "swahili": "alimtuma",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "swahili": "kuchagua",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "swahili": "akaanguka",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "swahili": "fit",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "swahili": "kati yake",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "swahili": "haki",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "swahili": "benki",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "swahili": "kukusanya",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "swahili": "kuokoa",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "swahili": "kudhibiti",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "swahili": "decimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "swahili": "sikio",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "swahili": "mwingine",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "swahili": "kabisa",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "swahili": "kuvunja",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "swahili": "kesi",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "swahili": "katikati",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "swahili": "kuua",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "swahili": "mwana",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "swahili": "ziwa",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "swahili": "wakati",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "swahili": "wadogo",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "swahili": "kubwa",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "swahili": "chemchemi",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "swahili": "kuchunguza",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "swahili": "mtoto",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "swahili": "moja kwa moja",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "swahili": "consonant",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "swahili": "taifa",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "swahili": "kamusi",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "swahili": "maziwa",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "swahili": "kasi",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "swahili": "njia",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "swahili": "chombo",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "swahili": "kulipa",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "swahili": "umri",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "swahili": "sehemu",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "swahili": "mavazi",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "swahili": "wingu",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "swahili": "mshangao",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "swahili": "utulivu",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "swahili": "jiwe",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "swahili": "vidogo",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "swahili": "kupanda",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "swahili": "baridi",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "swahili": "kubuni",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "swahili": "maskini",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "swahili": "mengi",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "swahili": "majaribio",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "swahili": "chini",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "swahili": "ufunguo",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "swahili": "chuma",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "swahili": "moja",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "swahili": "fimbo",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "swahili": "gorofa",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "swahili": "ishirini",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "swahili": "ngozi",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "swahili": "tabasamu",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "swahili": "na crease",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "swahili": "shimo",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "swahili": "kuruka",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "swahili": "mtoto",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "swahili": "nane",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "swahili": "kijiji",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "swahili": "kukutana",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "swahili": "mizizi",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "swahili": "kununua",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "swahili": "kuongeza",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "swahili": "kutatua",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "swahili": "chuma",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "swahili": "kama",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "swahili": "kushinikiza",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "swahili": "saba",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "swahili": "aya",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "swahili": "tatu",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "swahili": "atakuwa",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "swahili": "uliofanyika",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "swahili": "nywele",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "swahili": "kuelezea",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "swahili": "mpishi",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "swahili": "sakafu",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "swahili": "ama",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "swahili": "matokeo",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "swahili": "kuchoma",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "swahili": "kilima",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "swahili": "salama",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "swahili": "paka",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "swahili": "karne ya",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "swahili": "kufikiria",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "swahili": "aina",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "swahili": "sheria",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "swahili": "kidogo",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "swahili": "pwani",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "swahili": "nakala",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "swahili": "maneno",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "swahili": "kimya",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "swahili": "mrefu",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "swahili": "mchanga",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "swahili": "udongo",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "swahili": "orodha",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "swahili": "joto",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "swahili": "kidole",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "swahili": "sekta ya",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "swahili": "thamani",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "swahili": "kupambana",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "swahili": "uongo",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "swahili": "kuwapiga",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "swahili": "kuchochea",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "swahili": "asili",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "swahili": "mtazamo",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "swahili": "maana",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "swahili": "mji mkuu wa",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "swahili": "si",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "swahili": "kiti",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "swahili": "hatari",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "swahili": "matunda",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "swahili": "tajiri",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "swahili": "nene",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "swahili": "askari",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "swahili": "mchakato",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "swahili": "kazi",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "swahili": "mazoezi",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "swahili": "tofauti",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "swahili": "vigumu",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "swahili": "daktari",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "swahili": "tafadhali",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "swahili": "kulinda",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "swahili": "saa sita mchana",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "swahili": "mazao",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "swahili": "kisasa",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "swahili": "kipengele",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "swahili": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "swahili": "mwanafunzi",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "swahili": "kona",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "swahili": "chama",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "swahili": "usambazaji",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "swahili": "ambao",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "swahili": "Machapisho",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "swahili": "pete",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "swahili": "tabia ya",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "swahili": "wadudu",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "swahili": "hawakupata",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "swahili": "kipindi",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "swahili": "zinaonyesha",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "swahili": "za Redio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "swahili": "alizungumza",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "swahili": "chembe",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "swahili": "binadamu",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "swahili": "historia",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "swahili": "athari",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "swahili": "umeme",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "swahili": "kutarajia",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "swahili": "mfupa",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "swahili": "reli",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "swahili": "kufikiria",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "swahili": "kutoa",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "swahili": "kukubaliana",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "swahili": "hivyo",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "swahili": "mpole",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "swahili": "mwanamke",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "swahili": "nahodha",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "swahili": "nadhani",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "swahili": "muhimu",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "swahili": "mkali",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "swahili": "mrengo",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "swahili": "kujenga",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "swahili": "jirani",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "swahili": "osha",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "swahili": "bat kwa",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "swahili": "badala",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "swahili": "umati wa watu",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "swahili": "nafaka",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "swahili": "kulinganisha",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "swahili": "shairi",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "swahili": "kamba",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "swahili": "kengele",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "swahili": "hutegemea",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "swahili": "nyama",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "swahili": "kusugua",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "swahili": "tube",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "swahili": "maarufu",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "swahili": "dola",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "swahili": "mkondo",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "swahili": "hofu",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "swahili": "mbele",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "swahili": "nyembamba",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "swahili": "pembetatu",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "swahili": "sayari",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "swahili": "haraka",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "swahili": "wakuu",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "swahili": "koloni",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "swahili": "saa",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "swahili": "yangu",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "swahili": "tie",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "swahili": "kuingia",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "swahili": "kuu",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "swahili": "safi",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "swahili": "search",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "swahili": "kutuma",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "swahili": "njano",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "swahili": "bunduki",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "swahili": "kuruhusu",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "swahili": "magazeti",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "swahili": "wafu",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "swahili": "doa",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "swahili": "jangwa",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "swahili": "suti",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "swahili": "sasa",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "swahili": "kuinua",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "swahili": "kufufuka",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "swahili": "kuwasili",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "swahili": "bwana",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "swahili": "kufuatilia",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "swahili": "mzazi",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "swahili": "pwani",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "swahili": "mgawanyiko",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "swahili": "karatasi",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "swahili": "Dutu",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "swahili": "neema",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "swahili": "kuungana",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "swahili": "baada",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "swahili": "kutumia",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "swahili": "gumzo",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "swahili": "mafuta",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "swahili": "furaha",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "swahili": "awali",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "swahili": "kushiriki",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "swahili": "kituo cha",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "swahili": "baba",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "swahili": "mkate",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "swahili": "malipo",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "swahili": "sahihi",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "swahili": "bar ya",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "swahili": "kutoa",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "swahili": "sehemu",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "swahili": "mtumwa",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "swahili": "bata",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "swahili": "papo",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "swahili": "soko",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "swahili": "shahada ya",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "swahili": "idadi ya",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "swahili": "kifaranga",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "swahili": "wapenzi",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "swahili": "adui",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "swahili": "jibu",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "swahili": "kunywa",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "swahili": "kutokea",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "swahili": "msaada",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "swahili": "hotuba",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "swahili": "asili",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "swahili": "mbalimbali",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "swahili": "mvuke",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "swahili": "mwendo",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "swahili": "njia",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "swahili": "kioevu",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "swahili": "kuingia",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "swahili": "maana",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "swahili": "quotient ya",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "swahili": "meno",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "swahili": "ganda",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "swahili": "shingo",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "swahili": "oksijeni",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "swahili": "sukari",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "swahili": "kifo",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "swahili": "wa pretty",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "swahili": "ujuzi",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "swahili": "wanawake",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "swahili": "msimu",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "swahili": "ufumbuzi",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "swahili": "sumaku",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "swahili": "fedha",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "swahili": "kuwashukuru",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "swahili": "tawi",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "swahili": "mechi",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "swahili": "suffix",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "swahili": "hasa",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "swahili": "mtini",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "swahili": "hofu",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "swahili": "kubwa",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "swahili": "dada",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "swahili": "chuma",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "swahili": "kujadili",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "swahili": "mbele",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "swahili": "sawa",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "swahili": "kuongoza",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "swahili": "uzoefu",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "swahili": "alama",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "swahili": "mboni",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "swahili": "kununuliwa",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "swahili": "kuongozwa",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "swahili": "lami",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "swahili": "kanzu",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "swahili": "habari",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "swahili": "kadi",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "swahili": "bendi",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "swahili": "kamba",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "swahili": "kuingizwa",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "swahili": "kushinda",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "swahili": "ndoto",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "swahili": "jioni",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "swahili": "hali",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "swahili": "kulisha",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "swahili": "chombo",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "swahili": "jumla",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "swahili": "msingi",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "swahili": "harufu",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "swahili": "bonde",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "swahili": "wala",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "swahili": "mara mbili",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "swahili": "kiti cha",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "swahili": "kuendelea",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "swahili": "kuzuia",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "swahili": "chati",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "swahili": "kofia",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "swahili": "kuuza",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "swahili": "mafanikio",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "swahili": "kampuni",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "swahili": "Ondoa",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "swahili": "tukio",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "swahili": "hasa",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "swahili": "mpango",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "swahili": "kuogelea",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "swahili": "mrefu",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "swahili": "kinyume",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "swahili": "mke",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "swahili": "kiatu",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "swahili": "bega",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "swahili": "kuenea",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "swahili": "kupanga",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "swahili": "kambi",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "swahili": "mzulia",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "swahili": "pamba",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "swahili": "aliyezaliwa",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "swahili": "kuamua",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "swahili": "lita moja",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "swahili": "tisa",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "swahili": "lori",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "swahili": "kelele",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "swahili": "ngazi ya",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "swahili": "nafasi",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "swahili": "kukusanya",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "swahili": "duka",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "swahili": "kunyoosha",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "swahili": "kutupa",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "swahili": "uangaze",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "swahili": "mali",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "swahili": "safu",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "swahili": "molekuli",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "swahili": "kuchagua",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "swahili": "makosa",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "swahili": "kijivu",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "swahili": "kurudia",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "swahili": "zinahitaji",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "swahili": "pana",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "swahili": "kuandaa",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "swahili": "chumvi",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "swahili": "pua",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "swahili": "wingi",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "swahili": "hasira",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "swahili": "madai",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "swahili": "bara",
+        "english": "continent"
+    }
+]

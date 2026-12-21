@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "slovenian": "kot",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "slovenian": "I",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "slovenian": "njegov",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "slovenian": "da",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "slovenian": "je",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "slovenian": "je bil",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "slovenian": "za",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "slovenian": "o",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "slovenian": "up",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "slovenian": "s",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "slovenian": "so",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "slovenian": "biti",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "slovenian": "na",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "slovenian": "ena",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "slovenian": "imajo",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "slovenian": "to",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "slovenian": "od",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "slovenian": "s",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "slovenian": "hot",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "slovenian": "beseda",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "slovenian": "vendar",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "slovenian": "kaj",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "slovenian": "nekateri",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "slovenian": "je",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "slovenian": "lastna",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "slovenian": "si",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "slovenian": "ali",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "slovenian": "imela",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "slovenian": "pojdi",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "slovenian": "od",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "slovenian": "za",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "slovenian": "in",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "slovenian": "bi",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "slovenian": "v",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "slovenian": "smo",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "slovenian": "lahko",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "slovenian": "out",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "slovenian": "druga",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "slovenian": "so bili",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "slovenian": "ki",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "slovenian": "storiti",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "slovenian": "njihovo",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "slovenian": "čas",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "slovenian": "če",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "slovenian": "bo",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "slovenian": "kako",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "slovenian": "je dejal",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "slovenian": "",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "slovenian": "vsak",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "slovenian": "povej",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "slovenian": "ne",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "slovenian": "set",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "slovenian": "tri",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "slovenian": "želim",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "slovenian": "zrak",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "slovenian": "dobro",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "slovenian": "tudi",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "slovenian": "igrajo",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "slovenian": "majhna",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "slovenian": "konec",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "slovenian": "dal",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "slovenian": "domov",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "slovenian": "preberite",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "slovenian": "hand",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "slovenian": "pristanišče",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "slovenian": "velika",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "slovenian": "črkovati",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "slovenian": "dodajte",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "slovenian": "celo",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "slovenian": "zemljišč",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "slovenian": "tukaj",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "slovenian": "mora",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "slovenian": "velika",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "slovenian": "visoka",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "slovenian": "kot",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "slovenian": "sledite",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "slovenian": "akt",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "slovenian": "zakaj",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "slovenian": "vprašajte",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "slovenian": "moški",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "slovenian": "sprememba",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "slovenian": "šel",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "slovenian": "svetloba",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "slovenian": "vrsta",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "slovenian": "izklopite",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "slovenian": "potrebujete",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "slovenian": "hiša",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "slovenian": "slika",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "slovenian": "poskusite",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "slovenian": "nam",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "slovenian": "ponovno",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "slovenian": "živali",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "slovenian": "točka",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "slovenian": "mati",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "slovenian": "svet",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "slovenian": "blizu",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "slovenian": "graditi",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "slovenian": "samozaposlene",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "slovenian": "zemlja",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "slovenian": "oče",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "slovenian": "koli",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "slovenian": "novo",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "slovenian": "delo",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "slovenian": "del",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "slovenian": "sprejmejo",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "slovenian": "zaslužiti",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "slovenian": "kraj",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "slovenian": "je",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "slovenian": "živeti",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "slovenian": "kjer je",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "slovenian": "po",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "slovenian": "nazaj",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "slovenian": "malo",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "slovenian": "samo",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "slovenian": "krog",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "slovenian": "Moški",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "slovenian": "letnik",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "slovenian": "prišel",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "slovenian": "prikaži",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "slovenian": "vsak",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "slovenian": "dobro",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "slovenian": "me",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "slovenian": "dati",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "slovenian": "naše",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "slovenian": "pod",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "slovenian": "ime",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "slovenian": "zelo",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "slovenian": "skozi",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "slovenian": "samo",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "slovenian": "obrazec",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "slovenian": "stavek",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "slovenian": "velika",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "slovenian": "mislim",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "slovenian": "reči",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "slovenian": "pomaga",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "slovenian": "nizka",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "slovenian": "vrstica",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "slovenian": "razlikujejo",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "slovenian": "zavoj",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "slovenian": "vzrok",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "slovenian": "veliko",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "slovenian": "pomeni",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "slovenian": "pred",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "slovenian": "poteza",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "slovenian": "prav",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "slovenian": "boy",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "slovenian": "star",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "slovenian": "tudi",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "slovenian": "enako",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "slovenian": "ona",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "slovenian": "vse",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "slovenian": "obstaja",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "slovenian": "ko",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "slovenian": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "slovenian": "uporaba",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "slovenian": "vaš",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "slovenian": "način",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "slovenian": "o",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "slovenian": "veliko",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "slovenian": "potem",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "slovenian": "jim",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "slovenian": "pisati",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "slovenian": "bi",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "slovenian": "kot",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "slovenian": "tako",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "slovenian": "ti",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "slovenian": "jo",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "slovenian": "dolgo",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "slovenian": "bi",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "slovenian": "stvar",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "slovenian": "glej",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "slovenian": "njega",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "slovenian": "dve",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "slovenian": "ima",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "slovenian": "poglej",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "slovenian": "več",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "slovenian": "dan",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "slovenian": "lahko",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "slovenian": "pojdi",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "slovenian": "prišel",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "slovenian": "storil",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "slovenian": "številka",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "slovenian": "zvok",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "slovenian": "ne",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "slovenian": "najbolj",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "slovenian": "ljudje",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "slovenian": "my",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "slovenian": "več",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "slovenian": "vedeti",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "slovenian": "vode",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "slovenian": "kot",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "slovenian": "razpis",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "slovenian": "prva",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "slovenian": "ki",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "slovenian": "lahko",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "slovenian": "navzdol",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "slovenian": "side",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "slovenian": "bilo",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "slovenian": "zdaj",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "slovenian": "Ugotovijo",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "slovenian": "glava",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "slovenian": "stojalo",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "slovenian": "lastna",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "slovenian": "stran",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "slovenian": "smeli",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "slovenian": "država",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "slovenian": "Najdenih",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "slovenian": "odgovor",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "slovenian": "šola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "slovenian": "raste",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "slovenian": "študija",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "slovenian": "vedno",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "slovenian": "naučiti",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "slovenian": "rastlin",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "slovenian": "pokrov",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "slovenian": "hrana",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "slovenian": "sonce",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "slovenian": "štiri",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "slovenian": "med",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "slovenian": "država",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "slovenian": "hraniti",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "slovenian": "oči",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "slovenian": "nikoli",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "slovenian": "zadnja",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "slovenian": "naj",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "slovenian": "Mislila",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "slovenian": "mesto",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "slovenian": "drevo",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "slovenian": "čez",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "slovenian": "kmetija",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "slovenian": "težko",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "slovenian": "začetek",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "slovenian": "morda",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "slovenian": "zgodba",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "slovenian": "žaga",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "slovenian": "daleč",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "slovenian": "morje",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "slovenian": "pripravi",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "slovenian": "levo",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "slovenian": "pozno",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "slovenian": "rok",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "slovenian": "ne",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "slovenian": "medtem",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "slovenian": "pritisnite",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "slovenian": "zapri",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "slovenian": "noč",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "slovenian": "real",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "slovenian": "življenje",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "slovenian": "nekaj",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "slovenian": "sever",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "slovenian": "knjiga",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "slovenian": "opravljanje",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "slovenian": "je",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "slovenian": "znanost",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "slovenian": "jesti",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "slovenian": "soba",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "slovenian": "prijatelj",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "slovenian": "začel",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "slovenian": "ideja",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "slovenian": "ribe",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "slovenian": "gorsko",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "slovenian": "ustaviti",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "slovenian": "enkrat",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "slovenian": "baza",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "slovenian": "slišal",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "slovenian": "konj",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "slovenian": "cut",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "slovenian": "prepričajte",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "slovenian": "gledam",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "slovenian": "barva",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "slovenian": "obraz",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "slovenian": "les",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "slovenian": "glavni",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "slovenian": "open",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "slovenian": "zdi",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "slovenian": "skupaj",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "slovenian": "naslednja",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "slovenian": "bela",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "slovenian": "otroci",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "slovenian": "začeti",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "slovenian": "dobil",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "slovenian": "sprehod",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "slovenian": "primer",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "slovenian": "enostavnost",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "slovenian": "papir",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "slovenian": "skupina",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "slovenian": "vedno",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "slovenian": "glasba",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "slovenian": "tisti,",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "slovenian": "oboje",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "slovenian": "znamka",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "slovenian": "pogosto",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "slovenian": "pismo",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "slovenian": "dokler",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "slovenian": "miljo",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "slovenian": "river",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "slovenian": "avto",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "slovenian": "feet",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "slovenian": "nega",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "slovenian": "drugi",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "slovenian": "dovolj",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "slovenian": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "slovenian": "dekle",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "slovenian": "Običajni",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "slovenian": "mlada",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "slovenian": "pripravljen",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "slovenian": "zgoraj",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "slovenian": "kdaj",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "slovenian": "rdeča",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "slovenian": "Seznam",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "slovenian": "čeprav",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "slovenian": "počutijo",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "slovenian": "Pogovor",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "slovenian": "ptica",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "slovenian": "kmalu",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "slovenian": "telo",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "slovenian": "pes",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "slovenian": "družina",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "slovenian": "neposredne",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "slovenian": "predstavljajo",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "slovenian": "zapusti",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "slovenian": "pesem",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "slovenian": "merjenje",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "slovenian": "vrata",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "slovenian": "izdelek",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "slovenian": "black",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "slovenian": "short",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "slovenian": "številka",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "slovenian": "razred",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "slovenian": "veter",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "slovenian": "vprašanje",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "slovenian": "zgodilo",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "slovenian": "popolna",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "slovenian": "ladja",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "slovenian": "območje",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "slovenian": "pol",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "slovenian": "skala",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "slovenian": "da",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "slovenian": "požar",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "slovenian": "južno",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "slovenian": "težava",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "slovenian": "kos",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "slovenian": "povedal",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "slovenian": "vedel",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "slovenian": "mimo",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "slovenian": "saj",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "slovenian": "na vrh",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "slovenian": "celoten",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "slovenian": "king",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "slovenian": "ulica",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "slovenian": "inch",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "slovenian": "množijo",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "slovenian": "nič",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "slovenian": "Seveda",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "slovenian": "bivanje",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "slovenian": "kolo",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "slovenian": "polno",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "slovenian": "sila",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "slovenian": "modra",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "slovenian": "predmet",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "slovenian": "odloči",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "slovenian": "površina",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "slovenian": "globoko",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "slovenian": "Mesec",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "slovenian": "otok",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "slovenian": "foot",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "slovenian": "sistem",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "slovenian": "zaposlen",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "slovenian": "preskus",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "slovenian": "zapis",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "slovenian": "čoln",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "slovenian": "pogosti",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "slovenian": "gold",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "slovenian": "mogoče",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "slovenian": "plane",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "slovenian": "Stead je",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "slovenian": "suha",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "slovenian": "sprašujem se,",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "slovenian": "smeh",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "slovenian": "tisoč",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "slovenian": "nazaj",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "slovenian": "tekel",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "slovenian": "preveriti",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "slovenian": "igra",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "slovenian": "oblika",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "slovenian": "enačijo",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "slovenian": "hot",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "slovenian": "gospodična",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "slovenian": "prinesel",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "slovenian": "toplota",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "slovenian": "sneg",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "slovenian": "pnevmatik",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "slovenian": "prinašajo",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "slovenian": "pritrdilen",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "slovenian": "oddaljeni",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "slovenian": "izpolnite",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "slovenian": "vzhod",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "slovenian": "barve",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "slovenian": "jezik",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "slovenian": "med",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "slovenian": "enota",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "slovenian": "moč",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "slovenian": "mesto",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "slovenian": "fina",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "slovenian": "nekatere",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "slovenian": "letenje",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "slovenian": "padec",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "slovenian": "vodi",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "slovenian": "cry",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "slovenian": "temna",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "slovenian": "stroj",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "slovenian": "opomba",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "slovenian": "počakajte",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "slovenian": "načrt",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "slovenian": "slika",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "slovenian": "zvezda",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "slovenian": "škatla",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "slovenian": "samostalnik",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "slovenian": "polje",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "slovenian": "počitek",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "slovenian": "pravilna",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "slovenian": "lahko",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "slovenian": "pound",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "slovenian": "narejeno",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "slovenian": "lepota",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "slovenian": "pogon",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "slovenian": "stal",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "slovenian": "vsebujejo",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "slovenian": "spredaj",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "slovenian": "poučevanje",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "slovenian": "teden",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "slovenian": "final",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "slovenian": "dal",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "slovenian": "zelena",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "slovenian": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "slovenian": "hitra",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "slovenian": "razvoj",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "slovenian": "oceanov",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "slovenian": "toplo",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "slovenian": "brezplačno",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "slovenian": "minute",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "slovenian": "močna",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "slovenian": "posebna",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "slovenian": "razum",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "slovenian": "zadaj",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "slovenian": "jasno",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "slovenian": "rep",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "slovenian": "proizvajajo",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "slovenian": "dejstvo",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "slovenian": "prostor",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "slovenian": "slišal",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "slovenian": "najboljši",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "slovenian": "ura",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "slovenian": "bolje",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "slovenian": "velja",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "slovenian": "med",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "slovenian": "sto",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "slovenian": "pet",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "slovenian": "ne pozabite",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "slovenian": "korak",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "slovenian": "zgodaj",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "slovenian": "držite",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "slovenian": "zahodno",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "slovenian": "zemlja",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "slovenian": "obresti",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "slovenian": "doseže",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "slovenian": "hitro",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "slovenian": "glagol",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "slovenian": "pojejo",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "slovenian": "poslušati",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "slovenian": "šest",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "slovenian": "miza",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "slovenian": "travel",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "slovenian": "manj",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "slovenian": "jutro",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "slovenian": "ten",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "slovenian": "preprost",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "slovenian": "več",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "slovenian": "samoglasnik",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "slovenian": "proti",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "slovenian": "vojna",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "slovenian": "določiti",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "slovenian": "proti",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "slovenian": "vzorec",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "slovenian": "počasen",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "slovenian": "center",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "slovenian": "ljubezen",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "slovenian": "oseba",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "slovenian": "denar",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "slovenian": "služijo",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "slovenian": "pojavijo",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "slovenian": "cesta",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "slovenian": "zemljevid",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "slovenian": "dež",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "slovenian": "pravilo",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "slovenian": "urejajo",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "slovenian": "potegnite",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "slovenian": "hladno",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "slovenian": "obvestilo",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "slovenian": "glas",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "slovenian": "energije",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "slovenian": "lov",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "slovenian": "verjetno",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "slovenian": "postelja",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "slovenian": "brat",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "slovenian": "jajce",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "slovenian": "vožnje",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "slovenian": "celica",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "slovenian": "verjamemo",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "slovenian": "morda",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "slovenian": "izberi",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "slovenian": "nenadna",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "slovenian": "računati",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "slovenian": "square",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "slovenian": "razlog",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "slovenian": "dolžina",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "slovenian": "predstavljajo",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "slovenian": "umetnost",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "slovenian": "predmet",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "slovenian": "okolica",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "slovenian": "velikost",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "slovenian": "razlikujejo",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "slovenian": "poravnavo",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "slovenian": "govorijo",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "slovenian": "teža",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "slovenian": "splošno",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "slovenian": "ice",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "slovenian": "glede na to,",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "slovenian": "krog",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "slovenian": "par",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "slovenian": "vključujejo",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "slovenian": "divide",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "slovenian": "zlog",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "slovenian": "čutil",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "slovenian": "jurjev",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "slovenian": "kroglični",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "slovenian": "še",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "slovenian": "val",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "slovenian": "spusti",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "slovenian": "srce",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "slovenian": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "slovenian": "prisoten",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "slovenian": "težka",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "slovenian": "ples",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "slovenian": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "slovenian": "položaj",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "slovenian": "ročica",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "slovenian": "široka",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "slovenian": "jadra",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "slovenian": "Material",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "slovenian": "frakcija",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "slovenian": "gozd",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "slovenian": "sit",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "slovenian": "rase",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "slovenian": "okno",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "slovenian": "Trgovina",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "slovenian": "poletje",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "slovenian": "vlak",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "slovenian": "spanja",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "slovenian": "dokazati",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "slovenian": "samoten",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "slovenian": "leg",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "slovenian": "vadba",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "slovenian": "stena",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "slovenian": "ulov",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "slovenian": "Nastavek",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "slovenian": "želja",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "slovenian": "nebo",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "slovenian": "penzion",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "slovenian": "joy",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "slovenian": "zima",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "slovenian": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "slovenian": "pisna",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "slovenian": "divje",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "slovenian": "inštrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "slovenian": "hrani",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "slovenian": "steklo",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "slovenian": "trava",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "slovenian": "krava",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "slovenian": "delo",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "slovenian": "rob",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "slovenian": "znamenje",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "slovenian": "obisk",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "slovenian": "mimo",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "slovenian": "mehki",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "slovenian": "zabavno",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "slovenian": "svetla",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "slovenian": "plin",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "slovenian": "vreme",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "slovenian": "mesec",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "slovenian": "milijonov",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "slovenian": "nosi",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "slovenian": "konča",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "slovenian": "srečen",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "slovenian": "upam,",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "slovenian": "cvet",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "slovenian": "oblekli",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "slovenian": "čudno",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "slovenian": "odšli",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "slovenian": "trgovina",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "slovenian": "melodijo",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "slovenian": "izlet",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "slovenian": "pisarna",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "slovenian": "prejemanje",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "slovenian": "vrstica",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "slovenian": "usta",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "slovenian": "natančen",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "slovenian": "simbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "slovenian": "die",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "slovenian": "vsaj",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "slovenian": "Težava",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "slovenian": "vzklik",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "slovenian": "razen",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "slovenian": "napisal",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "slovenian": "seme",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "slovenian": "tona",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "slovenian": "pridružite",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "slovenian": "predlagam",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "slovenian": "čist",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "slovenian": "odmor",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "slovenian": "lady",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "slovenian": "dvorišče",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "slovenian": "narašča",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "slovenian": "slabo",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "slovenian": "pihalnega",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "slovenian": "olje",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "slovenian": "krvi",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "slovenian": "dotikajte",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "slovenian": "rasla",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "slovenian": "centov",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "slovenian": "premešamo",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "slovenian": "ekipa",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "slovenian": "žica",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "slovenian": "stroški",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "slovenian": "izgubil",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "slovenian": "rjava",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "slovenian": "nosite",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "slovenian": "vrt",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "slovenian": "enako",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "slovenian": "poslano",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "slovenian": "izberite",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "slovenian": "padel",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "slovenian": "fit",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "slovenian": "tok",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "slovenian": "poštena",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "slovenian": "banka",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "slovenian": "zbiranje",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "slovenian": "shranite",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "slovenian": "nadzor",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "slovenian": "decimalno",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "slovenian": "uho",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "slovenian": "ostalo",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "slovenian": "precej",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "slovenian": "zlomil",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "slovenian": "primer",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "slovenian": "middle",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "slovenian": "ubiti",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "slovenian": "sin",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "slovenian": "jezero",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "slovenian": "trenutek",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "slovenian": "lestvica",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "slovenian": "glasno",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "slovenian": "pomlad",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "slovenian": "opazovati",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "slovenian": "otrok",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "slovenian": "naravnost",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "slovenian": "soglasnikom",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "slovenian": "narod",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "slovenian": "slovar",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "slovenian": "mleko",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "slovenian": "hitrost",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "slovenian": "metoda",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "slovenian": "organov",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "slovenian": "plačati",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "slovenian": "starost",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "slovenian": "oddelek",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "slovenian": "obleka",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "slovenian": "oblaku",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "slovenian": "presenečenje",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "slovenian": "tiho",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "slovenian": "kamen",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "slovenian": "droben",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "slovenian": "vzpon",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "slovenian": "cool",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "slovenian": "zasnova",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "slovenian": "slaba",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "slovenian": "veliko",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "slovenian": "eksperiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "slovenian": "spodnji",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "slovenian": "ključ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "slovenian": "likalnik",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "slovenian": "enojni",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "slovenian": "palica",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "slovenian": "pavšalni",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "slovenian": "dvajset",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "slovenian": "koža",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "slovenian": "nasmešek",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "slovenian": "mečkanju",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "slovenian": "luknja",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "slovenian": "skok",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "slovenian": "otroška",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "slovenian": "osem",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "slovenian": "vas",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "slovenian": "izpolnjujejo",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "slovenian": "koren",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "slovenian": "nakup",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "slovenian": "dvigniti",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "slovenian": "reševanje",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "slovenian": "kovine",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "slovenian": "ali",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "slovenian": "Pritisni",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "slovenian": "sedem",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "slovenian": "odstavek",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "slovenian": "tretji",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "slovenian": "se",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "slovenian": "ročna",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "slovenian": "lasje",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "slovenian": "opisati",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "slovenian": "kuharica",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "slovenian": "nadstropje",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "slovenian": "bodisi",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "slovenian": "rezultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "slovenian": "gorijo",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "slovenian": "hribu",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "slovenian": "varna",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "slovenian": "cat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "slovenian": "stoletje",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "slovenian": "menijo,",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "slovenian": "tip",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "slovenian": "pravo",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "slovenian": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "slovenian": "obala",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "slovenian": "izvod",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "slovenian": "stavek",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "slovenian": "tiho",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "slovenian": "visok",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "slovenian": "pesek",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "slovenian": "tal",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "slovenian": "rolo",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "slovenian": "temperaturo",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "slovenian": "prstov",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "slovenian": "industrija",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "slovenian": "vrednost",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "slovenian": "boj",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "slovenian": "laž",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "slovenian": "premagati",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "slovenian": "navdušile",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "slovenian": "naravna",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "slovenian": "pogled",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "slovenian": "občutek",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "slovenian": "kapital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "slovenian": "ne bo",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "slovenian": "stol",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "slovenian": "nevarnost",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "slovenian": "sadje",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "slovenian": "bogata",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "slovenian": "debela",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "slovenian": "vojak",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "slovenian": "proces",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "slovenian": "deluje",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "slovenian": "praksa",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "slovenian": "ločena",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "slovenian": "težko",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "slovenian": "zdravnik",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "slovenian": "prosim",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "slovenian": "zaščito",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "slovenian": "opoldne",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "slovenian": "pridelka",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "slovenian": "sodobna",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "slovenian": "elementa",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "slovenian": "udaril",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "slovenian": "študent",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "slovenian": "kotiček",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "slovenian": "zabava",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "slovenian": "oskrba",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "slovenian": "katerih",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "slovenian": "poiščite",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "slovenian": "obroč",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "slovenian": "značaj",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "slovenian": "insect",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "slovenian": "ujete",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "slovenian": "obdobje",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "slovenian": "navesti",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "slovenian": "radijska",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "slovenian": "govoril",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "slovenian": "atoma",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "slovenian": "človek",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "slovenian": "zgodovina",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "slovenian": "učinek",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "slovenian": "električni",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "slovenian": "pričakujejo",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "slovenian": "kostne",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "slovenian": "železnici",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "slovenian": "predstavljate",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "slovenian": "zagotavljajo",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "slovenian": "se strinjam",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "slovenian": "torej",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "slovenian": "nežna",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "slovenian": "ženska",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "slovenian": "kapetan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "slovenian": "Verjetno",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "slovenian": "potrebno",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "slovenian": "ostra",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "slovenian": "krila",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "slovenian": "ustvariti",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "slovenian": "sosed",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "slovenian": "pranje",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "slovenian": "netopirja",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "slovenian": "precej",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "slovenian": "množica",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "slovenian": "koruza",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "slovenian": "primerjati",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "slovenian": "pesem",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "slovenian": "niz",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "slovenian": "bell",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "slovenian": "odvisni",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "slovenian": "meso",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "slovenian": "rub",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "slovenian": "cev",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "slovenian": "slavni",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "slovenian": "dolarjih",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "slovenian": "tok",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "slovenian": "strah",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "slovenian": "pogled",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "slovenian": "tanka",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "slovenian": "trikotnik",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "slovenian": "planet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "slovenian": "pohiti",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "slovenian": "glavni",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "slovenian": "kolonija",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "slovenian": "ura",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "slovenian": "rudnik",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "slovenian": "tie",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "slovenian": "vpišite",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "slovenian": "velika",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "slovenian": "sveža",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "slovenian": "iskanje",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "slovenian": "pošlji",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "slovenian": "rumena",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "slovenian": "gun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "slovenian": "omogočajo",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "slovenian": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "slovenian": "mrtvi",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "slovenian": "mesto",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "slovenian": "desert",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "slovenian": "obleka",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "slovenian": "sedanji",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "slovenian": "vlečnica",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "slovenian": "povečale",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "slovenian": "prispejo",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "slovenian": "mojster",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "slovenian": "steza",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "slovenian": "matična",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "slovenian": "shore",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "slovenian": "delitev",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "slovenian": "stanja",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "slovenian": "snov",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "slovenian": "prednost",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "slovenian": "povezati",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "slovenian": "objave",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "slovenian": "preživeti",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "slovenian": "tetiva",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "slovenian": "maščobe",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "slovenian": "vesel",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "slovenian": "izvirnik",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "slovenian": "delež",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "slovenian": "postaja",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "slovenian": "oče",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "slovenian": "kruh",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "slovenian": "zaračuna",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "slovenian": "pravilno",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "slovenian": "barov",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "slovenian": "ponudba",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "slovenian": "segmenta",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "slovenian": "suženj",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "slovenian": "duck",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "slovenian": "takojšnje",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "slovenian": "trg",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "slovenian": "stopnja",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "slovenian": "zapolnijo",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "slovenian": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "slovenian": "dragi",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "slovenian": "sovražnik",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "slovenian": "odgovor",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "slovenian": "pijača",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "slovenian": "pojavijo",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "slovenian": "podpora",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "slovenian": "govor",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "slovenian": "narava",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "slovenian": "območje",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "slovenian": "paro",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "slovenian": "gibanja",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "slovenian": "pot",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "slovenian": "tekočina",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "slovenian": "se prijavite",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "slovenian": "pomenilo",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "slovenian": "kvocient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "slovenian": "zobje",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "slovenian": "lupine",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "slovenian": "vratu",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "slovenian": "kisika",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "slovenian": "sladkorja",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "slovenian": "smrt",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "slovenian": "precej",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "slovenian": "spretnost",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "slovenian": "ženske",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "slovenian": "sezona",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "slovenian": "rešitev",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "slovenian": "magnetni",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "slovenian": "srebrna",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "slovenian": "hvala",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "slovenian": "podružnica",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "slovenian": "tekma",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "slovenian": "pripona",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "slovenian": "še posebej",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "slovenian": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "slovenian": "strah",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "slovenian": "velika",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "slovenian": "sestra",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "slovenian": "jeklo",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "slovenian": "razpravljali",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "slovenian": "naprej",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "slovenian": "podobno",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "slovenian": "vodič",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "slovenian": "izkušnje",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "slovenian": "ocena",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "slovenian": "jabolko",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "slovenian": "kupil",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "slovenian": "vodil",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "slovenian": "smola",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "slovenian": "plašč",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "slovenian": "masa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "slovenian": "kartice",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "slovenian": "pas",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "slovenian": "rope",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "slovenian": "slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "slovenian": "win",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "slovenian": "sanjati",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "slovenian": "večer",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "slovenian": "pogoj",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "slovenian": "krma",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "slovenian": "orodje",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "slovenian": "objav",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "slovenian": "Osnovni",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "slovenian": "vonj",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "slovenian": "dolina",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "slovenian": "niti",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "slovenian": "dvojna",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "slovenian": "sedež",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "slovenian": "naprej",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "slovenian": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "slovenian": "grafikon",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "slovenian": "hat",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "slovenian": "prodamo",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "slovenian": "uspeh",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "slovenian": "podjetje",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "slovenian": "odštevanje",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "slovenian": "dogodek",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "slovenian": "zlasti",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "slovenian": "dogovor",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "slovenian": "swim",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "slovenian": "izraz",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "slovenian": "nasproti",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "slovenian": "žena",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "slovenian": "čevelj",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "slovenian": "ramo",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "slovenian": "širjenje",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "slovenian": "uredi",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "slovenian": "tabor",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "slovenian": "izumiti",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "slovenian": "bombaž",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "slovenian": "Rojena",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "slovenian": "določitev",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "slovenian": "kvartal",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "slovenian": "devetimi",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "slovenian": "tovornjak",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "slovenian": "hrup",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "slovenian": "raven",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "slovenian": "priložnost",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "slovenian": "zbrati",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "slovenian": "trgovina",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "slovenian": "odsek",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "slovenian": "vrgel",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "slovenian": "lesk",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "slovenian": "nepremičnine",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "slovenian": "stolpec",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "slovenian": "molekula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "slovenian": "izberite",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "slovenian": "narobe",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "slovenian": "siva",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "slovenian": "repeat",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "slovenian": "zahtevajo",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "slovenian": "široka",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "slovenian": "pripraviti",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "slovenian": "sol",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "slovenian": "nos",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "slovenian": "množina",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "slovenian": "jeza",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "slovenian": "trditev",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "slovenian": "celina",
+        "english": "continent"
+    }
+]

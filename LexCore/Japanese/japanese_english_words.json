@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "japanese": "ように",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "japanese": "私は",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "japanese": "彼の",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "japanese": "その",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "japanese": "彼",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "japanese": "た",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "japanese": "ために",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "japanese": "上の",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "japanese": "アール",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "japanese": "とともに",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "japanese": "彼ら",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "japanese": "ある",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "japanese": "アット",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "japanese": "一つ",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "japanese": "持っている",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "japanese": "この",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "japanese": "から",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "japanese": "バイ",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "japanese": "ホット",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "japanese": "言葉",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "japanese": "しかし",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "japanese": "何",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "japanese": "いくつかの",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "japanese": "です",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "japanese": "それ",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "japanese": "あなた",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "japanese": "または",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "japanese": "持っていた",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "japanese": "インクルード",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "japanese": "の",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "japanese": "へ",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "japanese": "そして",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "japanese": "は",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "japanese": "で",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "japanese": "我々",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "japanese": "缶",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "japanese": "アウト",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "japanese": "その他",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "japanese": "だった",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "japanese": "これ",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "japanese": "やる",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "japanese": "それらの",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "japanese": "時間",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "japanese": "もし",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "japanese": "意志",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "japanese": "方法",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "japanese": "前記",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "japanese": "の",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "japanese": "それぞれ",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "japanese": "言う",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "japanese": "し",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "japanese": "セット",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "japanese": "個",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "japanese": "欲しい",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "japanese": "空気",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "japanese": "よく",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "japanese": "また",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "japanese": "遊ぶ",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "japanese": "小さい",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "japanese": "終わり",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "japanese": "置く",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "japanese": "ホーム",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "japanese": "読む",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "japanese": "手",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "japanese": "ポート",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "japanese": "大きい",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "japanese": "スペル",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "japanese": "加える",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "japanese": "さらに",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "japanese": "土地",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "japanese": "ここに",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "japanese": "しなければならない",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "japanese": "大きい",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "japanese": "高い",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "japanese": "そのような",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "japanese": "続く",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "japanese": "行為",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "japanese": "なぜ",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "japanese": "頼む",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "japanese": "人々",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "japanese": "変更",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "japanese": "行ってきました",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "japanese": "光",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "japanese": "種類",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "japanese": "オフ",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "japanese": "必要",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "japanese": "家",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "japanese": "絵",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "japanese": "試す",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "japanese": "私たち",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "japanese": "再び",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "japanese": "動物",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "japanese": "ポイント",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "japanese": "母",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "japanese": "世界",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "japanese": "近く",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "japanese": "ビルド",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "japanese": "自己",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "japanese": "地球",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "japanese": "父",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "japanese": "任意の",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "japanese": "新しい",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "japanese": "仕事",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "japanese": "パート",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "japanese": "取る",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "japanese": "ゲット",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "japanese": "場所",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "japanese": "製",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "japanese": "暮らす",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "japanese": "どこ",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "japanese": "後に",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "japanese": "バック",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "japanese": "少し",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "japanese": "唯一の",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "japanese": "ラウンド",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "japanese": "男",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "japanese": "年",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "japanese": "来た",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "japanese": "ショー",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "japanese": "すべての",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "japanese": "良い",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "japanese": "私に",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "japanese": "与える",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "japanese": "私たちの",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "japanese": "下",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "japanese": "名前",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "japanese": "非常に",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "japanese": "スルー",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "japanese": "ただ",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "japanese": "フォーム",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "japanese": "文",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "japanese": "素晴らしい",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "japanese": "思う",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "japanese": "言う",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "japanese": "助け",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "japanese": "低い",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "japanese": "ライン",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "japanese": "異なる",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "japanese": "ターン",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "japanese": "原因",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "japanese": "ずっと",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "japanese": "意味する",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "japanese": "前に",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "japanese": "移動",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "japanese": "権利",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "japanese": "男の子",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "japanese": "古い",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "japanese": "あまりに",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "japanese": "同じ",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "japanese": "彼女",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "japanese": "すべて",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "japanese": "そこ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "japanese": "時",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "japanese": "アップ",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "japanese": "使用",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "japanese": "あなたの",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "japanese": "道",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "japanese": "約",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "japanese": "多くの",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "japanese": "その後",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "japanese": "それら",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "japanese": "書く",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "japanese": "でしょう",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "japanese": "ような",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "japanese": "そう",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "japanese": "これらの",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "japanese": "彼女の",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "japanese": "長い",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "japanese": "作る",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "japanese": "もの",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "japanese": "見る",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "japanese": "彼に",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "japanese": "二つ",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "japanese": "があります",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "japanese": "見える",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "japanese": "多くの",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "japanese": "日",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "japanese": "可能性",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "japanese": "行く",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "japanese": "来る",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "japanese": "やった",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "japanese": "番号",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "japanese": "聞こえる",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "japanese": "いいえ",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "japanese": "最も",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "japanese": "人々",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "japanese": "私の",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "japanese": "オーバー",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "japanese": "知っている",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "japanese": "水",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "japanese": "比べて",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "japanese": "コール",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "japanese": "最初の",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "japanese": "誰",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "japanese": "よい",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "japanese": "ダウン",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "japanese": "サイド",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "japanese": "き",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "japanese": "今",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "japanese": "見つける",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "japanese": "ヘッド",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "japanese": "スタンド",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "japanese": "独自の",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "japanese": "ページ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "japanese": "べき",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "japanese": "国",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "japanese": "発見",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "japanese": "答え",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "japanese": "学校",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "japanese": "成長する",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "japanese": "研究",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "japanese": "まだ",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "japanese": "学ぶ",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "japanese": "植物",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "japanese": "カバー",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "japanese": "食品",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "japanese": "太陽",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "japanese": "つの",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "japanese": "間に",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "japanese": "状態",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "japanese": "キープ",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "japanese": "目",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "japanese": "ネバー",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "japanese": "最後の",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "japanese": "てみましょう",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "japanese": "考え",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "japanese": "街",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "japanese": "ツリー",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "japanese": "クロス",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "japanese": "農場",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "japanese": "ハード",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "japanese": "スタート",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "japanese": "可能性がある",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "japanese": "物語",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "japanese": "のこぎり",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "japanese": "遠く",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "japanese": "海",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "japanese": "描く",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "japanese": "左",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "japanese": "遅く",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "japanese": "ラン",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "japanese": "ない",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "japanese": "一方、",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "japanese": "プレス",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "japanese": "クローズ",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "japanese": "夜",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "japanese": "リアル",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "japanese": "生活",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "japanese": "少数",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "japanese": "北",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "japanese": "ブック",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "japanese": "運ぶ",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "japanese": "かかった",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "japanese": "科学",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "japanese": "食べる",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "japanese": "部屋",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "japanese": "友人",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "japanese": "始まった",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "japanese": "アイデア",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "japanese": "魚",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "japanese": "山",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "japanese": "停止",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "japanese": "一度",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "japanese": "ベース",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "japanese": "聞く",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "japanese": "馬",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "japanese": "カット",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "japanese": "確か",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "japanese": "見る",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "japanese": "カラー",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "japanese": "顔",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "japanese": "木材",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "japanese": "メイン",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "japanese": "オープン",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "japanese": "見える",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "japanese": "一緒に",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "japanese": "次",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "japanese": "白",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "japanese": "子どもたち",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "japanese": "始まる",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "japanese": "だ",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "japanese": "歩く",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "japanese": "例",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "japanese": "和らげる",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "japanese": "紙",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "japanese": "グループ",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "japanese": "常に",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "japanese": "音楽",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "japanese": "それらの",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "japanese": "両方",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "japanese": "マーク",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "japanese": "しばしば",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "japanese": "手紙",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "japanese": "まで、",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "japanese": "マイル",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "japanese": "川",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "japanese": "カー",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "japanese": "フィート",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "japanese": "介護",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "japanese": "第2",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "japanese": "十分な",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "japanese": "平野",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "japanese": "女の子",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "japanese": "いつもの",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "japanese": "若い",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "japanese": "レディー",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "japanese": "上記",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "japanese": "今までに",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "japanese": "赤",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "japanese": "リスト",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "japanese": "しかし",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "japanese": "感じる",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "japanese": "トーク",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "japanese": "鳥",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "japanese": "すぐに",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "japanese": "ボディ",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "japanese": "犬",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "japanese": "家族",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "japanese": "ダイレクト",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "japanese": "ポーズ",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "japanese": "去る",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "japanese": "歌",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "japanese": "測定",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "japanese": "ドア",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "japanese": "製品",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "japanese": "黒",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "japanese": "短い",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "japanese": "数字",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "japanese": "クラス",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "japanese": "風",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "japanese": "質問",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "japanese": "起こる",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "japanese": "完全な",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "japanese": "船",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "japanese": "エリア",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "japanese": "半分",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "japanese": "岩",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "japanese": "オーダー",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "japanese": "火災",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "japanese": "南",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "japanese": "問題",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "japanese": "作品",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "japanese": "言われ",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "japanese": "知っていた",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "japanese": "合格",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "japanese": "以来",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "japanese": "トップ",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "japanese": "全体",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "japanese": "王",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "japanese": "ストリート",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "japanese": "インチ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "japanese": "掛ける",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "japanese": "何も",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "japanese": "もちろん",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "japanese": "滞在",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "japanese": "ホイール",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "japanese": "フル",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "japanese": "力",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "japanese": "ブルー",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "japanese": "オブジェクト",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "japanese": "決定する",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "japanese": "表面",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "japanese": "深い",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "japanese": "ムーン",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "japanese": "島",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "japanese": "足",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "japanese": "システム",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "japanese": "忙しい",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "japanese": "テスト",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "japanese": "記録",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "japanese": "ボート",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "japanese": "一般的な",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "japanese": "ゴールド",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "japanese": "可能",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "japanese": "飛行機",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "japanese": "代わり",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "japanese": "ドライ",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "japanese": "不思議",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "japanese": "笑い",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "japanese": "千の",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "japanese": "前",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "japanese": "走った",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "japanese": "チェック",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "japanese": "ゲーム",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "japanese": "形状",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "japanese": "一致する",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "japanese": "ホット",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "japanese": "ミス",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "japanese": "た",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "japanese": "熱",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "japanese": "雪",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "japanese": "タイヤ",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "japanese": "持って来る",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "japanese": "はい",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "japanese": "遠い",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "japanese": "埋める",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "japanese": "東",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "japanese": "ペイント",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "japanese": "言語",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "japanese": "の間で",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "japanese": "ユニット",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "japanese": "パワー",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "japanese": "町",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "japanese": "罰金",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "japanese": "特定の",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "japanese": "飛ぶ",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "japanese": "落ちる",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "japanese": "鉛",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "japanese": "泣く",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "japanese": "暗い",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "japanese": "マシン",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "japanese": "ノート",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "japanese": "待つ",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "japanese": "計画",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "japanese": "図",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "japanese": "スター",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "japanese": "ボックス",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "japanese": "名詞",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "japanese": "フィールド",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "japanese": "残り",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "japanese": "正しい",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "japanese": "できる",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "japanese": "ポンド",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "japanese": "終わった",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "japanese": "美しさ",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "japanese": "ドライブ",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "japanese": "立っていた",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "japanese": "含む",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "japanese": "フロント",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "japanese": "教える",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "japanese": "週",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "japanese": "ファイナル",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "japanese": "与えた",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "japanese": "緑",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "japanese": "ああ",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "japanese": "クイック",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "japanese": "開発する",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "japanese": "海",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "japanese": "暖かい",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "japanese": "無料で",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "japanese": "分",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "japanese": "強い",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "japanese": "特別",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "japanese": "心",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "japanese": "背後に",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "japanese": "明確な",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "japanese": "テール",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "japanese": "作る",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "japanese": "事実",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "japanese": "スペース",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "japanese": "聞いた",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "japanese": "ベスト",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "japanese": "時間",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "japanese": "良い",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "japanese": "真の",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "japanese": "間に",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "japanese": "百",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "japanese": "五",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "japanese": "覚えている",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "japanese": "ステップ",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "japanese": "早い",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "japanese": "ホールド",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "japanese": "西",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "japanese": "地面",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "japanese": "関心",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "japanese": "リーチ",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "japanese": "速い",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "japanese": "動詞",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "japanese": "歌う",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "japanese": "聞く",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "japanese": "六",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "japanese": "テーブル",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "japanese": "旅行",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "japanese": "レス",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "japanese": "朝",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "japanese": "十",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "japanese": "シンプル",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "japanese": "いくつかの",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "japanese": "母音",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "japanese": "の方へ",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "japanese": "戦争",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "japanese": "産む",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "japanese": "に対する",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "japanese": "パターン",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "japanese": "遅い",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "japanese": "センター",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "japanese": "愛",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "japanese": "人",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "japanese": "マネー",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "japanese": "サーブ",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "japanese": "見える",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "japanese": "道路",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "japanese": "マップ",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "japanese": "雨",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "japanese": "ルール",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "japanese": "支配する",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "japanese": "引っ張る",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "japanese": "寒い",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "japanese": "予告",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "japanese": "声",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "japanese": "エネルギー",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "japanese": "狩り",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "japanese": "ありそうな",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "japanese": "ベッド",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "japanese": "兄",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "japanese": "卵",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "japanese": "乗る",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "japanese": "セル",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "japanese": "信じる",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "japanese": "たぶん",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "japanese": "選ぶ",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "japanese": "突然の",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "japanese": "カウント",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "japanese": "広場",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "japanese": "理由",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "japanese": "長さ",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "japanese": "表す",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "japanese": "アート",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "japanese": "テーマ",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "japanese": "地域",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "japanese": "サイズ",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "japanese": "変える",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "japanese": "落ち着く",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "japanese": "話す",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "japanese": "重さ",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "japanese": "一般",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "japanese": "アイス",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "japanese": "問題",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "japanese": "サークル",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "japanese": "ペア",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "japanese": "含める",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "japanese": "分割",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "japanese": "音節",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "japanese": "フェルト",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "japanese": "壮大な",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "japanese": "ボール",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "japanese": "まだ",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "japanese": "波",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "japanese": "ドロップ",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "japanese": "心",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "japanese": "AM",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "japanese": "現在",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "japanese": "重い",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "japanese": "ダンス",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "japanese": "エンジン",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "japanese": "ポジション",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "japanese": "アーム",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "japanese": "広い",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "japanese": "帆",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "japanese": "材料",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "japanese": "分数",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "japanese": "森",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "japanese": "座る",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "japanese": "レース",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "japanese": "窓",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "japanese": "店",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "japanese": "夏",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "japanese": "列車",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "japanese": "スリープ",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "japanese": "証明する",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "japanese": "ローン",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "japanese": "レッグ",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "japanese": "エクササイズ",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "japanese": "壁",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "japanese": "キャッチ",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "japanese": "マウント",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "japanese": "希望",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "japanese": "空",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "japanese": "ボード",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "japanese": "喜び",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "japanese": "冬",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "japanese": "土",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "japanese": "書かれた",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "japanese": "ワイルド",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "japanese": "楽器",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "japanese": "保管",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "japanese": "ガラス",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "japanese": "草",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "japanese": "乳牛",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "japanese": "仕事",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "japanese": "エッジ",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "japanese": "看板",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "japanese": "訪問",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "japanese": "過去",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "japanese": "ソフト",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "japanese": "楽しい",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "japanese": "明るい",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "japanese": "ガス",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "japanese": "天候",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "japanese": "月",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "japanese": "万",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "japanese": "クマ",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "japanese": "仕上げ",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "japanese": "幸せな",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "japanese": "希望",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "japanese": "花",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "japanese": "衣服を着せる",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "japanese": "奇妙な",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "japanese": "いなくなった",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "japanese": "トレード",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "japanese": "メロディー",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "japanese": "旅",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "japanese": "オフィス",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "japanese": "受け取る",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "japanese": "行",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "japanese": "口",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "japanese": "正確な",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "japanese": "シンボル",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "japanese": "死ぬ",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "japanese": "最低",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "japanese": "トラブル",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "japanese": "シャウト",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "japanese": "ただし",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "japanese": "書いた",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "japanese": "シード",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "japanese": "トーン",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "japanese": "参加する",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "japanese": "提案する",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "japanese": "クリーン",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "japanese": "ブレーク",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "japanese": "女性",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "japanese": "庭",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "japanese": "上昇",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "japanese": "悪い",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "japanese": "打撃",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "japanese": "オイル",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "japanese": "血",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "japanese": "触れる",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "japanese": "成長した",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "japanese": "セント",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "japanese": "ミックス",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "japanese": "チーム",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "japanese": "ワイヤー",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "japanese": "コスト",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "japanese": "失われた",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "japanese": "ブラウン",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "japanese": "着用",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "japanese": "庭",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "japanese": "等しい",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "japanese": "送信された",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "japanese": "選ぶ",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "japanese": "落ちた",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "japanese": "フィット",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "japanese": "流れ",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "japanese": "フェア",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "japanese": "銀行",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "japanese": "集める",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "japanese": "保存",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "japanese": "コントロール",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "japanese": "進",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "japanese": "耳",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "japanese": "ほかに",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "japanese": "かなり",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "japanese": "壊した",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "japanese": "ケース",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "japanese": "ミドル",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "japanese": "殺す",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "japanese": "息子",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "japanese": "湖",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "japanese": "瞬間",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "japanese": "スケール",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "japanese": "騒々しい",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "japanese": "春",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "japanese": "観察する",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "japanese": "子ども",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "japanese": "ストレート",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "japanese": "子音",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "japanese": "国家",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "japanese": "辞書",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "japanese": "ミルク",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "japanese": "スピード",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "japanese": "方法",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "japanese": "オルガン",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "japanese": "支払い",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "japanese": "年齢",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "japanese": "セクション",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "japanese": "ドレス",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "japanese": "クラウド",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "japanese": "驚き",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "japanese": "静かな",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "japanese": "石",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "japanese": "小さな",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "japanese": "登る",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "japanese": "涼しい",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "japanese": "デザイン",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "japanese": "貧しい",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "japanese": "たくさん",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "japanese": "実験",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "japanese": "ボトム",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "japanese": "キー",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "japanese": "鉄",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "japanese": "シングル",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "japanese": "スティック",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "japanese": "フラット",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "japanese": "個の",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "japanese": "スキン",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "japanese": "笑顔",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "japanese": "しわ",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "japanese": "穴",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "japanese": "ジャンプ",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "japanese": "赤ちゃん",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "japanese": "人",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "japanese": "村",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "japanese": "大会",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "japanese": "ルート",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "japanese": "買う",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "japanese": "上げる",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "japanese": "解く",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "japanese": "金属",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "japanese": "かどうか",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "japanese": "プッシュ",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "japanese": "7",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "japanese": "パラグラフ",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "japanese": "第3",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "japanese": "しなければならない",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "japanese": "ハンドヘルド",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "japanese": "髪",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "japanese": "説明する",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "japanese": "料理人",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "japanese": "床",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "japanese": "どちら",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "japanese": "結果",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "japanese": "燃やす",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "japanese": "丘",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "japanese": "金庫",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "japanese": "猫",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "japanese": "世紀",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "japanese": "考える",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "japanese": "タイプ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "japanese": "法則",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "japanese": "ビット",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "japanese": "海岸",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "japanese": "コピー",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "japanese": "フレーズ",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "japanese": "サイレント",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "japanese": "背の高い",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "japanese": "砂",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "japanese": "土壌",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "japanese": "ロール",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "japanese": "温度",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "japanese": "指",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "japanese": "業界",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "japanese": "値",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "japanese": "戦い",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "japanese": "うそ",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "japanese": "ビート",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "japanese": "エキサイト",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "japanese": "ナチュラル",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "japanese": "ビュー",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "japanese": "感覚",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "japanese": "首都",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "japanese": "ないでしょう",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "japanese": "椅子",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "japanese": "危険",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "japanese": "フルーツ",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "japanese": "金持ち",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "japanese": "厚い",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "japanese": "兵士",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "japanese": "プロセス",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "japanese": "操作する",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "japanese": "練習",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "japanese": "別",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "japanese": "難しい",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "japanese": "医師",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "japanese": "どうぞ",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "japanese": "守る",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "japanese": "正午",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "japanese": "作物",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "japanese": "モダン",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "japanese": "要素",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "japanese": "ヒット",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "japanese": "学生",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "japanese": "コーナー",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "japanese": "パーティー",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "japanese": "サプライ",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "japanese": "その",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "japanese": "検索する",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "japanese": "リング",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "japanese": "キャラクター",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "japanese": "昆虫",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "japanese": "キャッチ",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "japanese": "期間",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "japanese": "示す",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "japanese": "ラジオ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "japanese": "スポーク",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "japanese": "アトム",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "japanese": "人間",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "japanese": "歴史",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "japanese": "効果",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "japanese": "エレクトリック",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "japanese": "期待する",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "japanese": "骨",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "japanese": "レール",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "japanese": "想像する",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "japanese": "提供する",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "japanese": "同意する",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "japanese": "このようにして",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "japanese": "優しい",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "japanese": "女",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "japanese": "キャプテン",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "japanese": "推測",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "japanese": "必要",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "japanese": "シャープ",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "japanese": "ウイング",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "japanese": "作る",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "japanese": "隣人",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "japanese": "ウォッシュ",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "japanese": "バット",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "japanese": "むしろ",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "japanese": "群衆",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "japanese": "トウモロコシ",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "japanese": "比較する",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "japanese": "詩",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "japanese": "文字列",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "japanese": "鐘",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "japanese": "決まる",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "japanese": "肉",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "japanese": "こする",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "japanese": "チューブ",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "japanese": "有名な",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "japanese": "ドル",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "japanese": "ストリーム",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "japanese": "恐怖",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "japanese": "視力",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "japanese": "薄い",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "japanese": "三角形",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "japanese": "惑星",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "japanese": "急ぐ",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "japanese": "チーフ",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "japanese": "コロニー",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "japanese": "クロック",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "japanese": "地雷",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "japanese": "ネクタイ",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "japanese": "入力する",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "japanese": "主要な",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "japanese": "新鮮な",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "japanese": "検索",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "japanese": "送信",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "japanese": "黄色",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "japanese": "銃",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "japanese": "許可する",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "japanese": "印刷",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "japanese": "死んだ",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "japanese": "スポット",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "japanese": "砂漠",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "japanese": "スーツ",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "japanese": "現在の",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "japanese": "リフト",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "japanese": "ローズ",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "japanese": "届く",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "japanese": "マスター",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "japanese": "トラック",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "japanese": "親",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "japanese": "海岸",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "japanese": "分裂",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "japanese": "シート",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "japanese": "物質",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "japanese": "好む",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "japanese": "接続する",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "japanese": "ポスト",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "japanese": "過ごす",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "japanese": "和音",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "japanese": "脂肪",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "japanese": "うれしい",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "japanese": "オリジナル",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "japanese": "シェア",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "japanese": "駅",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "japanese": "お父さん",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "japanese": "パン",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "japanese": "充電",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "japanese": "適切な",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "japanese": "バー",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "japanese": "申し出",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "japanese": "セグメント",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "japanese": "スレーブ",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "japanese": "アヒル",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "japanese": "インスタント",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "japanese": "市場",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "japanese": "度",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "japanese": "投入する",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "japanese": "ひよこ",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "japanese": "かわいい",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "japanese": "敵",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "japanese": "返事",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "japanese": "ドリンク",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "japanese": "起こる",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "japanese": "サポート",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "japanese": "スピーチ",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "japanese": "自然",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "japanese": "レンジ",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "japanese": "スチーム",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "japanese": "モーション",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "japanese": "パス",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "japanese": "液体",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "japanese": "ログ",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "japanese": "意味",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "japanese": "商",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "japanese": "歯牙",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "japanese": "シェル",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "japanese": "首",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "japanese": "酸素",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "japanese": "砂糖",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "japanese": "死",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "japanese": "かわいい",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "japanese": "スキル",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "japanese": "女性たち",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "japanese": "シーズン",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "japanese": "ソリューション",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "japanese": "マグネット",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "japanese": "銀",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "japanese": "感謝",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "japanese": "ブランチ",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "japanese": "マッチ",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "japanese": "サフィックス",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "japanese": "特に",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "japanese": "イチジク",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "japanese": "恐れて",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "japanese": "巨大な",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "japanese": "姉妹",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "japanese": "スチール",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "japanese": "話し合う",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "japanese": "フォワード",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "japanese": "同じような",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "japanese": "ガイド",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "japanese": "経験",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "japanese": "スコア",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "japanese": "リンゴ",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "japanese": "買った",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "japanese": "主導",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "japanese": "ピッチ",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "japanese": "コート",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "japanese": "マス",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "japanese": "カード",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "japanese": "バンド",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "japanese": "ロープ",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "japanese": "スリップ",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "japanese": "勝つ",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "japanese": "夢",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "japanese": "夕べ",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "japanese": "条件",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "japanese": "フィード",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "japanese": "ツール",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "japanese": "合計",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "japanese": "基本",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "japanese": "匂い",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "japanese": "谷",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "japanese": "も",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "japanese": "ダブル",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "japanese": "座席",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "japanese": "続ける",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "japanese": "ブロック",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "japanese": "チャート",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "japanese": "帽子",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "japanese": "売る",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "japanese": "成功",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "japanese": "会社",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "japanese": "引く",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "japanese": "イベント",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "japanese": "特定の",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "japanese": "契約",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "japanese": "泳ぐ",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "japanese": "言葉",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "japanese": "反対",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "japanese": "妻",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "japanese": "靴",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "japanese": "肩",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "japanese": "スプレッド",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "japanese": "アレンジ",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "japanese": "キャンプ",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "japanese": "発明する",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "japanese": "綿",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "japanese": "ボルン",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "japanese": "決定する",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "japanese": "クォート",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "japanese": "人",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "japanese": "トラック",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "japanese": "ノイズ",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "japanese": "レベル",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "japanese": "チャンス",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "japanese": "集まる",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "japanese": "ショップ",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "japanese": "ストレッチ",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "japanese": "投げる",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "japanese": "輝き",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "japanese": "財産",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "japanese": "コラム",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "japanese": "分子",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "japanese": "選択する",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "japanese": "間違った",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "japanese": "グレー",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "japanese": "リピート",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "japanese": "必要とする",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "japanese": "幅広い",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "japanese": "準備する",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "japanese": "塩",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "japanese": "鼻",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "japanese": "複数",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "japanese": "怒り",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "japanese": "請求",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "japanese": "大陸",
+        "english": "continent"
+    }
+]

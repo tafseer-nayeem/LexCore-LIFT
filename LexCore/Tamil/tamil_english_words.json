@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "tamil": "என",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "tamil": "நான்",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "tamil": "அவரது",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "tamil": "என்று",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "tamil": "அவர்",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "tamil": "இருந்தது",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "tamil": "ஐந்து",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "tamil": "ம்",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "tamil": "உள்ளன",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "tamil": "உடன்",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "tamil": "அவை",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "tamil": "இருக்கும்",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "tamil": "மணிக்கு",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "tamil": "ஒரு",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "tamil": "வேண்டும்",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "tamil": "இந்த",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "tamil": "இருந்து",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "tamil": "மூலம்",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "tamil": "சூடான",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "tamil": "விக்சனரி",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "tamil": "ஆனால்",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "tamil": "என்ன",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "tamil": "சில",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "tamil": "ஆகிறது",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "tamil": "அது",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "tamil": "நீங்கள்",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "tamil": "அல்லது",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "tamil": "இருந்தது",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "tamil": "தி",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "tamil": "உள்ள",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "tamil": "செய்ய",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "tamil": "மற்றும்",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "tamil": "ஒரு",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "tamil": "உள்ள",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "tamil": "நாம்",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "tamil": "முடியாது",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "tamil": "வெளியே",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "tamil": "மற்ற",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "tamil": "இருந்தன",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "tamil": "இது",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "tamil": "செய்",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "tamil": "தங்கள்",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "tamil": "நேரம்",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "tamil": "என்றால்",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "tamil": "சாப்பிடுவேன்",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "tamil": "எப்படி",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "tamil": "என்றார்",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "tamil": "ஒரு",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "tamil": "ஒவ்வொரு",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "tamil": "சொல்ல",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "tamil": "இல்லை",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "tamil": "தொகுப்பு",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "tamil": "மூன்று",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "tamil": "வேண்டும்",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "tamil": "காற்று",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "tamil": "அதே",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "tamil": "மேலும்,",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "tamil": "விளையாட",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "tamil": "சிறு",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "tamil": "இறுதியில்",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "tamil": "வைத்து",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "tamil": "வீட்டில்",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "tamil": "படிக்க",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "tamil": "கையில்",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "tamil": "துறைமுக",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "tamil": "பெரிய",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "tamil": "எழுத்துப்பிழை",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "tamil": "சேர்க்க",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "tamil": "கூட",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "tamil": "நில",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "tamil": "இங்கே",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "tamil": "வேண்டும்",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "tamil": "பெரிய",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "tamil": "உயர்",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "tamil": "போன்ற",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "tamil": "பின்பற்றவும்",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "tamil": "செயல்",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "tamil": "ஏன்",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "tamil": "கேட்க",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "tamil": "ஆண்கள்",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "tamil": "மாற்றம்",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "tamil": "சென்றார்",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "tamil": "ஒளி",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "tamil": "வகையான",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "tamil": "ஆஃப்",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "tamil": "வேண்டும்",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "tamil": "வீட்டில்",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "tamil": "படம்",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "tamil": "முயற்சி",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "tamil": "அமெரிக்க",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "tamil": "மீண்டும்",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "tamil": "விலங்கு",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "tamil": "புள்ளி",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "tamil": "அம்மா",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "tamil": "உலக",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "tamil": "அருகில்",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "tamil": "கட்ட",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "tamil": "சுய",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "tamil": "பூமியில்",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "tamil": "தந்தை",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "tamil": "எந்த",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "tamil": "புதிய",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "tamil": "பணி",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "tamil": "பகுதி",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "tamil": "எடுத்து",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "tamil": "கிடைக்கும்",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "tamil": "இடத்தில்",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "tamil": "செய்து",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "tamil": "வாழ",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "tamil": "எங்கே",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "tamil": "பின்னர்",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "tamil": "மீண்டும்",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "tamil": "சிறிய",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "tamil": "மட்டும்",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "tamil": "சுற்று",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "tamil": "மனிதன்",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "tamil": "ஆண்டு",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "tamil": "வந்தது",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "tamil": "நிகழ்ச்சி",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "tamil": "ஒவ்வொரு",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "tamil": "நல்ல",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "tamil": "எனக்கு",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "tamil": "கொடுக்க",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "tamil": "எங்கள்",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "tamil": "கீழ்",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "tamil": "பெயர்",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "tamil": "மிகவும்",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "tamil": "மூலம்",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "tamil": "வெறும்",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "tamil": "வடிவம்",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "tamil": "தண்டனை",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "tamil": "பெரும்",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "tamil": "என்று",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "tamil": "சொல்ல",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "tamil": "உதவும்",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "tamil": "குறைந்த",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "tamil": "வரி",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "tamil": "வேறுபடுகின்றன",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "tamil": "இதையொட்டி",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "tamil": "காரணம்",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "tamil": "மிகவும்",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "tamil": "அர்த்தம்",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "tamil": "முன்னால்",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "tamil": "நடவடிக்கை",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "tamil": "வலது",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "tamil": "சிறுவன்",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "tamil": "பழைய",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "tamil": "மிகவும்",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "tamil": "அதே",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "tamil": "அவர்",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "tamil": "அனைத்து",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "tamil": "அங்கு",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "tamil": "எப்போது",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "tamil": "மேலே",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "tamil": "பயன்பாடு",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "tamil": "உங்கள்",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "tamil": "வழி",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "tamil": "பற்றி",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "tamil": "பல",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "tamil": "பின்னர்",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "tamil": "அவர்கள்",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "tamil": "எழுத",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "tamil": "என்று",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "tamil": "போன்ற",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "tamil": "எனவே",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "tamil": "இவை",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "tamil": "அவரது",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "tamil": "நீண்ட",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "tamil": "செய்ய",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "tamil": "விஷயம்",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "tamil": "பார்க்க",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "tamil": "அவரை",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "tamil": "இரு",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "tamil": "உள்ளது",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "tamil": "பார்க்க",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "tamil": "மேலும்",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "tamil": "நாள்",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "tamil": "முடியும்",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "tamil": "போ",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "tamil": "வா",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "tamil": "செய்தது",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "tamil": "பல",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "tamil": "ஒலி",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "tamil": "எந்த",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "tamil": "மிகவும்",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "tamil": "மக்கள்",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "tamil": "என்னுடைய",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "tamil": "மேல்",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "tamil": "எனக்கு தெரியும்",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "tamil": "தண்ணீர்",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "tamil": "விட",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "tamil": "அழைப்பு",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "tamil": "முதல்",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "tamil": "யார்",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "tamil": "மே",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "tamil": "கீழே",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "tamil": "பக்க",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "tamil": "வருகிறது",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "tamil": "இப்பொழுது",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "tamil": "கண்டுபிடிக்க",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "tamil": "தலைவர்",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "tamil": "நிற்க",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "tamil": "சொந்த",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "tamil": "பக்கம்",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "tamil": "வேண்டும்",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "tamil": "நாட்டின்",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "tamil": "காணப்படும்",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "tamil": "பதில்",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "tamil": "பள்ளி",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "tamil": "வளர",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "tamil": "ஆய்வு",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "tamil": "இன்னும்",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "tamil": "அறிய",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "tamil": "ஆலை",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "tamil": "கவர்",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "tamil": "உணவு",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "tamil": "சூரிய",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "tamil": "நான்கு",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "tamil": "இடையே",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "tamil": "மாநில",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "tamil": "வைத்து",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "tamil": "கண்",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "tamil": "ஒருபோதும்",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "tamil": "கடந்த",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "tamil": "நாம்",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "tamil": "நினைத்தேன்",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "tamil": "நகரம்",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "tamil": "மரத்தில்",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "tamil": "கடந்து",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "tamil": "பண்ணை",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "tamil": "கடின",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "tamil": "தொடக்கத்தில்",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "tamil": "வலிமை",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "tamil": "கதை",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "tamil": "எண்ணினர்",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "tamil": "இதுவரை",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "tamil": "கடல்",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "tamil": "வரைய",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "tamil": "விட்டு",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "tamil": "தாமதமாக",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "tamil": "ரன்",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "tamil": "இல்லை",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "tamil": "போது",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "tamil": "செய்தி",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "tamil": "நெருங்கிய",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "tamil": "இரவு",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "tamil": "உண்மையான",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "tamil": "வாழ்க்கை",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "tamil": "சில",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "tamil": "வடக்கில்",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "tamil": "புத்தகம்",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "tamil": "எடுத்து",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "tamil": "நடந்தது",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "tamil": "அறிவியல்",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "tamil": "சாப்பிட",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "tamil": "அறையில்",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "tamil": "நண்பர்",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "tamil": "தொடங்கியது",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "tamil": "யோசனை",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "tamil": "மீன்",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "tamil": "மலை",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "tamil": "நிறுத்த",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "tamil": "ஒருமுறை",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "tamil": "அடிப்படை",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "tamil": "செவி மடுத்து கேள்",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "tamil": "குதிரை",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "tamil": "வெட்டு",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "tamil": "உறுதியான",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "tamil": "பார்க்க",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "tamil": "வண்ண",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "tamil": "முகத்தை",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "tamil": "மரம்",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "tamil": "முக்கிய",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "tamil": "திறந்த",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "tamil": "தெரியவில்லை",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "tamil": "ஒன்றாக",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "tamil": "அடுத்த",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "tamil": "வெள்ளை",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "tamil": "குழந்தைகள்",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "tamil": "தொடங்கும்",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "tamil": "கிடைத்தது",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "tamil": "நடக்க",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "tamil": "உதாரணமாக",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "tamil": "எளிதாக்க",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "tamil": "காகித",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "tamil": "குழு",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "tamil": "எப்போதும்",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "tamil": "இசை",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "tamil": "அந்த",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "tamil": "இரண்டு",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "tamil": "குறி",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "tamil": "பெரும்பாலும்",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "tamil": "கடிதம்",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "tamil": "வரை",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "tamil": "மைல்",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "tamil": "ஆற்றில்",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "tamil": "கார்",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "tamil": "அடி",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "tamil": "பாதுகாப்பு",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "tamil": "இரண்டாவது",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "tamil": "போதுமான",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "tamil": "வெற்று",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "tamil": "பெண்",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "tamil": "வழக்கம்",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "tamil": "இளம்",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "tamil": "தயாராக",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "tamil": "மேலே",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "tamil": "எப்போதும்",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "tamil": "சிவப்பு,",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "tamil": "பட்டியலில்",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "tamil": "எனினும்",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "tamil": "உணர",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "tamil": "பேச்சு",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "tamil": "பறவை",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "tamil": "விரைவில்",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "tamil": "உடல்",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "tamil": "நாய்",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "tamil": "குடும்ப",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "tamil": "நேரடி",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "tamil": "போஸ்",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "tamil": "விட்டு",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "tamil": "பாடல்",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "tamil": "அளவிட",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "tamil": "கதவை",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "tamil": "தயாரிப்பு",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "tamil": "கருப்பு",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "tamil": "குறுகிய",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "tamil": "எண்",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "tamil": "வர்க்கம்",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "tamil": "காற்று",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "tamil": "கேள்வி",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "tamil": "நடக்கும்",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "tamil": "முழுமையான",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "tamil": "கப்பல்",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "tamil": "பகுதி",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "tamil": "அரை",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "tamil": "ராக்",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "tamil": "பொருட்டு",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "tamil": "தீ",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "tamil": "தெற்கு",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "tamil": "பிரச்சனை",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "tamil": "துண்டு",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "tamil": "கூறினார்",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "tamil": "தெரிந்தது",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "tamil": "கடந்து",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "tamil": "முதல்",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "tamil": "மேல்",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "tamil": "முழுவதும்",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "tamil": "ராஜா",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "tamil": "தெருவில்",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "tamil": "அங்குல",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "tamil": "பெருக்கவும்",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "tamil": "எதுவும்",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "tamil": "நிச்சயமாக",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "tamil": "தங்க",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "tamil": "சக்கர",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "tamil": "முழு",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "tamil": "படை",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "tamil": "நீல",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "tamil": "பொருள்",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "tamil": "முடிவு",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "tamil": "மேற்பரப்பு",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "tamil": "ஆழமான",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "tamil": "நிலவு",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "tamil": "தீவின்",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "tamil": "கால்",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "tamil": "அமைப்பு",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "tamil": "பிஸியாக",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "tamil": "சோதனை",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "tamil": "பதிவு",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "tamil": "படகு",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "tamil": "பொது",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "tamil": "தங்க",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "tamil": "சாத்தியம்",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "tamil": "விமானம்",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "tamil": "ஸ்தானத்தில்",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "tamil": "உலர்",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "tamil": "தெரியவில்லை",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "tamil": "சிரிப்பு",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "tamil": "ஆயிரம்",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "tamil": "முன்பு",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "tamil": "ஓடி",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "tamil": "பார்க்க",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "tamil": "விளையாட்டு",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "tamil": "வடிவம்",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "tamil": "சமன்",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "tamil": "சூடான",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "tamil": "மிஸ்",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "tamil": "கொண்டு",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "tamil": "வெப்ப",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "tamil": "பனி",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "tamil": "டயர்",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "tamil": "கொண்டு வா",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "tamil": "ஆம்",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "tamil": "தொலைதூர",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "tamil": "நிரப்பவும்",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "tamil": "கிழக்கு",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "tamil": "வண்ணம்",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "tamil": "மொழி",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "tamil": "மத்தியில்",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "tamil": "அலகு",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "tamil": "அதிகாரத்தை",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "tamil": "நகரம்",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "tamil": "நன்றாக",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "tamil": "நிச்சயமான",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "tamil": "பறக்க",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "tamil": "விழ",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "tamil": "வழிவகுக்கும்",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "tamil": "அழ",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "tamil": "இருண்ட",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "tamil": "இயந்திரம்",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "tamil": "குறிப்பு",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "tamil": "காத்திருக்க",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "tamil": "திட்டம்",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "tamil": "எண்ணிக்கை",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "tamil": "நட்சத்திர",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "tamil": "பெட்டியில்",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "tamil": "பெயர்ச்சொல்",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "tamil": "துறையில்",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "tamil": "மீதமுள்ள",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "tamil": "சரியான",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "tamil": "முடிந்தது",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "tamil": "பவுண்டு",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "tamil": "செய்து",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "tamil": "அழகு",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "tamil": "இயக்கி",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "tamil": "நின்று",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "tamil": "கொண்டிருக்கிறது",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "tamil": "முன்",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "tamil": "கற்று",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "tamil": "வாரம்",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "tamil": "இறுதி",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "tamil": "கொடுத்தது",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "tamil": "பச்சை",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "tamil": "ஓ",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "tamil": "விரைவான",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "tamil": "அபிவிருத்தி",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "tamil": "கடல்",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "tamil": "சூடான",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "tamil": "இலவச",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "tamil": "நிமிடம்",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "tamil": "வலுவான",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "tamil": "சிறப்பு",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "tamil": "மனதில்",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "tamil": "பின்னால்",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "tamil": "தெளிவான",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "tamil": "வால்",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "tamil": "உற்பத்தி",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "tamil": "உண்மை",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "tamil": "விண்வெளி",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "tamil": "கேட்டது",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "tamil": "சிறந்த",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "tamil": "மணி",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "tamil": "சிறந்த",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "tamil": "உண்மை",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "tamil": "போது",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "tamil": "நூறு",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "tamil": "ஐந்து",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "tamil": "நினைவில்",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "tamil": "படி",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "tamil": "ஆரம்ப",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "tamil": "நடத்த",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "tamil": "மேற்கே",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "tamil": "தரையில்",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "tamil": "வட்டி",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "tamil": "அடைய",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "tamil": "வேகமாக",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "tamil": "வினை",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "tamil": "பாட",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "tamil": "கேட்க",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "tamil": "ஆறு",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "tamil": "அட்டவணை",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "tamil": "பயண",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "tamil": "குறைவான",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "tamil": "காலையில்",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "tamil": "பத்து",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "tamil": "எளிமையான",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "tamil": "பல",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "tamil": "உயிர்",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "tamil": "நோக்கி",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "tamil": "போர்",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "tamil": "போட",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "tamil": "எதிரான",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "tamil": "அமைப்பு",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "tamil": "மெதுவாக",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "tamil": "சென்டர்",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "tamil": "காதல்",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "tamil": "நபர்",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "tamil": "பணத்தை",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "tamil": "சேவை",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "tamil": "தோன்றும்",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "tamil": "சாலை",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "tamil": "வரைபடத்தை",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "tamil": "மழை",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "tamil": "ஆட்சி",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "tamil": "ஆட்சி",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "tamil": "இழுக்க",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "tamil": "குளிர்",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "tamil": "அறிவிப்பு",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "tamil": "குரல்",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "tamil": "ஆற்றல்",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "tamil": "வேட்டை",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "tamil": "சாத்தியமான",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "tamil": "படுக்கையில்",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "tamil": "சகோதரர்",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "tamil": "முட்டை",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "tamil": "சவாரி",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "tamil": "செல்",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "tamil": "நம்பிக்கை",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "tamil": "ஒருவேளை",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "tamil": "எடுக்க",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "tamil": "திடீர்",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "tamil": "எண்ண",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "tamil": "சதுரம்",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "tamil": "காரணம்",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "tamil": "நீளம்",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "tamil": "பிரதிநிதித்துவம்",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "tamil": "கலை",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "tamil": "பொருள்",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "tamil": "பகுதி",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "tamil": "அளவு",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "tamil": "மாறுபடுகிறது",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "tamil": "குடியேற",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "tamil": "பேச",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "tamil": "எடை",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "tamil": "பொது",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "tamil": "பனி",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "tamil": "விஷயம்",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "tamil": "வட்டத்தின்",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "tamil": "ஜோடி",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "tamil": "சேர்க்கிறது",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "tamil": "பிளவை",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "tamil": "அசையாக",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "tamil": "உணர்ந்தேன்",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "tamil": "பெரும்",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "tamil": "பந்து",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "tamil": "இதுவரை",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "tamil": "அலை",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "tamil": "கைவிட",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "tamil": "இதய",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "tamil": "நான்",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "tamil": "தற்போதைய",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "tamil": "கனரக",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "tamil": "நடன",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "tamil": "இயந்திரம்",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "tamil": "நிலையை",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "tamil": "கை",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "tamil": "பரந்த",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "tamil": "புறப்பட்டது",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "tamil": "பொருள்",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "tamil": "பகுதி",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "tamil": "காட்டில்",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "tamil": "உட்கார",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "tamil": "இனம்",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "tamil": "சாளர",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "tamil": "கடையில்",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "tamil": "கோடை",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "tamil": "ரயில்",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "tamil": "தூக்கம்",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "tamil": "நிரூபிக்க",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "tamil": "தனி",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "tamil": "காலை",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "tamil": "உடற்பயிற்சி",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "tamil": "சுவர்",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "tamil": "ப",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "tamil": "ஏற்ற",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "tamil": "விரும்புகிறேன்",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "tamil": "வானத்தில்",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "tamil": "குழு",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "tamil": "மகிழ்ச்சி",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "tamil": "குளிர்காலத்தில்",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "tamil": "சனி",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "tamil": "எழுதப்பட்ட",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "tamil": "காட்டு",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "tamil": "கருவி",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "tamil": "வைத்து",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "tamil": "கண்ணாடி",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "tamil": "புல்",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "tamil": "மாடு",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "tamil": "வேலை",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "tamil": "விளிம்பில்",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "tamil": "அடையாளம்",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "tamil": "வருகை",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "tamil": "கடந்த",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "tamil": "மென்மையான",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "tamil": "வேடிக்கை",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "tamil": "பிரகாசமான",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "tamil": "எரிவாயு",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "tamil": "வானிலை",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "tamil": "மாதம்",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "tamil": "மில்லியன்",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "tamil": "தாங்க",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "tamil": "பூச்சு",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "tamil": "சந்தோஷமாக",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "tamil": "நம்பிக்கை",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "tamil": "மலர்",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "tamil": "உடை",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "tamil": "விசித்திரமான",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "tamil": "சென்று",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "tamil": "வர்த்தக",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "tamil": "மெல்லிசை",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "tamil": "பயணம்",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "tamil": "அலுவலகத்தில்",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "tamil": "பெற",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "tamil": "வரிசையில்",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "tamil": "வாயில்",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "tamil": "துல்லியமான",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "tamil": "சின்னம்",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "tamil": "இறக்க",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "tamil": "குறைந்தது",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "tamil": "சிக்கல்",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "tamil": "கத்தி",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "tamil": "தவிர,",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "tamil": "எழுதியது",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "tamil": "விதை",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "tamil": "தொனி",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "tamil": "சேர",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "tamil": "பரிந்துரைக்கிறது",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "tamil": "சுத்தமான",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "tamil": "இடைவெளி",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "tamil": "பெண்",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "tamil": "முற்றத்தில்",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "tamil": "உயரும்",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "tamil": "கெட்ட",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "tamil": "அடியாக",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "tamil": "எண்ணெய்",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "tamil": "இரத்த",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "tamil": "தொட",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "tamil": "வளர்ந்தது",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "tamil": "சதவீதம்",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "tamil": "கலந்து",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "tamil": "அணி",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "tamil": "கம்பி",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "tamil": "செலவு",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "tamil": "இழந்தது",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "tamil": "பழுப்பு",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "tamil": "அணிய",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "tamil": "தோட்டத்தில்",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "tamil": "சம",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "tamil": "அனுப்பி",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "tamil": "தேர்வு",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "tamil": "விழுந்தது",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "tamil": "பொருந்தும்",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "tamil": "பாயும்",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "tamil": "நியாயமான",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "tamil": "வங்கி",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "tamil": "சேகரிக்க",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "tamil": "காப்பாற்ற",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "tamil": "கட்டுப்பாடு",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "tamil": "தசம",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "tamil": "காது",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "tamil": "வேறு",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "tamil": "மிகவும்",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "tamil": "வெடித்தது",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "tamil": "வழக்கு",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "tamil": "நடுத்தர",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "tamil": "கொலை",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "tamil": "மகன்",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "tamil": "ஏரியில்",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "tamil": "கணம்",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "tamil": "அளவில்",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "tamil": "உரத்த",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "tamil": "வசந்த",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "tamil": "அவதானிக்கவும்",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "tamil": "குழந்தை",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "tamil": "நேராக",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "tamil": "மெய்",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "tamil": "தேசிய",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "tamil": "அகராதியில்",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "tamil": "பால்",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "tamil": "வேக",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "tamil": "முறை",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "tamil": "உறுப்பு",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "tamil": "செலுத்த",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "tamil": "வயது",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "tamil": "பிரிவில்",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "tamil": "ஆடை",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "tamil": "மேகம்",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "tamil": "ஆச்சரியம்",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "tamil": "அமைதியான",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "tamil": "கல்",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "tamil": "சிறிய",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "tamil": "ஏறு மெதுவாக தொற்றி ஏறு",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "tamil": "குளிர்",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "tamil": "வடிவமைப்பு",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "tamil": "ஏழை",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "tamil": "நிறைய",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "tamil": "சோதனை",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "tamil": "கீழே",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "tamil": "முக்கிய",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "tamil": "இரும்பு",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "tamil": "ஒற்றை",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "tamil": "குச்சி",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "tamil": "பிளாட்",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "tamil": "இருபத்தி",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "tamil": "தோல்",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "tamil": "சிரிப்பு",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "tamil": "மடி",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "tamil": "ஓட்டை",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "tamil": "குதிக்க",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "tamil": "குழந்தை",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "tamil": "எட்டு",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "tamil": "கிராமம்",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "tamil": "சந்திக்க",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "tamil": "ரூட்",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "tamil": "வாங்க",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "tamil": "உயர்த்த",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "tamil": "தீர்க்க",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "tamil": "உலோக",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "tamil": "என்பதை",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "tamil": "மிகுதி",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "tamil": "ஏழு",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "tamil": "பத்தி",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "tamil": "மூன்றாவது",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "tamil": "போகலாமா",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "tamil": "நானும்",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "tamil": "முடி",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "tamil": "விவரிக்க",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "tamil": "சமையற்காரர்",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "tamil": "தரையில்",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "tamil": "ஒன்று",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "tamil": "இதன் விளைவாக",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "tamil": "எரிக்க",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "tamil": "மலை",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "tamil": "பாதுகாப்பான",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "tamil": "பூனை",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "tamil": "நூற்றாண்டின்",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "tamil": "கருத்தில்",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "tamil": "வகை",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "tamil": "சட்ட",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "tamil": "பிட்",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "tamil": "கடற்கரையில்",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "tamil": "பிரதியை",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "tamil": "சொற்றொடர்",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "tamil": "அமைதியாக",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "tamil": "உயரம்",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "tamil": "மணல்",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "tamil": "மண்",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "tamil": "ரோல்",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "tamil": "வெப்பநிலை",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "tamil": "விரல்",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "tamil": "தொழில்",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "tamil": "மதிப்பு",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "tamil": "சண்டை",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "tamil": "பொய்யை",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "tamil": "அடிக்க",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "tamil": "தூண்ட",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "tamil": "இயற்கை",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "tamil": "பார்வை",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "tamil": "உணர்வு",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "tamil": "தலைநகர்",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "tamil": "இல்லை",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "tamil": "நாற்காலியில்",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "tamil": "ஆபத்து",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "tamil": "பழம்",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "tamil": "பணக்கார",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "tamil": "தடித்த",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "tamil": "சிப்பாய்",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "tamil": "செயல்முறை",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "tamil": "செயல்பட",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "tamil": "நடைமுறையில்",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "tamil": "தனி",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "tamil": "கடினமான",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "tamil": "மருத்துவர்",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "tamil": "தயவு செய்து",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "tamil": "காப்பாற்று",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "tamil": "நண்பகல்",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "tamil": "பயிர்",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "tamil": "நவீன",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "tamil": "உறுப்பு",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "tamil": "வெற்றி",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "tamil": "மாணவர்",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "tamil": "மூலையில்",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "tamil": "கட்சி",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "tamil": "வழங்கல்",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "tamil": "அதன்",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "tamil": "கண்டறிவது",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "tamil": "மோதிரத்தை",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "tamil": "பாத்திரம்",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "tamil": "பூச்சி",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "tamil": "பிடித்து",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "tamil": "காலம்",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "tamil": "குறிக்கிறது",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "tamil": "ரேடியோ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "tamil": "பேசினார்",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "tamil": "அணுவின்",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "tamil": "மனித",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "tamil": "வரலாற்றில்",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "tamil": "விளைவு",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "tamil": "மின்சார",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "tamil": "எதிர்பார்க்க",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "tamil": "எலும்பு",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "tamil": "ரயில்",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "tamil": "கற்பனை",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "tamil": "எப்படி",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "tamil": "ஒப்புக்கொள்கிறேன்",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "tamil": "இவ்வாறு",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "tamil": "மென்மையான",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "tamil": "பெண்",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "tamil": "கேப்டன்",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "tamil": "யூகிக்க",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "tamil": "தேவையான",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "tamil": "கூர்மையான",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "tamil": "வலதுசாரி",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "tamil": "உருவாக்க",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "tamil": "அண்டை",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "tamil": "கழுவும்",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "tamil": "பேட்டிங்",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "tamil": "மாறாக",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "tamil": "கூட்டத்தில்",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "tamil": "சோளம்",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "tamil": "ஒப்பிட்டு",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "tamil": "கவிதையை",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "tamil": "சரம்",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "tamil": "மணி",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "tamil": "சார்ந்திருக்கிறது",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "tamil": "இறைச்சி",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "tamil": "துடைப்பான்",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "tamil": "குழாய்",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "tamil": "பிரபலமான",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "tamil": "டாலர்",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "tamil": "ஸ்ட்ரீம்",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "tamil": "பயம்",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "tamil": "பார்வை",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "tamil": "மெல்லிய",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "tamil": "முக்கோண",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "tamil": "கிரகத்தின்",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "tamil": "அவசரம்",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "tamil": "தலைமை",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "tamil": "காலனி",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "tamil": "கடிகார",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "tamil": "என்னுடைய",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "tamil": "டை",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "tamil": "நுழைய",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "tamil": "முக்கிய",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "tamil": "புதிய",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "tamil": "தேடல்",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "tamil": "அனுப்பு",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "tamil": "மஞ்சள்",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "tamil": "துப்பாக்கி",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "tamil": "அனுமதிக்க",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "tamil": "அச்சு",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "tamil": "இறந்த",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "tamil": "ஸ்பாட்",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "tamil": "பாலைவன",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "tamil": "வழக்கு",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "tamil": "நடப்பு",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "tamil": "லிப்ட்",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "tamil": "உயர்ந்தது",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "tamil": "வரும்",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "tamil": "மாஸ்டர்",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "tamil": "பாடல்",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "tamil": "பெற்றோர்",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "tamil": "கரையில்",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "tamil": "பிரிவு",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "tamil": "தாள்",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "tamil": "பொருள்",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "tamil": "சாதகமாக",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "tamil": "இணைக்க",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "tamil": "பின்",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "tamil": "செலவு",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "tamil": "நாண்",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "tamil": "கொழுப்பு",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "tamil": "மகிழ்ச்சி",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "tamil": "அசல்",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "tamil": "பங்கு",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "tamil": "நிலையம்",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "tamil": "தந்தை",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "tamil": "ரொட்டி",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "tamil": "வசூலிக்க",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "tamil": "முறையான",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "tamil": "பட்டியில்",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "tamil": "வாய்ப்பை",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "tamil": "பிரிவு",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "tamil": "அடிமை",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "tamil": "மூழ்கு",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "tamil": "உடனடி",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "tamil": "சந்தை",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "tamil": "பட்டம்",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "tamil": "விரிவுப்படுத்த",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "tamil": "குஞ்சு",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "tamil": "அன்பே",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "tamil": "பகைவன்",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "tamil": "பதில்",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "tamil": "பானம்",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "tamil": "ஏற்படும்",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "tamil": "ஆதரவு",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "tamil": "பேச்சு",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "tamil": "இயற்கையின்",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "tamil": "எல்லை",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "tamil": "நீராவி",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "tamil": "இயக்கம்",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "tamil": "பாதை",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "tamil": "திரவ",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "tamil": "புகுபதிகை",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "tamil": "பொருள்",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "tamil": "ஈவு",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "tamil": "பற்கள்",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "tamil": "ஷெல்",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "tamil": "கழுத்தில்",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "tamil": "ஆக்சிஜன்",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "tamil": "சர்க்கரை",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "tamil": "மரணம்",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "tamil": "அழகான",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "tamil": "திறன்",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "tamil": "பெண்கள்",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "tamil": "சீசன்",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "tamil": "தீர்வு",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "tamil": "கிரேடு",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "tamil": "வெள்ளி",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "tamil": "நன்றி",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "tamil": "கிளை",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "tamil": "போட்டியில்",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "tamil": "மை",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "tamil": "குறிப்பாக",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "tamil": "அத்தி",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "tamil": "பயம்",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "tamil": "பிரம்மாண்டமான",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "tamil": "அக்கா",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "tamil": "உருக்கு",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "tamil": "விவாதிக்க",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "tamil": "முன்னோக்கி",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "tamil": "இதே",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "tamil": "வழிகாட்ட",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "tamil": "அனுபவம்",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "tamil": "மதிப்பெண்",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "tamil": "ஆப்பிள்",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "tamil": "வாங்கி",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "tamil": "தலைமையிலான",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "tamil": "சுருதி",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "tamil": "கோட்",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "tamil": "வெகுஜன",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "tamil": "கார்டு",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "tamil": "இசைக்குழு",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "tamil": "கயிற்றில்",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "tamil": "சீட்டு",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "tamil": "வெற்றி",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "tamil": "கனவு",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "tamil": "மாலை",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "tamil": "நிலை",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "tamil": "ஜூன்",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "tamil": "கருவி",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "tamil": "மொத்த",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "tamil": "அடிப்படை",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "tamil": "மணம்",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "tamil": "பள்ளத்தாக்கில்",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "tamil": "அல்லது",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "tamil": "இரட்டை",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "tamil": "இருக்கை",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "tamil": "தொடர்ந்து",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "tamil": "தொகுதி",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "tamil": "விளக்கப்படம்",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "tamil": "தொப்பி",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "tamil": "விற்க",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "tamil": "வெற்றி",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "tamil": "நிறுவனம்",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "tamil": "கழித்தால்",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "tamil": "நிகழ்வு",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "tamil": "குறிப்பாக",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "tamil": "ஒப்பந்தம்",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "tamil": "து",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "tamil": "கால",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "tamil": "எதிர்",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "tamil": "மனைவி",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "tamil": "காலணி",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "tamil": "தோள்பட்டை",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "tamil": "பரவல்",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "tamil": "ஏற்பாடு",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "tamil": "முகாம்",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "tamil": "கண்டுபிடித்தல்",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "tamil": "பருத்தி",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "tamil": "பிறந்த",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "tamil": "தீர்மானிக்க",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "tamil": "பைண்டு அளவு",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "tamil": "ஒன்பது",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "tamil": "டிரக்",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "tamil": "சத்தம்",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "tamil": "நிலை",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "tamil": "வாய்ப்பு",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "tamil": "சேகரிக்க",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "tamil": "கடையை",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "tamil": "நீட்டிக்க",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "tamil": "தூக்கி",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "tamil": "பிரகாசி",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "tamil": "சொத்து",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "tamil": "பத்தியில்",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "tamil": "மூலக்கூறின்",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "tamil": "தேர்ந்தெடு",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "tamil": "தவறு",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "tamil": "சாம்பல்",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "tamil": "மீண்டும்",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "tamil": "தேவைப்படுகிறது",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "tamil": "பரந்த",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "tamil": "தயார்",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "tamil": "உப்பு,",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "tamil": "மூக்கு",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "tamil": "பன்மை",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "tamil": "கோபத்தை",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "tamil": "கூற்று",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "tamil": "கண்டத்தின்",
+        "english": "continent"
+    }
+]

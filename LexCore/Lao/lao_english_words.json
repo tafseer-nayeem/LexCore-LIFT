@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "lao": "ເປັນ",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "lao": "ຂ້າພະເຈົ້າ",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "lao": "ລາວ",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "lao": "ທີ່",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "lao": "ລາວ",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "lao": "ນີ້ແມ່ນ",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "lao": "ສໍາລັບການ",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "lao": "ສຸດ",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "lao": "ແມ່ນ",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "lao": "ກັບ",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "lao": "ພວກເຂົາເຈົ້າ",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "lao": "ຈະ",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "lao": "ຢູ່",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "lao": "ຫນຶ່ງ",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "lao": "ມີ",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "lao": "ນີ້",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "lao": "ຈາກ",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "lao": "ໂດຍ",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "lao": "ຮ້ອນ",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "lao": "ຄໍາ",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "lao": "ແຕ່ວ່າ",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "lao": "ສິ່ງທີ່",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "lao": "ບາງ",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "lao": "ແມ່ນ",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "lao": "ມັນ",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "lao": "ທ່ານ",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "lao": "ຫຼື",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "lao": "ໄດ້",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "lao": "ໄດ້",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "lao": "ຂອງ",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "lao": "ການທີ່ຈະ",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "lao": "ແລະ",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "lao": "ເປັນ",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "lao": "ໃນ",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "lao": "ພວກເຮົາ",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "lao": "ສາມາດເຮັດໄດ້",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "lao": "ອອກ",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "lao": "ອື່ນໆ",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "lao": "ໄດ້",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "lao": "ທີ່",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "lao": "ເຮັດແນວໃດ",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "lao": "ຂອງເຂົາເຈົ້າ",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "lao": "ທີ່ໃຊ້ເວລາ",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "lao": "ຖ້າຫາກວ່າ",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "lao": "ຈະ",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "lao": "ວິທີການ",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "lao": "ກ່າວວ່າ",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "lao": "ເປັນ",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "lao": "ແຕ່ລະຄົນ",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "lao": "ບອກ",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "lao": "ບໍ່",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "lao": "ທີ່ກໍານົດໄວ້",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "lao": "ສາມ",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "lao": "ຕ້ອງການ",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "lao": "ອາກາດ",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "lao": "ດີ",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "lao": "ຍັງ",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "lao": "ຫຼິ້ນ",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "lao": "ຂະຫນາດນ້ອຍ",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "lao": "ໃນຕອນທ້າຍ",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "lao": "ເອົາໃຈໃສ່",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "lao": "ເຮືອນ",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "lao": "ອ່ານ",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "lao": "ມື",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "lao": "ທີ່",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "lao": "ຂະຫນາດໃຫຍ່",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "lao": "ການສະກົດຄໍາ",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "lao": "ເພີ່ມ",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "lao": "ເຖິງແມ່ນວ່າ",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "lao": "ທີ່ດິນ",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "lao": "ທີ່ນີ້",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "lao": "ຕ້ອງ",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "lao": "ໃຫຍ່",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "lao": "ສູງ",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "lao": "ເຊັ່ນ:",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "lao": "ປະຕິບັດຕາມ",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "lao": "ກົດຫມາຍວ່າດ້ວຍ",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "lao": "ເປັນຫຍັງ",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "lao": "ຖາມ",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "lao": "ຜູ້ຊາຍ",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "lao": "ການປ່ຽນແປງ",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "lao": "ໄດ້",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "lao": "ແສງສະຫວ່າງ",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "lao": "ປະເພດ",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "lao": "ໄປ",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "lao": "ຈໍາເປັນຕ້ອງໄດ້",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "lao": "ເຮືອນ",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "lao": "ຮູບ",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "lao": "ພະຍາຍາມ",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "lao": "ພວກເຮົາ",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "lao": "ອີກເທື່ອຫນຶ່ງ",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "lao": "ສັດ",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "lao": "ຈຸດ",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "lao": "ແມ່",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "lao": "ໂລກ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "lao": "ຢູ່ໃກ້",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "lao": "ການກໍ່ສ້າງ",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "lao": "ຕົນເອງ",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "lao": "ແຜ່ນດິນໂລກ",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "lao": "ພໍ່",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "lao": "ໃດ",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "lao": "ໃຫມ່",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "lao": "ການເຮັດວຽກ",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "lao": "ສ່ວນ",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "lao": "ໃຊ້ເວລາ",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "lao": "ໄດ້ຮັບ",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "lao": "ສະຖານທີ່",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "lao": "ໄດ້",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "lao": "ດໍາລົງຊີວິດ",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "lao": "ບ່ອນທີ່",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "lao": "ຫຼັງຈາກ",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "lao": "ກັບຄືນໄປບ່ອນ",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "lao": "ພຽງເລັກນ້ອຍ",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "lao": "ພຽງແຕ່",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "lao": "ໄດ້ຕະຫຼອດ",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "lao": "ຜູ້ຊາຍ",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "lao": "ປີ",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "lao": "ມາ",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "lao": "ສະແດງໃຫ້ເຫັນ",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "lao": "ທຸກ",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "lao": "ດີ",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "lao": "ຂ້າພະເຈົ້າ",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "lao": "ໃຫ້",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "lao": "ຂອງພວກເຮົາ",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "lao": "ພາຍໃຕ້ການ",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "lao": "ຊື່",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "lao": "ຫຼາຍ",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "lao": "ໂດຍຜ່ານການ",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "lao": "ພຽງແຕ່",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "lao": "ຮູບແບບ",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "lao": "ປະໂຫຍກ",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "lao": "ທີ່ຍິ່ງໃຫຍ່",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "lao": "ຄິດວ່າ",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "lao": "ເວົ້າ",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "lao": "ຊ່ວຍເຫຼືອ",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "lao": "ຕ່ໍາ",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "lao": "ເສັ້ນ",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "lao": "ຄວາມແຕກຕ່າງກັນ",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "lao": "ແລະເຮັດໃຫ້ການ",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "lao": "ສາເຫດ",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "lao": "ຫຼາຍ",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "lao": "ຫມາຍຄວາມວ່າ",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "lao": "ກ່ອນທີ່ຈະ",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "lao": "ການເຄື່ອນໄຫວ",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "lao": "ສິດ",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "lao": "ເດັກຜູ້ຊາຍ",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "lao": "ອາຍຸ",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "lao": "ເກີນໄປ",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "lao": "ດຽວກັນ",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "lao": "ນາງ",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "lao": "ທັງຫມົດ",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "lao": "ມີ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "lao": "ໃນເວລາທີ່",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "lao": "ເຖິງ",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "lao": "ການນໍາໃຊ້",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "lao": "ຂອງທ່ານ",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "lao": "ວິທີການ",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "lao": "ກ່ຽວກັບ",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "lao": "ຈໍານວນຫຼາຍ",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "lao": "ຫຼັງຈາກນັ້ນ",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "lao": "ໃຫ້ເຂົາເຈົ້າ",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "lao": "ຂຽນ",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "lao": "ຈະ",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "lao": "ເຊັ່ນ:",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "lao": "ສະນັ້ນ",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "lao": "ເຫຼົ່ານີ້",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "lao": "ນາງ",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "lao": "ຍາວ",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "lao": "ເຮັດໃຫ້",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "lao": "ການທົດສອບ",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "lao": "ເບິ່ງ",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "lao": "ພຣະອົງ",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "lao": "ສອງ",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "lao": "ມີ",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "lao": "ເບິ່ງ",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "lao": "ຫຼາຍ",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "lao": "ມື້",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "lao": "ສາມາດເຮັດໄດ້",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "lao": "ໄປ",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "lao": "ມາ",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "lao": "ໄດ້",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "lao": "ຈໍານວນ",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "lao": "ສຽງ",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "lao": "ບໍ່ມີ",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "lao": "ຫຼາຍທີ່ສຸດ",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "lao": "ປະຊາຊົນ",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "lao": "ຂອງຂ້າພະເຈົ້າ",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "lao": "ໃນໄລຍະ",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "lao": "ຮູ້",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "lao": "ນ້ໍາ",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "lao": "ກ່ວາ",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "lao": "ໂທ",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "lao": "ຄັ້ງທໍາອິດ",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "lao": "ຜູ້ທີ່",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "lao": "ອາດຈະ",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "lao": "ລົງ",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "lao": "ຂ້າງ",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "lao": "ໄດ້",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "lao": "ໃນປັດຈຸບັນ",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "lao": "ຊອກຫາ",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "lao": "ຫົວ",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "lao": "ຢືນ",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "lao": "ຂອງຕົນເອງ",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "lao": "ຫນ້າ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "lao": "ຄວນ",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "lao": "ປະເທດ",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "lao": "ພົບ",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "lao": "ຄໍາຕອບ",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "lao": "ໂຮງຮຽນ",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "lao": "ການຂະຫຍາຍຕົວ",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "lao": "ການສຶກສາ",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "lao": "ຍັງ",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "lao": "ຮຽນຮູ້",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "lao": "ພືດ",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "lao": "ການປົກຫຸ້ມຂອງ",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "lao": "ອາຫານ",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "lao": "ແສງຕາເວັນ",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "lao": "ສີ່",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "lao": "ລະຫວ່າງ",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "lao": "ລັດ",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "lao": "ຮັກສາ",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "lao": "ຕາ",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "lao": "ບໍ່ເຄີຍ",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "lao": "ສຸດທ້າຍ",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "lao": "ໃຫ້",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "lao": "ຄິດວ່າ",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "lao": "ນະຄອນ",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "lao": "ເປັນໄມ້ຢືນຕົ້ນ",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "lao": "ກາ",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "lao": "ການກະສິກໍາ",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "lao": "ຍາກ",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "lao": "ການເລີ່ມຕົ້ນ",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "lao": "ອາດຈະ",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "lao": "ເລື່ອງ",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "lao": "ເຫັນ",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "lao": "ໄກ",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "lao": "ທະເລ",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "lao": "ແຕ້ມ",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "lao": "ໄວ້",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "lao": "ທ້າຍ",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "lao": "ການດໍາເນີນງານ",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "lao": "ເຮັດບໍ່ໄດ້",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "lao": "ໃນຂະນະທີ່",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "lao": "ຫນັງສືພິມ",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "lao": "ໃກ້ຊິດ",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "lao": "ໃນຕອນກາງຄືນ",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "lao": "ແທ້ຈິງ",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "lao": "ຊີວິດ",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "lao": "ບໍ່ຫຼາຍປານໃດ",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "lao": "ພາກເຫນືອ",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "lao": "ປື້ມບັນ",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "lao": "ປະຕິບັດການ",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "lao": "ໄດ້",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "lao": "ວິທະຍາສາດ",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "lao": "ກິນອາຫານ",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "lao": "ຫ້ອງການ",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "lao": "ຫມູ່ເພື່ອນ",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "lao": "ເລີ່ມຕົ້ນ",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "lao": "ແນວຄວາມຄິດ",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "lao": "ປາ",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "lao": "ພູ",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "lao": "ຢຸດເຊົາການ",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "lao": "ຄັ້ງ",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "lao": "ຖານ",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "lao": "ຍິນ",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "lao": "ມ້າ",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "lao": "ການຕັດ",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "lao": "ໃຫ້ແນ່ໃຈວ່າ",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "lao": "ສັງເກດເບິ່ງ",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "lao": "ສີ",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "lao": "ໃບຫນ້າ",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "lao": "ໄມ້",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "lao": "ຕົ້ນຕໍ",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "lao": "ເປີດ",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "lao": "ເບິ່ງຄືວ່າ",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "lao": "ຮ່ວມກັນ",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "lao": "ຕໍ່ໄປ",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "lao": "ສີຂາວ",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "lao": "ເດັກນ້ອຍ",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "lao": "ເລີ່ມຕົ້ນ",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "lao": "ໄດ້ຮັບ",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "lao": "ຍ່າງ",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "lao": "ການຍົກຕົວຢ່າງ",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "lao": "ຄວາມງ່າຍຂອງ",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "lao": "ເຈ້ຍ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "lao": "ກຸ່ມ",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "lao": "ສະເຫມີໄປ",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "lao": "ດົນຕີ",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "lao": "ຜູ້",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "lao": "ທັງສອງ",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "lao": "ເຄື່ອງຫມາຍ",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "lao": "ມັກ",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "lao": "ຈົດຫມາຍສະບັບ",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "lao": "ຈົນກ່ວາ",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "lao": "ໄມ",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "lao": "ນ້ໍາ",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "lao": "ລົດ",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "lao": "ຕີນ",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "lao": "ການດູແລ",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "lao": "ຄັ້ງທີສອງ",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "lao": "ພຽງພໍ",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "lao": "ທົ່ງພຽງ",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "lao": "ສາວ",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "lao": "ປົກກະຕິ",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "lao": "ຫນຸ່ມ",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "lao": "ພ້ອມ",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "lao": "ຂ້າງເທິງ",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "lao": "ເຄີຍ",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "lao": "ສີແດງ",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "lao": "ບັນຊີລາຍຊື່",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "lao": "ເຖິງແມ່ນວ່າ",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "lao": "ຄວາມຮູ້ສຶກ",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "lao": "ການສົນທະນາ",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "lao": "ນົກຊະນິດ",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "lao": "ໄວເທົ່າທີ່ຈະ",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "lao": "ຮ່າງກາຍ",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "lao": "ຫມາ",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "lao": "ຄອບຄົວ",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "lao": "ໂດຍກົງ",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "lao": "ສ້າງ",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "lao": "ອອກຈາກ",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "lao": "ເພງ",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "lao": "ການວັດແທກ",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "lao": "ປະຕູ",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "lao": "ຜະລິດຕະພັນ",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "lao": "ສີດໍາ",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "lao": "ສັ້ນ",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "lao": "ຈໍານວນຫລາຍ",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "lao": "ຫ້ອງຮຽນ",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "lao": "ພະລັງງານລົມ",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "lao": "ຄໍາຖາມ",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "lao": "ມີຫຍັງເກີດຂຶ້ນ",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "lao": "ສໍາເລັດສົມບູນ",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "lao": "ການຂົນສົ່ງ",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "lao": "ເຂດພື້ນທີ່",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "lao": "ເຄິ່ງຫນຶ່ງ",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "lao": "ຫີນ",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "lao": "ຄໍາສັ່ງ",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "lao": "ໄຟ",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "lao": "ເຂດພາກໃຕ້",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "lao": "ບັນຫາ",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "lao": "ສິ້ນ",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "lao": "ບອກ",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "lao": "ຮູ້",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "lao": "ຜ່ານ",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "lao": "ນັບຕັ້ງແຕ່",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "lao": "ທາງເທີງ",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "lao": "ທັງຫມົດ",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "lao": "ຄົນ",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "lao": "ຖະຫນົນຫົນທາງ",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "lao": "ນິ້ວ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "lao": "ວີຜົນປະໂຫຍດ",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "lao": "ບໍ່ມີຫຍັງ",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "lao": "ແນ່ນອນ",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "lao": "ຢູ່",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "lao": "ຂັບລົດ",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "lao": "ຢ່າງເຕັມທີ່",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "lao": "ຜົນບັງຄັບໃຊ້",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "lao": "ສີຟ້າ",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "lao": "ຈຸດປະສົງ",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "lao": "ຕັດສິນໃຈ",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "lao": "ດ້ານ",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "lao": "ເລິກ",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "lao": "ວົງເດືອນ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "lao": "ເກາະ",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "lao": "ຕີນ",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "lao": "ລະບົບ",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "lao": "ທຸລະກິດ",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "lao": "ການທົດສອບ",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "lao": "ການບັນທຶກ",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "lao": "ເຮືອ",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "lao": "ທົ່ວໄປ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "lao": "ຄໍາ",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "lao": "ເປັນໄປໄດ້",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "lao": "ຍົນ",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "lao": "ສິ່ງທີ່ສາມາດນໍາກັບມາ",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "lao": "ແຫ້ງແລ້ງ",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "lao": "ສິ່ງມະຫັດ",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "lao": "ຫົວຫລິ້ນ",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "lao": "ພັນ",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "lao": "ກ່ອນຫນ້ານີ້",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "lao": "ໄດ້ແລ່ນ",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "lao": "ໃຫ້ກວດເບິ່ງ",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "lao": "ເກມ",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "lao": "ຮູບຮ່າງ",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "lao": "ເວັນອອກ",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "lao": "ຮ້ອນ",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "lao": "ພາດ",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "lao": "ໄດ້ນໍາເອົາ",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "lao": "ຄວາມຮ້ອນ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "lao": "ຫິມະ",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "lao": "ເມື່ອຍ",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "lao": "ເອົາມາໃຫ້",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "lao": "ແມ່ນແລ້ວ",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "lao": "ຫ່າງໄກ",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "lao": "ຕື່ມຂໍ້ມູນໃສ່",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "lao": "ພາກຕາເວັນອອກ",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "lao": "ທາສີ",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "lao": "ພາສາ",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "lao": "ໃນບັນດາ",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "lao": "ຫນ່ວຍບໍລິການ",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "lao": "ພະລັງງານ",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "lao": "ຕົວເມືອງ",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "lao": "ອັນດີງາມ",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "lao": "ສະເພາະໃດຫນຶ່ງ",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "lao": "ບິນ",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "lao": "ຕົກລົງ",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "lao": "ນໍາໄປສູ່ການ",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "lao": "ໄຫ້",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "lao": "ຊ້ໍາ",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "lao": "ເຄື່ອງ",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "lao": "ຫມາຍເຫດ",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "lao": "ລໍຖ້າ",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "lao": "ແຜນການ",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "lao": "ຮູບ",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "lao": "ດາວ",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "lao": "ຫມາຍໃສ່ໃນປ່ອງ",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "lao": "ພາສາ",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "lao": "ພາກສະຫນາມ",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "lao": "ສ່ວນທີ່ເຫຼືອ",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "lao": "ໄປ",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "lao": "ສາມາດ",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "lao": "ປອນກັບ",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "lao": "ເຮັດ",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "lao": "ຄວາມງາມ",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "lao": "ຂັບ",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "lao": "ໄດ້ຢືນຢູ່",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "lao": "ບັນຈຸ",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "lao": "ຫນ້າ",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "lao": "ສອນ",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "lao": "ອາທິດ",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "lao": "ສຸດທ້າຍ",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "lao": "ໃຫ້",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "lao": "ສີຂຽວ",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "lao": "ໂອ້ຍ",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "lao": "ໄວ",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "lao": "ການພັດທະນາ",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "lao": "ມະຫາສະຫມຸດ",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "lao": "ອົບອຸ່ນ",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "lao": "ອອນໄລນ",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "lao": "ນາທີ",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "lao": "ທີ່ເຂັ້ມແຂງ",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "lao": "ພິເສດ",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "lao": "ໃຈ",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "lao": "ຫລັງ",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "lao": "ຈະແຈ້ງ",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "lao": "ຫາງ",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "lao": "ຜະລິດຕະພັນ",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "lao": "ຄວາມຈິງ",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "lao": "ຊ່ອງ",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "lao": "ໄດ້ຍິນ",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "lao": "ທີ່ດີທີ່ສຸດ",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "lao": "ຊົ່ວໂມງ",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "lao": "ດີກວ່າ",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "lao": "ຄວາມຈິງ",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "lao": "ໃນລະຫວ່າງການ",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "lao": "ຮ້ອຍ",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "lao": "ຫ້າ",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "lao": "ຈື່",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "lao": "ຂັ້ນຕອນ",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "lao": "ຕົ້ນ",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "lao": "ຖື",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "lao": "ພາກຕາເວັນຕົກ",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "lao": "ດິນ",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "lao": "ມີຄວາມສົນໃຈ",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "lao": "ສາມາດບັນລຸ",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "lao": "ໄວ",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "lao": "ພາ",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "lao": "ຮ້ອງ",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "lao": "ຮັບຟັງ",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "lao": "ຫົກ",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "lao": "ຕາຕະລາງ",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "lao": "ການເດີນທາງ",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "lao": "ຫນ້ອຍ",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "lao": "ໃນຕອນເຊົ້າ",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "lao": "ສິບ",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "lao": "ງ່າຍດາຍ",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "lao": "ຫຼາຍ",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "lao": "ສະຫລະສຽງ",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "lao": "ໄປສູ່ການຕອບ",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "lao": "ສົງຄາມ",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "lao": "ການຈັດວາງ",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "lao": "ຕໍ່",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "lao": "ຮູບແບບ",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "lao": "ຊ້າ",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "lao": "ສູນກາງ",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "lao": "ຄວາມຮັກ",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "lao": "ບຸກຄົນ",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "lao": "ເງິນ",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "lao": "ບໍລິການ",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "lao": "ປະກົດວ່າ",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "lao": "ຖະຫນົນຫົນທາງ",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "lao": "ແຜນທີ່",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "lao": "ຝົນຕົກຫນັກ",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "lao": "ກົດລະບຽບ",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "lao": "ລັດຖະບານ",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "lao": "ດຶງ",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "lao": "ເຢັນ",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "lao": "ແຈ້ງການ",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "lao": "ສຽງ",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "lao": "ພະລັງງານ",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "lao": "ການລ່າສັດ",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "lao": "ອາດຈະ",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "lao": "ນອນ",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "lao": "ອ້າຍ",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "lao": "ໄຂ່",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "lao": "ຂັບເຄື່ອນ",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "lao": "ຫ້ອງ",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "lao": "ເຊື່ອ",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "lao": "ບາງທີອາດມີ",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "lao": "ເອົາ",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "lao": "ຢ່າງກະທັນຫັນ",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "lao": "ນັບ",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "lao": "ມົນທົນ",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "lao": "ເຫດຜົນ",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "lao": "ຄວາມຍາວ",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "lao": "ເປັນຕົວແທນຂອງ",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "lao": "ສິນລະປະ",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "lao": "ວິຊາ",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "lao": "ພາກພື້ນ",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "lao": "ຂະຫນາດ",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "lao": "ແຕກຕ່າງກັນ",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "lao": "ແກ້ໄຂ",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "lao": "ເວົ້າ",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "lao": "ນ້ໍາ",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "lao": "ໂດຍທົ່ວໄປ",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "lao": "ກ້ອນ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "lao": "ເລື່ອງ",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "lao": "ແຜ່ນປ້າຍວົງກົມ",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "lao": "ຄູ່",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "lao": "ປະກອບມີ",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "lao": "ແບ່ງ",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "lao": "ສູງສຸດ",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "lao": "ຮູ້ສຶກວ່າ",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "lao": "ຂອງປູ່",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "lao": "ບານ",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "lao": "ທັນ",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "lao": "ຄື້ນ",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "lao": "ລົງ",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "lao": "ຫົວໃຈ",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "lao": "ເຈົ້າ",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "lao": "ປະຈຸບັນ",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "lao": "ຢ່າງຮຸນແຮງ",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "lao": "ການເຕັ້ນ",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "lao": "ເຄື່ອງຈັກ",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "lao": "ຕໍາແຫນ່ງ",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "lao": "ແຂນ",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "lao": "ກ້ວາງ",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "lao": "ປ່ອຍ",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "lao": "ອຸປະກອນການ",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "lao": "ແຕ່ສ່ວນຫນຶ່ງ,",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "lao": "ປ່າໄມ້",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "lao": "ນັ່ງ",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "lao": "ເຊື້ອຊາດ",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "lao": "ປ່ອງຢ້ຽມ",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "lao": "ຮ້ານ",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "lao": "ຮ້ອນ",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "lao": "ການຝຶກອົບຮົມ",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "lao": "ນອນ",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "lao": "ພິສູດ",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "lao": "ການ",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "lao": "ຂາ",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "lao": "ອອກກໍາລັງກາຍ",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "lao": "ກໍາແພງ",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "lao": "ຈັບ",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "lao": "ຍັງພູ",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "lao": "ຕ້ອງການ",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "lao": "ເຄົ້າ",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "lao": "ຄະນະ",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "lao": "ຄວາມສຸກ",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "lao": "ລະດູຫນາວ",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "lao": "ແລ້ງ",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "lao": "ລາຍລັກອັກສອນ",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "lao": "ປ່າທໍາມະຊາດ",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "lao": "ເຄື່ອງມື",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "lao": "ເກັບຮັກສາໄວ້",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "lao": "ແກ້ວ",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "lao": "ຫຍ້າ",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "lao": "ງົວ",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "lao": "ວຽກເຮັດງານທໍາ",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "lao": "ແຂບ",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "lao": "ອາການ",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "lao": "ການຢ້ຽມຢາມ",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "lao": "ໄລຍະຜ່ານມາ",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "lao": "ອ່ອນຂອງປາ",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "lao": "ມ່ວນ",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "lao": "ສົດໃສ",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "lao": "ອາຍແກັສ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "lao": "ດິນຟ້າອາກາດ",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "lao": "ເດືອນ",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "lao": "ລ້ານ",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "lao": "ຮັບຜິດຊອບ",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "lao": "ສໍາເລັດຮູບ",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "lao": "ມີຄວາມສຸກ",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "lao": "ຫວັງວ່າ",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "lao": "ດອກ",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "lao": "ເຄື່ອງນຸ່ງຫົ່ມ",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "lao": "ເປັ",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "lao": "ຫມົດ",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "lao": "ການຄ້າ",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "lao": "ໄວ້ເພື່ອ",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "lao": "ການເດີນທາງ",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "lao": "ຫ້ອງການ",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "lao": "ໄດ້ຮັບ",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "lao": "ການຕິດຕໍ່ກັນ",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "lao": "ປາກ",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "lao": "ຄືກັນອ້ອຍຕ້ອຍ",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "lao": "ສັນຍາລັກ",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "lao": "ເສຍຊີວິດ",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "lao": "ຢ່າງຫນ້ອຍ",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "lao": "ບັນຫາໃນການ",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "lao": "ສຽງໂຮ່ຮ້ອງ",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "lao": "ຍົກເວັ້ນ",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "lao": "ຂຽນ",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "lao": "ເມັດພັນ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "lao": "ໂຕນ",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "lao": "ເຂົ້າຮ່ວມ",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "lao": "ແນະນໍາ",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "lao": "ສະອາດ",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "lao": "ການພັກຜ່ອນ",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "lao": "ເປັນ",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "lao": "ເດີ່ນ",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "lao": "ເພີ່ມຂຶ້ນ",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "lao": "ບໍ່ດີ",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "lao": "ສ້າງຄວາມເສຍຫາຍ",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "lao": "ນ້ໍາ",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "lao": "ເລືອດ",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "lao": "ແຕະ",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "lao": "ເພີ່ມຂຶ້ນ",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "lao": "ເປີເຊັນ",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "lao": "ປະສົມ",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "lao": "ທີມງານ",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "lao": "ສາຍ",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "lao": "ຄ່າໃຊ້ຈ່າຍ",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "lao": "ການສູນເສຍ",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "lao": "ສີນ້ໍາ",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "lao": "ໃສ່",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "lao": "ການເຮັດສວນ",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "lao": "ເທົ່າທຽມກັນ",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "lao": "ສົ່ງ",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "lao": "ເລືອກ",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "lao": "ໄດ້ຫຼຸດລົງ",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "lao": "ເຫມາະ",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "lao": "ໄຫຼ",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "lao": "ຄວາມຍຸຕິທໍາ",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "lao": "ທະນາຄານ",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "lao": "ເກັບກໍາຂໍ້",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "lao": "ຊ່ວຍປະຢັດ",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "lao": "ການຄວບຄຸມ",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "lao": "ອັດຕານິຍົມ",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "lao": "ຫູ",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "lao": "ອື່ນ",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "lao": "ທີ່ຂ້ອນຂ້າງ",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "lao": "ຫັກ",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "lao": "ກໍລະນີ",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "lao": "ກາງ",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "lao": "ຂ້າ",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "lao": "ລູກຊາຍ",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "lao": "lake",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "lao": "ປັດຈຸບັນ",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "lao": "ຂະຫນາດ",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "lao": "ດັງ",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "lao": "ພາກຮຽນ",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "lao": "ສັງເກດເບິ່ງການ",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "lao": "ເດັກ",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "lao": "ຊື່",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "lao": "ພະຍັນຊະນະ",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "lao": "ປະເທດຊາດ",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "lao": "ການຄົ້ນຫາ",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "lao": "້ໍານົມ",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "lao": "ຄວາມໄວ",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "lao": "ວິທີການ",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "lao": "ອະໄວຍະວະ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "lao": "ຈ່າຍ",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "lao": "ອາຍຸສູງສຸດ",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "lao": "ພາກ",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "lao": "ລາຍລະອຽດ",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "lao": "ຟັງ",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "lao": "ແປກໃຈ",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "lao": "ງຽບ",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "lao": "ກ້ອນຫີນ",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "lao": "ຂະຫນາດນ້ອຍ",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "lao": "ຮູ້ສຶກເມື່ອຍ",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "lao": "ເຢັນ",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "lao": "ການອອກແບບ",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "lao": "ທຸກຍາກ",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "lao": "ຫຼາຍ",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "lao": "ການທົດລອງ",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "lao": "ທາງລຸ່ມ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "lao": "ທີ່ສໍາຄັນ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "lao": "ທາດເຫຼັກ",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "lao": "ດຽວ",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "lao": "ໄມ້",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "lao": "ຮາບພຽງຢູ່",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "lao": "ຊາວ",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "lao": "ຜິວຫນັງ",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "lao": "ຍິ້ມ",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "lao": "ເພີ່ມທະວີຂຶ້ນ",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "lao": "ຂຸມ",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "lao": "ເຕັ້ນໄປຫາ",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "lao": "ເດັກນ້ອຍ",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "lao": "ແປດ",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "lao": "ບ້ານ",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "lao": "ກອງປະຊຸມ",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "lao": "ຮາກ",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "lao": "ຊື້",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "lao": "ຍົກສູງບົດບາດ",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "lao": "ການແກ້ໄຂ",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "lao": "ໂລຫະ",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "lao": "ບໍ່ວ່າຈະເປັນ",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "lao": "ການຊຸກຍູ້",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "lao": "ເຈັດ",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "lao": "ວັກ",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "lao": "ທີສາມ",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "lao": "ຈະ",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "lao": "ຈັດຂຶ້ນໃນວັນ",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "lao": "ຜົມ",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "lao": "ອະທິບາຍ",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "lao": "ການຄົວກິນ",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "lao": "ຊັ້ນ",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "lao": "ບໍ່ວ່າຈະ",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "lao": "ຜົນໄດ້ຮັບ",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "lao": "ໄຫມ້",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "lao": "ພູ",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "lao": "ຄວາມປອດໄພ",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "lao": "ແລ້ງ",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "lao": "ສະຕະວັດທີ",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "lao": "ພິຈາລະນາ",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "lao": "ປະເພດ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "lao": "ກົດຫມາຍ",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "lao": "ນ້ອຍ",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "lao": "ແຄມຝັ່ງທະເລ",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "lao": "ສໍາເນົາ",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "lao": "ປະໂຫຍກ",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "lao": "ງຽບ",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "lao": "ມ",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "lao": "ຊາຍ",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "lao": "ດິນ",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "lao": "ມ້ວນ",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "lao": "ອຸນຫະພູມ",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "lao": "ນິ້ວມືຂອງ",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "lao": "ອຸດສາຫະກໍາ",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "lao": "ມູນຄ່າ",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "lao": "ການຕໍ່ສູ້",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "lao": "ນອນ",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "lao": "ຫຼິ້ນໃຫ້ເກີນແມ່ນ",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "lao": "ຕື່ນເຕັ້ນ",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "lao": "ທໍາມະຊາດ",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "lao": "ເບິ່ງ",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "lao": "ຄວາມຮູ້ສຶກ",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "lao": "ນະຄອນຫຼວງ",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "lao": "ຈະບໍ່ໄດ້",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "lao": "ປະທານ",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "lao": "ອັນຕະລາຍ",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "lao": "ຫມາກໄມ້",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "lao": "ອຸດົມສົມບູນ",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "lao": ", ເປືອກຫນາ",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "lao": "ສປປລ",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "lao": "ຂະບວນການ",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "lao": "ປະຕິບັດງານ",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "lao": "ການປະຕິບັດ",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "lao": "ແຍກຕ່າງຫາກ",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "lao": "ມີຄວາມຫຍຸ້ງຍາກ",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "lao": "ທ່ານຫມໍ",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "lao": "ກະລຸນາ",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "lao": "ປົກປັກຮັກສາ",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "lao": "ຕອນທ່ຽງ",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "lao": "ການປູກພືດ",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "lao": "ທີ່ທັນສະໄຫມ",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "lao": "ອົງປະກອບຂອງ",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "lao": "ມົນຕີ",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "lao": "ນັກສຶກສາ",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "lao": "ແຈ",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "lao": "ພັກ",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "lao": "ການສະຫນອງ",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "lao": "ທີ່",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "lao": "ສະຖານທີ່",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "lao": "ວົງ",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "lao": "ລັກສະນະ",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "lao": "ແມງໄມ້",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "lao": "ຈັບໄດ້",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "lao": "ໄລຍະເວລາ",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "lao": "ຊີ້ບອກ",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "lao": "ວິທະຍຸ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "lao": "ໄດ້ເວົ້າເຖິງ",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "lao": "ປະລໍາມະນູ",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "lao": "ມະນຸດ",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "lao": "ປະຫວັດສາດ",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "lao": "ຜົນກະທົບ",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "lao": "ໄຟຟ້າ",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "lao": "ຄາດຫວັງວ່າການ",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "lao": "ກະດູກ",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "lao": "ລາງລົດໄຟ",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "lao": "ຈິນຕະນາການ",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "lao": "ສະຫນອງການ",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "lao": "ຕົກລົງເຫັນດີ",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "lao": "ດັ່ງນັ້ນການ",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "lao": "ອ່ອນນ້ອມ",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "lao": "ແມ່ຍິງ",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "lao": "ນາຍເຮືອ",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "lao": "ຮີດ",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "lao": "ມີຄວາມຈໍາເປັນ",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "lao": "ແຫຼມ",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "lao": "ປີກ",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "lao": "ສ້າງ",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "lao": "ບ້ານໃກ້ເຮືອນຄຽງ",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "lao": "ການລ້າງ",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "lao": "ເຈຍ",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "lao": "ແທນທີ່ຈະ",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "lao": "ທີ່ແອອັດ",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "lao": "ສາລີ",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "lao": "ສົມທຽບ",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "lao": "ເດີ້",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "lao": "ຊ່ອຍແນ່",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "lao": "ລະຄັງ",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "lao": "ຂຶ້ນ",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "lao": "ຊີ້ນ",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "lao": "ຖູ",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "lao": "ທໍ່",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "lao": "ມີຊື່ສຽງ",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "lao": "ເງິນໂດລາ",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "lao": "ນ້ໍາ",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "lao": "ຄວາມຢ້ານກົວ",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "lao": "ສາຍຕາ",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "lao": "ບາງ",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "lao": "ສາມຫຼ່ຽມ",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "lao": "ດາວ",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "lao": "ໄດ້",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "lao": "ຫົວຫນ້າ",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "lao": "ກວ້າງ",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "lao": "ໂມງ",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "lao": "ຂຸດຄົ້ນບໍ່ແຮ່",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "lao": "ວັດ",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "lao": "ເຂົ້າ",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "lao": "ທີ່ສໍາຄັນ",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "lao": "ສົດ",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "lao": "ການຄົ້ນຫາ",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "lao": "ສົ່ງ",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "lao": "ສີເຫຼືອງ",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "lao": "ປືນ",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "lao": "ອະນຸຍາດໃຫ້",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "lao": "ການພິມ",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "lao": "ການຕາຍ",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "lao": "ຈຸດ",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "lao": "ທະເລຊາຍ",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "lao": "ຊຸດ",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "lao": "ໃນປະຈຸບັນ",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "lao": "ຍົກ",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "lao": "ເພີ່ມຂຶ້ນ",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "lao": "ມາຮອດ",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "lao": "ແມ່ບົດ",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "lao": "ການຕິດຕາມ",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "lao": "ພໍ່ແມ່",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "lao": "ແຄມຝັ່ງ",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "lao": "ພະແນກ",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "lao": "ເອກະສານ",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "lao": "ສານເສບຕິດ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "lao": "ເອື້ອອໍານວຍ",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "lao": "ເຊື່ອມຕໍ່",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "lao": "ຕອບ",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "lao": "ໃຊ້ເວລາ",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "lao": "ການ",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "lao": "ໄຂມັນ",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "lao": "ດີໃຈ",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "lao": "ຕົ້ນສະບັບ",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "lao": "ຮຸ້ນ",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "lao": "ສະຖານີ",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "lao": "ພໍ່",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "lao": "ເຂົ້າຈີ່",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "lao": "ໄລ່ເອົາ",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "lao": "ທີ່ເຫມາະສົມ",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "lao": "ພາທະນາຍຄວາມ",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "lao": "ການສະເຫນີ",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "lao": "ຕອນ",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "lao": "ລອງ",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "lao": "ເປັດ",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "lao": "ຕົວ",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "lao": "ການຕະຫຼາດ",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "lao": "ລະດັບ",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "lao": "າລະນາ",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "lao": "ທັງຫລາຍ Chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "lao": "ຮັກແພງ",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "lao": "ສັດຕູ",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "lao": "ຕອບ",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "lao": "ເຄື່ອງດື່ມ",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "lao": "ເກີດຂຶ້ນ",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "lao": "ສະຫນັບສະຫນູນ",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "lao": "ປາກເວົ້າ, ຂີດ",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "lao": "ລັກສະນະ",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "lao": "ລະດັບ",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "lao": "ຄອມ",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "lao": "ການ",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "lao": "ເສັ້ນທາງ",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "lao": "ຂອງແຫຼວ",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "lao": "ເຂົ້າ",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "lao": "ຫມາຍຄວາມວ່າ",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "lao": "ປັດໄຈ",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "lao": "ແຂ້ວ",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "lao": "ຫອຍ",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "lao": "ຄໍ",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "lao": "ອົກຊີເຈນທີ່",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "lao": "້ໍາຕານ",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "lao": "ການເສຍຊີວິດ",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "lao": "ະເພາະແມ່ນ",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "lao": "ສີມືແຮງງານ",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "lao": "ແມ່ຍິງ",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "lao": "ລະດູການ",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "lao": "ການແກ້ໄຂ",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "lao": "ການສະກົດຈິດ",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "lao": "ເງິນ",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "lao": "ຂໍຂອບໃຈ",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "lao": "ສາຂາ",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "lao": "ຄໍາວ່າ",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "lao": "suffix",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "lao": "ໂດຍສະເພາະແມ່ນ",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "lao": "ຊາວ",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "lao": "ຄວາມຢ້ານກົວ",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "lao": "ເປັ",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "lao": "ເອື້ອຍ",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "lao": "ເຫຼັກ",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "lao": "ປຶກສາຫາລື",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "lao": "ຕໍ່",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "lao": "ທີ່ຄ້າຍຄືກັນ",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "lao": "ນໍາ",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "lao": "ປະສົບການ",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "lao": "ຄະແນນ",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "lao": "ຈາກຫນາກແອບເປີ",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "lao": "ຊື້",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "lao": "ການນໍາພາ",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "lao": "pitch",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "lao": "ເປືອກຫຸ້ມນອກ",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "lao": "ຕັ້ງມະຫາຊົນ",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "lao": "ບັດ",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "lao": "ແຖບ",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "lao": "ເຊືອກ",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "lao": "ຄວາມຜິດພາດພຽງ",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "lao": "ໄຊຊະນະ",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "lao": "ຝັນ",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "lao": "ຕອນແລງ",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "lao": "ສະພາບການ",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "lao": "ອາຫານ",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "lao": "ເຄື່ອງມື",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "lao": "ຈໍານວນທັງຫມົດ",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "lao": "ຂັ້ນພື້ນຖານ",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "lao": "ການມີກິ່ນຫອມ",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "lao": "ຮ່ອມພູ",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "lao": "ຫຼື",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "lao": "ສອງ",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "lao": "ບ່ອນນັ່ງ",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "lao": "ສືບຕໍ່",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "lao": "ຕັນ",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "lao": "ຕາຕະລາງ",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "lao": "ຫລີກ",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "lao": "ຂາຍ",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "lao": "ຜົນສໍາເລັດ",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "lao": "ບໍລິສັດ",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "lao": "ການຫັກລົບ",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "lao": "ກໍລະນີທີ່",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "lao": "ໂດຍສະເພາະ",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "lao": "deal",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "lao": "ເນື້ອທີ່ເຫືອກ",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "lao": "ໃນໄລຍະ",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "lao": "ກົງກັນຂ້າມ",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "lao": "ພັນລະຍາຂອງ",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "lao": "ນາມ",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "lao": "ບ່າ",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "lao": "ການແຜ່ກະຈາຍ",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "lao": "ຈັດ",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "lao": "ຄ້າຍ",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "lao": "ໄດ້ປັ້ນ",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "lao": "ຝ້າຍ",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "lao": "ເກີດ",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "lao": "ການກໍານົດ",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "lao": "ຂອງ",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "lao": "ເກົ້າ",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "lao": "ລົດ",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "lao": "ສິ່ງລົບກວນ",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "lao": "ລະດັບ",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "lao": "ໂອກາດ",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "lao": "ເກັບ",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "lao": "ບໍລິການຜ່ານ",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "lao": "ຍາວ",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "lao": "ຖິ້ມ",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "lao": "ຂອງ",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "lao": "ຊັບສົມບັດ",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "lao": "ຖັນ",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "lao": "ການ molecule",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "lao": "ເລືອກ",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "lao": "ຜິດພາດ",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "lao": "ສີຂີ້ເຖົ່າ",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "lao": "ເຮັດເລື້ມຄືນ",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "lao": "ຮຽກຮ້ອງໃຫ້ມີ",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "lao": "ຢ່າງກວ້າງຂວາງ",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "lao": "ການກະກຽມ",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "lao": "ເກືອ",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "lao": "ດັງ",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "lao": "ສຽງ",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "lao": "ຄວາມໃຈຮ້າຍ",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "lao": "ການຮ້ອງຂໍ",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "lao": "ທະວີບ",
+        "english": "continent"
+    }
+]

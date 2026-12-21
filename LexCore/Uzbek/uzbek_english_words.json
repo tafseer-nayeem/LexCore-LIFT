@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "uzbek": "sifatida",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "uzbek": "men",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "uzbek": "uning",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "uzbek": "ekan",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "uzbek": "u",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "uzbek": "edi",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "uzbek": "uchun",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "uzbek": "bo’yicha",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "uzbek": "bor",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "uzbek": "bilan",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "uzbek": "ular",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "uzbek": "bo’lishi",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "uzbek": "da",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "uzbek": "bir",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "uzbek": "bor",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "uzbek": "bu",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "uzbek": "ushbudan boshlab:",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "uzbek": "tomonidan",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "uzbek": "issiq",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "uzbek": "so’z",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "uzbek": "lekin",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "uzbek": "nima",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "uzbek": "bir qancha",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "uzbek": "hisoblanadi",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "uzbek": "u",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "uzbek": "siz",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "uzbek": "yoki",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "uzbek": "bor",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "uzbek": "The",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "uzbek": "ning",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "uzbek": "uchun",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "uzbek": "va",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "uzbek": "a",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "uzbek": "ichida",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "uzbek": "bizlar",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "uzbek": "mumkin",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "uzbek": "tashqarida",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "uzbek": "boshqa",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "uzbek": "edi",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "uzbek": "qaysi",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "uzbek": "nima",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "uzbek": "ularning",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "uzbek": "vaqt",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "uzbek": "agar",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "uzbek": "bo’ladi",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "uzbek": "qanaqasiga",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "uzbek": "dedi",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "uzbek": "E’lonni",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "uzbek": "har bir",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "uzbek": "aytib",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "uzbek": "qilsa",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "uzbek": "to’plami",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "uzbek": "uch",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "uzbek": "istaymiz",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "uzbek": "havo",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "uzbek": "yaxshi",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "uzbek": "shuningdek",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "uzbek": "o’yin",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "uzbek": "kichkina",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "uzbek": "oxiri",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "uzbek": "qo’yish",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "uzbek": "uy",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "uzbek": "o’qish",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "uzbek": "qo’l",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "uzbek": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "uzbek": "katta",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "uzbek": "sehr",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "uzbek": "kiritish",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "uzbek": "hatto",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "uzbek": "er",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "uzbek": "bu yerga",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "uzbek": "kerak",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "uzbek": "katta",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "uzbek": "baland",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "uzbek": "bunday",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "uzbek": "rioya",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "uzbek": "ish",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "uzbek": "nima uchun",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "uzbek": "so’rarlar",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "uzbek": "Erkaklar",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "uzbek": "o’zgarish",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "uzbek": "ketdi",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "uzbek": "engil",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "uzbek": "rahmdil",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "uzbek": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "uzbek": "kerak",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "uzbek": "uy",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "uzbek": "surat",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "uzbek": "urinish",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "uzbek": "bizga",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "uzbek": "yana",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "uzbek": "hayvon",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "uzbek": "nuqtasi",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "uzbek": "ona",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "uzbek": "dunyo",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "uzbek": "yaqin",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "uzbek": "qurish",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "uzbek": "o’zini",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "uzbek": "yer",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "uzbek": "ota",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "uzbek": "har qanday",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "uzbek": "yangi",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "uzbek": "ish",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "uzbek": "qism",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "uzbek": "olmoq",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "uzbek": "olish",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "uzbek": "joy",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "uzbek": "qilingan",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "uzbek": "jonli",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "uzbek": "qayerda",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "uzbek": "so’ng",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "uzbek": "orqa",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "uzbek": "oz",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "uzbek": "faqat",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "uzbek": "dumaloq",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "uzbek": "odam",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "uzbek": "yil",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "uzbek": "kelgan",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "uzbek": "ko’rsatish",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "uzbek": "har bir",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "uzbek": "yaxshi",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "uzbek": "meni",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "uzbek": "berishi",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "uzbek": "bizning",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "uzbek": "ostida",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "uzbek": "ism",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "uzbek": "juda",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "uzbek": "ichidan",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "uzbek": "faqat",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "uzbek": "shakl",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "uzbek": "hukm",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "uzbek": "buyuk",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "uzbek": "deb o’ylayman",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "uzbek": "aytish",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "uzbek": "yordam bering",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "uzbek": "past",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "uzbek": "chiziq",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "uzbek": "farq",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "uzbek": "burilish",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "uzbek": "sabab",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "uzbek": "ko’p",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "uzbek": "degani",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "uzbek": "oldin",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "uzbek": "harakat",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "uzbek": "o’ng",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "uzbek": "bola",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "uzbek": "qari",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "uzbek": "ham",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "uzbek": "bir xil",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "uzbek": "u",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "uzbek": "hamma",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "uzbek": "u yerda",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "uzbek": "qachon",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "uzbek": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "uzbek": "foydalanish",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "uzbek": "Sening",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "uzbek": "yo’l",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "uzbek": "atrofida",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "uzbek": "ko’p",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "uzbek": "so’ng",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "uzbek": "ularga",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "uzbek": "yozish",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "uzbek": "bulardi",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "uzbek": "kabi",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "uzbek": "shunday",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "uzbek": "bular",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "uzbek": "uning",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "uzbek": "uzun",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "uzbek": "olmoq",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "uzbek": "narsa",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "uzbek": "qarang",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "uzbek": "uni",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "uzbek": "ikki",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "uzbek": "bor",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "uzbek": "nazar",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "uzbek": "ko’proq",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "uzbek": "kun",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "uzbek": "qo’lidan",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "uzbek": "borish",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "uzbek": "kelib",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "uzbek": "qilgan",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "uzbek": "soni",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "uzbek": "ovozli",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "uzbek": "yo’q",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "uzbek": "eng",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "uzbek": "odamlar",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "uzbek": "mening",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "uzbek": "ustida",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "uzbek": "bilaman",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "uzbek": "suv",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "uzbek": "nisbatan",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "uzbek": "chaqirish",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "uzbek": "birinchi",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "uzbek": "kim",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "uzbek": "mumkin",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "uzbek": "pastga",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "uzbek": "taraf",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "uzbek": "edi",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "uzbek": "hozir",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "uzbek": "topish",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "uzbek": "bosh",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "uzbek": "turmoq",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "uzbek": "xususiy",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "uzbek": "bet",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "uzbek": "kerak",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "uzbek": "mamlakat",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "uzbek": "topildi",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "uzbek": "javob",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "uzbek": "maktab",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "uzbek": "o’sadi",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "uzbek": "o’rganish",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "uzbek": "hali",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "uzbek": "o’rganish",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "uzbek": "o’simlik",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "uzbek": "qoplama",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "uzbek": "ovqat",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "uzbek": "quyosh",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "uzbek": "to’rt",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "uzbek": "o’rtasida",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "uzbek": "davlat",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "uzbek": "saqlamoq",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "uzbek": "ko’z",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "uzbek": "hech qachon",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "uzbek": "oxirgi",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "uzbek": "ruxsat",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "uzbek": "fikr",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "uzbek": "shahar",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "uzbek": "daraxt",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "uzbek": "kesib",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "uzbek": "ferma",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "uzbek": "qiyin",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "uzbek": "start",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "uzbek": "qudrat",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "uzbek": "hikoya",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "uzbek": "arra",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "uzbek": "uzoq",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "uzbek": "dengiz",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "uzbek": "chizish",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "uzbek": "chap",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "uzbek": "kech",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "uzbek": "Run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "uzbek": "bunday qilma",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "uzbek": "paytda",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "uzbek": "matbuot",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "uzbek": "yaqin",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "uzbek": "tun",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "uzbek": "haqiqiy",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "uzbek": "hayot",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "uzbek": "oz",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "uzbek": "shimol",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "uzbek": "kitob",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "uzbek": "bajarish",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "uzbek": "oldi",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "uzbek": "fan",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "uzbek": "ovqat",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "uzbek": "xona",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "uzbek": "do’st",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "uzbek": "boshladi",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "uzbek": "fikr",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "uzbek": "baliq",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "uzbek": "tog ’",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "uzbek": "stop",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "uzbek": "bir marta",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "uzbek": "asos",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "uzbek": "eshitmoq",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "uzbek": "ot",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "uzbek": "kesma",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "uzbek": "ishonch",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "uzbek": "tomosha",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "uzbek": "rang",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "uzbek": "yuz",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "uzbek": "o’tin",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "uzbek": "asosiy",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "uzbek": "ochiq",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "uzbek": "ko’rinadi",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "uzbek": "birga",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "uzbek": "keyingisi",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "uzbek": "oq rang",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "uzbek": "bolalar",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "uzbek": "boshlanishi",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "uzbek": "bor",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "uzbek": "yurish",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "uzbek": "misol",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "uzbek": "sukunat",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "uzbek": "qog’oz",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "uzbek": "guruh",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "uzbek": "har doim",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "uzbek": "musiqa",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "uzbek": "ular",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "uzbek": "har ikkala",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "uzbek": "belgi",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "uzbek": "ko’pincha",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "uzbek": "xat",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "uzbek": "gacha",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "uzbek": "milya",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "uzbek": "daryo",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "uzbek": "avtomobil",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "uzbek": "fut",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "uzbek": "g’amxo’rlik",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "uzbek": "ikkinchi",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "uzbek": "yetarli",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "uzbek": "tekis",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "uzbek": "qiz",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "uzbek": "oddiy",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "uzbek": "yosh",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "uzbek": "tayyor",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "uzbek": "yuqorida",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "uzbek": "hech",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "uzbek": "qizil",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "uzbek": "ro’yxat",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "uzbek": "garchi",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "uzbek": "his",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "uzbek": "suhbat",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "uzbek": "qush",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "uzbek": "yaqinda",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "uzbek": "badan",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "uzbek": "it",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "uzbek": "oilaviy",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "uzbek": "to’g’ri",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "uzbek": "tug’dirmaydi",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "uzbek": "tark",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "uzbek": "song",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "uzbek": "o’lchov",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "uzbek": "eshik",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "uzbek": "mahsulot",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "uzbek": "qora",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "uzbek": "qisqa",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "uzbek": "raqam",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "uzbek": "class",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "uzbek": "shamol",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "uzbek": "savol",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "uzbek": "sodir",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "uzbek": "to’la",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "uzbek": "kema",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "uzbek": "maydon",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "uzbek": "yarim",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "uzbek": "qoya",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "uzbek": "buyurtma",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "uzbek": "yong’in",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "uzbek": "janub",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "uzbek": "muammo",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "uzbek": "qism",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "uzbek": "aytdi",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "uzbek": "bilgan",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "uzbek": "o’tishi",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "uzbek": "chunki",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "uzbek": "eng yaxshi",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "uzbek": "butun",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "uzbek": "qirol",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "uzbek": "ko’cha",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "uzbek": "inch",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "uzbek": "ko’paytirib",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "uzbek": "hech nima",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "uzbek": "Albatta,",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "uzbek": "qolish",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "uzbek": "g’ildirak",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "uzbek": "to’liq",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "uzbek": "kuch",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "uzbek": "ko’k",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "uzbek": "ob’ekt",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "uzbek": "qaror",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "uzbek": "yuza",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "uzbek": "chuqur",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "uzbek": "oy",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "uzbek": "orol",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "uzbek": "oyoq",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "uzbek": "tizim",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "uzbek": "band",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "uzbek": "sinov",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "uzbek": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "uzbek": "qayiq",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "uzbek": "umumiy",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "uzbek": "oltin",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "uzbek": "mumkin",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "uzbek": "Samolyot",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "uzbek": "foyda",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "uzbek": "quruq",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "uzbek": "hayron",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "uzbek": "kulgu",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "uzbek": "ming",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "uzbek": "ilgari",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "uzbek": "yugurib",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "uzbek": "nazorat",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "uzbek": "o’yin",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "uzbek": "shakli",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "uzbek": "tenglashtirmoq",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "uzbek": "issiq",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "uzbek": "kechikmoq",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "uzbek": "olib",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "uzbek": "issiqlik",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "uzbek": "qor",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "uzbek": "shina",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "uzbek": "olib",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "uzbek": "ha",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "uzbek": "uzoqdagi",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "uzbek": "to’ldirish",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "uzbek": "sharq",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "uzbek": "bo’yoq",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "uzbek": "til",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "uzbek": "orasida",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "uzbek": "birlik",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "uzbek": "kuch",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "uzbek": "shahar",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "uzbek": "jarima",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "uzbek": "aniq",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "uzbek": "chivin",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "uzbek": "kuz",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "uzbek": "qo’rg’oshin",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "uzbek": "yig’lamoq",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "uzbek": "qorong’u",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "uzbek": "mashina",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "uzbek": "eslatma",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "uzbek": "kutish",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "uzbek": "reja",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "uzbek": "shakl",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "uzbek": "yulduz",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "uzbek": "box",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "uzbek": "ot",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "uzbek": "dala",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "uzbek": "dam",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "uzbek": "to’g’ri",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "uzbek": "qodir",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "uzbek": "funt",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "uzbek": "qilingan",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "uzbek": "go’zallik",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "uzbek": "haydash",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "uzbek": "turib",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "uzbek": "o’z ichiga olgan",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "uzbek": "front",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "uzbek": "o’rgatish",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "uzbek": "xafta",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "uzbek": "oxirgi",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "uzbek": "berdi",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "uzbek": "yashil",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "uzbek": "ah",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "uzbek": "tez",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "uzbek": "rivojlantirish",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "uzbek": "okean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "uzbek": "iliq",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "uzbek": "ozod",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "uzbek": "daqiqa",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "uzbek": "kuchli",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "uzbek": "maxsus",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "uzbek": "fikr",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "uzbek": "orqasida",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "uzbek": "aniq",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "uzbek": "dum",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "uzbek": "mahsulot",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "uzbek": "dalil",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "uzbek": "maydon",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "uzbek": "eshitib",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "uzbek": "eng yaxshi",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "uzbek": "soat",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "uzbek": "yaxshiroq",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "uzbek": "haqiqiy",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "uzbek": "davomida",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "uzbek": "yuz",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "uzbek": "besh",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "uzbek": "eslayman",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "uzbek": "qadam",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "uzbek": "barvaqt",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "uzbek": "ushlab turing",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "uzbek": "g’arb",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "uzbek": "yer",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "uzbek": "qiziqish",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "uzbek": "erishish",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "uzbek": "tez",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "uzbek": "fe’l",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "uzbek": "kuylashadi",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "uzbek": "tinglash",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "uzbek": "olti",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "uzbek": "stol",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "uzbek": "sayohat",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "uzbek": "ozroq",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "uzbek": "ertalab",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "uzbek": "o’n",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "uzbek": "oddiy",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "uzbek": "bir necha",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "uzbek": "unli tovush",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "uzbek": "tomonga",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "uzbek": "urush",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "uzbek": "yotar",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "uzbek": "qarshi",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "uzbek": "namuna",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "uzbek": "sekin",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "uzbek": "markaz",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "uzbek": "sevgi",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "uzbek": "shaxs",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "uzbek": "pul",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "uzbek": "xizmat",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "uzbek": "paydo",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "uzbek": "yo’l",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "uzbek": "xarita",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "uzbek": "yomg’ir",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "uzbek": "qoida",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "uzbek": "boshqarmoq",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "uzbek": "torting",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "uzbek": "sovuq",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "uzbek": "bildirishnoma",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "uzbek": "ovoz",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "uzbek": "quvvat",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "uzbek": "ov",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "uzbek": "ehtimolli",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "uzbek": "karavot",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "uzbek": "aka",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "uzbek": "tuxum",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "uzbek": "haydash",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "uzbek": "hujayra",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "uzbek": "iymon",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "uzbek": "ehtimol",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "uzbek": "termoq",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "uzbek": "kutilmagan",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "uzbek": "hisoblash",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "uzbek": "kvadrat",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "uzbek": "sabab",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "uzbek": "uzunlik",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "uzbek": "vakili",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "uzbek": "san’at",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "uzbek": "mavzu",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "uzbek": "mintaqa",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "uzbek": "hajmi",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "uzbek": "farq",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "uzbek": "hal",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "uzbek": "gapirish",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "uzbek": "vazn",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "uzbek": "umumiy",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "uzbek": "muz",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "uzbek": "qat’i nazar,",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "uzbek": "to’garak",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "uzbek": "juft",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "uzbek": "o’z ichiga oladi",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "uzbek": "ajratmoq",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "uzbek": "bo’g’in",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "uzbek": "his",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "uzbek": "grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "uzbek": "koptok",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "uzbek": "hali",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "uzbek": "to’lqin",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "uzbek": "tomchi",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "uzbek": "yurak",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "uzbek": "emasman",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "uzbek": "hozirgi",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "uzbek": "og’ir",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "uzbek": "raqs",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "uzbek": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "uzbek": "vaziyat",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "uzbek": "qo’l",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "uzbek": "keng",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "uzbek": "suzmoq",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "uzbek": "ashyo",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "uzbek": "kasr",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "uzbek": "o’rmon",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "uzbek": "o’tirib",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "uzbek": "irq",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "uzbek": "deraza",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "uzbek": "do’kon",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "uzbek": "yoz",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "uzbek": "poezd",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "uzbek": "uyqu",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "uzbek": "isbotlash",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "uzbek": "yolg’iz",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "uzbek": "oyoq",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "uzbek": "mashq",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "uzbek": "devor",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "uzbek": "tutmoq",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "uzbek": "mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "uzbek": "iltimos",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "uzbek": "osmon",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "uzbek": "taxta",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "uzbek": "xursandchilik",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "uzbek": "qish",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "uzbek": "signallarini",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "uzbek": "yozma",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "uzbek": "yovvoyi",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "uzbek": "asbob",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "uzbek": "saqlab",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "uzbek": "shisha",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "uzbek": "o’t",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "uzbek": "sigir",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "uzbek": "ish",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "uzbek": "chet",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "uzbek": "belgi",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "uzbek": "tashrif",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "uzbek": "o’tgan",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "uzbek": "yumshoq",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "uzbek": "qiziqarli",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "uzbek": "yorug ’",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "uzbek": "gaz",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "uzbek": "ob-havo",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "uzbek": "oy",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "uzbek": "million",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "uzbek": "qo’pol",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "uzbek": "marra",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "uzbek": "baxtli",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "uzbek": "umid",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "uzbek": "gul",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "uzbek": "kiyintirmoq",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "uzbek": "g’alati",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "uzbek": "ketganimda",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "uzbek": "savdo",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "uzbek": "kuy",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "uzbek": "sayohat",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "uzbek": "idora",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "uzbek": "qabul",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "uzbek": "qator",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "uzbek": "og’iz",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "uzbek": "aniq",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "uzbek": "ramz",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "uzbek": "o’lish",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "uzbek": "kamida",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "uzbek": "tashvish",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "uzbek": "baqirmoq qichqirmoq",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "uzbek": "tashqari",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "uzbek": "yozgan",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "uzbek": "urug ’",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "uzbek": "ohang",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "uzbek": "qo’shilish",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "uzbek": "taklif",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "uzbek": "toza",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "uzbek": "tanaffus",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "uzbek": "xonim",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "uzbek": "yard",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "uzbek": "oshirish",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "uzbek": "yomon",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "uzbek": "zarba",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "uzbek": "neft",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "uzbek": "qon",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "uzbek": "tegish",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "uzbek": "o’sdi",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "uzbek": "foiz",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "uzbek": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "uzbek": "komanda",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "uzbek": "sim",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "uzbek": "qiymati",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "uzbek": "yo’qolgan",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "uzbek": "jigar rang",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "uzbek": "kiyish",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "uzbek": "bog ’",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "uzbek": "teng",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "uzbek": "yuborilgan",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "uzbek": "ni tanlang",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "uzbek": "tushdi",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "uzbek": "mos",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "uzbek": "oqim",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "uzbek": "yarmarka",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "uzbek": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "uzbek": "to’plash",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "uzbek": "saqlash",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "uzbek": "nazorat",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "uzbek": "o’nlik",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "uzbek": "quloq",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "uzbek": "yana boshqa",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "uzbek": "mutlaqo",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "uzbek": "buzib",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "uzbek": "hodisa",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "uzbek": "o’rta",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "uzbek": "o’ldirish",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "uzbek": "o’g’il",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "uzbek": "ko’l",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "uzbek": "daqiqa",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "uzbek": "miqyosli",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "uzbek": "baland ovozda",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "uzbek": "bahor",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "uzbek": "kuzatish",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "uzbek": "yosh bola",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "uzbek": "streyt",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "uzbek": "ohangdosh",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "uzbek": "millat",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "uzbek": "lug’at",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "uzbek": "sut",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "uzbek": "tezlik",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "uzbek": "usul",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "uzbek": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "uzbek": "to’lov",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "uzbek": "yosh",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "uzbek": "bo’lim",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "uzbek": "kiyim",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "uzbek": "bulut",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "uzbek": "surprise",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "uzbek": "sokin",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "uzbek": "tosh",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "uzbek": "kichkina",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "uzbek": "yuqoriga chiqmok",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "uzbek": "salqin",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "uzbek": "dizayn",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "uzbek": "kambag’al",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "uzbek": "maydoni",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "uzbek": "tajriba",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "uzbek": "pastki",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "uzbek": "kalit",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "uzbek": "temir",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "uzbek": "yakka",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "uzbek": "tayoq",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "uzbek": "tekis",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "uzbek": "yigirma",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "uzbek": "teri",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "uzbek": "tabassum",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "uzbek": "qat",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "uzbek": "teshik",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "uzbek": "sakramoq",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "uzbek": "chaqaloq",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "uzbek": "sakkiz",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "uzbek": "qishloq",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "uzbek": "uchrashmoq",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "uzbek": "ildiz",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "uzbek": "sotib",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "uzbek": "oshirish",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "uzbek": "hal",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "uzbek": "metall",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "uzbek": "yoki",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "uzbek": "durang",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "uzbek": "yetti",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "uzbek": "paragraf",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "uzbek": "uchinchi",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "uzbek": "keladir",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "uzbek": "O’tkazilayotgan",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "uzbek": "soch",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "uzbek": "tasvirlab",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "uzbek": "oshpaz",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "uzbek": "pol",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "uzbek": "yoki",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "uzbek": "natija",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "uzbek": "kuyish",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "uzbek": "tepalik",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "uzbek": "zararsiz",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "uzbek": "mushuk",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "uzbek": "asr",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "uzbek": "tushunmoq",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "uzbek": "shrift",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "uzbek": "qonun",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "uzbek": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "uzbek": "qirg’oq",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "uzbek": "nusxa",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "uzbek": "ifoda",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "uzbek": "shovqinsiz",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "uzbek": "baland",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "uzbek": "qum",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "uzbek": "yer",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "uzbek": "roll",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "uzbek": "harorat",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "uzbek": "barmoq",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "uzbek": "sanoat",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "uzbek": "qiymati",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "uzbek": "jang",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "uzbek": "yolg’on",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "uzbek": "mag’lub etdi",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "uzbek": "ta’sir qilmoq",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "uzbek": "tabiiy",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "uzbek": "ko’rinish",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "uzbek": "sezgi",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "uzbek": "kapital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "uzbek": "yo’q",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "uzbek": "stul",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "uzbek": "xavfli",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "uzbek": "meva",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "uzbek": "boy",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "uzbek": "qalin",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "uzbek": "askar",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "uzbek": "jarayon",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "uzbek": "faoliyat",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "uzbek": "amaliyot",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "uzbek": "alohida",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "uzbek": "murakkab",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "uzbek": "shifokor",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "uzbek": "iltimos",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "uzbek": "himoya",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "uzbek": "peshin",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "uzbek": "hosil",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "uzbek": "zamonaviy",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "uzbek": "element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "uzbek": "zarba",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "uzbek": "talaba",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "uzbek": "burchak",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "uzbek": "partiya",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "uzbek": "ta’minlash",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "uzbek": "kimning",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "uzbek": "topish",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "uzbek": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "uzbek": "fe’l",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "uzbek": "hasharot",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "uzbek": "qo’lga",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "uzbek": "davr",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "uzbek": "ko’rsatadi",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "uzbek": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "uzbek": "gapirdi",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "uzbek": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "uzbek": "odam",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "uzbek": "tarix",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "uzbek": "ta’sir",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "uzbek": "elektr",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "uzbek": "kutyapmiz",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "uzbek": "suyak",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "uzbek": "rels",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "uzbek": "tasavvur",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "uzbek": "ta’minlash",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "uzbek": "qo’shilaman",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "uzbek": "shunday",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "uzbek": "yumshoq",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "uzbek": "ayol",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "uzbek": "kapitan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "uzbek": "taxmin",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "uzbek": "zarur",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "uzbek": "o’tkir",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "uzbek": "qanot",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "uzbek": "yaratish",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "uzbek": "qo’shni",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "uzbek": "yuvish",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "uzbek": "ko’rshapalak",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "uzbek": "afzal",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "uzbek": "to’da",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "uzbek": "makkajo’xori",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "uzbek": "solishtirish",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "uzbek": "she’r",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "uzbek": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "uzbek": "qo’ng’iroq",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "uzbek": "bog’liq",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "uzbek": "go’sht",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "uzbek": "ishqalamoq",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "uzbek": "trubka",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "uzbek": "mashhur",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "uzbek": "dollar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "uzbek": "oqim",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "uzbek": "qo’rqinch",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "uzbek": "ko’z",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "uzbek": "ingichka",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "uzbek": "uchburchak",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "uzbek": "sayyora",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "uzbek": "shoshilmoq",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "uzbek": "boshliq",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "uzbek": "mustamlaka",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "uzbek": "soat",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "uzbek": "meniki",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "uzbek": "galstuk",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "uzbek": "kiritish",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "uzbek": "muhim",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "uzbek": "yangi",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "uzbek": "qidirish",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "uzbek": "yuborish",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "uzbek": "sariq",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "uzbek": "kun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "uzbek": "ruxsat",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "uzbek": "chop etish",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "uzbek": "o’lgan",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "uzbek": "spot",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "uzbek": "sahro",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "uzbek": "kostyum",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "uzbek": "hozirgi",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "uzbek": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "uzbek": "atirgul",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "uzbek": "yetib",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "uzbek": "usta",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "uzbek": "trek",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "uzbek": "ota-",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "uzbek": "qirg’oq",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "uzbek": "taqsimlash",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "uzbek": "varaq",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "uzbek": "modda",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "uzbek": "muruvvat",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "uzbek": "ulanish",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "uzbek": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "uzbek": "nafaqa",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "uzbek": "akkord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "uzbek": "yog ’",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "uzbek": "xursand",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "uzbek": "original",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "uzbek": "ulushi",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "uzbek": "bekat",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "uzbek": "dada",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "uzbek": "non",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "uzbek": "ayblash",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "uzbek": "muvofiq",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "uzbek": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "uzbek": "taklif qilish",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "uzbek": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "uzbek": "qul",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "uzbek": "o’rdak",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "uzbek": "tez",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "uzbek": "bozor",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "uzbek": "gradus",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "uzbek": "aholining",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "uzbek": "jo’ja",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "uzbek": "aziz",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "uzbek": "dushman",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "uzbek": "javob",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "uzbek": "ichimlik",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "uzbek": "sodir",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "uzbek": "qo’llab-quvvatlash",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "uzbek": "nutq",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "uzbek": "tabiat",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "uzbek": "oralig’i",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "uzbek": "bug ’",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "uzbek": "harakat",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "uzbek": "yo’l",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "uzbek": "suyuq",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "uzbek": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "uzbek": "anglatadi",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "uzbek": "bo’linma",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "uzbek": "teeth",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "uzbek": "chig’anoq",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "uzbek": "bo’yin",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "uzbek": "kislorod",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "uzbek": "shakar",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "uzbek": "o’lim",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "uzbek": "shirin",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "uzbek": "mahorat",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "uzbek": "ayollar",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "uzbek": "mavsum",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "uzbek": "qaror",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "uzbek": "magnit",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "uzbek": "kumush",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "uzbek": "rahmat",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "uzbek": "filial",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "uzbek": "match",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "uzbek": "qo’shimchasi",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "uzbek": "ayniqsa",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "uzbek": "anjir",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "uzbek": "qo’rqqan",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "uzbek": "ulkan",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "uzbek": "singil",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "uzbek": "po’lat",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "uzbek": "muhokama",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "uzbek": "olg’a",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "uzbek": "o’xshash",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "uzbek": "hidoyat",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "uzbek": "tajriba",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "uzbek": "xol",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "uzbek": "olma",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "uzbek": "sotib",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "uzbek": "led",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "uzbek": "pitch",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "uzbek": "palto",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "uzbek": "massa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "uzbek": "karta",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "uzbek": "frans",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "uzbek": "arqon",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "uzbek": "siljitmoq",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "uzbek": "Win",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "uzbek": "xayol",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "uzbek": "kechqurun",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "uzbek": "holat",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "uzbek": "yem",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "uzbek": "asbob",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "uzbek": "jami",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "uzbek": "asosiy",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "uzbek": "hid",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "uzbek": "vodiy",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "uzbek": "na",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "uzbek": "ikki hissa",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "uzbek": "o’rin",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "uzbek": "davom",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "uzbek": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "uzbek": "sxema",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "uzbek": "shlyapa",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "uzbek": "sotish",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "uzbek": "muvaffaqiyat",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "uzbek": "kompaniya",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "uzbek": "ayirmoq",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "uzbek": "hodisa",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "uzbek": "alohida",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "uzbek": "kelishuv",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "uzbek": "suzmoq",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "uzbek": "muddat",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "uzbek": "qarama-qarshi",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "uzbek": "rafiqa",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "uzbek": "tufli",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "uzbek": "elka",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "uzbek": "tarqalishi",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "uzbek": "tashkil",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "uzbek": "lager",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "uzbek": "to’qirlar",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "uzbek": "paxta",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "uzbek": "tug’ma",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "uzbek": "aniqlash",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "uzbek": "kvarta",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "uzbek": "to’qqiz",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "uzbek": "yuk mashinasi",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "uzbek": "shovqin",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "uzbek": "daraja",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "uzbek": "tasodif",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "uzbek": "to’plash",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "uzbek": "do’kon",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "uzbek": "cho’zmoq",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "uzbek": "otish",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "uzbek": "nur",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "uzbek": "mulk",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "uzbek": "ustun",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "uzbek": "molekulasi",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "uzbek": "tanlang",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "uzbek": "noto’g’ri",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "uzbek": "kul rang",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "uzbek": "takrorlash",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "uzbek": "talab",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "uzbek": "keng",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "uzbek": "tayyorlash",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "uzbek": "tuz",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "uzbek": "burun",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "uzbek": "ko’plik",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "uzbek": "g’azab",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "uzbek": "talab",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "uzbek": "qit’a",
+        "english": "continent"
+    }
+]

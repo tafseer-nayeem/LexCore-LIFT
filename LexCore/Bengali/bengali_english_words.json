@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "bengali": "হিসাবে",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "bengali": "আমি",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "bengali": "তার",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "bengali": "যে",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "bengali": "তিনি",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "bengali": "ছিল",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "bengali": "জন্য",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "bengali": "উপর",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "bengali": "হয়",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "bengali": "সঙ্গে",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "bengali": "তারা",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "bengali": "হতে",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "bengali": "এ",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "bengali": "এক",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "bengali": "আছে",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "bengali": "এই",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "bengali": "থেকে",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "bengali": "দ্বারা",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "bengali": "গরম",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "bengali": "শব্দ",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "bengali": "কিন্তু",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "bengali": "কি",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "bengali": "কিছু",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "bengali": "হয়",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "bengali": "এটা",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "bengali": "আপনি",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "bengali": "বা",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "bengali": "ছিল",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "bengali": "দী",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "bengali": "এর",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "bengali": "থেকে",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "bengali": "এবং",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "bengali": "একটি",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "bengali": "মধ্যে",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "bengali": "আমরা",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "bengali": "করতে পারেন",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "bengali": "আউট",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "bengali": "অন্যান্য",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "bengali": "ছিল",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "bengali": "যা",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "bengali": "কি",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "bengali": "তাদের",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "bengali": "সময়",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "bengali": "যদি",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "bengali": "অভিলাষ",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "bengali": "কিভাবে",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "bengali": "তিনি বলেন,",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "bengali": "একটি",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "bengali": "প্রতিটি",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "bengali": "বলুন",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "bengali": "না",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "bengali": "সেট",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "bengali": "তিন",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "bengali": "চান",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "bengali": "বায়ু",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "bengali": "ভাল",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "bengali": "এছাড়াও",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "bengali": "খেলা",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "bengali": "ছোট",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "bengali": "শেষ",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "bengali": "করা",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "bengali": "হোম",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "bengali": "পড়া",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "bengali": "হাত",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "bengali": "পোর্ট",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "bengali": "বড়",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "bengali": "বানান",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "bengali": "যোগ করা",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "bengali": "এমনকি",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "bengali": "জমি",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "bengali": "এখানে",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "bengali": "অবশ্যই",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "bengali": "বড়",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "bengali": "উচ্চ",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "bengali": "এমন",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "bengali": "অনুসরণ করা",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "bengali": "আইন",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "bengali": "কেন",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "bengali": "জিজ্ঞাসা",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "bengali": "পুরুষ",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "bengali": "পরিবর্তন",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "bengali": "গিয়েছিলাম",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "bengali": "আলো",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "bengali": "ধরনের",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "bengali": "বন্ধ",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "bengali": "প্রয়োজন",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "bengali": "ঘর",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "bengali": "ছবি",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "bengali": "চেষ্টা",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "bengali": "আমাদের",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "bengali": "আবার",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "bengali": "পশু",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "bengali": "বিন্দু",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "bengali": "মা",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "bengali": "বিশ্বের",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "bengali": "কাছাকাছি",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "bengali": "নির্মাণ",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "bengali": "স্ব",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "bengali": "পৃথিবী",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "bengali": "বাবা",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "bengali": "কোনো",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "bengali": "নতুন",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "bengali": "কাজ",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "bengali": "অংশ",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "bengali": "গ্রহণ করা",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "bengali": "পাওয়া",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "bengali": "স্থান",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "bengali": "তৈরি",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "bengali": "বাস",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "bengali": "যেখানে",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "bengali": "পরে",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "bengali": "ফিরে",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "bengali": "সামান্য",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "bengali": "শুধুমাত্র",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "bengali": "বৃত্তাকার",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "bengali": "মানুষ",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "bengali": "বছর",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "bengali": "আসেন",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "bengali": "শো",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "bengali": "প্রতি",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "bengali": "ভাল",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "bengali": "আমাকে",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "bengali": "দিতে",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "bengali": "আমাদের",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "bengali": "অধীন",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "bengali": "নাম",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "bengali": "খুব",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "bengali": "মাধ্যমে",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "bengali": "ঠিক",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "bengali": "ফর্ম",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "bengali": "বাক্য",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "bengali": "মহান",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "bengali": "মনে",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "bengali": "বলে",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "bengali": "সাহায্য",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "bengali": "কম",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "bengali": "লাইন",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "bengali": "পৃথক",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "bengali": "পালা",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "bengali": "কারণ",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "bengali": "অনেক",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "bengali": "গড়",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "bengali": "আগে",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "bengali": "পদক্ষেপ",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "bengali": "অধিকার",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "bengali": "ছেলে",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "bengali": "পুরাতন",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "bengali": "খুব",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "bengali": "একই",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "bengali": "তিনি",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "bengali": "সব",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "bengali": "সেখানে",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "bengali": "যখন",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "bengali": "আপ",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "bengali": "ব্যবহার",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "bengali": "আপনার",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "bengali": "উপায়",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "bengali": "সম্পর্কে",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "bengali": "অনেক",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "bengali": "তারপর",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "bengali": "তাদের",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "bengali": "লিখুন",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "bengali": "হবে",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "bengali": "মত",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "bengali": "সুতরাং",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "bengali": "এই",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "bengali": "তার",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "bengali": "দীর্ঘ",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "bengali": "না",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "bengali": "বিষয়",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "bengali": "দেখা",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "bengali": "তাকে",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "bengali": "দুই",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "bengali": "আছে",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "bengali": "চেহারা",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "bengali": "আরো",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "bengali": "দিন",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "bengali": "পারা",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "bengali": "যাওয়া",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "bengali": "আসা",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "bengali": "কি",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "bengali": "সংখ্যা",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "bengali": "শব্দ",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "bengali": "কোন",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "bengali": "সবচেয়ে",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "bengali": "মানুষ",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "bengali": "আমার",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "bengali": "উপর",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "bengali": "জানা",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "bengali": "জল",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "bengali": "তুলনায়",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "bengali": "কল",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "bengali": "প্রথম",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "bengali": "যারা",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "bengali": "হতে পারে",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "bengali": "নিচে",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "bengali": "পাশ",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "bengali": "হয়েছে",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "bengali": "এখন",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "bengali": "এটি",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "bengali": "মাথা",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "bengali": "দাঁড়ানো",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "bengali": "নিজস্ব",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "bengali": "পৃষ্ঠা",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "bengali": "উচিত",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "bengali": "দেশ",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "bengali": "পাওয়া",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "bengali": "উত্তর",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "bengali": "স্কুল",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "bengali": "হত্তয়া",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "bengali": "গবেষণা",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "bengali": "এখনও",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "bengali": "শেখা",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "bengali": "উদ্ভিদ",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "bengali": "কভার",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "bengali": "খাদ্য",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "bengali": "সূর্য",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "bengali": "চার",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "bengali": "মধ্যে",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "bengali": "রাষ্ট্র",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "bengali": "রাখা",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "bengali": "চোখ",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "bengali": "না",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "bengali": "শেষ",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "bengali": "যাক",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "bengali": "চিন্তার",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "bengali": "শহর",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "bengali": "গাছ",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "bengali": "ক্রুশ",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "bengali": "খামার",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "bengali": "কঠিন",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "bengali": "শুরু",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "bengali": "হতে পারে",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "bengali": "গল্প",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "bengali": "করাত",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "bengali": "পর্যন্ত",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "bengali": "সমুদ্র",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "bengali": "আঁকা",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "bengali": "বাকি",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "bengali": "দেরী",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "bengali": "রান",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "bengali": "না",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "bengali": "যখন",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "bengali": "প্রেস",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "bengali": "বন্ধ",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "bengali": "রাত",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "bengali": "বাস্তব",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "bengali": "জীবন",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "bengali": "কয়েক",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "bengali": "উত্তর",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "bengali": "বই",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "bengali": "বহন",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "bengali": "গ্রহণ",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "bengali": "বিজ্ঞান",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "bengali": "খাওয়া",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "bengali": "রুম",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "bengali": "বন্ধু",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "bengali": "শুরু",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "bengali": "ধারণা",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "bengali": "মাছ",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "bengali": "পর্বত",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "bengali": "বন্ধ",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "bengali": "একবার",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "bengali": "ঘাঁটি",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "bengali": "শ্রবণ",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "bengali": "ঘোড়া",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "bengali": "কাটা",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "bengali": "নিশ্চিত",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "bengali": "ঘড়ি",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "bengali": "রঙ",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "bengali": "মুখ",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "bengali": "কাঠ",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "bengali": "প্রধান",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "bengali": "খোলা",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "bengali": "মনে হচ্ছে",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "bengali": "একসঙ্গে",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "bengali": "পরবর্তী",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "bengali": "সাদা",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "bengali": "শিশু",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "bengali": "শুরু",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "bengali": "পেয়েছিলাম",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "bengali": "পদব্রজে ভ্রমণ",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "bengali": "উদাহরণ",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "bengali": "আরাম",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "bengali": "কাগজ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "bengali": "গ্রুপ",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "bengali": "সবসময়",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "bengali": "সঙ্গীত",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "bengali": "যারা",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "bengali": "উভয়",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "bengali": "চিহ্ন",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "bengali": "প্রায়ই",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "bengali": "চিঠি",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "bengali": "পর্যন্ত",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "bengali": "মাইল",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "bengali": "নদী",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "bengali": "গাড়ী",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "bengali": "ফুট",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "bengali": "যত্ন",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "bengali": "দ্বিতীয়",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "bengali": "যথেষ্ট",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "bengali": "সাধারণ",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "bengali": "মেয়ে",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "bengali": "স্বাভাবিক",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "bengali": "তরুণ",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "bengali": "প্রস্তুত",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "bengali": "উপরে",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "bengali": "কখনও",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "bengali": "লাল",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "bengali": "তালিকা",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "bengali": "যদিও",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "bengali": "মনে",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "bengali": "আলাপ",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "bengali": "পাখি",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "bengali": "শীঘ্রই",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "bengali": "শরীর",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "bengali": "কুকুর",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "bengali": "পরিবার",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "bengali": "সরাসরি",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "bengali": "জাহির করা",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "bengali": "ত্যাগ",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "bengali": "গান",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "bengali": "পরিমাপ",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "bengali": "দরজা",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "bengali": "পণ্য",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "bengali": "কালো",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "bengali": "সংক্ষিপ্ত",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "bengali": "সংখ্যা",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "bengali": "বর্গ",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "bengali": "বায়ু",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "bengali": "প্রশ্ন",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "bengali": "ঘটা",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "bengali": "সম্পূর্ণ",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "bengali": "জাহাজ",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "bengali": "ক্ষেত্র",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "bengali": "অর্ধ",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "bengali": "শিলা",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "bengali": "যাতে",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "bengali": "আগুন",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "bengali": "দক্ষিণ",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "bengali": "সমস্যা",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "bengali": "টুকরা",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "bengali": "বলা",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "bengali": "জানতাম",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "bengali": "পাস",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "bengali": "খবর",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "bengali": "শীর্ষ",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "bengali": "সমগ্র",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "bengali": "রাজা",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "bengali": "রাস্তায়",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "bengali": "ইঞ্চি",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "bengali": "সংখ্যাবৃদ্ধি",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "bengali": "কিছুই",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "bengali": "মাঠ",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "bengali": "থাকার",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "bengali": "চাকা",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "bengali": "পূর্ণ",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "bengali": "বল",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "bengali": "নীল",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "bengali": "বস্তু",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "bengali": "স্থির করা",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "bengali": "পৃষ্ঠ",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "bengali": "গভীর",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "bengali": "চাঁদ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "bengali": "দ্বীপ",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "bengali": "পা",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "bengali": "সিস্টেম",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "bengali": "ব্যস্ত",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "bengali": "পরীক্ষা",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "bengali": "রেকর্ড",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "bengali": "নৌকা",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "bengali": "সাধারণ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "bengali": "স্বর্ণ",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "bengali": "সম্ভব",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "bengali": "সমতল",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "bengali": "উপকার",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "bengali": "শুষ্ক",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "bengali": "আশ্চর্যের",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "bengali": "মজা",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "bengali": "হাজার",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "bengali": "আগে",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "bengali": "বিশেষত্বহীন",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "bengali": "চেক",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "bengali": "খেলা",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "bengali": "আকৃতি",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "bengali": "সমীকরণ",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "bengali": "গরম",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "bengali": "মিস্",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "bengali": "উপনীত",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "bengali": "তাপ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "bengali": "তুষার",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "bengali": "টায়রা",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "bengali": "আনা",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "bengali": "হ্যাঁ",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "bengali": "দূরবর্তী",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "bengali": "পূরণ",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "bengali": "পূর্ব",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "bengali": "আঁকা",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "bengali": "ভাষা",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "bengali": "মধ্যে",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "bengali": "ইউনিট",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "bengali": "ক্ষমতা",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "bengali": "শহরে",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "bengali": "জরিমানা",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "bengali": "নির্দিষ্ট",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "bengali": "উড়ে",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "bengali": "পড়া",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "bengali": "নেতৃত্ব",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "bengali": "কান্নাকাটি",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "bengali": "অন্ধকার",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "bengali": "মেশিন",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "bengali": "নোট",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "bengali": "অপেক্ষা করুন",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "bengali": "পরিকল্পনা",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "bengali": "ব্যক্তিত্ব",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "bengali": "তারা",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "bengali": "বক্স",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "bengali": "বিশেষ্য",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "bengali": "ক্ষেত্র",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "bengali": "বাকি",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "bengali": "সঠিক",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "bengali": "সক্ষম",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "bengali": "আধা কেজি",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "bengali": "কাজ",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "bengali": "সৌন্দর্য",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "bengali": "ড্রাইভ",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "bengali": "দাঁড়িয়ে",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "bengali": "ধারণ",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "bengali": "সামনে",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "bengali": "শেখান",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "bengali": "সপ্তাহে",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "bengali": "চূড়ান্ত",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "bengali": "দিয়েছেন",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "bengali": "সবুজ",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "bengali": "উহু",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "bengali": "দ্রুত",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "bengali": "বিকাশ",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "bengali": "মহাসাগর",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "bengali": "উষ্ণ",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "bengali": "বিনামূল্যে",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "bengali": "মিনিট",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "bengali": "শক্তিশালী",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "bengali": "বিশেষ",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "bengali": "মন",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "bengali": "পিছনে",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "bengali": "স্পষ্ট",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "bengali": "লেঙ্গুড়",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "bengali": "উত্পাদন",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "bengali": "আসলে",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "bengali": "স্থান",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "bengali": "শোনা",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "bengali": "সেরা",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "bengali": "ঘন্টা",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "bengali": "ভাল",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "bengali": "সত্য",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "bengali": "সময়",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "bengali": "শত",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "bengali": "পাঁচ",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "bengali": "মনে রাখবেন,",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "bengali": "পদক্ষেপ",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "bengali": "প্রথম",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "bengali": "রাখা",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "bengali": "পশ্চিম",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "bengali": "স্থল",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "bengali": "সুদ",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "bengali": "নাগাল",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "bengali": "দ্রুত",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "bengali": "ক্রিয়া",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "bengali": "গাত্তয়া",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "bengali": "শুনতে",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "bengali": "ছয়",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "bengali": "টেবিল",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "bengali": "ভ্রমণ",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "bengali": "কম",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "bengali": "সকাল",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "bengali": "দশ",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "bengali": "সহজ",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "bengali": "বিভিন্ন",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "bengali": "স্বরবর্ণ",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "bengali": "দিকে",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "bengali": "যুদ্ধ",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "bengali": "রাখা",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "bengali": "বিরুদ্ধে",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "bengali": "প্যাটার্ন",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "bengali": "ধীর",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "bengali": "কেন্দ্র",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "bengali": "প্রেম",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "bengali": "ব্যক্তি",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "bengali": "টাকা",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "bengali": "পরিবেশন করা",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "bengali": "প্রদর্শিত",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "bengali": "রাস্তা",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "bengali": "মানচিত্র",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "bengali": "বৃষ্টি",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "bengali": "নিয়ম",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "bengali": "শাসন করা",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "bengali": "টান",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "bengali": "ঠান্ডা",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "bengali": "বিজ্ঞপ্তি",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "bengali": "ভয়েস",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "bengali": "শক্তি",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "bengali": "খোঁজা",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "bengali": "সম্ভাব্য",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "bengali": "বিছানা",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "bengali": "ভাই",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "bengali": "ডিম",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "bengali": "যাত্রায়",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "bengali": "সেল",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "bengali": "বিশ্বাস",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "bengali": "সম্ভবত",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "bengali": "বাছাই",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "bengali": "আকস্মিক",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "bengali": "গণনা",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "bengali": "বর্গ",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "bengali": "কারণ",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "bengali": "দৈর্ঘ্য",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "bengali": "প্রতিনিধিত্ব",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "bengali": "শিল্প",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "bengali": "বিষয়",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "bengali": "অঞ্চল",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "bengali": "আকার",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "bengali": "পরিবর্তিত হতে",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "bengali": "স্থায়ীভাবে বসবাস করা",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "bengali": "কথা বলতে",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "bengali": "ওজন",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "bengali": "সাধারণ",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "bengali": "বরফ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "bengali": "ব্যাপার",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "bengali": "বৃত্ত",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "bengali": "জোড়া",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "bengali": "অন্তর্ভুক্ত",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "bengali": "বিভক্ত করা",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "bengali": "শব্দাংশ",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "bengali": "অনুভূত",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "bengali": "গ্র্যান্ড",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "bengali": "বল",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "bengali": "এখনো",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "bengali": "তরঙ্গ",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "bengali": "ঝরা",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "bengali": "হৃদয়",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "bengali": "অপরাহ্ন",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "bengali": "বর্তমান",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "bengali": "ভারী",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "bengali": "নাচ",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "bengali": "ইঞ্জিন",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "bengali": "অবস্থান",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "bengali": "হাত",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "bengali": "ব্যাপক",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "bengali": "পাল তোলা",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "bengali": "উপাদান",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "bengali": "ভগ্নাংশ",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "bengali": "বন",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "bengali": "বসতে",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "bengali": "জাতি",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "bengali": "উইন্ডো",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "bengali": "দোকান",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "bengali": "গ্রীষ্ম",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "bengali": "ট্রেন",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "bengali": "ঘুম",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "bengali": "প্রমাণ",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "bengali": "নির্জন",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "bengali": "পা",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "bengali": "ব্যায়াম",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "bengali": "প্রাচীর",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "bengali": "ধরা",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "bengali": "মাউন্ট",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "bengali": "ইচ্ছুক",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "bengali": "আকাশ",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "bengali": "বোর্ড",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "bengali": "আনন্দ",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "bengali": "শীতকালীন",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "bengali": "শনি",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "bengali": "লেখা",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "bengali": "বন্য",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "bengali": "উপকরণ",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "bengali": "রাখা",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "bengali": "কাচ",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "bengali": "ঘাস",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "bengali": "গাভী",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "bengali": "কাজ",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "bengali": "প্রান্ত",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "bengali": "সাইন",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "bengali": "দর্শন",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "bengali": "গত",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "bengali": "নরম",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "bengali": "মজা",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "bengali": "উজ্জ্বল",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "bengali": "গ্যাস",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "bengali": "আবহাওয়া",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "bengali": "মাস",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "bengali": "মিলিয়ন",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "bengali": "ভালুক",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "bengali": "শেষ",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "bengali": "খুশি",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "bengali": "আশা",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "bengali": "ফুল",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "bengali": "আবৃত করা",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "bengali": "অদ্ভুত",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "bengali": "সর্বস্বান্ত",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "bengali": "বাণিজ্য",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "bengali": "সুর",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "bengali": "ট্রিপ",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "bengali": "অফিস",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "bengali": "পাবেন",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "bengali": "সারি",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "bengali": "মুখ",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "bengali": "সঠিক",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "bengali": "প্রতীক",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "bengali": "মরা",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "bengali": "অন্তত",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "bengali": "কষ্ট",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "bengali": "চিত্কার",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "bengali": "ছাড়া",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "bengali": "লিখেছেন",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "bengali": "বীজ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "bengali": "স্বন",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "bengali": "যোগদান",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "bengali": "সুপারিশ",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "bengali": "পরিষ্কার",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "bengali": "বিরতি",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "bengali": "ভদ্রমহিলা",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "bengali": "গজ",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "bengali": "ওঠা",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "bengali": "খারাপ",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "bengali": "ঘা",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "bengali": "তেল",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "bengali": "রক্ত",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "bengali": "স্পর্শ",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "bengali": "বড় হয়েছি",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "bengali": "শতাংশ",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "bengali": "মিশ্রিত করা",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "bengali": "দল",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "bengali": "তারের",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "bengali": "খরচ",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "bengali": "হারিয়ে",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "bengali": "বাদামী",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "bengali": "পরিধান",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "bengali": "বাগান",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "bengali": "সমান",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "bengali": "পাঠানো",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "bengali": "নির্বাচন",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "bengali": "হিংস্র",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "bengali": "মাপসই",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "bengali": "প্রবাহ",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "bengali": "ন্যায্য",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "bengali": "ব্যাংক",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "bengali": "সংগ্রহ করা",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "bengali": "সংরক্ষণ",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "bengali": "নিয়ন্ত্রণ",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "bengali": "দশমিক",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "bengali": "কান",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "bengali": "অন্য",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "bengali": "পুরোপুরি",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "bengali": "ভেঙে",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "bengali": "কেস",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "bengali": "মধ্যম",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "bengali": "হত্যা",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "bengali": "ছেলে",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "bengali": "হ্রদ",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "bengali": "মুহূর্ত",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "bengali": "স্কেল",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "bengali": "অট্ট",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "bengali": "বসন্ত",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "bengali": "পালন করা",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "bengali": "শিশু",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "bengali": "সোজা",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "bengali": "ব্যঞ্জনবর্ণ",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "bengali": "জাতি",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "bengali": "অভিধান",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "bengali": "দুধ",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "bengali": "গতি",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "bengali": "পদ্ধতি",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "bengali": "অঙ্গ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "bengali": "পরিশোধ",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "bengali": "বয়স",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "bengali": "অধ্যায়",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "bengali": "পোশাক",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "bengali": "মেঘ",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "bengali": "বিস্ময়",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "bengali": "শান্ত",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "bengali": "পাথর",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "bengali": "অতি ক্ষুদ্র",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "bengali": "আরোহনের",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "bengali": "শান্ত",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "bengali": "নকশা",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "bengali": "দরিদ্র",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "bengali": "অনেক",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "bengali": "পরীক্ষা",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "bengali": "নীচে",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "bengali": "চাবি",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "bengali": "লোহা",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "bengali": "একক",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "bengali": "লাঠি",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "bengali": "ফ্ল্যাট",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "bengali": "বিশ",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "bengali": "ত্বক",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "bengali": "হাসি",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "bengali": "ভাঁজ করা",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "bengali": "গর্ত",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "bengali": "ঝাঁপ",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "bengali": "শিশুর",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "bengali": "আট",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "bengali": "গ্রাম",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "bengali": "দেখা",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "bengali": "রুট",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "bengali": "কিনতে",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "bengali": "বাড়াতে",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "bengali": "সমাধান",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "bengali": "ধাতু",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "bengali": "কিনা",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "bengali": "ধাক্কা",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "bengali": "সাত",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "bengali": "অনুচ্ছেদ",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "bengali": "তৃতীয়",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "bengali": "হইবে",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "bengali": "অনুষ্ঠিত",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "bengali": "চুল",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "bengali": "বর্ণনা",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "bengali": "রান্নাঘর",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "bengali": "মেঝে",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "bengali": "হয়",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "bengali": "ফলে",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "bengali": "বার্ন",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "bengali": "পাহাড়",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "bengali": "নিরাপদ",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "bengali": "বিড়াল",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "bengali": "শতাব্দীর",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "bengali": "বিবেচনা করা",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "bengali": "টাইপ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "bengali": "আইন",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "bengali": "কিছুক্ষণ",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "bengali": "উপকূল",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "bengali": "কপি",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "bengali": "ফ্রেজ",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "bengali": "নীরব",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "bengali": "লম্বা",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "bengali": "বালি",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "bengali": "মাটি",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "bengali": "রোল",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "bengali": "তাপমাত্রা",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "bengali": "আঙুল",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "bengali": "শিল্প",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "bengali": "মূল্য",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "bengali": "যুদ্ধ",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "bengali": "মিথ্যা",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "bengali": "বীট",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "bengali": "জাগান",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "bengali": "প্রাকৃতিক",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "bengali": "দেখুন",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "bengali": "জ্ঞান",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "bengali": "রাজধানী",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "bengali": "না করবে না",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "bengali": "চেয়ার",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "bengali": "বিপদ",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "bengali": "ফল",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "bengali": "সমৃদ্ধ",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "bengali": "পুরু",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "bengali": "সৈনিক",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "bengali": "প্রক্রিয়া",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "bengali": "কাজ",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "bengali": "অনুশীলন",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "bengali": "পৃথক",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "bengali": "কঠিন",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "bengali": "ডাক্তার",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "bengali": "করুন",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "bengali": "রক্ষা",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "bengali": "দুপুর",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "bengali": "ফসল",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "bengali": "আধুনিক",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "bengali": "উপাদান",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "bengali": "আঘাত",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "bengali": "ছাত্র",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "bengali": "কোণ",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "bengali": "দল",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "bengali": "সরবরাহ",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "bengali": "যার",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "bengali": "সনাক্ত",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "bengali": "রিং",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "bengali": "চরিত্র",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "bengali": "পোকা",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "bengali": "ধরা",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "bengali": "সময়ের",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "bengali": "নির্দেশ",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "bengali": "রেডিও",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "bengali": "বক্তব্য রাখেন",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "bengali": "পরমাণু",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "bengali": "মানবীয়",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "bengali": "ইতিহাস",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "bengali": "প্রভাব",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "bengali": "বৈদ্যুতিক",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "bengali": "আশা করা",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "bengali": "হাড়",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "bengali": "রেল",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "bengali": "কল্পনা",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "bengali": "প্রদান",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "bengali": "একমত",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "bengali": "এইভাবে",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "bengali": "মৃদু",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "bengali": "নারী",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "bengali": "অধিনায়ক",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "bengali": "অনুমান",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "bengali": "প্রয়োজনীয়",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "bengali": "ধারালো",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "bengali": "গরূৎ",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "bengali": "তৈরি",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "bengali": "প্রতিবেশী",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "bengali": "ধোয়ার",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "bengali": "বাদুড়",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "bengali": "বরং",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "bengali": "ভিড়",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "bengali": "ভূট্টা",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "bengali": "তুলনা",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "bengali": "কবিতা",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "bengali": "স্ট্রিং",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "bengali": "ঘণ্টা",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "bengali": "নির্ভর করে",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "bengali": "মাংস",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "bengali": "বিপত্তি",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "bengali": "টিউব",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "bengali": "বিখ্যাত",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "bengali": "ডলার",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "bengali": "প্রবাহ",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "bengali": "ভয়",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "bengali": "দৃষ্টিশক্তি",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "bengali": "পাতলা",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "bengali": "ত্রিভুজ",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "bengali": "গ্রহ",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "bengali": "ত্বরা",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "bengali": "প্রধান",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "bengali": "উপনিবেশ",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "bengali": "ঘড়ি",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "bengali": "খনি",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "bengali": "টাই",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "bengali": "প্রবেশ",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "bengali": "প্রধান",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "bengali": "তাজা",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "bengali": "অনুসন্ধান",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "bengali": "পাঠান",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "bengali": "হলুদ",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "bengali": "বন্দুক",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "bengali": "অনুমতি",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "bengali": "মুদ্রণ",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "bengali": "মৃত",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "bengali": "অকুস্থল",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "bengali": "মরুভূমি",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "bengali": "মামলা",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "bengali": "বর্তমান",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "bengali": "লিফট",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "bengali": "গোলাপ",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "bengali": "পৌঁছা",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "bengali": "মাস্টার",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "bengali": "ট্র্যাক",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "bengali": "পিতা বা মাতা",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "bengali": "তীরে",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "bengali": "বিভাগ",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "bengali": "শীট",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "bengali": "পদার্থ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "bengali": "আনুকূল্য",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "bengali": "সংযোগ",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "bengali": "পোস্ট",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "bengali": "ব্যয়",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "bengali": "জ্যা",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "bengali": "চর্বি",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "bengali": "আনন্দিত",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "bengali": "মূল",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "bengali": "ভাগ",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "bengali": "স্টেশন",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "bengali": "বাবা",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "bengali": "রুটি",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "bengali": "চার্জ",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "bengali": "সঠিক",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "bengali": "বার",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "bengali": "প্রস্তাব",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "bengali": "অংশ",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "bengali": "ক্রীতদাস",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "bengali": "হাঁস",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "bengali": "তাত্ক্ষণিক",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "bengali": "বাজার",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "bengali": "ডিগ্রী",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "bengali": "পূরণ",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "bengali": "কুক্কুট",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "bengali": "দুর্মূল্য",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "bengali": "শত্রু",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "bengali": "উত্তর",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "bengali": "পানীয়",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "bengali": "ঘটতে",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "bengali": "সমর্থন",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "bengali": "বক্তৃতা",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "bengali": "প্রকৃতি",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "bengali": "পরিসর",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "bengali": "বাষ্প",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "bengali": "গতি",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "bengali": "পথ",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "bengali": "তরল",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "bengali": "লগ ইন",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "bengali": "বোঝানো",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "bengali": "ভাগফল",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "bengali": "দাঁত",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "bengali": "খোলা",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "bengali": "ঘাড়",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "bengali": "অক্সিজেন",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "bengali": "চিনি",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "bengali": "মৃত্যুর",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "bengali": "চমত্কার",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "bengali": "দক্ষতা",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "bengali": "নারী",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "bengali": "ঋতু",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "bengali": "সমাধান",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "bengali": "চুম্বক",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "bengali": "রূপালী",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "bengali": "ধন্যবাদ",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "bengali": "শাখা",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "bengali": "ম্যাচ",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "bengali": "মূল শব্দের অন্তে যুক্ত প্রত্যয় বিভক্তি প্রভৃতি",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "bengali": "বিশেষ করে",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "bengali": "ডুমুর",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "bengali": "ভয়",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "bengali": "বিশাল",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "bengali": "বোন",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "bengali": "ইস্পাত",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "bengali": "আলোচনা",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "bengali": "অগ্রবর্তী",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "bengali": "অনুরূপ",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "bengali": "কৌশল",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "bengali": "অভিজ্ঞতা",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "bengali": "স্কোর",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "bengali": "আপেল",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "bengali": "কেনা",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "bengali": "চালিত",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "bengali": "পিচ",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "bengali": "কোট",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "bengali": "ভর",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "bengali": "কার্ড",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "bengali": "ব্যান্ড",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "bengali": "দড়ি",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "bengali": "স্লিপ",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "bengali": "জয়",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "bengali": "স্বপ্ন",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "bengali": "সন্ধ্যায়",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "bengali": "শর্ত",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "bengali": "ফিড",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "bengali": "টুল",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "bengali": "মোট",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "bengali": "মৌলিক",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "bengali": "গন্ধ",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "bengali": "উপত্যকা",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "bengali": "না",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "bengali": "ডবল",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "bengali": "আসন",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "bengali": "অবিরত",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "bengali": "ব্লক",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "bengali": "চার্ট",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "bengali": "টুপি",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "bengali": "বিক্রি",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "bengali": "সাফল্য",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "bengali": "কোম্পানি",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "bengali": "বিয়োগ করা",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "bengali": "ঘটনা",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "bengali": "বিশেষ",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "bengali": "লেনদেন",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "bengali": "সাঁতার কাটা",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "bengali": "শব্দ",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "bengali": "বিপরীত",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "bengali": "স্ত্রী",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "bengali": "জুতো",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "bengali": "কাঁধ",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "bengali": "বিস্তার",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "bengali": "ব্যবস্থা",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "bengali": "শিবির",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "bengali": "উদ্ভাবিত",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "bengali": "তুলা",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "bengali": "জন্ম",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "bengali": "নির্ধারণ",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "bengali": "গ্যালনের চতুর্থাংশ",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "bengali": "নয়",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "bengali": "ট্রাক",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "bengali": "শব্দ",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "bengali": "স্তর",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "bengali": "সুযোগ",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "bengali": "জড়ো করা",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "bengali": "দোকান",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "bengali": "প্রসারিত",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "bengali": "নিক্ষেপ",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "bengali": "উজ্জ্বল",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "bengali": "সম্পত্তি",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "bengali": "কলাম",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "bengali": "অণু",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "bengali": "নির্বাচন",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "bengali": "ভুল",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "bengali": "ধূসর",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "bengali": "পুনরাবৃত্তি",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "bengali": "প্রয়োজন",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "bengali": "বিস্তৃত",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "bengali": "প্রস্তুত",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "bengali": "লবণ",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "bengali": "নাক",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "bengali": "বহুবচন",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "bengali": "রাগ",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "bengali": "দাবি",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "bengali": "মহাদেশ",
+        "english": "continent"
+    }
+]

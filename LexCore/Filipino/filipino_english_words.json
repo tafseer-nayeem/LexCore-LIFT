@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "filipino": "bilang",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "filipino": "ako",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "filipino": "kanyang",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "filipino": "na",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "filipino": "siya",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "filipino": "noon ay",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "filipino": "para sa",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "filipino": "sa",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "filipino": "ay",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "filipino": "may",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "filipino": "sila",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "filipino": "maging",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "filipino": "sa",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "filipino": "isa",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "filipino": "mayroon",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "filipino": "ito",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "filipino": "mula sa",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "filipino": "sa pamamagitan ng",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "filipino": "mainit",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "filipino": "salita",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "filipino": "ngunit",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "filipino": "kung ano",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "filipino": "ilang",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "filipino": "ay",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "filipino": "ito",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "filipino": "sa iyo",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "filipino": "o",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "filipino": "nagkaroon",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "filipino": "ang",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "filipino": "ng",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "filipino": "sa",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "filipino": "at",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "filipino": "isang",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "filipino": "sa",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "filipino": "namin",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "filipino": "maaari",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "filipino": "out",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "filipino": "ibang",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "filipino": "ay",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "filipino": "kung saan",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "filipino": "gawin",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "filipino": "ang kanilang",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "filipino": "oras",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "filipino": "kung",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "filipino": "pamanahan",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "filipino": "kung paano",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "filipino": "sinabi",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "filipino": "isang",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "filipino": "bawat",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "filipino": "sabihin",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "filipino": "gumagana",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "filipino": "hanay",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "filipino": "tatlong",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "filipino": "gusto",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "filipino": "naka",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "filipino": "na rin",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "filipino": "ring",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "filipino": "maglaro",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "filipino": "maliit",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "filipino": "pagtatapos",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "filipino": "ilagay",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "filipino": "tahanan",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "filipino": "basahin",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "filipino": "kamay",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "filipino": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "filipino": "malaki",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "filipino": "oras ng paggawa",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "filipino": "magdagdag",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "filipino": "kahit na",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "filipino": "lupa",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "filipino": "dito",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "filipino": "kailangan",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "filipino": "malaki",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "filipino": "mataas",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "filipino": "tulad",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "filipino": "sundin",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "filipino": "kumilos",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "filipino": "bakit",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "filipino": "magtanong",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "filipino": "mga lalaki",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "filipino": "pagbabago",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "filipino": "nagpunta",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "filipino": "liwanag",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "filipino": "uri",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "filipino": "mula sa",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "filipino": "kailangan",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "filipino": "bahay",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "filipino": "larawan",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "filipino": "subukan",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "filipino": "atin",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "filipino": "muli",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "filipino": "hayop",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "filipino": "punto",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "filipino": "nanay",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "filipino": "mundo",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "filipino": "malapit",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "filipino": "magtayo",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "filipino": "sarili",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "filipino": "lupa",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "filipino": "ama",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "filipino": "anumang",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "filipino": "bago",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "filipino": "trabaho",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "filipino": "bahagi",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "filipino": "kumuha",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "filipino": "kumuha",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "filipino": "lugar",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "filipino": "ginawa",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "filipino": "mabuhay",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "filipino": "saan",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "filipino": "pagkatapos",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "filipino": "likod",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "filipino": "maliit",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "filipino": "lamang",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "filipino": "pag-ikot",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "filipino": "tao",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "filipino": "taon",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "filipino": "dumating",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "filipino": "palabas",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "filipino": "bawat",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "filipino": "mabuti",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "filipino": "sa akin",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "filipino": "magbigay",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "filipino": "ang aming",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "filipino": "sa ilalim",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "filipino": "pangalan",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "filipino": "napaka",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "filipino": "sa pamamagitan ng",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "filipino": "lamang",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "filipino": "paraan",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "filipino": "pangungusap",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "filipino": "mahusay",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "filipino": "palagay",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "filipino": "sabihin",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "filipino": "tulungan",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "filipino": "mababa",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "filipino": "linya",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "filipino": "mag-iba",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "filipino": "pagliko",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "filipino": "dahilan",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "filipino": "magkano",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "filipino": "ibig sabihin",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "filipino": "bago",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "filipino": "paglipat",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "filipino": "karapatan",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "filipino": "batang lalaki",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "filipino": "luma",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "filipino": "masyado",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "filipino": "pareho",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "filipino": "siya",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "filipino": "lahat",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "filipino": "doon",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "filipino": "kapag",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "filipino": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "filipino": "gamitin",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "filipino": "iyong",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "filipino": "paraan",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "filipino": "tungkol sa",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "filipino": "marami",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "filipino": "pagkatapos",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "filipino": "sila",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "filipino": "sumulat",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "filipino": "ibig",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "filipino": "tulad ng",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "filipino": "kaya",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "filipino": "mga",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "filipino": "sa kanya",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "filipino": "mahaba",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "filipino": "gumawa",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "filipino": "bagay",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "filipino": "tingnan",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "filipino": "sa kanya",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "filipino": "dalawang",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "filipino": "may",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "filipino": "tumingin",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "filipino": "higit pa",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "filipino": "araw",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "filipino": "ng dati",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "filipino": "pumunta",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "filipino": "dumating",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "filipino": "ginawa",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "filipino": "numero",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "filipino": "tunog",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "filipino": "walang",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "filipino": "karamihan",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "filipino": "mga tao",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "filipino": "ko",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "filipino": "sa ibabaw",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "filipino": "alam",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "filipino": "tubig",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "filipino": "kaysa",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "filipino": "tawag",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "filipino": "unang",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "filipino": "kung sino",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "filipino": "maaari",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "filipino": "pababa",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "filipino": "gilid",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "filipino": "naging",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "filipino": "ngayon",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "filipino": "hanapin",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "filipino": "ulo",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "filipino": "tumayo",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "filipino": "sarili",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "filipino": "pahina",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "filipino": "dapat",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "filipino": "bansa",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "filipino": "natagpuan",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "filipino": "sagot",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "filipino": "paaralan",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "filipino": "lumaki",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "filipino": "pag-aaral",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "filipino": "pa rin",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "filipino": "malaman",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "filipino": "halaman",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "filipino": "pabalat",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "filipino": "pagkain",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "filipino": "sun",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "filipino": "apat",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "filipino": "sa pagitan ng",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "filipino": "estado",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "filipino": "panatilihin",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "filipino": "mata",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "filipino": "hindi kailanman",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "filipino": "huli",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "filipino": "ipaalam",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "filipino": "pag-iisip",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "filipino": "lungsod",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "filipino": "puno",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "filipino": "tumawid",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "filipino": "sakahan",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "filipino": "matapang",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "filipino": "simula",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "filipino": "lakas",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "filipino": "kuwento",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "filipino": "nakita",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "filipino": "malayo",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "filipino": "dagat",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "filipino": "gumuhit",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "filipino": "ang natitira",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "filipino": "late",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "filipino": "tumakbo",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "filipino": "hindi",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "filipino": "habang",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "filipino": "pindutin ang",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "filipino": "malapit",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "filipino": "gabi",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "filipino": "tunay",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "filipino": "buhay",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "filipino": "ilan",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "filipino": "hilaga",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "filipino": "aklat",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "filipino": "Nagtitinda",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "filipino": "kinuha",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "filipino": "agham",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "filipino": "kumain",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "filipino": "room",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "filipino": "kaibigan",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "filipino": "Sinimulan ni",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "filipino": "idea",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "filipino": "isda",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "filipino": "bundok",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "filipino": "itigil",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "filipino": "sabay-sabay",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "filipino": "base",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "filipino": "pakinggan",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "filipino": "kabayo",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "filipino": "hiwa",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "filipino": "sigurado",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "filipino": "panoorin",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "filipino": "kulay",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "filipino": "mukha",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "filipino": "wood",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "filipino": "pangunahin",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "filipino": "bukas",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "filipino": "mukhang",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "filipino": "magkasama",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "filipino": "susunod",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "filipino": "puting",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "filipino": "mga bata",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "filipino": "simulan",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "filipino": "Nakakuha",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "filipino": "lumakad",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "filipino": "halimbawa",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "filipino": "luwag",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "filipino": "papel",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "filipino": "pangkat",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "filipino": "palagi",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "filipino": "musika",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "filipino": "iyon",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "filipino": "kapwa",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "filipino": "mark",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "filipino": "madalas",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "filipino": "sulat",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "filipino": "hanggang sa",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "filipino": "milya",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "filipino": "ilog",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "filipino": "kotse",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "filipino": "paa",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "filipino": "pag-aalaga",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "filipino": "pangalawa",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "filipino": "sapat",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "filipino": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "filipino": "batang babae",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "filipino": "karaniwan",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "filipino": "batang",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "filipino": "handa",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "filipino": "sa itaas",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "filipino": "kailanman",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "filipino": "pula",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "filipino": "listahan",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "filipino": "bagaman",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "filipino": "pakiramdam",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "filipino": "talk",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "filipino": "ibon",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "filipino": "sa lalong madaling panahon",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "filipino": "katawan",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "filipino": "aso",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "filipino": "pamilya",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "filipino": "direct",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "filipino": "imungkahi",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "filipino": "mag-iwan",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "filipino": "kanta",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "filipino": "sukatin",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "filipino": "pinto",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "filipino": "produkto",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "filipino": "itim",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "filipino": "maikling",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "filipino": "numeral",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "filipino": "klase",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "filipino": "hangin",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "filipino": "tanong",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "filipino": "mangyari",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "filipino": "kumpleto na ang",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "filipino": "barko",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "filipino": "lugar",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "filipino": "kalahati",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "filipino": "rock",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "filipino": "pagkakasunud-sunod",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "filipino": "sunog",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "filipino": "timog",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "filipino": "problema",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "filipino": "piraso",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "filipino": "sinabi",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "filipino": "alam",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "filipino": "pumasa",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "filipino": "mula noong",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "filipino": "tuktok",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "filipino": "kabuuan",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "filipino": "king",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "filipino": "kalye",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "filipino": "inch",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "filipino": "paramihin",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "filipino": "walang anuman",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "filipino": "Siyempre",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "filipino": "manatili",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "filipino": "gulong",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "filipino": "ganap",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "filipino": "puwersa",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "filipino": "asul",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "filipino": "bagay",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "filipino": "magpasiya",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "filipino": "pang-ibabaw",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "filipino": "malalim",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "filipino": "gumala",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "filipino": "isla",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "filipino": "paa",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "filipino": "sistema",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "filipino": "maraming ginagawa",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "filipino": "pagsubok",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "filipino": "talaan",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "filipino": "bangka",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "filipino": "karaniwan",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "filipino": "ginto",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "filipino": "posible",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "filipino": "eroplano",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "filipino": "stead",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "filipino": "dry",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "filipino": "Wonder",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "filipino": "patawanin",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "filipino": "libo",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "filipino": "nakaraan",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "filipino": "Pinatatakbo ng",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "filipino": "suriin",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "filipino": "laro",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "filipino": "hugis",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "filipino": "Tutumbas",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "filipino": "mainit",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "filipino": "tamaan",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "filipino": "nagdala",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "filipino": "init",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "filipino": "snow",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "filipino": "gulong",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "filipino": "dalhin",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "filipino": "yes",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "filipino": "malayo",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "filipino": "punuin",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "filipino": "silangan",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "filipino": "pintahan",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "filipino": "wika",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "filipino": "kasama ng",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "filipino": "yunit",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "filipino": "kapangyarihan",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "filipino": "bayan",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "filipino": "mainam",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "filipino": "tiyak",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "filipino": "lumipad",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "filipino": "mahulog",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "filipino": "pangunahan",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "filipino": "sigaw",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "filipino": "dark",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "filipino": "makina",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "filipino": "tala",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "filipino": "maghintay",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "filipino": "plano",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "filipino": "pigura",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "filipino": "star",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "filipino": "kahon",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "filipino": "pangngalan",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "filipino": "patlang",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "filipino": "pahinga",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "filipino": "tama",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "filipino": "magagawa",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "filipino": "pound",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "filipino": "tapos",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "filipino": "beauty",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "filipino": "biyahe",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "filipino": "nakatayo",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "filipino": "may",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "filipino": "front",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "filipino": "magturo",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "filipino": "linggo",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "filipino": "panghuling",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "filipino": "ibinigay",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "filipino": "berde",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "filipino": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "filipino": "mabilis",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "filipino": "bumuo",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "filipino": "karagatan",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "filipino": "mainit-init",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "filipino": "libre",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "filipino": "minutong",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "filipino": "malakas",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "filipino": "espesyal na",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "filipino": "isip",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "filipino": "sa likod ng",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "filipino": "malinaw",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "filipino": "buntot",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "filipino": "gumawa",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "filipino": "katunayan",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "filipino": "puwang",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "filipino": "narinig",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "filipino": "pinakamahusay",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "filipino": "oras",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "filipino": "mas mabuti",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "filipino": "totoo",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "filipino": "sa panahon ng",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "filipino": "daang",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "filipino": "lima",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "filipino": "tandaan",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "filipino": "hakbang",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "filipino": "maagang",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "filipino": "matagalan",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "filipino": "kanluran",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "filipino": "lupa",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "filipino": "interes",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "filipino": "maabot",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "filipino": "mabilis",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "filipino": "pandiwa",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "filipino": "kantahin",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "filipino": "makinig",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "filipino": "anim",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "filipino": "talahanayan",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "filipino": "paglalakbay",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "filipino": "mas",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "filipino": "umaga",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "filipino": "sampu",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "filipino": "simple",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "filipino": "ilang",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "filipino": "patinig",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "filipino": "patungo",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "filipino": "digmaan",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "filipino": "mag-ipon",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "filipino": "laban",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "filipino": "pattern",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "filipino": "mabagal",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "filipino": "center",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "filipino": "pag-ibig",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "filipino": "tao",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "filipino": "pera",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "filipino": "maghatid",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "filipino": "lumitaw",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "filipino": "kalsada",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "filipino": "mapa",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "filipino": "ulan",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "filipino": "panuntunan",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "filipino": "namamahala sa",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "filipino": "hilahin",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "filipino": "malamig",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "filipino": "notice",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "filipino": "boses",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "filipino": "enerhiya",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "filipino": "Hunt",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "filipino": "malamang",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "filipino": "kama",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "filipino": "kapatid na lalaki",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "filipino": "itlog",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "filipino": "pagsakay",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "filipino": "cell",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "filipino": "maniwala",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "filipino": "marahil",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "filipino": "pumili",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "filipino": "walang anu-ano",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "filipino": "bilangin",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "filipino": "parisukat",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "filipino": "dahilan",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "filipino": "haba",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "filipino": "katawanin",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "filipino": "sining",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "filipino": "paksa",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "filipino": "rehiyon",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "filipino": "laki",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "filipino": "mag-iba",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "filipino": "tumira",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "filipino": "magsalita",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "filipino": "timbang",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "filipino": "pangkalahatan",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "filipino": "yelo",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "filipino": "bagay",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "filipino": "lupon",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "filipino": "pares",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "filipino": "isama",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "filipino": "hatiin",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "filipino": "pantig",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "filipino": "pyeltro",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "filipino": "malaki at maganda",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "filipino": "ball",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "filipino": "pa",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "filipino": "alon",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "filipino": "drop",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "filipino": "puso",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "filipino": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "filipino": "kasalukuyan",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "filipino": "mabigat",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "filipino": "sayaw",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "filipino": "engine",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "filipino": "posisyon",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "filipino": "braso",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "filipino": "malawak",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "filipino": "layag",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "filipino": "materyal",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "filipino": "maliit na bahagi",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "filipino": "gubat",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "filipino": "umupo",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "filipino": "lahi",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "filipino": "window",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "filipino": "tindahan",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "filipino": "tag-araw",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "filipino": "tren",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "filipino": "tulog",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "filipino": "patunayan",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "filipino": "kaisa-isa",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "filipino": "binti",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "filipino": "pagsasanay",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "filipino": "pader",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "filipino": "catch",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "filipino": "may kabit",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "filipino": "nais",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "filipino": "langit",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "filipino": "board",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "filipino": "kagalakan",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "filipino": "taglamig",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "filipino": "Sab",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "filipino": "nakasulat",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "filipino": "ligaw",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "filipino": "instrumento",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "filipino": "pinananatiling",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "filipino": "salamin",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "filipino": "damo",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "filipino": "baka",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "filipino": "trabaho",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "filipino": "gilid",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "filipino": "lagdaan",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "filipino": "pagbisita",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "filipino": "nakalipas",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "filipino": "malambot",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "filipino": "magsaya",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "filipino": "maliwanag",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "filipino": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "filipino": "lagay ng panahon",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "filipino": "buwan",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "filipino": "milyon",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "filipino": "madala",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "filipino": "tapusin",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "filipino": "masaya",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "filipino": "Umaasa",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "filipino": "bulaklak",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "filipino": "damitan",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "filipino": "kakaiba",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "filipino": "nawala",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "filipino": "kalakalan",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "filipino": "Melody",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "filipino": "paglalakbay",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "filipino": "opisina",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "filipino": "tumanggap",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "filipino": "hilera",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "filipino": "bibig",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "filipino": "eksaktong",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "filipino": "simbolo",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "filipino": "mamatay",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "filipino": "hindi bababa sa",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "filipino": "pag-",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "filipino": "sigaw",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "filipino": "maliban sa",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "filipino": "Isinulat ni",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "filipino": "buto",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "filipino": "tono",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "filipino": "sumali",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "filipino": "iminumungkahi",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "filipino": "malinis",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "filipino": "bakasyon",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "filipino": "ginang ng bansa",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "filipino": "bakuran",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "filipino": "tumaas",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "filipino": "masama",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "filipino": "pumutok",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "filipino": "langis",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "filipino": "dugo",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "filipino": "kalabitin",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "filipino": "lumago",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "filipino": "sentimo",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "filipino": "paghaluin",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "filipino": "koponan",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "filipino": "wire",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "filipino": "gastos",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "filipino": "nawala",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "filipino": "kayumanggi",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "filipino": "magsuot",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "filipino": "hardin",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "filipino": "kapantay",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "filipino": "ipinadala",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "filipino": "piliin",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "filipino": "patumbahin",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "filipino": "umangkop",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "filipino": "dumaloy",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "filipino": "makatarungan",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "filipino": "bangko",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "filipino": "mangolekta",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "filipino": "i-save ang",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "filipino": "kontrol",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "filipino": "decimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "filipino": "tainga",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "filipino": "iba pa",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "filipino": "medyo",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "filipino": "sinira",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "filipino": "kaso",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "filipino": "gitna",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "filipino": "pumatay",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "filipino": "anak",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "filipino": "dagat-dagatan",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "filipino": "sandali",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "filipino": "iskala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "filipino": "malakas",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "filipino": "tagsibol",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "filipino": "obserbahan",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "filipino": "anak",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "filipino": "tuwid",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "filipino": "katinig",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "filipino": "bansa",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "filipino": "diksyunaryo",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "filipino": "gatas",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "filipino": "bilis",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "filipino": "pamamaraan",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "filipino": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "filipino": "bayaran",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "filipino": "edad",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "filipino": "seksyon",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "filipino": "damit",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "filipino": "cloud",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "filipino": "sorpresa",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "filipino": "tahimik",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "filipino": "bato",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "filipino": "maliit na maliit",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "filipino": "umakyat",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "filipino": "malamig",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "filipino": "disenyo",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "filipino": "mahirap",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "filipino": "marami",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "filipino": "eksperimento",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "filipino": "ilalim",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "filipino": "key",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "filipino": "bakal",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "filipino": "single",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "filipino": "stick",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "filipino": "flat",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "filipino": "dalawampu’t",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "filipino": "balat",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "filipino": "ngiti",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "filipino": "crease",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "filipino": "butas",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "filipino": "tumalon",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "filipino": "sanggol",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "filipino": "walo",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "filipino": "nayon",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "filipino": "matugunan",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "filipino": "ugat",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "filipino": "bumili",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "filipino": "taasan",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "filipino": "malutas",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "filipino": "metal",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "filipino": "kung",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "filipino": "push",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "filipino": "pito",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "filipino": "talata",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "filipino": "ikatlong",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "filipino": "tiyak",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "filipino": "pinigilang",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "filipino": "buhok",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "filipino": "ilarawan",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "filipino": "tagaluto",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "filipino": "palapag",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "filipino": "alinman sa",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "filipino": "resulta",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "filipino": "sumunog",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "filipino": "burol",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "filipino": "ligtas",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "filipino": "pusa",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "filipino": "siglo",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "filipino": "isaalang-alang",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "filipino": "uri ng",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "filipino": "batas",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "filipino": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "filipino": "baybayin",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "filipino": "kopya",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "filipino": "parirala",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "filipino": "walang sinasabi",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "filipino": "matangkad",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "filipino": "ng buhangin",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "filipino": "lupa",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "filipino": "roll",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "filipino": "temperatura",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "filipino": "daliri",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "filipino": "industriya",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "filipino": "halaga",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "filipino": "lumaban",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "filipino": "kasinungalingan",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "filipino": "matalo",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "filipino": "gumising",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "filipino": "natural",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "filipino": "pagtingin",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "filipino": "pakiramdam",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "filipino": "kapital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "filipino": "hindi maaari",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "filipino": "silya",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "filipino": "panganib",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "filipino": "prutas",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "filipino": "mayaman",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "filipino": "makapal",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "filipino": "kawal",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "filipino": "proseso",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "filipino": "magpatakbo",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "filipino": "kasanayan",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "filipino": "hiwalay",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "filipino": "mahirap",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "filipino": "manggagamot",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "filipino": "mangyaring",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "filipino": "ipagtanggol",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "filipino": "tanghali",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "filipino": "crop",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "filipino": "modernong",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "filipino": "elemento",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "filipino": "pindutin ang",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "filipino": "mag-aaral",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "filipino": "sulok",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "filipino": "partido",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "filipino": "panustos",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "filipino": "kung saan ang",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "filipino": "hanapin",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "filipino": "singsing",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "filipino": "katangian",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "filipino": "insekto",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "filipino": "nahuli",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "filipino": "panahon",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "filipino": "ipahiwatig",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "filipino": "radyo",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "filipino": "nagsalita",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "filipino": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "filipino": "pantao",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "filipino": "kasaysayan",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "filipino": "epekto",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "filipino": "de-kuryenteng",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "filipino": "inaasahan",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "filipino": "buto",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "filipino": "rail",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "filipino": "isipin",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "filipino": "magbigay",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "filipino": "Sumasang-ayon",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "filipino": "kaya",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "filipino": "magiliw",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "filipino": "babae",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "filipino": "kapitan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "filipino": "hulaan",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "filipino": "kinakailangan",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "filipino": "matalim",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "filipino": "wing",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "filipino": "lumikha",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "filipino": "kapit-bahay",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "filipino": "wash",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "filipino": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "filipino": "sa lalong maliwanag",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "filipino": "karamihan ng tao",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "filipino": "mais",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "filipino": "ihambing",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "filipino": "tula",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "filipino": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "filipino": "kampanilya",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "filipino": "depende",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "filipino": "karne",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "filipino": "kuskusin",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "filipino": "tube",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "filipino": "sikat",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "filipino": "dollar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "filipino": "stream",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "filipino": "takot",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "filipino": "paningin",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "filipino": "manipis",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "filipino": "tatsulok",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "filipino": "planeta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "filipino": "magmadali",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "filipino": "mahalaga sa lahat",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "filipino": "kolonya",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "filipino": "orasan",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "filipino": "minahan",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "filipino": "itali",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "filipino": "magpasok",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "filipino": "pangunahing",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "filipino": "sariwa",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "filipino": "paghahanap",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "filipino": "magpadala ng",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "filipino": "dilaw",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "filipino": "gun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "filipino": "pumayag",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "filipino": "naka-print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "filipino": "patay",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "filipino": "spot",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "filipino": "disyerto",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "filipino": "suit",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "filipino": "kasalukuyan",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "filipino": "pag-angat",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "filipino": "tumaas",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "filipino": "dumating",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "filipino": "master",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "filipino": "track",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "filipino": "magulang",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "filipino": "baybayin",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "filipino": "dibisyon",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "filipino": "sheet",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "filipino": "bagay",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "filipino": "paboran",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "filipino": "ikonekta",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "filipino": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "filipino": "gumastos",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "filipino": "chord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "filipino": "taba",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "filipino": "natutuwa",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "filipino": "orihinal",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "filipino": "magbahagi",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "filipino": "station",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "filipino": "ama",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "filipino": "tinapay",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "filipino": "sumingil",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "filipino": "mga pangngalang",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "filipino": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "filipino": "alok",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "filipino": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "filipino": "alipin",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "filipino": "pato",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "filipino": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "filipino": "merkado",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "filipino": "digri",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "filipino": "mapuno",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "filipino": "Chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "filipino": "mahal",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "filipino": "kaaway",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "filipino": "sumagot",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "filipino": "inumin",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "filipino": "maganap",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "filipino": "suporta",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "filipino": "na salita",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "filipino": "likas na katangian",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "filipino": "hanay",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "filipino": "steam",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "filipino": "galaw",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "filipino": "landas",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "filipino": "likido",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "filipino": "mag-log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "filipino": "nakalaan lamang ito",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "filipino": "quotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "filipino": "ngipin",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "filipino": "shell",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "filipino": "leeg",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "filipino": "oxygen",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "filipino": "asukal",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "filipino": "kamatayan",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "filipino": "medyo",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "filipino": "kasanayan",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "filipino": "kababaihan",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "filipino": "season",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "filipino": "solusyon",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "filipino": "magneto",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "filipino": "pilak",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "filipino": "pasasalamat",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "filipino": "sangay",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "filipino": "pagtutugma",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "filipino": "suffix",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "filipino": "lalo na",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "filipino": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "filipino": "takot",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "filipino": "malaking",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "filipino": "kapatid na babae",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "filipino": "asero",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "filipino": "talakayin",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "filipino": "pasulong",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "filipino": "katulad",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "filipino": "patnubayan",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "filipino": "karanasan",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "filipino": "iskor",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "filipino": "mansanas",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "filipino": "bumili",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "filipino": "humantong",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "filipino": "pitch",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "filipino": "amerikana",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "filipino": "masa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "filipino": "kard",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "filipino": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "filipino": "ng lubid",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "filipino": "isuot na madali",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "filipino": "panalo",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "filipino": "mangarap",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "filipino": "gabi",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "filipino": "kalagayan",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "filipino": "feed",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "filipino": "kasangkapan",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "filipino": "kabuuan",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "filipino": "pangunahing",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "filipino": "amoy",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "filipino": "lambak",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "filipino": "at hindi rin",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "filipino": "double",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "filipino": "upuan",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "filipino": "magpatuloy",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "filipino": "bloke",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "filipino": "tsart",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "filipino": "sumbrero",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "filipino": "ibenta",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "filipino": "tagumpay",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "filipino": "kompanya",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "filipino": "ibawas",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "filipino": "kaganapan",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "filipino": "partikular na",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "filipino": "deal",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "filipino": "lumangoy",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "filipino": "taning",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "filipino": "sa tapat ng",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "filipino": "asawa",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "filipino": "sapatos",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "filipino": "balikat",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "filipino": "pagkalat",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "filipino": "mag-ayos",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "filipino": "kampo",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "filipino": "imbentuhin",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "filipino": "koton",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "filipino": "isinilang",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "filipino": "matukoy",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "filipino": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "filipino": "siyam",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "filipino": "trak",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "filipino": "ingay",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "filipino": "antas",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "filipino": "pagkakataon",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "filipino": "magtipon",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "filipino": "shop",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "filipino": "banatin",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "filipino": "magtapon",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "filipino": "kinang",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "filipino": "ari-arian",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "filipino": "haligi",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "filipino": "Molekyul",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "filipino": "piliin",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "filipino": "mali",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "filipino": "kulay-abo",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "filipino": "paulit-ulit na",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "filipino": "nangangailangan ng",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "filipino": "malawak",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "filipino": "maghanda",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "filipino": "asin",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "filipino": "ilong",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "filipino": "pangmaramihang",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "filipino": "galit",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "filipino": "ang claim",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "filipino": "kontinente",
+        "english": "continent"
+    }
+]

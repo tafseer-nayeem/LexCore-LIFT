@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "maori": "rite",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "maori": "ahau",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "maori": "tona",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "maori": "e",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "maori": "e ia",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "maori": "ko",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "maori": "hoki",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "maori": "runga i",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "maori": "ko",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "maori": "ki",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "maori": "ratou",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "maori": "kia",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "maori": "i",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "maori": "kotahi",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "maori": "E",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "maori": "tenei",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "maori": "mei",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "maori": "by",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "maori": "wera",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "maori": "kupu",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "maori": "engari",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "maori": "te aha",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "maori": "etahi",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "maori": "ko te",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "maori": "reira",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "maori": "koutou",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "maori": "ranei",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "maori": "ia",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "maori": "te",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "maori": "o",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "maori": "ki",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "maori": "ka",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "maori": "a",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "maori": "i roto i te",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "maori": "tatou i",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "maori": "taea e",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "maori": "i roto i",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "maori": "atu",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "maori": "he",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "maori": "nei",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "maori": "te mahi",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "maori": "ratou",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "maori": "te wā",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "maori": "ki te",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "maori": "e pai",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "maori": "pehea",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "maori": "mea",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "maori": "he",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "maori": "ia",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "maori": "korero ki",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "maori": "meatia e",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "maori": "huinga",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "maori": "e toru",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "maori": "hiahia",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "maori": "hau",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "maori": "pai",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "maori": "hoki",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "maori": "te tākaro",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "maori": "iti",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "maori": "mutunga",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "maori": "maka",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "maori": "te kāinga",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "maori": "tai’o",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "maori": "ringa",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "maori": "tauranga",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "maori": "nui",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "maori": "takikupu",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "maori": "tāpiri i",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "maori": "ara",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "maori": "te whenua",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "maori": "i konei",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "maori": "me",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "maori": "nui",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "maori": "tiketike",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "maori": "i taua",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "maori": "te whai",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "maori": "mahi",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "maori": "he aha",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "maori": "ui",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "maori": "tangata",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "maori": "huringa",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "maori": "haere",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "maori": "te marama",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "maori": "atawhai",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "maori": "atu",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "maori": "Me",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "maori": "whare",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "maori": "pikitia",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "maori": "tamata",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "maori": "tatou",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "maori": "ano",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "maori": "kararehe",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "maori": "tata",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "maori": "whaea",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "maori": "te ao",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "maori": "tata",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "maori": "hanga",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "maori": "whaiaro",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "maori": "te whenua",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "maori": "papa",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "maori": "tetahi",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "maori": "hou",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "maori": "mahi",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "maori": "wāhanga",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "maori": "tango",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "maori": "whiwhi",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "maori": "wahi",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "maori": "hanga",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "maori": "ora",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "maori": "i reira",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "maori": "i muri i",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "maori": "hoki",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "maori": "iti",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "maori": "anake",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "maori": "tawhio",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "maori": "te tangata",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "maori": "tau",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "maori": "haere mai",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "maori": "whakaatu",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "maori": "nga",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "maori": "pai",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "maori": "ahau",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "maori": "hoatu",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "maori": "to tatou",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "maori": "i raro i",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "maori": "ingoa",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "maori": "rawa",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "maori": "i roto i",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "maori": "tika",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "maori": "puka",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "maori": "rerenga kōrero",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "maori": "nui",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "maori": "whakaaro",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "maori": "mea",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "maori": "tauturu i te",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "maori": "iti",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "maori": "raina",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "maori": "rerekē",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "maori": "tahuri",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "maori": "take",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "maori": "nui",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "maori": "te tikanga",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "maori": "i mua i",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "maori": "nekehanga",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "maori": "matau",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "maori": "tamaiti",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "maori": "tau",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "maori": "rawa",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "maori": "taua",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "maori": "ia",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "maori": "katoa",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "maori": "i reira",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "maori": "ka",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "maori": "ake",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "maori": "whakamahi",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "maori": "koutou",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "maori": "ara",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "maori": "e pā ana ki",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "maori": "maha",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "maori": "ka",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "maori": "ratou",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "maori": "te tuhituhi",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "maori": "pai",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "maori": "rite",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "maori": "na",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "maori": "enei",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "maori": "ia",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "maori": "roa",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "maori": "hanga",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "maori": "mea",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "maori": "kite",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "maori": "ia ia",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "maori": "e rua",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "maori": "he",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "maori": "titiro",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "maori": "atu",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "maori": "ra",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "maori": "taea",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "maori": "haere",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "maori": "haere mai",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "maori": "i mea ai",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "maori": "te tau",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "maori": "tangi",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "maori": "kahore",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "maori": "te nuinga",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "maori": "te iwi",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "maori": "toku",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "maori": "ki runga",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "maori": "e mohio ana",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "maori": "wai",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "maori": "atu",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "maori": "karanga",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "maori": "tuatahi",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "maori": "nei",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "maori": "kia",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "maori": "ki raro",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "maori": "taha",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "maori": "kua",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "maori": "i teie nei",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "maori": "kitea",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "maori": "upoko",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "maori": "tu",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "maori": "ake",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "maori": "whārangi",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "maori": "kia",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "maori": "whenua",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "maori": "kitea",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "maori": "ka whakahoki",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "maori": "te kura",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "maori": "tupu",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "maori": "te tai’oraa i te",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "maori": "tonu",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "maori": "ako",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "maori": "te tipu",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "maori": "cover",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "maori": "kai",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "maori": "ra",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "maori": "e wha",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "maori": "i waenganui i",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "maori": "kāwanatanga",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "maori": "kia mau",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "maori": "kanohi",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "maori": "kore",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "maori": "whakamutunga",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "maori": "kia",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "maori": "whakaaro",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "maori": "pa",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "maori": "rakau",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "maori": "whakawhiti",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "maori": "pāmu",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "maori": "pakeke",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "maori": "tīmatanga",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "maori": "te kaha",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "maori": "kōrero",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "maori": "kite",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "maori": "tawhiti",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "maori": "te moana",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "maori": "te utu",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "maori": "mahue",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "maori": "te mutunga",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "maori": "oma",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "maori": "te mahi e kore e",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "maori": "ia",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "maori": "press",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "maori": "tata",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "maori": "te po",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "maori": "tūturu",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "maori": "ora",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "maori": "torutoru",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "maori": "ki te raki",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "maori": "pukapuka",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "maori": "kawe",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "maori": "ka tango",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "maori": "pūtaiao",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "maori": "kai",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "maori": "ruma",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "maori": "hoa",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "maori": "ka timata",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "maori": "whakaaro",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "maori": "ika",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "maori": "maunga",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "maori": "mutu",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "maori": "kotahi",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "maori": "turanga",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "maori": "rongo",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "maori": "hoiho",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "maori": "tapahia",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "maori": "tino",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "maori": "mataara",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "maori": "te tae",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "maori": "kanohi",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "maori": "rakau",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "maori": "matua",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "maori": "tuwhera",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "maori": "te mea",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "maori": "tahi",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "maori": "i muri",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "maori": "white",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "maori": "tamariki",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "maori": "timata",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "maori": "ka",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "maori": "haere",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "maori": "tauira",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "maori": "mamatanga",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "maori": "pepa",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "maori": "rōpū",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "maori": "tonu",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "maori": "waiata",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "maori": "te hunga",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "maori": "e rua",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "maori": "tohu",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "maori": "maha",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "maori": "reta",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "maori": "tae noa ki",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "maori": "mile",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "maori": "te awa",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "maori": "motokā",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "maori": "waewae",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "maori": "tiaki",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "maori": "tuarua",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "maori": "nui",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "maori": "mania",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "maori": "kotiro",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "maori": "mua",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "maori": "taitamariki",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "maori": "rite",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "maori": "i runga",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "maori": "ake",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "maori": "whero",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "maori": "rārangi",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "maori": "ahakoa",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "maori": "ite",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "maori": "korero",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "maori": "manu",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "maori": "hohoro",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "maori": "tinana",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "maori": "kuri",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "maori": "whānau",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "maori": "tika",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "maori": "tūpono",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "maori": "waiho",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "maori": "waiata",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "maori": "whanganga",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "maori": "tatau",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "maori": "hua",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "maori": "mangu",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "maori": "poto",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "maori": "whika",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "maori": "te piha",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "maori": "hau",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "maori": "pātai",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "maori": "tupu",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "maori": "oti",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "maori": "kaipuke",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "maori": "rohe",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "maori": "hawhe",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "maori": "toka",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "maori": "kia",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "maori": "te ahi",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "maori": "ki te tonga",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "maori": "raruraru",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "maori": "wahi",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "maori": "ka korerotia",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "maori": "i mohio",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "maori": "haere",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "maori": "mai",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "maori": "runga",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "maori": "katoa",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "maori": "te kingi",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "maori": "street",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "maori": "inihi",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "maori": "kia tini",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "maori": "kahore",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "maori": "akoranga",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "maori": "noho",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "maori": "wira",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "maori": "tonu",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "maori": "kaha",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "maori": "puru",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "maori": "ahanoa",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "maori": "whakatau",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "maori": "mata",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "maori": "hohonu",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "maori": "marama",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "maori": "motu",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "maori": "waewae",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "maori": "pūnaha",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "maori": "pukumahi",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "maori": "whakamātautau",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "maori": "record",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "maori": "kaipuke",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "maori": "noa",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "maori": "koura",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "maori": "taea",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "maori": "plane",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "maori": "i muri ia ia",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "maori": "maroke",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "maori": "uiui nei",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "maori": "i kata",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "maori": "mano",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "maori": "i ma’iri a’e nei",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "maori": "rere",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "maori": "taki",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "maori": "game",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "maori": "hanga",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "maori": "whakaōrite i",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "maori": "wera",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "maori": "pahemo",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "maori": "kawea",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "maori": "wera",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "maori": "hukarere",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "maori": "mauiui",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "maori": "kawea",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "maori": "ae",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "maori": "tawhiti",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "maori": "whakakiia e",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "maori": "rawhiti",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "maori": "peita",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "maori": "te reo",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "maori": "i roto i",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "maori": "kōwae",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "maori": "mana",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "maori": "pa",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "maori": "pai",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "maori": "etahi",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "maori": "rere",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "maori": "hinga",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "maori": "arahi",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "maori": "karanga",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "maori": "pouri",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "maori": "mihini",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "maori": "tuhipoka",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "maori": "tatari",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "maori": "mahere",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "maori": "ahua",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "maori": "whetu",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "maori": "pouaka",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "maori": "noun",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "maori": "mara",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "maori": "era atu",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "maori": "tika",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "maori": "taea",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "maori": "pauna",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "maori": "mea ai",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "maori": "ataahua",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "maori": "puku",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "maori": "tu",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "maori": "Kei roto i",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "maori": "mua",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "maori": "e whakaako",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "maori": "wiki",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "maori": "whakamutunga",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "maori": "i hoatu",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "maori": "matomato",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "maori": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "maori": "tere",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "maori": "whakawhanake",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "maori": "moana",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "maori": "mahana",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "maori": "noa",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "maori": "meneti",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "maori": "kaha",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "maori": "motuhake",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "maori": "whakaaro",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "maori": "ki muri",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "maori": "mārama",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "maori": "hiku",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "maori": "te whakaputa",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "maori": "meka",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "maori": "wāhi",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "maori": "rongo",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "maori": "pai",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "maori": "haora",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "maori": "pai",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "maori": "pono",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "maori": "i roto i",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "maori": "rau",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "maori": "e rima",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "maori": "mahara",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "maori": "taahiraa",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "maori": "wawe",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "maori": "mau",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "maori": "hauauru",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "maori": "whenua",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "maori": "pānga",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "maori": "tae",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "maori": "nohopuku",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "maori": "verb",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "maori": "waiata",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "maori": "whakarongo",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "maori": "e ono",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "maori": "tepu",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "maori": "haere",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "maori": "iti iho",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "maori": "ata",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "maori": "tekau",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "maori": "simple",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "maori": "e rave rahi",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "maori": "oropuare",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "maori": "ki",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "maori": "te whawhai",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "maori": "takoto",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "maori": "ki",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "maori": "tauira",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "maori": "puhoi",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "maori": "te pokapū",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "maori": "aroha",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "maori": "tangata",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "maori": "moni",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "maori": "e mahi",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "maori": "puta",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "maori": "te ara",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "maori": "map",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "maori": "ua",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "maori": "tikanga",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "maori": "faatere i",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "maori": "hutia",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "maori": "matao",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "maori": "pānui",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "maori": "reo",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "maori": "pūngao",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "maori": "whaiwhai",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "maori": "pea",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "maori": "moenga",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "maori": "teina",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "maori": "hua",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "maori": "tere",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "maori": "pūtau",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "maori": "te whakapono",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "maori": "pea",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "maori": "tangohia",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "maori": "ohorere",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "maori": "tatau",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "maori": "tapawha",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "maori": "take",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "maori": "roa",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "maori": "tohu",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "maori": "koe",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "maori": "i raro",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "maori": "rohe",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "maori": "rahi",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "maori": "rerekē",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "maori": "whakatau",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "maori": "korero",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "maori": "taimaha",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "maori": "whānui",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "maori": "te huka",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "maori": "mea",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "maori": "porowhita",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "maori": "takirua",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "maori": "ngā",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "maori": "wehenga",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "maori": "haukūoro",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "maori": "ua",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "maori": "rahi",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "maori": "pōro i",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "maori": "ano",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "maori": "poipoi",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "maori": "maturuturu",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "maori": "ngakau",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "maori": "ahau",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "maori": "reira",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "maori": "taimaha",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "maori": "kanikani",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "maori": "pūkaha",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "maori": "tūnga",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "maori": "ringa",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "maori": "whānui",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "maori": "rere",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "maori": "rauemi",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "maori": "hautanga",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "maori": "ngahere",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "maori": "noho",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "maori": "iwi",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "maori": "matapihi",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "maori": "toa",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "maori": "raumati",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "maori": "tereina",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "maori": "moe",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "maori": "hei whakamatautau",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "maori": "ana’e",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "maori": "waewae",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "maori": "mahi",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "maori": "taiepa",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "maori": "hao",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "maori": "maunga",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "maori": "hiahia",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "maori": "rangi",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "maori": "poari",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "maori": "hari",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "maori": "hotoke",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "maori": "Rahoroi",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "maori": "i tuhituhia",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "maori": "mohoao",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "maori": "taputapu",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "maori": "pupuri",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "maori": "karaihe",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "maori": "tarutaru",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "maori": "kau",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "maori": "mahi",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "maori": "mata",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "maori": "tohu",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "maori": "haerenga",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "maori": "mua",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "maori": "ngohengohe",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "maori": "pārekareka",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "maori": "kanapa",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "maori": "hau",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "maori": "rangi",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "maori": "marama",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "maori": "miriona",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "maori": "e mau",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "maori": "whakaoti",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "maori": "hari",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "maori": "Te ti’aturi nei",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "maori": "puawai",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "maori": "e kakahu ana io",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "maori": "ke",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "maori": "riro",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "maori": "hokohoko",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "maori": "e waiata ana",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "maori": "haerenga",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "maori": "tari",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "maori": "ia farii i",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "maori": "rarangi",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "maori": "mangai",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "maori": "tangohia",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "maori": "tohu",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "maori": "mate",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "maori": "te iti rawa",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "maori": "raruraru",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "maori": "hamama",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "maori": "ki te kahore",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "maori": "i tuhituhi",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "maori": "uri",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "maori": "reo",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "maori": "amui atu",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "maori": "whakaaro",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "maori": "ma",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "maori": "break",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "maori": "wahine",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "maori": "iari",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "maori": "whakatika",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "maori": "kino",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "maori": "pupuhi",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "maori": "hinu",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "maori": "toto",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "maori": "pa ki",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "maori": "tupu",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "maori": "ōrau",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "maori": "uru",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "maori": "rōpū",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "maori": "waea",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "maori": "utu",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "maori": "ngaro",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "maori": "parauri",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "maori": "kakahu",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "maori": "kari",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "maori": "rite",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "maori": "ka tonoa",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "maori": "te whiriwhiri",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "maori": "hinga",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "maori": "uru",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "maori": "rere",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "maori": "ataahua",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "maori": "pēke",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "maori": "kohikohi",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "maori": "whakaora",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "maori": "mana",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "maori": "ira",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "maori": "taringa",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "maori": "atu",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "maori": "tino",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "maori": "whawhati",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "maori": "take",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "maori": "waenganui",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "maori": "te whakamate",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "maori": "tama",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "maori": "roto",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "maori": "taime",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "maori": "tauine",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "maori": "nui",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "maori": "puna",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "maori": "puritia e",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "maori": "tamaiti",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "maori": "tika tonu",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "maori": "orokati",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "maori": "iwi",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "maori": "papakupu",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "maori": "te waiu",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "maori": "tere",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "maori": "tikanga",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "maori": "whēkau",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "maori": "aufau i te",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "maori": "tau",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "maori": "wāhanga",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "maori": "kākahu",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "maori": "kapua",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "maori": "maere",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "maori": "ata",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "maori": "kohatu",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "maori": "iti",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "maori": "piki",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "maori": "hauhautanga",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "maori": "hoahoa",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "maori": "rawakore",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "maori": "rota",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "maori": "whakamātau",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "maori": "raro",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "maori": "matua",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "maori": "rino",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "maori": "kotahi",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "maori": "tokotoko",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "maori": "flat",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "maori": "e rua tekau",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "maori": "kiri",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "maori": "ataata",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "maori": "pae",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "maori": "rua",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "maori": "peke",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "maori": "te tamaiti",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "maori": "e waru",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "maori": "kainga",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "maori": "hui",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "maori": "pakiaka",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "maori": "hoko",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "maori": "whakaara",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "maori": "te whakaoti",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "maori": "whakarewa",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "maori": "ahakoa",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "maori": "pana",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "maori": "e whitu",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "maori": "kōwae",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "maori": "te toru",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "maori": "ka",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "maori": "pūpuri",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "maori": "makawe",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "maori": "whakaahua",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "maori": "tuari",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "maori": "papa",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "maori": "rānei",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "maori": "hua",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "maori": "tahu",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "maori": "pukepuke",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "maori": "haumaru",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "maori": "ngeru",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "maori": "rau",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "maori": "whakaaro",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "maori": "momo",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "maori": "te ture",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "maori": "moka",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "maori": "rohe",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "maori": "tārua",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "maori": "kīanga",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "maori": "puku",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "maori": "roroa",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "maori": "onepu",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "maori": "oneone",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "maori": "pukapuka",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "maori": "pāmahana",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "maori": "maihao",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "maori": "ahumahi",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "maori": "uara",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "maori": "whawhai",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "maori": "teka",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "maori": "whiua",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "maori": "tokomauri",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "maori": "māori",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "maori": "Tiro",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "maori": "tikanga",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "maori": "whakapaipai",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "maori": "e kore e",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "maori": "heamana",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "maori": "mōrearea",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "maori": "hua",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "maori": "taonga",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "maori": "matotoru",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "maori": "hoia",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "maori": "tukanga",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "maori": "whakahaere",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "maori": "mahi",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "maori": "wehe",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "maori": "uaua",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "maori": "tākuta",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "maori": "tēnā",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "maori": "te tiaki",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "maori": "te poutumarotanga",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "maori": "hua",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "maori": "hou",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "maori": "huānga",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "maori": "patua",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "maori": "ngā ākonga",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "maori": "kokonga",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "maori": "rōpū",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "maori": "homai",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "maori": "tona",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "maori": "te kimi",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "maori": "mowhiti",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "maori": "pūāhua",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "maori": "pepeke",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "maori": "mau",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "maori": "wā",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "maori": "tohu",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "maori": "reo irirangi",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "maori": "ka korero",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "maori": "ngota",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "maori": "tangata",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "maori": "hītori",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "maori": "pānga",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "maori": "hiko",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "maori": "e ti’aturi",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "maori": "wheua",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "maori": "whakakorekore mo",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "maori": "whakaaro",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "maori": "whakarato",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "maori": "whakaae",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "maori": "te kupu",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "maori": "ngawari",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "maori": "te wahine",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "maori": "rangatira",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "maori": "imi i",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "maori": "e tika ana",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "maori": "koi",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "maori": "parirau",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "maori": "te waihanga",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "maori": "hoa",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "maori": "horoi",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "maori": "pekapeka",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "maori": "kaua",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "maori": "mano",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "maori": "witi",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "maori": "whakatairite i",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "maori": "ruri",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "maori": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "maori": "pere",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "maori": "whakawhirinaki",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "maori": "kai",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "maori": "te horoitanga i",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "maori": "ngongo",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "maori": "rongonui",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "maori": "tāra",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "maori": "awa",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "maori": "wehi",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "maori": "titiro",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "maori": "kikokore",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "maori": "tapatoru",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "maori": "ao",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "maori": "hohoro",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "maori": "rangatira",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "maori": "koroni",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "maori": "karaka",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "maori": "oku",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "maori": "here",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "maori": "tomo",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "maori": "matua",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "maori": "hou",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "maori": "rapu",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "maori": "tukua atu",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "maori": "kōwhai",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "maori": "pū",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "maori": "tukua",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "maori": "tā",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "maori": "mate",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "maori": "wahi",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "maori": "koraha",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "maori": "take",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "maori": "o nāianei",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "maori": "ararewa",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "maori": "whakatika",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "maori": "tae",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "maori": "ariki",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "maori": "ara",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "maori": "matua",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "maori": "uta",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "maori": "te wehenga",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "maori": "whārangi",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "maori": "taonga",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "maori": "kia paingia",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "maori": "hono",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "maori": "pou",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "maori": "whakapau",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "maori": "chord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "maori": "te ngako",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "maori": "koa",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "maori": "taketake",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "maori": "share",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "maori": "teihana",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "maori": "dad",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "maori": "taro",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "maori": "He ki atu tenei",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "maori": "tika",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "maori": "pae",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "maori": "tuku",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "maori": "wāhanga",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "maori": "pononga",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "maori": "pārera",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "maori": "tonu",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "maori": "mākete",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "maori": "tohu",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "maori": "huri",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "maori": "pīpī",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "maori": "aroha",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "maori": "hoariri",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "maori": "whakautu",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "maori": "inu",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "maori": "puta",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "maori": "tautoko",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "maori": "kupu",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "maori": "āhua",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "maori": "ngā tūmomo",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "maori": "korohū",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "maori": "motini",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "maori": "ara",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "maori": "wai",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "maori": "takiuru",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "maori": "te auraa",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "maori": "huawehe",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "maori": "niho",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "maori": "anga",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "maori": "kaki",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "maori": "hāora",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "maori": "huka",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "maori": "te mate",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "maori": "pretty",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "maori": "pūkenga",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "maori": "wahine",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "maori": "wa",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "maori": "otinga",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "maori": "ovahine",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "maori": "hiriwa",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "maori": "whakawhetai",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "maori": "peka",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "maori": "ōrite",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "maori": "pīmuri",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "maori": "rawa",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "maori": "piki",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "maori": "wehi",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "maori": "nui",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "maori": "tuahine",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "maori": "maitai",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "maori": "te matapaki i",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "maori": "whakamua",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "maori": "rite",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "maori": "te ārahi i",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "maori": "wheako",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "maori": "kaute",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "maori": "aporo",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "maori": "hokona",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "maori": "arahina",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "maori": "te ware",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "maori": "koti",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "maori": "papatipu",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "maori": "kāri",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "maori": "pēne",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "maori": "taura",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "maori": "pepa",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "maori": "wikitōria",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "maori": "moe",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "maori": "ahiahi",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "maori": "huru",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "maori": "kai",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "maori": "taputapu",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "maori": "katoa",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "maori": "taketake",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "maori": "kakara",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "maori": "raorao",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "maori": "e kore",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "maori": "rua",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "maori": "nohoanga",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "maori": "tonu",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "maori": "poraka",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "maori": "tūtohi",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "maori": "pōtae",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "maori": "hoko",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "maori": "angitu",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "maori": "kamupene",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "maori": "tango",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "maori": "takahanga",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "maori": "ngā",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "maori": "mahi",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "maori": "kaukau",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "maori": "wā",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "maori": "te ritenga atu",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "maori": "wahine",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "maori": "hu",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "maori": "pokohiwi",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "maori": "horapa",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "maori": "whakarite",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "maori": "puni",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "maori": "whakaaroa",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "maori": "miro",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "maori": "matamua",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "maori": "whakatau",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "maori": "hine",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "maori": "e iwa",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "maori": "taraka",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "maori": "haruru",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "maori": "taumata",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "maori": "tupono",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "maori": "kohikohi",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "maori": "toa",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "maori": "totoro",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "maori": "maka",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "maori": "whiti",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "maori": "rawa",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "maori": "tīwae",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "maori": "muingota",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "maori": "tīpako",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "maori": "he",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "maori": "hina",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "maori": "tukurua",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "maori": "e rapu",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "maori": "whanui",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "maori": "te faaineine",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "maori": "tote",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "maori": "ihu",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "maori": "vahine",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "maori": "riri",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "maori": "kerēme",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "maori": "fenua",
+        "english": "continent"
+    }
+]

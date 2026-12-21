@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "persian": "عنوان",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "persian": "من",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "persian": "خود",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "persian": "که",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "persian": "او",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "persian": "بود",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "persian": "برای",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "persian": "در",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "persian": "هستیم",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "persian": "با",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "persian": "آنها",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "persian": "بودن",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "persian": "در",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "persian": "یک",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "persian": "دارند",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "persian": "این",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "persian": "از",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "persian": "توسط",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "persian": "داغ",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "persian": "کلمه",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "persian": "اما",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "persian": "چه",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "persian": "برخی از",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "persian": "است",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "persian": "آن",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "persian": "شما",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "persian": "و یا",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "persian": "حال",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "persian": "تر",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "persian": "از",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "persian": "به",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "persian": "و",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "persian": "دست",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "persian": "در",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "persian": "ما",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "persian": "می توانید",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "persian": "از",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "persian": "دیگر",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "persian": "بود",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "persian": "که",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "persian": "انجام",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "persian": "شان",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "persian": "زمان",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "persian": "اگر",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "persian": "خواهد شد",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "persian": "چگونه",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "persian": "گفت:",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "persian": "پا",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "persian": "هر",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "persian": "بگو",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "persian": "میکند",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "persian": "مجموعه",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "persian": "سه",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "persian": "می خواهم",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "persian": "هوا",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "persian": "به خوبی",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "persian": "همچنین",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "persian": "بازی",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "persian": "کوچک",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "persian": "پایان",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "persian": "قرار دادن",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "persian": "خانه",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "persian": "بهعنوان",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "persian": "دست",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "persian": "بندر",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "persian": "بزرگ",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "persian": "طلسم",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "persian": "اضافه",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "persian": "حتی",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "persian": "زمین",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "persian": "اینجا",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "persian": "باید",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "persian": "بزرگ",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "persian": "بالا",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "persian": "از جمله",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "persian": "به دنبال",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "persian": "عمل",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "persian": "به همین دلیل",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "persian": "بپرسید",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "persian": "مردها",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "persian": "تغییر",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "persian": "رفت",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "persian": "نور",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "persian": "نوع",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "persian": "خاموش",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "persian": "نیاز",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "persian": "خانه",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "persian": "تصویر",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "persian": "سعی کنید",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "persian": "ما",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "persian": "دوباره",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "persian": "حیوانات",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "persian": "نقطه",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "persian": "مادر",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "persian": "جهان",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "persian": "در نزدیکی",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "persian": "ساخت",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "persian": "خود",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "persian": "زمین",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "persian": "پدر",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "persian": "هر",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "persian": "جدید",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "persian": "کار",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "persian": "بخش",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "persian": "را",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "persian": "دریافت",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "persian": "محل",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "persian": "ساخته شده",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "persian": "زنده",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "persian": "که در آن",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "persian": "پس از",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "persian": "به عقب",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "persian": "کمی",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "persian": "تنها",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "persian": "دور",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "persian": "مرد",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "persian": "سال",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "persian": "آمد",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "persian": "نمایش",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "persian": "هر",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "persian": "خوب",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "persian": "به من",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "persian": "را",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "persian": "ما",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "persian": "در",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "persian": "نامونام",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "persian": "بسیار",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "persian": "از طریق",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "persian": "فقط",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "persian": "فرم",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "persian": "حکم",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "persian": "بزرگ",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "persian": "فکر کردن",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "persian": "می گویند",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "persian": "کمک",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "persian": "کم",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "persian": "خط",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "persian": "متفاوت",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "persian": "به نوبه خود",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "persian": "علت",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "persian": "بسیار",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "persian": "متوسط",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "persian": "قبل",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "persian": "حرکت",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "persian": "راست",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "persian": "پسر",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "persian": "قدیمی",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "persian": "هم",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "persian": "همان",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "persian": "او",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "persian": "همه",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "persian": "وجود دارد",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "persian": "وقتی که",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "persian": "بالا",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "persian": "استفاده",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "persian": "خود را",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "persian": "راه",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "persian": "در مورد",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "persian": "بسیاری از",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "persian": "پس از آن",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "persian": "آنها را",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "persian": "نوشتن",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "persian": "را",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "persian": "مانند",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "persian": "تا",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "persian": "اینها",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "persian": "او",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "persian": "طولانی",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "persian": "را",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "persian": "چیزی که",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "persian": "ببینید",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "persian": "او",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "persian": "دو",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "persian": "دارد",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "persian": "نگاه",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "persian": "تر",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "persian": "روز",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "persian": "می تواند",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "persian": "به",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "persian": "آمده",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "persian": "انجام",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "persian": "تعداد",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "persian": "صدا",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "persian": "هیچ",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "persian": "بیشترین",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "persian": "مردم",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "persian": "من",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "persian": "روی",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "persian": "می دانم",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "persian": "اب",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "persian": "نسبت به",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "persian": "تماس",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "persian": "اولین",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "persian": "که",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "persian": "ممکن است",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "persian": "پایین",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "persian": "سمت",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "persian": "بوده",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "persian": "ساعت",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "persian": "پیدا کردن",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "persian": "سر",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "persian": "ایستادن",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "persian": "خود",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "persian": "صفحه",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "persian": "باید",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "persian": "کشور",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "persian": "یافت",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "persian": "پاسخ",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "persian": "مدرسه",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "persian": "رشد",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "persian": "مطالعه",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "persian": "هنوز",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "persian": "یادگیری",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "persian": "کارخانه",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "persian": "پوشش",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "persian": "مواد غذایی",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "persian": "آفتاب",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "persian": "چهار",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "persian": "بین",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "persian": "دولت",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "persian": "نگه داشتن",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "persian": "چشم",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "persian": "هرگز",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "persian": "آخرین",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "persian": "اجازه",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "persian": "فکر",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "persian": "شهرستان",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "persian": "درخت",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "persian": "صلیب",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "persian": "مزرعه",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "persian": "سخت",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "persian": "شروع",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "persian": "زور",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "persian": "داستان",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "persian": "اره",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "persian": "بسیار",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "persian": "دریا",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "persian": "قرعه کشی",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "persian": "سمت چپ",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "persian": "اواخر",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "persian": "اجرا",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "persian": "نکن",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "persian": "در حالی که",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "persian": "مطبوعات",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "persian": "نزدیک",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "persian": "شب",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "persian": "واقعی",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "persian": "زندگی",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "persian": "کم",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "persian": "شمال",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "persian": "کتاب",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "persian": "حمل",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "persian": "در زمان",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "persian": "علم",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "persian": "خوردن",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "persian": "اتاق",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "persian": "دوستان",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "persian": "آغاز شد",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "persian": "ایده",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "persian": "ماهی",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "persian": "کوه",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "persian": "توقف",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "persian": "یک بار",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "persian": "پایه",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "persian": "گوش",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "persian": "اسب",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "persian": "برش",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "persian": "مطمئن",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "persian": "تماشای",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "persian": "رنگ",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "persian": "صورت",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "persian": "چوب",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "persian": "اصلی",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "persian": "باز",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "persian": "به نظر می رسد",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "persian": "با هم",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "persian": "بعدی",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "persian": "سفید",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "persian": "کودکان",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "persian": "شروع",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "persian": "رو",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "persian": "راه رفتن",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "persian": "مثال",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "persian": "آسان",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "persian": "مقاله",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "persian": "گروه",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "persian": "همیشه",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "persian": "موسیقی",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "persian": "آن",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "persian": "هر دو",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "persian": "علامت",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "persian": "غالبا",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "persian": "نامه",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "persian": "تا زمانی که",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "persian": "مایل",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "persian": "رودخانه",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "persian": "اتومبیل",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "persian": "پا",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "persian": "مراقبت",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "persian": "دوم",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "persian": "کافی",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "persian": "ساده",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "persian": "دختر",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "persian": "معمول",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "persian": "جوان",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "persian": "اماده",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "persian": "بالا",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "persian": "همیشه",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "persian": "قرمز",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "persian": "لیست",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "persian": "هر چند",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "persian": "احساس",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "persian": "بحث",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "persian": "پرنده",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "persian": "بزودی",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "persian": "بدن",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "persian": "سگ",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "persian": "خانواده",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "persian": "مستقیم",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "persian": "مطرح",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "persian": "ترک",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "persian": "آهنگ",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "persian": "اندازه گیری",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "persian": "درب",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "persian": "محصول",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "persian": "سیاه و سفید",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "persian": "کوتاه",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "persian": "بر اساس اعداد",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "persian": "کلاس",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "persian": "باد",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "persian": "سوال",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "persian": "اتفاق می افتد",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "persian": "کامل",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "persian": "کشتی",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "persian": "منطقه",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "persian": "نیم",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "persian": "سنگ",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "persian": "منظور",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "persian": "آتش",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "persian": "جنوب",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "persian": "مشکل",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "persian": "قطعه",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "persian": "گفت",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "persian": "می دانستم که",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "persian": "عبور",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "persian": "از سال",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "persian": "بالا",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "persian": "تمام",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "persian": "پادشاه",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "persian": "خیابان",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "persian": "اینچ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "persian": "ضرب",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "persian": "هیچ",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "persian": "البته",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "persian": "اقامت",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "persian": "چرخ",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "persian": "کامل",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "persian": "نیروی",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "persian": "آبی",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "persian": "شی",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "persian": "تصمیم گی",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "persian": "سطح",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "persian": "عمیق",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "persian": "ماه",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "persian": "جزیره",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "persian": "پا",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "persian": "سیستم",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "persian": "مشغول",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "persian": "آزمون",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "persian": "رکورد",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "persian": "قایق",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "persian": "مشترک",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "persian": "طلا",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "persian": "ممکن",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "persian": "هواپیما",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "persian": "جا",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "persian": "خشک",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "persian": "جای تعجب",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "persian": "خنده",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "persian": "هزار",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "persian": "پیش",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "persian": "فرار",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "persian": "بررسی",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "persian": "بازی",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "persian": "شکل",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "persian": "برابر",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "persian": "داغ",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "persian": "دست",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "persian": "آورده",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "persian": "حرارت",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "persian": "برف",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "persian": "لاستیک",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "persian": "را",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "persian": "بله",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "persian": "دور",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "persian": "پر",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "persian": "شرق",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "persian": "رنگ",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "persian": "زبان",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "persian": "در میان",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "persian": "واحد",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "persian": "قدرت",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "persian": "شهر",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "persian": "خوب",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "persian": "معین",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "persian": "پرواز",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "persian": "سقوط",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "persian": "شود",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "persian": "فریاد",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "persian": "تاریک",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "persian": "ماشین",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "persian": "یادداشت",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "persian": "صبر",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "persian": "برنامه",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "persian": "شکل",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "persian": "ستاره",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "persian": "جعبه",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "persian": "اسم",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "persian": "حوزه",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "persian": "بقیه",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "persian": "درست",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "persian": "قادر",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "persian": "پوند",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "persian": "انجام",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "persian": "زیبایی",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "persian": "درایو",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "persian": "ایستاده بود",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "persian": "شامل",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "persian": "جلو",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "persian": "آموزش",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "persian": "هفته",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "persian": "نهایی",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "persian": "به",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "persian": "سبز",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "persian": "آه",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "persian": "سریع",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "persian": "توسعه",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "persian": "اقیانوس",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "persian": "گرم",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "persian": "رایگان",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "persian": "دقیقه",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "persian": "قوی",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "persian": "ویژه",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "persian": "ذهن",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "persian": "پشت سر",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "persian": "روشن",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "persian": "دم",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "persian": "محصول",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "persian": "واقع",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "persian": "فضا",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "persian": "شنیده",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "persian": "بهترین",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "persian": "ساعت",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "persian": "بهتر",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "persian": "درست است",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "persian": "در",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "persian": "صد",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "persian": "پنج",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "persian": "به یاد داش",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "persian": "گام",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "persian": "اوایل",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "persian": "نگه داشتن",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "persian": "غرب",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "persian": "زمین",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "persian": "علاقه",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "persian": "رسیدن به",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "persian": "سریع",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "persian": "فعل",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "persian": "آواز خواندن",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "persian": "گوش دادن",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "persian": "شش",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "persian": "جدول",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "persian": "سفر",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "persian": "کمتر",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "persian": "صبح",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "persian": "ده",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "persian": "ساده",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "persian": "چند",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "persian": "واکه",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "persian": "به سمت",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "persian": "جنگ",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "persian": "ذخیره کردن",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "persian": "در برابر",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "persian": "الگوی",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "persian": "کند",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "persian": "مرکز",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "persian": "دوست دارم",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "persian": "فرد",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "persian": "پول",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "persian": "خدمت",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "persian": "به نظر می رسد",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "persian": "جاده",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "persian": "نقشه",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "persian": "باران",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "persian": "قانون",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "persian": "حکومت",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "persian": "کشیدن",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "persian": "سرد",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "persian": "اطلاع",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "persian": "صدای",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "persian": "انرژی",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "persian": "شکار",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "persian": "احتمالی",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "persian": "تخت",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "persian": "برادر",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "persian": "تخم مرغ",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "persian": "سوار",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "persian": "سلول",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "persian": "باور",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "persian": "شاید",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "persian": "انتخاب کنید",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "persian": "ناگهانی",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "persian": "شمار",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "persian": "مربع",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "persian": "دلیل",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "persian": "طول",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "persian": "نمایندگی",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "persian": "هنر",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "persian": "موضوع",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "persian": "منطقه",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "persian": "اندازه",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "persian": "متفاوت ا",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "persian": "حل و فصل",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "persian": "کنند",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "persian": "وزن",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "persian": "عمومی",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "persian": "یخ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "persian": "موضوع",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "persian": "دایره",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "persian": "جفت",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "persian": "عبارتند از",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "persian": "تقسیم",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "persian": "هجا",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "persian": "نمد",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "persian": "بزرگ",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "persian": "توپ",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "persian": "هنوز",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "persian": "موج",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "persian": "رها کردن",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "persian": "قلب",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "persian": "ساعت",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "persian": "حاضر",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "persian": "سنگین",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "persian": "رقص",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "persian": "موتور",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "persian": "موقعیت",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "persian": "دست",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "persian": "گسترده",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "persian": "بادبان",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "persian": "ماده",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "persian": "بخش",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "persian": "جنگل",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "persian": "نشستن",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "persian": "مسابقه",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "persian": "پنجره",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "persian": "فروشگاه",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "persian": "تابستان",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "persian": "قطار",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "persian": "خواب",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "persian": "ثابت",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "persian": "تنها",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "persian": "پا",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "persian": "ورزش",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "persian": "دیوار",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "persian": "گرفتن",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "persian": "کوه",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "persian": "آرزو",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "persian": "آسمان",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "persian": "هیئت مدیره",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "persian": "لذت",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "persian": "زمستان",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "persian": "شنبه",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "persian": "نوشته شده",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "persian": "وحشی",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "persian": "ابزار",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "persian": "نگه داشته",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "persian": "شیشه ای",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "persian": "چمن",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "persian": "گاو",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "persian": "کار",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "persian": "لبه",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "persian": "علامت",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "persian": "بازدید",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "persian": "گذشته",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "persian": "نرم",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "persian": "سرگرم",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "persian": "روشن",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "persian": "گاز",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "persian": "آب و هوا",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "persian": "ماه",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "persian": "میلیون",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "persian": "تحمل",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "persian": "پایان",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "persian": "شاد",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "persian": "امیدوارم",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "persian": "گل",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "persian": "پوشاندن",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "persian": "عجیب و غر",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "persian": "رفته",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "persian": "تجارت",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "persian": "ملودی",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "persian": "سفر",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "persian": "دفتر",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "persian": "دریافت",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "persian": "ردیف",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "persian": "دهان",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "persian": "دقیق",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "persian": "نماد",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "persian": "مرگ",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "persian": "کمترین",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "persian": "مشکل",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "persian": "فریاد",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "persian": "جز",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "persian": "نوشت",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "persian": "دانه",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "persian": "تن",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "persian": "عضویت",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "persian": "نشان می دهد",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "persian": "تمیز",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "persian": "استراحت",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "persian": "خانم",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "persian": "حیاط",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "persian": "افزایش",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "persian": "بد",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "persian": "ضربه",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "persian": "نفت",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "persian": "خون",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "persian": "دستزدن",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "persian": "رشد",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "persian": "در صد",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "persian": "مخلوط",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "persian": "تیم",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "persian": "سیم",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "persian": "هزینه",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "persian": "از دست داده",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "persian": "قهوه ای",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "persian": "لباس",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "persian": "باغ",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "persian": "برابر",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "persian": "ارسال",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "persian": "کنید",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "persian": "سقوط",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "persian": "مناسب",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "persian": "جریان",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "persian": "عادلانه",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "persian": "بانک",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "persian": "جمع آوری",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "persian": "ذخیره",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "persian": "کنترل",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "persian": "اعشاری",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "persian": "گوش",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "persian": "دیگر",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "persian": "کاملا",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "persian": "شکست",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "persian": "مورد",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "persian": "متوسط",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "persian": "کشتن",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "persian": "پسر",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "persian": "دریاچه",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "persian": "لحظه ای",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "persian": "مقیاس",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "persian": "با صدا",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "persian": "بهار",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "persian": "مشاهده",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "persian": "کودک",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "persian": "مستقیم",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "persian": "همخوان",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "persian": "کشور",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "persian": "فرهنگ لغت",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "persian": "شیر",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "persian": "سرعت",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "persian": "روش",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "persian": "عضو",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "persian": "پرداخت",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "persian": "سن",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "persian": "بخش",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "persian": "لباس",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "persian": "ابر",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "persian": "تعجب",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "persian": "آرام",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "persian": "سنگ",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "persian": "کوچک",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "persian": "صعود",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "persian": "سرد",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "persian": "طراحی",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "persian": "ضعیف",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "persian": "زیادی",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "persian": "تجربه",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "persian": "پایین",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "persian": "کلید",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "persian": "اهن",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "persian": "تک",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "persian": "چوب",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "persian": "تخت",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "persian": "بیست",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "persian": "پوست",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "persian": "لبخند",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "persian": "چین",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "persian": "سوراخ",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "persian": "پرش به",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "persian": "کودک",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "persian": "هشت",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "persian": "روستای",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "persian": "ملاقات",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "persian": "ریشه",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "persian": "خرید",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "persian": "بالا بردن",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "persian": "حل",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "persian": "فلز",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "persian": "چه",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "persian": "فشار",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "persian": "هفت",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "persian": "بند",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "persian": "سوم",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "persian": "باید",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "persian": "برگزار شد",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "persian": "مو",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "persian": "توصیف",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "persian": "آشپز",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "persian": "طبقه",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "persian": "یا",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "persian": "نتیجه",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "persian": "رایت",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "persian": "تپه",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "persian": "امن",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "persian": "گربه",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "persian": "قرن",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "persian": "در نظر",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "persian": "نوع",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "persian": "قانون",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "persian": "بیت",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "persian": "ساحل",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "persian": "کپی",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "persian": "عبارت",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "persian": "خاموش",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "persian": "بلند",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "persian": "شن",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "persian": "خاک",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "persian": "رول",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "persian": "درجه حرارت",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "persian": "انگشت",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "persian": "صنعت",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "persian": "ارزش",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "persian": "مبارزه",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "persian": "دروغ",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "persian": "ضرب و شتم",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "persian": "تحریک",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "persian": "طبیعی",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "persian": "نظر",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "persian": "احساس",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "persian": "سرمایه",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "persian": "نه",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "persian": "صندلی",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "persian": "خطر",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "persian": "میوه",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "persian": "غنی",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "persian": "ضخامت",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "persian": "سرباز",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "persian": "روند",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "persian": "کار",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "persian": "عمل",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "persian": "جداگانه",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "persian": "دشوار",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "persian": "دکتر",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "persian": "لطفا",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "persian": "محافظت",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "persian": "ظهر",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "persian": "محصول",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "persian": "مدرن",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "persian": "عنصر",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "persian": "ضربه",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "persian": "دانش آموز",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "persian": "گوشه",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "persian": "حزب",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "persian": "عرضه",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "persian": "که",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "persian": "قرار",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "persian": "حلقه",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "persian": "شخصیت",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "persian": "حشرات",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "persian": "گرفتار",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "persian": "دوره",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "persian": "نشان می دهد",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "persian": "رادیو",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "persian": "صحبت",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "persian": "اتم",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "persian": "انسانی",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "persian": "تاریخ",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "persian": "اثر",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "persian": "برق",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "persian": "انتظار",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "persian": "استخوان",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "persian": "نرده",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "persian": "تصور کنید",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "persian": "ارائه",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "persian": "توافق",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "persian": "بنابر این",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "persian": "ملایم",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "persian": "زن",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "persian": "کاپیتان",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "persian": "حدس می زنم",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "persian": "لازم",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "persian": "تیز",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "persian": "بال",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "persian": "ایجاد",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "persian": "همسایه",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "persian": "شستشو",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "persian": "خفاش",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "persian": "نه",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "persian": "جمعیت",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "persian": "ذرت",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "persian": "مقایسه",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "persian": "شعر",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "persian": "رشته",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "persian": "زنگ",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "persian": "بستگی دارد",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "persian": "گوشت",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "persian": "مالیدن",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "persian": "لوله",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "persian": "معروف",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "persian": "دلار",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "persian": "جریان",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "persian": "ترس",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "persian": "نظر",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "persian": "نازک",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "persian": "مثلث",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "persian": "سیاره",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "persian": "عجله ب",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "persian": "رئیس",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "persian": "مستعمره",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "persian": "ساعت",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "persian": "معدن",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "persian": "کراوات",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "persian": "وارد شدن",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "persian": "اصلی",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "persian": "تازه",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "persian": "جستجو",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "persian": "ارسال",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "persian": "زرد",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "persian": "اسلحه",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "persian": "اجازه",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "persian": "چاپ",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "persian": "مرده",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "persian": "نقطه",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "persian": "بیابان",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "persian": "کت و ش",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "persian": "جریان",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "persian": "آسانسور",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "persian": "افزایش",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "persian": "رسیدن",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "persian": "کارشناس",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "persian": "آهنگ",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "persian": "پدر و مادر",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "persian": "ساحل",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "persian": "بخش",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "persian": "ورق",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "persian": "ماده",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "persian": "به نفع",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "persian": "اتصال",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "persian": "پست",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "persian": "خرج کردن",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "persian": "وتر",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "persian": "چربی",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "persian": "خوشحالم",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "persian": "اصلی",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "persian": "سهم",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "persian": "ایستگاه",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "persian": "پدر",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "persian": "نان",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "persian": "شارژ",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "persian": "مناسب",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "persian": "بار",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "persian": "پیشنهاد",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "persian": "بخش",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "persian": "برده",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "persian": "اردک",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "persian": "فوری",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "persian": "بازار",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "persian": "درجه",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "persian": "جمعیت",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "persian": "جوجه",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "persian": "عزیز",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "persian": "دشمن",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "persian": "پاسخ",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "persian": "نوشابه",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "persian": "رخ می دهد",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "persian": "پشتیبانی",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "persian": "سخنرانی",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "persian": "طبیعت",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "persian": "دامنه",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "persian": "بخار",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "persian": "حرکت",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "persian": "راه",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "persian": "مایع",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "persian": "ورود به",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "persian": "به معنای",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "persian": "خارج قسمت",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "persian": "دندانها",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "persian": "پوسته",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "persian": "گردن",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "persian": "اکسیژن",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "persian": "قند",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "persian": "مرگ",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "persian": "خوب",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "persian": "مهارت",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "persian": "زنان",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "persian": "فصل",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "persian": "راه حل",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "persian": "مغناطیس",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "persian": "نقره ای",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "persian": "تشکر",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "persian": "شاخه",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "persian": "مسابقه",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "persian": "پسوند",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "persian": "ویژه",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "persian": "انجیر",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "persian": "ترس",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "persian": "بزرگ",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "persian": "خواهر",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "persian": "فولاد",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "persian": "بحث",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "persian": "به جلو",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "persian": "مشابه",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "persian": "راهنمایی",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "persian": "تجربه",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "persian": "نمره",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "persian": "سیب",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "persian": "خریداری",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "persian": "رهبری",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "persian": "زمین",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "persian": "کت",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "persian": "جرم",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "persian": "کارت",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "persian": "گروه",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "persian": "طناب",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "persian": "لغزش",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "persian": "برنده",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "persian": "رویا",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "persian": "شب",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "persian": "شرایط",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "persian": "خوراک",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "persian": "ابزار",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "persian": "کل",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "persian": "اساسی",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "persian": "بوی",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "persian": "دره",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "persian": "و نه",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "persian": "دو",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "persian": "صندلی",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "persian": "ادامه",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "persian": "بلوک",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "persian": "نمودار",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "persian": "کلاه",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "persian": "فروش",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "persian": "موفقیت",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "persian": "شرکت",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "persian": "تفریق",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "persian": "رویداد",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "persian": "خاص",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "persian": "معامله",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "persian": "شنا",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "persian": "مدت",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "persian": "در مقابل",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "persian": "همسر",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "persian": "کفش",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "persian": "شانه",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "persian": "گسترش",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "persian": "ترتیب",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "persian": "اردوگاه",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "persian": "اختراع",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "persian": "پنبه",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "persian": "متولد",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "persian": "تعیین",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "persian": "کوارت",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "persian": "نه",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "persian": "کامیون",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "persian": "سر و صدا",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "persian": "سطح",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "persian": "شانس",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "persian": "جمع کردن",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "persian": "فروشگاه",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "persian": "کشش",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "persian": "پرتاب",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "persian": "درخشش",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "persian": "خاصیت",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "persian": "ستون",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "persian": "مولکول",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "persian": "ب کنید",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "persian": "اشتباه",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "persian": "خاکستری",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "persian": "تکرار",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "persian": "نیاز",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "persian": "پهن",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "persian": "آماده",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "persian": "نمک",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "persian": "بینی",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "persian": "جمع",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "persian": "خشم",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "persian": "ادعا",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "persian": "قاره",
+        "english": "continent"
+    }
+]

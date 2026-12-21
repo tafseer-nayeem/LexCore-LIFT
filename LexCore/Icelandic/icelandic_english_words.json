@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "icelandic": "sem",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "icelandic": "ég",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "icelandic": "hans",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "icelandic": "að",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "icelandic": "hann",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "icelandic": "var",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "icelandic": "fyrir",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "icelandic": "á",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "icelandic": "eru",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "icelandic": "með",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "icelandic": "þeir",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "icelandic": "vera",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "icelandic": "á",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "icelandic": "einn",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "icelandic": "hafa",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "icelandic": "þetta",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "icelandic": "frá",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "icelandic": "með",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "icelandic": "heitt",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "icelandic": "orð",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "icelandic": "en",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "icelandic": "hvað",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "icelandic": "sumir",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "icelandic": "er",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "icelandic": "það",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "icelandic": "þú",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "icelandic": "eða",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "icelandic": "hafði",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "icelandic": "sem",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "icelandic": "af",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "icelandic": "að",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "icelandic": "og",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "icelandic": "A",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "icelandic": "í",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "icelandic": "við",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "icelandic": "getur",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "icelandic": "út",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "icelandic": "annað",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "icelandic": "voru",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "icelandic": "sem",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "icelandic": "gera",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "icelandic": "þeirra",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "icelandic": "tími",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "icelandic": "ef",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "icelandic": "mun",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "icelandic": "hvernig",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "icelandic": "sagði",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "icelandic": "sem",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "icelandic": "hver",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "icelandic": "segja",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "icelandic": "gerir",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "icelandic": "sett",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "icelandic": "þrír",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "icelandic": "vilja",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "icelandic": "loft",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "icelandic": "vel",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "icelandic": "einnig",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "icelandic": "spila",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "icelandic": "lítil",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "icelandic": "enda",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "icelandic": "setja",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "icelandic": "heim",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "icelandic": "lesa",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "icelandic": "hönd",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "icelandic": "höfn",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "icelandic": "stór",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "icelandic": "stafa",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "icelandic": "bæta",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "icelandic": "jafnvel",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "icelandic": "landið",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "icelandic": "hér",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "icelandic": "verður",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "icelandic": "stór",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "icelandic": "hár",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "icelandic": "svo",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "icelandic": "fylgja",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "icelandic": "athöfn",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "icelandic": "hvers vegna",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "icelandic": "spyrja",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "icelandic": "menn",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "icelandic": "breyting",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "icelandic": "fór",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "icelandic": "ljós",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "icelandic": "góður",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "icelandic": "burt",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "icelandic": "þarf",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "icelandic": "hús",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "icelandic": "mynd",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "icelandic": "reyna",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "icelandic": "okkur",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "icelandic": "aftur",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "icelandic": "dýr",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "icelandic": "lið",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "icelandic": "móðir",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "icelandic": "veröld",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "icelandic": "nálægt",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "icelandic": "byggja",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "icelandic": "sjálf",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "icelandic": "jörð",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "icelandic": "faðir",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "icelandic": "allir",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "icelandic": "ný",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "icelandic": "vinna",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "icelandic": "hluti",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "icelandic": "taka",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "icelandic": "fá",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "icelandic": "staður",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "icelandic": "gert",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "icelandic": "lifa",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "icelandic": "þar",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "icelandic": "eftir",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "icelandic": "aftur",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "icelandic": "lítið",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "icelandic": "aðeins",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "icelandic": "umferð",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "icelandic": "maður",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "icelandic": "ári",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "icelandic": "kom",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "icelandic": "sýna",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "icelandic": "hvert",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "icelandic": "gott",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "icelandic": "mér",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "icelandic": "gefa",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "icelandic": "okkar",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "icelandic": "undir",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "icelandic": "nafn",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "icelandic": "mjög",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "icelandic": "gegnum",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "icelandic": "bara",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "icelandic": "mynd",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "icelandic": "setning",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "icelandic": "mikill",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "icelandic": "hugsa",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "icelandic": "segja",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "icelandic": "hjálpa",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "icelandic": "lágt",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "icelandic": "lína",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "icelandic": "mismunandi",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "icelandic": "snúa",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "icelandic": "orsök",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "icelandic": "mikið",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "icelandic": "meina",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "icelandic": "áður",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "icelandic": "Ferðinni",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "icelandic": "réttur",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "icelandic": "drengur",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "icelandic": "gamall",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "icelandic": "of",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "icelandic": "sama",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "icelandic": "hún",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "icelandic": "allt",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "icelandic": "það",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "icelandic": "þegar",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "icelandic": "upp",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "icelandic": "notkun",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "icelandic": "þinn",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "icelandic": "leið",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "icelandic": "um",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "icelandic": "margir",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "icelandic": "þá",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "icelandic": "þá",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "icelandic": "skrifa",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "icelandic": "myndi",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "icelandic": "eins",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "icelandic": "svo",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "icelandic": "þessir",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "icelandic": "henni",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "icelandic": "langur",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "icelandic": "gera",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "icelandic": "hlutur",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "icelandic": "sjá",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "icelandic": "hann",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "icelandic": "tveir",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "icelandic": "hefur",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "icelandic": "leita",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "icelandic": "meira",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "icelandic": "dagur",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "icelandic": "gat",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "icelandic": "fara",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "icelandic": "koma",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "icelandic": "gerði",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "icelandic": "fjöldi",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "icelandic": "hljóð",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "icelandic": "nei",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "icelandic": "mest",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "icelandic": "fólk",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "icelandic": "minn",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "icelandic": "yfir",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "icelandic": "vita",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "icelandic": "vatn",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "icelandic": "en",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "icelandic": "kalla",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "icelandic": "fyrst",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "icelandic": "sem",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "icelandic": "getur",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "icelandic": "niður",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "icelandic": "hlið",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "icelandic": "verið",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "icelandic": "nú",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "icelandic": "finna",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "icelandic": "höfuð",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "icelandic": "standa",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "icelandic": "eigin",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "icelandic": "síðu",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "icelandic": "ætti",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "icelandic": "land",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "icelandic": "fann",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "icelandic": "svar",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "icelandic": "skóli",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "icelandic": "vaxa",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "icelandic": "rannsókn",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "icelandic": "enn",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "icelandic": "læra",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "icelandic": "planta",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "icelandic": "kápa",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "icelandic": "matur",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "icelandic": "sól",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "icelandic": "fjórir",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "icelandic": "milli",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "icelandic": "ástand",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "icelandic": "halda",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "icelandic": "auga",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "icelandic": "aldrei",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "icelandic": "síðasta",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "icelandic": "láta",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "icelandic": "hugsun",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "icelandic": "borg",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "icelandic": "tré",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "icelandic": "yfir",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "icelandic": "bærinn",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "icelandic": "harður",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "icelandic": "byrja",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "icelandic": "gæti",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "icelandic": "saga",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "icelandic": "sá",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "icelandic": "langt",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "icelandic": "sjó",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "icelandic": "draga",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "icelandic": "vinstri",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "icelandic": "seint",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "icelandic": "hlaupa",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "icelandic": "ekki",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "icelandic": "meðan",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "icelandic": "stutt",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "icelandic": "nálægt",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "icelandic": "nótt",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "icelandic": "alvöru",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "icelandic": "lífið",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "icelandic": "fáir",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "icelandic": "norður",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "icelandic": "bók",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "icelandic": "bera",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "icelandic": "tók",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "icelandic": "vísindi",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "icelandic": "borða",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "icelandic": "herbergi",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "icelandic": "vinur",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "icelandic": "byrjaði",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "icelandic": "hugmynd",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "icelandic": "fiskur",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "icelandic": "fjallið",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "icelandic": "hætta",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "icelandic": "einu sinni",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "icelandic": "stöð",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "icelandic": "heyra",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "icelandic": "hestur",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "icelandic": "skera",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "icelandic": "viss",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "icelandic": "horfa",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "icelandic": "lit",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "icelandic": "andlit",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "icelandic": "tré",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "icelandic": "helstu",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "icelandic": "opinn",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "icelandic": "virðast",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "icelandic": "saman",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "icelandic": "næsta",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "icelandic": "hvítt",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "icelandic": "börn",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "icelandic": "byrja",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "icelandic": "fékk",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "icelandic": "ganga",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "icelandic": "dæmi",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "icelandic": "vellíðan",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "icelandic": "pappír",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "icelandic": "hópur",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "icelandic": "alltaf",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "icelandic": "tónlist",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "icelandic": "þá",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "icelandic": "bæði",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "icelandic": "merkja",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "icelandic": "oft",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "icelandic": "bréf",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "icelandic": "þar",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "icelandic": "kílómetri",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "icelandic": "áin",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "icelandic": "bíll",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "icelandic": "fætur",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "icelandic": "umönnun",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "icelandic": "annað",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "icelandic": "nóg",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "icelandic": "látlaus",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "icelandic": "stúlka",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "icelandic": "venjulega",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "icelandic": "ung",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "icelandic": "tilbúin",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "icelandic": "ofan",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "icelandic": "alltaf",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "icelandic": "rauður",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "icelandic": "listi",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "icelandic": "þó",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "icelandic": "finnst",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "icelandic": "tala",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "icelandic": "fugl",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "icelandic": "fljótlega",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "icelandic": "líkami",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "icelandic": "hundur",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "icelandic": "fjölskylda",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "icelandic": "bein",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "icelandic": "sitja",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "icelandic": "fara",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "icelandic": "lag",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "icelandic": "mæla",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "icelandic": "dyr",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "icelandic": "vara",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "icelandic": "svart",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "icelandic": "stutt",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "icelandic": "Talan",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "icelandic": "flokki",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "icelandic": "vindur",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "icelandic": "spurning",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "icelandic": "gerast",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "icelandic": "heill",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "icelandic": "skipið",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "icelandic": "svæði",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "icelandic": "helmingur",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "icelandic": "rokk",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "icelandic": "röð",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "icelandic": "eldur",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "icelandic": "suður",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "icelandic": "vandamál",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "icelandic": "stykki",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "icelandic": "sagði",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "icelandic": "vissi",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "icelandic": "fara",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "icelandic": "síðan",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "icelandic": "efst",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "icelandic": "heild",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "icelandic": "konungur",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "icelandic": "götu",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "icelandic": "tomma",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "icelandic": "margfalda",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "icelandic": "ekkert",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "icelandic": "námskeið",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "icelandic": "halda",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "icelandic": "hjól",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "icelandic": "fullur",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "icelandic": "afl",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "icelandic": "blár",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "icelandic": "hlut",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "icelandic": "ákveða",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "icelandic": "yfirborð",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "icelandic": "djúpt",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "icelandic": "tunglið",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "icelandic": "Eyjan",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "icelandic": "fótur",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "icelandic": "kerfi",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "icelandic": "upptekinn",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "icelandic": "próf",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "icelandic": "met",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "icelandic": "bátur",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "icelandic": "algengar",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "icelandic": "gull",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "icelandic": "mögulegt",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "icelandic": "flugvél",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "icelandic": "Stead",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "icelandic": "þurr",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "icelandic": "furða",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "icelandic": "hlæja",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "icelandic": "þúsund",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "icelandic": "síðan",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "icelandic": "hljóp",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "icelandic": "athuga",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "icelandic": "leikur",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "icelandic": "lögun",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "icelandic": "jafngilda",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "icelandic": "heitt",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "icelandic": "sakna",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "icelandic": "fært",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "icelandic": "hita",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "icelandic": "snjór",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "icelandic": "dekk",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "icelandic": "koma",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "icelandic": "já",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "icelandic": "fjarlæg",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "icelandic": "fylla",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "icelandic": "austur",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "icelandic": "mála",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "icelandic": "tungumál",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "icelandic": "meðal",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "icelandic": "eining",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "icelandic": "máttur",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "icelandic": "bæ",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "icelandic": "fínn",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "icelandic": "víst",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "icelandic": "fljúga",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "icelandic": "falla",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "icelandic": "leiða",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "icelandic": "gráta",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "icelandic": "dökk",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "icelandic": "vél",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "icelandic": "minnismiða",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "icelandic": "bíða",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "icelandic": "áætlun",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "icelandic": "mynd",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "icelandic": "stjörnu",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "icelandic": "kassi",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "icelandic": "nafnorð",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "icelandic": "sviði",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "icelandic": "hvíld",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "icelandic": "rétt",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "icelandic": "fær",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "icelandic": "pund",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "icelandic": "gert",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "icelandic": "fegurð",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "icelandic": "drif",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "icelandic": "stóð",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "icelandic": "innihalda",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "icelandic": "framan",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "icelandic": "kenna",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "icelandic": "viku",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "icelandic": "endanleg",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "icelandic": "gaf",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "icelandic": "grænt",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "icelandic": "ó",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "icelandic": "fljótur",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "icelandic": "þróa",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "icelandic": "haf",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "icelandic": "heitt",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "icelandic": "frjáls",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "icelandic": "mínútu",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "icelandic": "sterk",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "icelandic": "sérstakt",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "icelandic": "hugur",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "icelandic": "bak",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "icelandic": "ljóst",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "icelandic": "hala",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "icelandic": "framleiða",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "icelandic": "staðreynd",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "icelandic": "rúm",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "icelandic": "heyrði",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "icelandic": "besta",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "icelandic": "klukkustund",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "icelandic": "betur",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "icelandic": "satt",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "icelandic": "á",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "icelandic": "hundrað",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "icelandic": "fimm",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "icelandic": "muna",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "icelandic": "skref",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "icelandic": "snemma",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "icelandic": "halda",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "icelandic": "vestur",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "icelandic": "jörð",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "icelandic": "vextir",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "icelandic": "ná",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "icelandic": "hratt",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "icelandic": "sögn",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "icelandic": "syngja",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "icelandic": "hlusta",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "icelandic": "sex",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "icelandic": "borð",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "icelandic": "ferðalög",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "icelandic": "minna",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "icelandic": "morgun",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "icelandic": "tíu",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "icelandic": "einfalt",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "icelandic": "nokkrir",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "icelandic": "vowel",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "icelandic": "átt",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "icelandic": "stríð",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "icelandic": "lá",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "icelandic": "gegn",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "icelandic": "mynstur",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "icelandic": "hægur",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "icelandic": "miðstöð",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "icelandic": "ást",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "icelandic": "maður",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "icelandic": "peningar",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "icelandic": "þjóna",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "icelandic": "birtist",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "icelandic": "vegum",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "icelandic": "kort",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "icelandic": "rigning",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "icelandic": "regla",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "icelandic": "stjórna",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "icelandic": "draga",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "icelandic": "kalt",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "icelandic": "tilkynning",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "icelandic": "rödd",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "icelandic": "orka",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "icelandic": "veiði",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "icelandic": "líklegt",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "icelandic": "rúm",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "icelandic": "bróðir",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "icelandic": "egg",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "icelandic": "ríða",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "icelandic": "klefi",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "icelandic": "trúa",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "icelandic": "kannski",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "icelandic": "velja",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "icelandic": "skyndileg",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "icelandic": "telja",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "icelandic": "veldi",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "icelandic": "ástæða",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "icelandic": "lengd",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "icelandic": "tákna",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "icelandic": "list",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "icelandic": "efni",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "icelandic": "svæði",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "icelandic": "stærð",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "icelandic": "breytileg",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "icelandic": "setjast",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "icelandic": "tala",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "icelandic": "þyngd",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "icelandic": "almennt",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "icelandic": "ís",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "icelandic": "mál",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "icelandic": "hring",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "icelandic": "par",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "icelandic": "meðal annars",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "icelandic": "skipta",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "icelandic": "sérhljóða",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "icelandic": "fannst",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "icelandic": "stóra",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "icelandic": "bolti",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "icelandic": "enn",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "icelandic": "bylgja",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "icelandic": "falla",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "icelandic": "hjarta",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "icelandic": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "icelandic": "staðar",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "icelandic": "þungur",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "icelandic": "dans",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "icelandic": "vél",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "icelandic": "staða",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "icelandic": "armur",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "icelandic": "breiður",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "icelandic": "sigla",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "icelandic": "efni",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "icelandic": "brot",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "icelandic": "skógur",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "icelandic": "sitja",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "icelandic": "kapp",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "icelandic": "glugga",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "icelandic": "verslun",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "icelandic": "sumar",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "icelandic": "lest",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "icelandic": "sofa",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "icelandic": "sanna",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "icelandic": "Lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "icelandic": "fótur",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "icelandic": "æfing",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "icelandic": "vegg",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "icelandic": "afli",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "icelandic": "fjall",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "icelandic": "óska",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "icelandic": "himinn",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "icelandic": "borð",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "icelandic": "gleði",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "icelandic": "vetur",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "icelandic": "Sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "icelandic": "skrifað",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "icelandic": "villtur",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "icelandic": "tæki",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "icelandic": "haldið",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "icelandic": "gler",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "icelandic": "gras",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "icelandic": "kýr",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "icelandic": "starf",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "icelandic": "brún",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "icelandic": "skilti",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "icelandic": "heimsókn",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "icelandic": "fortíð",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "icelandic": "mjúkur",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "icelandic": "gaman",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "icelandic": "björt",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "icelandic": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "icelandic": "veðrið",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "icelandic": "mánuði",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "icelandic": "milljónir",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "icelandic": "bera",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "icelandic": "ljúka",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "icelandic": "hamingjusamur",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "icelandic": "vona",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "icelandic": "blóm",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "icelandic": "klæða",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "icelandic": "undarlegt",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "icelandic": "farinn",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "icelandic": "verslun",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "icelandic": "lag",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "icelandic": "ferð",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "icelandic": "skrifstofa",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "icelandic": "fá",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "icelandic": "róður",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "icelandic": "munni",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "icelandic": "nákvæm",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "icelandic": "tákn",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "icelandic": "deyja",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "icelandic": "amk",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "icelandic": "vandræði",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "icelandic": "óp",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "icelandic": "nema",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "icelandic": "skrifaði",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "icelandic": "fræ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "icelandic": "tónn",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "icelandic": "ganga",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "icelandic": "benda",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "icelandic": "hreinn",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "icelandic": "brjóta",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "icelandic": "konan",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "icelandic": "garð",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "icelandic": "rísa",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "icelandic": "slæmt",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "icelandic": "blása",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "icelandic": "olía",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "icelandic": "blóð",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "icelandic": "snerta",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "icelandic": "óx",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "icelandic": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "icelandic": "blanda",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "icelandic": "lið",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "icelandic": "vír",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "icelandic": "kostnaður",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "icelandic": "missti",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "icelandic": "brúnn",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "icelandic": "klæðast",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "icelandic": "garður",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "icelandic": "jafnt",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "icelandic": "send",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "icelandic": "velja",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "icelandic": "féll",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "icelandic": "passa",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "icelandic": "rennsli",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "icelandic": "sanngjörn",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "icelandic": "banka",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "icelandic": "safna",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "icelandic": "vista",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "icelandic": "stjórn",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "icelandic": "aukastaf",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "icelandic": "eyra",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "icelandic": "annað",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "icelandic": "alveg",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "icelandic": "braut",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "icelandic": "mál",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "icelandic": "miðja",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "icelandic": "drepa",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "icelandic": "sonur",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "icelandic": "Lake",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "icelandic": "stund",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "icelandic": "mælikvarði",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "icelandic": "hávær",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "icelandic": "vor",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "icelandic": "fylgjast",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "icelandic": "barn",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "icelandic": "beint",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "icelandic": "samsvari",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "icelandic": "þjóð",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "icelandic": "orðabók",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "icelandic": "mjólk",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "icelandic": "hraða",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "icelandic": "aðferð",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "icelandic": "orgel",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "icelandic": "borga",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "icelandic": "aldur",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "icelandic": "kafla",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "icelandic": "mætas",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "icelandic": "ský",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "icelandic": "óvart",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "icelandic": "rólegur",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "icelandic": "steinn",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "icelandic": "pínulítill",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "icelandic": "klifra",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "icelandic": "kaldur",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "icelandic": "hönnun",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "icelandic": "léleg",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "icelandic": "mikið",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "icelandic": "tilraun",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "icelandic": "botn",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "icelandic": "lykill",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "icelandic": "járn",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "icelandic": "einn",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "icelandic": "stafur",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "icelandic": "íbúð",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "icelandic": "tuttugu",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "icelandic": "húð",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "icelandic": "bros",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "icelandic": "aukning",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "icelandic": "holu",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "icelandic": "hoppa",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "icelandic": "barn",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "icelandic": "átta",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "icelandic": "þorpinu",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "icelandic": "mæta",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "icelandic": "rót",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "icelandic": "kaupa",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "icelandic": "hækka",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "icelandic": "leysa",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "icelandic": "málmur",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "icelandic": "hvort",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "icelandic": "ýta",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "icelandic": "sjö",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "icelandic": "málsgrein",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "icelandic": "þriðja",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "icelandic": "skal",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "icelandic": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "icelandic": "hárið",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "icelandic": "lýsa",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "icelandic": "elda",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "icelandic": "hæð",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "icelandic": "annaðhvort",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "icelandic": "niðurstaðan",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "icelandic": "brenna",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "icelandic": "hæð",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "icelandic": "öruggur",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "icelandic": "köttur",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "icelandic": "öld",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "icelandic": "íhuga",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "icelandic": "tegund",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "icelandic": "lög",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "icelandic": "bita",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "icelandic": "Ströndin",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "icelandic": "Eintak",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "icelandic": "setning",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "icelandic": "hljóður",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "icelandic": "hæð",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "icelandic": "sandur",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "icelandic": "jarðvegi",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "icelandic": "rúlla",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "icelandic": "hiti",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "icelandic": "fingur",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "icelandic": "iðnaður",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "icelandic": "gildi",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "icelandic": "berjast",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "icelandic": "ljúga",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "icelandic": "slá",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "icelandic": "espa",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "icelandic": "eðlilegt",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "icelandic": "Skoða",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "icelandic": "vit",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "icelandic": "höfuðborg",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "icelandic": "mun ekki",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "icelandic": "stóll",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "icelandic": "hætta",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "icelandic": "ávöxtur",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "icelandic": "ríkur",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "icelandic": "þykkur",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "icelandic": "hermaður",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "icelandic": "ferli",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "icelandic": "starfa",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "icelandic": "æfa",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "icelandic": "aðskilin",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "icelandic": "erfitt",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "icelandic": "læknir",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "icelandic": "vinsamlegast",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "icelandic": "vernda",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "icelandic": "hádegi",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "icelandic": "uppskera",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "icelandic": "nútíma",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "icelandic": "þáttur",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "icelandic": "högg",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "icelandic": "nemandi",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "icelandic": "horn",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "icelandic": "aðila",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "icelandic": "framboð",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "icelandic": "sem",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "icelandic": "finna",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "icelandic": "hringur",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "icelandic": "eðli",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "icelandic": "skordýrum",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "icelandic": "veiddur",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "icelandic": "tímabil",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "icelandic": "benda",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "icelandic": "útvarp",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "icelandic": "talaði",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "icelandic": "atóm",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "icelandic": "manna",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "icelandic": "saga",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "icelandic": "áhrif",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "icelandic": "rafmagns",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "icelandic": "búast",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "icelandic": "bein",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "icelandic": "járnbrautum",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "icelandic": "ímynda",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "icelandic": "veita",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "icelandic": "sammála",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "icelandic": "þannig",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "icelandic": "blíður",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "icelandic": "kona",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "icelandic": "skipstjórinn",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "icelandic": "giska",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "icelandic": "nauðsynlegt",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "icelandic": "skarpur",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "icelandic": "væng",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "icelandic": "búa",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "icelandic": "nágranni",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "icelandic": "þvo",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "icelandic": "kylfu",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "icelandic": "fremur",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "icelandic": "fólkið",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "icelandic": "korn",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "icelandic": "bera",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "icelandic": "kvæði",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "icelandic": "band",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "icelandic": "bjalla",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "icelandic": "ráðast",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "icelandic": "kjöt",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "icelandic": "nudda",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "icelandic": "rör",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "icelandic": "frægur",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "icelandic": "dalur",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "icelandic": "straum",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "icelandic": "ótti",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "icelandic": "sjón",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "icelandic": "þunnur",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "icelandic": "þríhyrningur",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "icelandic": "reikistjarna",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "icelandic": "drífa",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "icelandic": "æðstu",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "icelandic": "nýlenda",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "icelandic": "klukka",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "icelandic": "minn",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "icelandic": "binda",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "icelandic": "sláðu",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "icelandic": "meiriháttar",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "icelandic": "ferskur",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "icelandic": "leita",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "icelandic": "senda",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "icelandic": "gulur",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "icelandic": "byssu",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "icelandic": "leyfa",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "icelandic": "prenta",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "icelandic": "dauður",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "icelandic": "blettur",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "icelandic": "eyðimörk",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "icelandic": "föt",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "icelandic": "núverandi",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "icelandic": "lyfta",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "icelandic": "hækkaði",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "icelandic": "koma",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "icelandic": "húsbóndi",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "icelandic": "lag",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "icelandic": "foreldri",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "icelandic": "Fjaran",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "icelandic": "deild",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "icelandic": "blað",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "icelandic": "efni",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "icelandic": "favor",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "icelandic": "tengja",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "icelandic": "Post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "icelandic": "eyða",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "icelandic": "hljómurinn",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "icelandic": "feitur",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "icelandic": "glaður",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "icelandic": "upprunalega",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "icelandic": "hlut",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "icelandic": "stöð",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "icelandic": "pabbi",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "icelandic": "brauð",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "icelandic": "ákæra",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "icelandic": "réttur",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "icelandic": "Bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "icelandic": "tilboð",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "icelandic": "hluti",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "icelandic": "þræll",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "icelandic": "önd",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "icelandic": "augnablik",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "icelandic": "markaður",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "icelandic": "gráðu",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "icelandic": "byggja",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "icelandic": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "icelandic": "kæri",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "icelandic": "óvinurinn",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "icelandic": "svara",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "icelandic": "drykkur",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "icelandic": "stað",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "icelandic": "stuðningur",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "icelandic": "ræðu",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "icelandic": "náttúran",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "icelandic": "svið",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "icelandic": "gufu",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "icelandic": "hreyfing",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "icelandic": "Slóðin",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "icelandic": "fljótandi",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "icelandic": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "icelandic": "þýddi",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "icelandic": "stuðullinn",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "icelandic": "tennur",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "icelandic": "skel",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "icelandic": "háls",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "icelandic": "súrefni",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "icelandic": "sykur",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "icelandic": "dauða",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "icelandic": "nokkuð",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "icelandic": "kunnátta",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "icelandic": "konur",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "icelandic": "árstíð",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "icelandic": "lausn",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "icelandic": "segull",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "icelandic": "silfur",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "icelandic": "þakka",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "icelandic": "útibú",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "icelandic": "Leikurinn",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "icelandic": "viðskeyti",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "icelandic": "sérstaklega",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "icelandic": "mynd",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "icelandic": "hræddur",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "icelandic": "gríðarstór",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "icelandic": "systir",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "icelandic": "stál",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "icelandic": "ræða",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "icelandic": "áfram",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "icelandic": "svipað",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "icelandic": "leiðbeina",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "icelandic": "reynsla",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "icelandic": "skora",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "icelandic": "epli",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "icelandic": "keypti",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "icelandic": "leiddi",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "icelandic": "bik",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "icelandic": "frakki",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "icelandic": "massi",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "icelandic": "kort",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "icelandic": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "icelandic": "reipi",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "icelandic": "miði",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "icelandic": "vinna",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "icelandic": "draumur",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "icelandic": "kvöld",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "icelandic": "ástand",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "icelandic": "fæða",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "icelandic": "tól",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "icelandic": "alls",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "icelandic": "undirstöðu",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "icelandic": "lykt",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "icelandic": "Dalurinn",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "icelandic": "né",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "icelandic": "tvöfaldur",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "icelandic": "sæti",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "icelandic": "áfram",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "icelandic": "blokk",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "icelandic": "mynd",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "icelandic": "hatt",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "icelandic": "selja",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "icelandic": "velgengni",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "icelandic": "fyrirtæki",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "icelandic": "draga",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "icelandic": "atburður",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "icelandic": "einkum",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "icelandic": "samningur",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "icelandic": "synda",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "icelandic": "tíma",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "icelandic": "fjær",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "icelandic": "kona",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "icelandic": "skór",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "icelandic": "öxl",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "icelandic": "breiða",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "icelandic": "raða",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "icelandic": "Tjaldvagnar",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "icelandic": "finna",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "icelandic": "bómull",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "icelandic": "Fædd",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "icelandic": "ákvarða",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "icelandic": "lítri",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "icelandic": "níu",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "icelandic": "vörubíll",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "icelandic": "hávaði",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "icelandic": "stigi",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "icelandic": "tækifæri",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "icelandic": "safna",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "icelandic": "búð",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "icelandic": "teygja",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "icelandic": "kasta",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "icelandic": "skína",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "icelandic": "eign",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "icelandic": "dálki",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "icelandic": "sameind",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "icelandic": "velja",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "icelandic": "rangt",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "icelandic": "grá",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "icelandic": "endurtaka",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "icelandic": "krefjast",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "icelandic": "breið",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "icelandic": "undirbúa",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "icelandic": "saltið",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "icelandic": "nef",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "icelandic": "fleirtölu",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "icelandic": "reiði",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "icelandic": "krafa",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "icelandic": "heimsálfu",
+        "english": "continent"
+    }
+]

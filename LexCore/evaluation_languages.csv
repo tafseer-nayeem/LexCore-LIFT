@@ -1,0 +1,54 @@
+iso3,language,family,script,resource
+arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High
+eus,Basque,Isolate,Latn,High
+ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid
+mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low
+ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low
+nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low
+dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid
+nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High
+fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid
+fin,Finnish,Uralic > Finnic,Latn,Mid
+fra,French,Indo-European > Italic > Romance,Latn,High
+deu,German,Indo-European > Germanic > West Germanic,Latn,High
+ell,Greek,Indo-European > Hellenic,Grek,Mid
+guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low
+hat,Haitian Creole,Creole > French-based,Latn,Low
+hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low
+hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High
+hun,Hungarian,Uralic > Ugric,Latn,High
+ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low
+ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid
+gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low
+ita,Italian,Indo-European > Italic > Romance,Latn,High
+jpn,Japanese,Japonic,Jpan,High
+jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low
+kan,Kannada,Dravidian > South Dravidian,Knda,Low
+kor,Korean,Koreanic,Kore,Mid
+kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low
+lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid
+mal,Malayalam,Dravidian > South Dravidian,Mlym,Low
+mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low
+fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High
+pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High
+por,Portuguese,Indo-European > Italic > Romance,Latn,High
+pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low
+rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High
+srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid
+sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low
+snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low
+sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low
+som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low
+spa,Spanish,Indo-European > Italic > Romance,Latn,High
+sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low
+swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High
+tam,Tamil,Dravidian > South Dravidian,Taml,Mid
+tel,Telugu,Dravidian > South Central Dravidian,Telu,Low
+tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid
+tur,Turkish,Turkic > Oghuz,Latn,High
+ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid
+urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid
+vie,Vietnamese,Austroasiatic > Vietic,Latn,High
+xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low
+yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low
+zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low

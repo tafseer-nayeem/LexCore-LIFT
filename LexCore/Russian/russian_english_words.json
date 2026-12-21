@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "russian": "как",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "russian": "Я",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "russian": "его",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "russian": "что",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "russian": "он",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "russian": "было",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "russian": "для",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "russian": "на",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "russian": "являются",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "russian": "с",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "russian": "они",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "russian": "быть",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "russian": "в",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "russian": "один",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "russian": "иметь",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "russian": "это",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "russian": "от",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "russian": "по",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "russian": "горячий",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "russian": "слово",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "russian": "но",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "russian": "что",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "russian": "некоторые",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "russian": "является",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "russian": "это",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "russian": "вы",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "russian": "или",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "russian": "было",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "russian": "площадь",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "russian": "из",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "russian": "гора",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "russian": "и",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "russian": "основной",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "russian": "взял",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "russian": "мы",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "russian": "может",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "russian": "из",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "russian": "другой",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "russian": "были",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "russian": "который",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "russian": "сделать",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "russian": "их",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "russian": "время",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "russian": "если",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "russian": "будет",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "russian": "как",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "russian": "указанный",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "russian": "назад",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "russian": "каждый",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "russian": "сказать",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "russian": "делает",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "russian": "набор",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "russian": "три",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "russian": "хочу",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "russian": "воздух",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "russian": "хорошо",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "russian": "также",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "russian": "играть",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "russian": "небольшой",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "russian": "конец",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "russian": "положить",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "russian": "домой",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "russian": "читать",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "russian": "рука",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "russian": "порт",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "russian": "большой",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "russian": "заклинание",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "russian": "добавлять",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "russian": "даже",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "russian": "земля",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "russian": "здесь",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "russian": "должны",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "russian": "большой",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "russian": "высокий",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "russian": "такие",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "russian": "следовать",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "russian": "акт",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "russian": "почему",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "russian": "спросите",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "russian": "люди",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "russian": "изменение",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "russian": "пошел",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "russian": "свет",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "russian": "вид",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "russian": "от",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "russian": "нуждаться",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "russian": "дом",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "russian": "картинка",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "russian": "пытаться",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "russian": "нам",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "russian": "снова",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "russian": "животных",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "russian": "точка",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "russian": "мать",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "russian": "мир",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "russian": "около",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "russian": "строить",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "russian": "самостоятельно",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "russian": "земля",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "russian": "отец",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "russian": "любой",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "russian": "новый",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "russian": "работа",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "russian": "часть",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "russian": "принимать",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "russian": "получать",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "russian": "место",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "russian": "сделал",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "russian": "жить",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "russian": "где",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "russian": "после",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "russian": "назад",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "russian": "немного",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "russian": "только",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "russian": "круглый",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "russian": "человек",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "russian": "год",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "russian": "пришел",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "russian": "шоу",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "russian": "каждый",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "russian": "хорошее",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "russian": "меня",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "russian": "давать",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "russian": "наш",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "russian": "под",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "russian": "название",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "russian": "очень",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "russian": "через",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "russian": "просто",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "russian": "форма",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "russian": "приговор",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "russian": "большой",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "russian": "думать",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "russian": "сказать",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "russian": "помощь",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "russian": "низкий",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "russian": "линия",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "russian": "отличаются",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "russian": "поворот",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "russian": "причиной",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "russian": "много",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "russian": "означать",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "russian": "до",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "russian": "движение",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "russian": "право",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "russian": "мальчик",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "russian": "старый",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "russian": "слишком",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "russian": "же",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "russian": "она",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "russian": "все",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "russian": "там",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "russian": "когда",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "russian": "вверх",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "russian": "использование",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "russian": "ваш",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "russian": "способ",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "russian": "о",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "russian": "многие",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "russian": "затем",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "russian": "их",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "russian": "запись",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "russian": "бы",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "russian": "подобно",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "russian": "так",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "russian": "эти",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "russian": "ее",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "russian": "долго",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "russian": "сделать",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "russian": "вещь",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "russian": "посмотреть",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "russian": "его",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "russian": "два",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "russian": "имеет",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "russian": "искать",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "russian": "еще",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "russian": "день",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "russian": "мог",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "russian": "идти",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "russian": "приходят",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "russian": "сделал",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "russian": "число",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "russian": "звук",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "russian": "нет",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "russian": "наиболее",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "russian": "люди",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "russian": "мой",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "russian": "над",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "russian": "знать",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "russian": "вода",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "russian": "чем",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "russian": "вызов",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "russian": "первый",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "russian": "кто",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "russian": "может",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "russian": "вниз",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "russian": "сторона",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "russian": "был",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "russian": "сейчас",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "russian": "находить",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "russian": "руководитель",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "russian": "стоять",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "russian": "самостоятельно",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "russian": "страница",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "russian": "должны",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "russian": "страна",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "russian": "найдено",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "russian": "ответ",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "russian": "школа",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "russian": "расти",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "russian": "исследование",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "russian": "еще",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "russian": "учиться",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "russian": "завод",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "russian": "крышка",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "russian": "еда",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "russian": "солнце",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "russian": "четыре",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "russian": "между",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "russian": "состояние",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "russian": "держать",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "russian": "глаз",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "russian": "никогда не",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "russian": "Последнее",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "russian": "позволять",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "russian": "мысль",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "russian": "город",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "russian": "дерево",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "russian": "пересекают",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "russian": "ферма",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "russian": "трудно",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "russian": "начало",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "russian": "мощи",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "russian": "история",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "russian": "пила",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "russian": "далеко",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "russian": "море",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "russian": "привлечь",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "russian": "слева",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "russian": "поздно",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "russian": "запустить",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "russian": "не",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "russian": "в то время как",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "russian": "нажмите",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "russian": "близко",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "russian": "ночь",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "russian": "реальный",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "russian": "жизнь",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "russian": "несколько",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "russian": "к северу",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "russian": "книга",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "russian": "нести",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "russian": "взял",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "russian": "наука",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "russian": "есть",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "russian": "номер",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "russian": "друг",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "russian": "начал",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "russian": "идея",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "russian": "рыба",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "russian": "гора",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "russian": "остановить",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "russian": "раз",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "russian": "база",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "russian": "слышать",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "russian": "лошадь",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "russian": "вырезать",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "russian": "уверен",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "russian": "смотреть",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "russian": "цвет",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "russian": "лицо",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "russian": "дерево",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "russian": "основной",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "russian": "открыт",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "russian": "кажется",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "russian": "вместе",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "russian": "следующий",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "russian": "белый",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "russian": "дети",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "russian": "начать",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "russian": "получил",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "russian": "ходить",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "russian": "пример",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "russian": "легкость",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "russian": "бумага",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "russian": "группа",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "russian": "всегда",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "russian": "музыка",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "russian": "тех,",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "russian": "как",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "russian": "знак",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "russian": "часто",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "russian": "письмо",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "russian": "до",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "russian": "км",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "russian": "река",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "russian": "автомобиль",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "russian": "футов",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "russian": "уход",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "russian": "Второй",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "russian": "достаточно",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "russian": "равнина",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "russian": "девушка",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "russian": "обычно",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "russian": "молодой",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "russian": "готовый",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "russian": "выше",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "russian": "когда-либо",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "russian": "красный",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "russian": "список",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "russian": "хотя",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "russian": "чувствовать",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "russian": "разговор",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "russian": "птица",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "russian": "скоро",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "russian": "тело",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "russian": "собака",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "russian": "семья",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "russian": "прямой",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "russian": "представляют",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "russian": "оставить",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "russian": "песня",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "russian": "измерять",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "russian": "дверь",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "russian": "продукт",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "russian": "черный",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "russian": "короткая",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "russian": "цифра",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "russian": "класс",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "russian": "ветер",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "russian": "вопрос",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "russian": "произойдет",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "russian": "полная",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "russian": "корабль",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "russian": "площадь",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "russian": "половина",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "russian": "рок",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "russian": "порядок",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "russian": "огонь",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "russian": "юг",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "russian": "проблема",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "russian": "кусок",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "russian": "сказал",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "russian": "знал",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "russian": "проходить",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "russian": "с",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "russian": "топ",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "russian": "весь",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "russian": "король",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "russian": "улица",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "russian": "дюйм",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "russian": "умножить",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "russian": "ничего",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "russian": "курс",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "russian": "оставаться",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "russian": "колеса",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "russian": "полный",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "russian": "сила",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "russian": "синий",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "russian": "объект",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "russian": "решать",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "russian": "поверхность",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "russian": "глубоко",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "russian": "луна",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "russian": "остров",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "russian": "фут",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "russian": "система",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "russian": "занято",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "russian": "тест",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "russian": "запись",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "russian": "лодка",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "russian": "общая",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "russian": "золото",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "russian": "возможно",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "russian": "самолет",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "russian": "вместо него",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "russian": "сухой",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "russian": "Интересно",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "russian": "смех",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "russian": "тыс",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "russian": "назад",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "russian": "побежал",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "russian": "проверять",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "russian": "игра",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "russian": "форма",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "russian": "приравнять",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "russian": "горячий",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "russian": "мисс",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "russian": "принес",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "russian": "тепло",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "russian": "снег",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "russian": "шина",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "russian": "приносить",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "russian": "да",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "russian": "удаленная",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "russian": "заполнить",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "russian": "восток",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "russian": "краска",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "russian": "язык",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "russian": "среди",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "russian": "блок",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "russian": "мощность",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "russian": "город",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "russian": "отлично",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "russian": "уверен",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "russian": "летать",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "russian": "падать",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "russian": "привести",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "russian": "крик",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "russian": "темно",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "russian": "машина",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "russian": "примечание",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "russian": "ждать",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "russian": "план",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "russian": "фигура",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "russian": "звезда",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "russian": "коробка",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "russian": "существительное",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "russian": "поле",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "russian": "остальные",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "russian": "верный",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "russian": "состоянии",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "russian": "фунт",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "russian": "сделано",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "russian": "красота",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "russian": "привод",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "russian": "стоял",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "russian": "содержать",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "russian": "передние",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "russian": "учить",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "russian": "неделя",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "russian": "окончательный",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "russian": "дал",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "russian": "зеленый",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "russian": "ой",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "russian": "быстро",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "russian": "развивать",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "russian": "океан",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "russian": "теплый",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "russian": "бесплатно",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "russian": "минут",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "russian": "сильный",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "russian": "специальный",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "russian": "ум",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "russian": "за",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "russian": "ясно",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "russian": "хвост",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "russian": "производить",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "russian": "факт",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "russian": "пространство",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "russian": "слышал",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "russian": "лучше",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "russian": "час",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "russian": "лучше",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "russian": "правда",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "russian": "во",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "russian": "сто",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "russian": "пять",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "russian": "запомнить",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "russian": "шаг",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "russian": "рано",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "russian": "удерживайте",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "russian": "запад",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "russian": "земля",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "russian": "интерес",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "russian": "достичь",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "russian": "быстро",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "russian": "глагол",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "russian": "петь",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "russian": "слушать",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "russian": "шесть",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "russian": "стол",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "russian": "поездки",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "russian": "меньше",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "russian": "утро",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "russian": "десять",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "russian": "простой",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "russian": "несколько",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "russian": "гласный",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "russian": "к",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "russian": "война",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "russian": "заложить",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "russian": "против",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "russian": "шаблон",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "russian": "медленно",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "russian": "центр",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "russian": "любовь",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "russian": "человек",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "russian": "деньги",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "russian": "служить",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "russian": "появляются",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "russian": "дорога",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "russian": "карта",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "russian": "дождь",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "russian": "правило",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "russian": "управлять",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "russian": "тянуть",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "russian": "холодный",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "russian": "уведомление",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "russian": "голос",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "russian": "энергия",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "russian": "охота",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "russian": "вероятный",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "russian": "кровать",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "russian": "брат",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "russian": "яйцо",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "russian": "поездка",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "russian": "клеток",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "russian": "верить",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "russian": "возможно,",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "russian": "выбрать",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "russian": "внезапный",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "russian": "считать",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "russian": "Квадратный",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "russian": "причина",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "russian": "длина",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "russian": "представлять",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "russian": "искусство",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "russian": "Заголовок",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "russian": "область",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "russian": "размер",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "russian": "меняться",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "russian": "урегулировать",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "russian": "говорить",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "russian": "вес",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "russian": "общий",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "russian": "лед",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "russian": "дело",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "russian": "круг",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "russian": "пара",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "russian": "включают",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "russian": "разделяй",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "russian": "слог",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "russian": "чувствовал",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "russian": "великий",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "russian": "мяч",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "russian": "еще",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "russian": "волна",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "russian": "падение",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "russian": "сердце",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "russian": "утра",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "russian": "присутствует",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "russian": "тяжелый",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "russian": "танец",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "russian": "двигатель",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "russian": "положение",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "russian": "рука",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "russian": "широкий",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "russian": "парус",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "russian": "материал",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "russian": "доля",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "russian": "лес",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "russian": "сидеть",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "russian": "гонка",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "russian": "окно",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "russian": "магазин",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "russian": "лето",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "russian": "поезд",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "russian": "сон",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "russian": "доказывать",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "russian": "одинокий",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "russian": "нога",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "russian": "упражнение",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "russian": "стена",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "russian": "улов",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "russian": "крепление",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "russian": "хотите",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "russian": "небо",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "russian": "доска",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "russian": "радость",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "russian": "зима",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "russian": "Сб",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "russian": "написанный",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "russian": "дикий",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "russian": "инструмент",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "russian": "хранится",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "russian": "стекло",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "russian": "трава",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "russian": "корова",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "russian": "работа",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "russian": "край",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "russian": "знак",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "russian": "визит",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "russian": "мимо",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "russian": "мягкая",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "russian": "весело",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "russian": "яркий",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "russian": "газа",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "russian": "погода",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "russian": "месяц",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "russian": "миллион",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "russian": "нести",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "russian": "отделка",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "russian": "счастливы",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "russian": "надеюсь",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "russian": "цветок",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "russian": "одевать",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "russian": "странный",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "russian": "ушел",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "russian": "торговля",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "russian": "мелодия",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "russian": "поездка",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "russian": "офис",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "russian": "получать",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "russian": "строка",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "russian": "рот",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "russian": "точный",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "russian": "символ",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "russian": "умереть",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "russian": "мере",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "russian": "беда",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "russian": "крик",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "russian": "кроме",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "russian": "писал",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "russian": "семян",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "russian": "тон",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "russian": "присоединиться",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "russian": "предложить",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "russian": "чистый",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "russian": "перерыв",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "russian": "леди",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "russian": "двор",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "russian": "подниматься",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "russian": "плохо",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "russian": "удар",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "russian": "масло",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "russian": "кровь",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "russian": "коснуться",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "russian": "выросла",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "russian": "цент",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "russian": "смешивать",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "russian": "команда",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "russian": "провод",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "russian": "Стоимость",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "russian": "потерянный",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "russian": "коричневый",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "russian": "носить",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "russian": "сад",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "russian": "равный",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "russian": "отправлено",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "russian": "выбирать",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "russian": "упал",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "russian": "соответствовать",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "russian": "течь",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "russian": "ярмарка",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "russian": "банк",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "russian": "собирать",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "russian": "сохранить",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "russian": "контроль",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "russian": "десятичной",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "russian": "ухо",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "russian": "еще",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "russian": "вполне",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "russian": "сломал",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "russian": "дело",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "russian": "средний",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "russian": "убивать",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "russian": "сын",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "russian": "озеро",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "russian": "момент",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "russian": "шкала",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "russian": "громко",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "russian": "весна",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "russian": "наблюдать",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "russian": "ребенок",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "russian": "прямо",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "russian": "согласный",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "russian": "нация",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "russian": "словарь",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "russian": "молоко",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "russian": "скорость",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "russian": "метод",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "russian": "орган",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "russian": "платить",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "russian": "возраст",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "russian": "раздел",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "russian": "платье",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "russian": "облако",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "russian": "сюрприз",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "russian": "тихо",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "russian": "камень",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "russian": "крошечный",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "russian": "подъем",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "russian": "круто",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "russian": "дизайн",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "russian": "бедный",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "russian": "много",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "russian": "эксперимент",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "russian": "снизу",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "russian": "ключ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "russian": "железо",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "russian": "один",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "russian": "палка",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "russian": "плоским",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "russian": "двадцать",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "russian": "кожа",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "russian": "улыбка",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "russian": "складка",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "russian": "отверстие",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "russian": "прыжок",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "russian": "ребенок",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "russian": "восемь",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "russian": "деревня",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "russian": "Знакомства",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "russian": "корень",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "russian": "купить",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "russian": "поднимать",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "russian": "решить",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "russian": "металла",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "russian": "ли",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "russian": "толчок",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "russian": "семь",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "russian": "пункт",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "russian": "третий",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "russian": "должен",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "russian": "ручные",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "russian": "волосы",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "russian": "описывать",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "russian": "повар",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "russian": "этаж",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "russian": "или",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "russian": "результат",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "russian": "сжечь",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "russian": "холм",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "russian": "сейф",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "russian": "кошка",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "russian": "век",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "russian": "рассматривать",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "russian": "Тип",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "russian": "закон",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "russian": "немного",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "russian": "побережье",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "russian": "копия",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "russian": "фраза",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "russian": "тихий",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "russian": "высокий",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "russian": "песок",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "russian": "почвы",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "russian": "рулон",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "russian": "температура",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "russian": "палец",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "russian": "промышленность",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "russian": "значение",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "russian": "борьба",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "russian": "ложь",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "russian": "бить",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "russian": "возбуждать",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "russian": "естественный",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "russian": "вид",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "russian": "смысл",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "russian": "капитал",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "russian": "не будет",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "russian": "стул",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "russian": "опасность",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "russian": "фрукты",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "russian": "богатые",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "russian": "толщиной",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "russian": "солдат",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "russian": "процесс",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "russian": "работать",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "russian": "практика",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "russian": "отдельный",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "russian": "трудный",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "russian": "врач",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "russian": "пожалуйста",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "russian": "защищать",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "russian": "полдень",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "russian": "урожай",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "russian": "современный",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "russian": "элемент",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "russian": "хит",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "russian": "студент",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "russian": "угол",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "russian": "партия",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "russian": "поставка",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "russian": "чьи",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "russian": "разместить",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "russian": "кольцо",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "russian": "характер",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "russian": "насекомое",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "russian": "пойманный",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "russian": "период",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "russian": "указывать",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "russian": "радио",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "russian": "говорил",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "russian": "атом",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "russian": "человек",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "russian": "история",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "russian": "эффект",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "russian": "электрический",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "russian": "ожидать",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "russian": "кость",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "russian": "железнодорожные",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "russian": "вообразить",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "russian": "обеспечить",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "russian": "соглашаться",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "russian": "таким образом",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "russian": "нежный",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "russian": "женщина",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "russian": "капитан",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "russian": "догадываться",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "russian": "необходимо",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "russian": "резкое",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "russian": "крыло",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "russian": "создавать",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "russian": "сосед",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "russian": "стирка",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "russian": "летучая мышь",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "russian": "а",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "russian": "толпа",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "russian": "кукуруза",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "russian": "сравнить",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "russian": "стихотворение",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "russian": "строка",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "russian": "колокол",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "russian": "зависеть",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "russian": "мясо",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "russian": "руб",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "russian": "трубка",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "russian": "известный",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "russian": "доллар",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "russian": "поток",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "russian": "страх",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "russian": "зрение",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "russian": "тонкий",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "russian": "треугольник",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "russian": "планета",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "russian": "спешить",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "russian": "главный",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "russian": "колония",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "russian": "часы",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "russian": "шахта",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "russian": "связать",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "russian": "введите",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "russian": "основным",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "russian": "свежий",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "russian": "поиск",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "russian": "отправить",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "russian": "желтый",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "russian": "пистолет",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "russian": "позволять",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "russian": "печать",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "russian": "мертвый",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "russian": "место",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "russian": "пустыня",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "russian": "костюм",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "russian": "ток",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "russian": "лифт",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "russian": "выросла",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "russian": "приходим",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "russian": "мастер",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "russian": "трек",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "russian": "родитель",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "russian": "берег",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "russian": "деление",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "russian": "лист",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "russian": "вещество",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "russian": "пользу",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "russian": "подключать",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "russian": "пост",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "russian": "провести",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "russian": "аккорд",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "russian": "жира",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "russian": "довольный",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "russian": "оригинальный",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "russian": "доля",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "russian": "станция",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "russian": "папа",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "russian": "хлеб",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "russian": "взимать",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "russian": "собственно",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "russian": "бар",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "russian": "предложение",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "russian": "сегмент",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "russian": "раб",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "russian": "утка",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "russian": "растворимый",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "russian": "рынок",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "russian": "степень",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "russian": "заселять",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "russian": "цыпленок",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "russian": "дорогой",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "russian": "враг",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "russian": "ответ",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "russian": "напиток",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "russian": "происходить",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "russian": "поддержка",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "russian": "речь",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "russian": "природа",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "russian": "диапазон",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "russian": "пара",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "russian": "движение",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "russian": "путь",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "russian": "жидкости",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "russian": "войти",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "russian": "означало",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "russian": "фактор",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "russian": "зубы",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "russian": "оболочка",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "russian": "шея",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "russian": "кислорода",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "russian": "сахар",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "russian": "смерть",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "russian": "довольно",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "russian": "умение",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "russian": "женщины",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "russian": "сезон",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "russian": "решение",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "russian": "магнит",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "russian": "серебро",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "russian": "спасибо",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "russian": "филиал",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "russian": "матч",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "russian": "суффикс",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "russian": "особенно",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "russian": "рис",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "russian": "боится",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "russian": "огромный",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "russian": "сестра",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "russian": "сталь",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "russian": "обсуждать",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "russian": "вперед",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "russian": "похожи",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "russian": "направлять",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "russian": "опыт",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "russian": "счет",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "russian": "яблоко",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "russian": "купленный",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "russian": "привело",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "russian": "шаг",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "russian": "пальто",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "russian": "масса",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "russian": "карта",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "russian": "полоса",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "russian": "веревка",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "russian": "скольжение",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "russian": "выиграть",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "russian": "мечтать",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "russian": "вечер",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "russian": "состояние",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "russian": "корма",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "russian": "инструмент",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "russian": "общий",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "russian": "основной",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "russian": "запах",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "russian": "долина",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "russian": "ни",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "russian": "двойной",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "russian": "сиденья",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "russian": "продолжать",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "russian": "блок",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "russian": "диаграмма",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "russian": "шляпа",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "russian": "продать",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "russian": "успех",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "russian": "компания",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "russian": "вычитать",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "russian": "мероприятие",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "russian": "частности",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "russian": "сделка",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "russian": "плавать",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "russian": "термин",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "russian": "напротив",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "russian": "жена",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "russian": "обуви",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "russian": "плечо",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "russian": "распространение",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "russian": "организовать",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "russian": "лагерь",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "russian": "изобретать",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "russian": "хлопок",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "russian": "родившийся",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "russian": "определять",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "russian": "кварта",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "russian": "девять",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "russian": "грузовик",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "russian": "шум",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "russian": "уровень",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "russian": "шанс",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "russian": "собирать",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "russian": "магазин",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "russian": "протяжение",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "russian": "бросать",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "russian": "блеск",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "russian": "имущество",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "russian": "колонка",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "russian": "молекула",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "russian": "выбирать",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "russian": "неправильно",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "russian": "серый",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "russian": "повторение",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "russian": "требовать",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "russian": "широкий",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "russian": "подготовить",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "russian": "соль",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "russian": "нос",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "russian": "множественное",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "russian": "гнев",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "russian": "претензии",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "russian": "континент",
+        "english": "continent"
+    }
+]

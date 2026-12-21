@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "pashto": "په توګه",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "pashto": "زه",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "pashto": "د هغه د",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "pashto": "چې",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "pashto": "هغه",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "pashto": "وه",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "pashto": "لپاره",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "pashto": "په",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "pashto": "دي",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "pashto": "سره",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "pashto": "دوی",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "pashto": "وي",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "pashto": "په",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "pashto": "یو",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "pashto": "لري",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "pashto": "دې",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "pashto": "له",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "pashto": "له خوا",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "pashto": "ګرم",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "pashto": "کلمه",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "pashto": "خو",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "pashto": "څه",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "pashto": "يو شمېر",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "pashto": "ده",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "pashto": "دا",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "pashto": "تاسو",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "pashto": "او یا",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "pashto": "وو",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "pashto": "د",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "pashto": "د",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "pashto": "ته",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "pashto": "او",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "pashto": "یو",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "pashto": "په",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "pashto": "موږ",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "pashto": "کولای شي",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "pashto": "څخه",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "pashto": "نور",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "pashto": "وو",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "pashto": "چې",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "pashto": "نه",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "pashto": "د هغوی",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "pashto": "وخت",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "pashto": "که",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "pashto": "به",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "pashto": "څه ډول",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "pashto": "وويل",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "pashto": "یو",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "pashto": "د هر",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "pashto": "ته ووايي",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "pashto": "کوي",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "pashto": "ټولګه",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "pashto": "درې",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "pashto": "غواړي",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "pashto": "د هوا",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "pashto": "ښه",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "pashto": "هم",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "pashto": "ولوبوي",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "pashto": "د وړو",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "pashto": "پای",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "pashto": "کړي",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "pashto": "کور",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "pashto": "پاتې برخه",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "pashto": "د لاس",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "pashto": "بندر",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "pashto": "لوی",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "pashto": "په ډاګه",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "pashto": "اضافه",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "pashto": "آن",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "pashto": "د ځمکې",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "pashto": "دلته",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "pashto": "بايد",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "pashto": "لوی",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "pashto": "د لوړ",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "pashto": "ډول",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "pashto": "تعقيب",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "pashto": "عمل",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "pashto": "ولې",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "pashto": "پوښتنه",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "pashto": "نارينه",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "pashto": "بدلون",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "pashto": "لاړل",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "pashto": "رڼا",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "pashto": "ډول",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "pashto": "پړاو",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "pashto": "ته اړتیا لري",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "pashto": "کور",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "pashto": "انځور",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "pashto": "هڅه",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "pashto": "موږ",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "pashto": "بيا",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "pashto": "د څارويو",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "pashto": "ټکی",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "pashto": "مور",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "pashto": "نړۍ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "pashto": "ته نږدې",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "pashto": "د جوړولو",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "pashto": "ځان",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "pashto": "ځمکه",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "pashto": "پلار",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "pashto": "کوم",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "pashto": "نوي",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "pashto": "د کار",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "pashto": "برخه",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "pashto": "واخلي",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "pashto": "تر لاسه",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "pashto": "ځای",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "pashto": "کړې",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "pashto": "ژوند",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "pashto": "هلته",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "pashto": "وروسته",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "pashto": "بېرته",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "pashto": "لږ",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "pashto": "یوازې",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "pashto": "پړاو",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "pashto": "سړي",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "pashto": "کال",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "pashto": "راغلل",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "pashto": "خپرونه",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "pashto": "هر",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "pashto": "ښه",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "pashto": "ما",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "pashto": "ورکړي",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "pashto": "زموږ",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "pashto": "لاندې",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "pashto": "نوم",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "pashto": "ډېر",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "pashto": "له لارې د",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "pashto": "يوازې د",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "pashto": "فورمه",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "pashto": "سزا",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "pashto": "غوره",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "pashto": "فکر",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "pashto": "وايي",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "pashto": "مرسته",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "pashto": "ټيټ",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "pashto": "خط",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "pashto": "توپير لري",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "pashto": "وار",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "pashto": "لامل",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "pashto": "څومره",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "pashto": "مانا",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "pashto": "مخکې له",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "pashto": "حرکت",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "pashto": "حق",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "pashto": "هلک",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "pashto": "زاړه",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "pashto": "هم",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "pashto": "ورته",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "pashto": "هغې",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "pashto": "ټول",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "pashto": "هلته",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "pashto": "كله",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "pashto": "پورې",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "pashto": "استعمال",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "pashto": "ستاسو",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "pashto": "لاره",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "pashto": "په اړه",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "pashto": "ډېرو",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "pashto": "نو",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "pashto": "د هغوی",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "pashto": "ولیکي",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "pashto": "به",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "pashto": "په شان",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "pashto": "نو",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "pashto": "د دغو",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "pashto": "د هغې",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "pashto": "اوږد",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "pashto": "لپاره",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "pashto": "خبره",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "pashto": "وګورئ",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "pashto": "هغه",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "pashto": "دوه",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "pashto": "لري",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "pashto": "وګورو",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "pashto": "نور",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "pashto": "ورځ",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "pashto": "کولی",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "pashto": "ته لاړ",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "pashto": "راځي",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "pashto": "وکړل",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "pashto": "شمیر",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "pashto": "غږ",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "pashto": "نه",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "pashto": "تر ټولو",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "pashto": "خلک",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "pashto": "زما د",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "pashto": "له",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "pashto": "پوه",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "pashto": "د اوبو د",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "pashto": "په پرتله",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "pashto": "غوښتنې",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "pashto": "لومړی",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "pashto": "چې",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "pashto": "می",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "pashto": "ښکته",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "pashto": "اړخ",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "pashto": "شوي",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "pashto": "اوس",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "pashto": "پیدا",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "pashto": "مشر",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "pashto": "ولاړ",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "pashto": "خپل",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "pashto": "مخ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "pashto": "بايد",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "pashto": "هیواد",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "pashto": "وموندل شول",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "pashto": "ځواب",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "pashto": "د ښوونځي",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "pashto": "وده",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "pashto": "مطالعه",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "pashto": "تر اوسه",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "pashto": "زده",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "pashto": "د نبات د",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "pashto": "پوښ",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "pashto": "د خوړو",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "pashto": "لمر",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "pashto": "څلور",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "pashto": "تر منځ د",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "pashto": "د دولت",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "pashto": "وساتي",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "pashto": "د سترګو",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "pashto": "هيڅکله",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "pashto": "تیر",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "pashto": "اجازه",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "pashto": "فکر",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "pashto": "ښار",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "pashto": "ونې",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "pashto": "واوړي",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "pashto": "فارم",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "pashto": "سخت",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "pashto": "پیل",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "pashto": "ښایي",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "pashto": "کيسه",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "pashto": "د اره",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "pashto": "تر اوسه",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "pashto": "د بحر",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "pashto": "رسم",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "pashto": "پاتې",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "pashto": "په وروستيو",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "pashto": "د دويم پړاو",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "pashto": "نه",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "pashto": "په داسې حال کې",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "pashto": "مطبوعاتي",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "pashto": "نژدې",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "pashto": "شپه",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "pashto": "اصلي",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "pashto": "ژوند",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "pashto": "څو",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "pashto": "شمال",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "pashto": "کتاب",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "pashto": "ترسره کړي",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "pashto": "کړ",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "pashto": "ساینس",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "pashto": "خورئ",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "pashto": "کوټه",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "pashto": "دوست",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "pashto": "پیل",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "pashto": "مفکوره",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "pashto": "کبان",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "pashto": "د غره",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "pashto": "درېدل",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "pashto": "یوځل",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "pashto": "اډه",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "pashto": "ډرا",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "pashto": "آس",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "pashto": "پري",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "pashto": "ډاډه",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "pashto": "د لیدو لپاره",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "pashto": "رنګ",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "pashto": "مخ",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "pashto": "د لرګيو",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "pashto": "اصلي",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "pashto": "دابرخه",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "pashto": "داسې ښکاري،",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "pashto": "په ګډه",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "pashto": "بل",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "pashto": "سپین",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "pashto": "ماشومان",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "pashto": "پيل كيدل؛ شروع كيدل: او چنېدل، راوتل",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "pashto": "ترلاسه کړ",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "pashto": "مزل",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "pashto": "مثال په توګه",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "pashto": "تسکين",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "pashto": "کاغذ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "pashto": "ډله",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "pashto": "تل",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "pashto": "موسيقي",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "pashto": "د هغو",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "pashto": "د دواړو",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "pashto": "نښه",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "pashto": "زياتره",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "pashto": "لیک",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "pashto": "تر",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "pashto": "مایلو",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "pashto": "د سيند",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "pashto": "موټر",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "pashto": "په پښو",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "pashto": "د پاملرنې",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "pashto": "دوهم",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "pashto": "کافي",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "pashto": "Plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "pashto": "نجلۍ",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "pashto": "د معمول",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "pashto": "ځوان",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "pashto": "چمتو",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "pashto": "پورته",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "pashto": "هر وخت",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "pashto": "سور",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "pashto": "لست",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "pashto": "که څه هم",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "pashto": "احساس",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "pashto": "خبرې اترې",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "pashto": "د مرغانو د",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "pashto": "ژر",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "pashto": "د بدن",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "pashto": "سپی",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "pashto": "کورنۍ",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "pashto": "مستقیم",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "pashto": "پېښوي",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "pashto": "ووځي",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "pashto": "سندره",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "pashto": "د اندازه کولو",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "pashto": "دروازه",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "pashto": "د محصول",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "pashto": "تور",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "pashto": "لنډ",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "pashto": "شمیر",
+        "english": "number"
+    },
+    {
+        "number": 329,
+        "pashto": "ټولګي",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "pashto": "د باد",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "pashto": "پوښتنه",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "pashto": "پېښ",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "pashto": "بشپړ",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "pashto": "کښتۍ",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "pashto": "په سيمه کې",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "pashto": "نيمايي",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "pashto": "ګټ",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "pashto": "نظم",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "pashto": "د اور",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "pashto": "سویل",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "pashto": "ستونزه",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "pashto": "ټوټه",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "pashto": "وويل",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "pashto": "پوهېدل",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "pashto": "پاس",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "pashto": "راهیسې",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "pashto": "سر",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "pashto": "ټول",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "pashto": "پاچا",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "pashto": "سړک",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "pashto": "انچ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "pashto": "ضربوي",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "pashto": "هيڅ",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "pashto": "کورس",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "pashto": "پاتې شي",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "pashto": "څرخ",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "pashto": "بشپړ",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "pashto": "ځواک",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "pashto": "آبي",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "pashto": "څيز",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "pashto": "پریکړه",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "pashto": "سطحي",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "pashto": "ژور",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "pashto": "سپوږمۍ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "pashto": "ټاپو",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "pashto": "پښه",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "pashto": "سيستم",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "pashto": "بوخت",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "pashto": "ازموینه",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "pashto": "ریکارډ",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "pashto": "کښتۍ",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "pashto": "عام",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "pashto": "د سرو زرو",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "pashto": "د امکان",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "pashto": "الوتکه",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "pashto": "په عوض",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "pashto": "وچ",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "pashto": "حيران",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "pashto": "خندا",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "pashto": "زره",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "pashto": "وړاندې",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "pashto": "په منډه",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "pashto": "وګورئ",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "pashto": "لوبه",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "pashto": "بڼه",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "pashto": "بللای شي",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "pashto": "ګرم",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "pashto": "ابۍ",
+        "english": "lady"
+    },
+    {
+        "number": 389,
+        "pashto": "راوړل",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "pashto": "تودوخه",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "pashto": "واوره",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "pashto": "د ټايرونو",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "pashto": "راولي",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "pashto": "هو",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "pashto": "لرې",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "pashto": "ډکه",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "pashto": "ختيځ",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "pashto": "انځورګري",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "pashto": "ژبه",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "pashto": "په منځ کې",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "pashto": "واحد",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "pashto": "قدرت",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "pashto": "ښار",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "pashto": "ښه",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "pashto": "د ځانګړو",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "pashto": "د الوتلو",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "pashto": "راځي",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "pashto": "لامل",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "pashto": "ژړا",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "pashto": "تياره",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "pashto": "ماشين",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "pashto": "یادښت",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "pashto": "انتظار",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "pashto": "پلان",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "pashto": "رقم",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "pashto": "ستوري",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "pashto": "د صندوق",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "pashto": "اسم",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "pashto": "برخه",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "pashto": "پاتې",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "pashto": "صحيح",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "pashto": "کولای",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "pashto": "پونډ",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "pashto": "ترسره",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "pashto": "ښکلا",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "pashto": "ډرایو",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "pashto": "ولاړ",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "pashto": "لري",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "pashto": "مخ",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "pashto": "درس",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "pashto": "اونۍ",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "pashto": "وروستۍ",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "pashto": "ورکړه",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "pashto": "شین",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "pashto": "اوه!",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "pashto": "د چټک",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "pashto": "وده",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "pashto": "سمندرونو",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "pashto": "تاوده",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "pashto": "وړيا",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "pashto": "دقیقې",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "pashto": "قوي",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "pashto": "ځانګړې",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "pashto": "ذهن",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "pashto": "تر شا",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "pashto": "روښانه",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "pashto": "لکۍ",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "pashto": "توليدول، جوړول",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "pashto": "حقيقت",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "pashto": "فضا",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "pashto": "اورېدلي",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "pashto": "ښه",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "pashto": "ساعت",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "pashto": "ښه",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "pashto": "رښتيا",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "pashto": "په ترڅ کې",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "pashto": "سوه",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "pashto": "پنځه",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "pashto": "په یاد",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "pashto": "ګام",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "pashto": "په لومړيو",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "pashto": "جوړې",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "pashto": "لويديځ",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "pashto": "د ځمکنیو",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "pashto": "ګټه",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "pashto": "ته ورسیږي",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "pashto": "روژه",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "pashto": "فعل",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "pashto": "سندري",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "pashto": "غوږ",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "pashto": "شپږ",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "pashto": "جدول",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "pashto": "د سفر",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "pashto": "لږ",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "pashto": "سهار",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "pashto": "لس",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "pashto": "ساده",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "pashto": "څو",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "pashto": "د کرسۍ",
+        "english": "chair"
+    },
+    {
+        "number": 480,
+        "pashto": "په لور",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "pashto": "د جګړې",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "pashto": "کېږدي",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "pashto": "په وړاندې",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "pashto": "بيلګه",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "pashto": "ورو",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "pashto": "مرکز",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "pashto": "مينه",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "pashto": "شخص",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "pashto": "پيسې",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "pashto": "خدمت",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "pashto": "ښکاري",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "pashto": "د سړک",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "pashto": "نقشه",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "pashto": "باران",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "pashto": "حاکمیت",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "pashto": "د حکومت",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "pashto": "کشول",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "pashto": "سوړ",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "pashto": "خبرتیا",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "pashto": "غږ",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "pashto": "د انرژۍ د",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "pashto": "تکل لري",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "pashto": "احتمالي",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "pashto": "بستره",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "pashto": "ورور",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "pashto": "هګۍ",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "pashto": "ride",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "pashto": "حجره",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "pashto": "باور",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "pashto": "ښايي",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "pashto": "واخلی",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "pashto": "ناڅاپه",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "pashto": "حساب",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "pashto": "مربع",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "pashto": "دلیل",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "pashto": "اوږدوالي",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "pashto": "استازيتوب",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "pashto": "هنر",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "pashto": "تابع",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "pashto": "سیمه",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "pashto": "اندازه",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "pashto": "توپیر لري",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "pashto": "د حل",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "pashto": "خبرې",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "pashto": "د وزن",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "pashto": "عمومي",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "pashto": "یخ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "pashto": "موضوع",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "pashto": "دایره",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "pashto": "جوړې",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "pashto": "شامل دي",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "pashto": "وېش",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "pashto": "syllable",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "pashto": "احساس",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "pashto": "لوئې",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "pashto": "توپ",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "pashto": "تر اوسه",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "pashto": "څپې",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "pashto": "لر",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "pashto": "هرات",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "pashto": "يم",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "pashto": "حاضر",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "pashto": "درنو",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "pashto": "نڅا",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "pashto": "انجن",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "pashto": "دريځ",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "pashto": "مټ",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "pashto": "پراخه",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "pashto": "SAIL",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "pashto": "د مادي",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "pashto": "کسر",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "pashto": "د ځنګل",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "pashto": "کیني",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "pashto": "نژاد",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "pashto": "کړکۍ",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "pashto": "پلورنځي",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "pashto": "د اوړي",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "pashto": "روزنه",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "pashto": "خوب",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "pashto": "ثابت",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "pashto": "د سرغړولو",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "pashto": "پښه",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "pashto": "تمرین",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "pashto": "دیوال",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "pashto": "اخستونکي",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "pashto": "غره",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "pashto": "هیله",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "pashto": "اسمان",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "pashto": "بورډ",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "pashto": "خوښۍ",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "pashto": "د ژمي په",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "pashto": "Sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "pashto": "لیکل",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "pashto": "وحشي",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "pashto": "آله",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "pashto": "ساتل",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "pashto": "ګيلاس",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "pashto": "واښه",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "pashto": "غوا",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "pashto": "د کار",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "pashto": "څنډه",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "pashto": "نښه",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "pashto": "سفر",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "pashto": "په تېرو",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "pashto": "نرم",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "pashto": "دنده",
+        "english": "function"
+    },
+    {
+        "number": 587,
+        "pashto": "روښانه",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "pashto": "د ګازو د",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "pashto": "د هوا",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "pashto": "میاشت",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "pashto": "ميليونه",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "pashto": "ګواهي",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "pashto": "پای",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "pashto": "خوښ",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "pashto": "هيله",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "pashto": "ګل",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "pashto": "جامه",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "pashto": "عجيبه",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "pashto": "شوې",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "pashto": "د سوداګرۍ",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "pashto": "موسيقی",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "pashto": "سفر",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "pashto": "دفتر",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "pashto": "تر لاسه",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "pashto": "قطار",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "pashto": "خوله",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "pashto": "کره",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "pashto": "سمبول",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "pashto": "مري",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "pashto": "لږ تر لږه",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "pashto": "ستونزې",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "pashto": "اوږه",
+        "english": "shoulder"
+    },
+    {
+        "number": 613,
+        "pashto": "پرته له",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "pashto": "وليکل",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "pashto": "د تخم",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "pashto": "لهجه",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "pashto": "سره یوځای شي",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "pashto": "وړاندیز",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "pashto": "پاک",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "pashto": "وقفې",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "pashto": "ابۍ",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "pashto": "انګړ",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "pashto": "پاڅون",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "pashto": "بد",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "pashto": "ګوزار",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "pashto": "د تیلو",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "pashto": "وينه",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "pashto": "لمس",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "pashto": "کرلي",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "pashto": "په سلو کې",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "pashto": "مخلوط",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "pashto": "ټیم",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "pashto": "سیم",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "pashto": "لګښت",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "pashto": "له لاسه",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "pashto": "نصواري",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "pashto": "واغوندي",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "pashto": "باغ",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "pashto": "مساوي",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "pashto": "لیږل",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "pashto": "غوره",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "pashto": "شو",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "pashto": "سره برابر",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "pashto": "بهيږي",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "pashto": "عادلانه",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "pashto": "د بانک",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "pashto": "راټول کړي",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "pashto": "وژغوري",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "pashto": "د کنترول",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "pashto": "لسيال",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "pashto": "د غوږ",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "pashto": "بل",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "pashto": "خورا",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "pashto": "مات",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "pashto": "قضيه",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "pashto": "د منځني",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "pashto": "وژني",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "pashto": "زوی",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "pashto": "جهيل",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "pashto": "شېبه",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "pashto": "مقياس",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "pashto": "لوړ",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "pashto": "پسرلی",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "pashto": "وګوری",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "pashto": "د ماشومانو د",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "pashto": "مستقیم",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "pashto": "محتوا",
+        "english": "content"
+    },
+    {
+        "number": 668,
+        "pashto": "ملت",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "pashto": "قاموس",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "pashto": "شيدې",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "pashto": "سرعت",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "pashto": "ميتود",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "pashto": "ارګان",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "pashto": "ورکړي",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "pashto": "عمر",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "pashto": "برخه",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "pashto": "کالی",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "pashto": "ورېځ",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "pashto": "د حيرانتيا",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "pashto": "ارام",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "pashto": "ډبره",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "pashto": "کوچنی",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "pashto": "ریندي",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "pashto": "ارام",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "pashto": "ډيزاين",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "pashto": "بې وزله",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "pashto": "ډېر",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "pashto": "تجربه",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "pashto": "ښکته",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "pashto": "کلیدي",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "pashto": "د اوسپنې",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "pashto": "واحد",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "pashto": "لښته",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "pashto": "هوارو",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "pashto": "شل",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "pashto": "د پوستکي",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "pashto": "موسکا",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "pashto": "د زاتوالي",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "pashto": "سوري",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "pashto": "ټوپ",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "pashto": "د ماشوم",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "pashto": "اته",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "pashto": "د کلي",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "pashto": "لیدنه کوي",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "pashto": "د ريښي",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "pashto": "پېري",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "pashto": "د لوړولو",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "pashto": "د حل",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "pashto": "فلزي",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "pashto": "که",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "pashto": "ټیله کول",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "pashto": "اووه",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "pashto": "پاراګراف",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "pashto": "دریم",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "pashto": "باید",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "pashto": "د دغو",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "pashto": "ويښتان",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "pashto": "تشریح",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "pashto": "اشپز",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "pashto": "پوړ",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "pashto": "يا",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "pashto": "نتيجه",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "pashto": "سوځوي",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "pashto": "غونډۍ",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "pashto": "خوندي",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "pashto": "پيشو",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "pashto": "پیړۍ",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "pashto": "په پام کې",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "pashto": "ډول",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "pashto": "قانون",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "pashto": "څه",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "pashto": "ساحل",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "pashto": "کاپي",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "pashto": "عبارت",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "pashto": "چوپه خوله",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "pashto": "دنګ",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "pashto": "شګه",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "pashto": "د خاوری",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "pashto": "رول",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "pashto": "د حرارت درجه",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "pashto": "د ګوتې",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "pashto": "صنعت",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "pashto": "ارزښت",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "pashto": "د مبارزې",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "pashto": "دروغ",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "pashto": "ته ماتې ورکړه",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "pashto": "وهڅوی",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "pashto": "د طبيعي",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "pashto": "محتویات",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "pashto": "احساس",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "pashto": "مرکز",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "pashto": "به نه",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "pashto": "د کرسۍ",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "pashto": "د خطر",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "pashto": "د ميوو",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "pashto": "شتمن",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "pashto": "نازکه",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "pashto": "سرتیری",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "pashto": "پروسه",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "pashto": "فعالیت",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "pashto": "عمل",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "pashto": "جلا",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "pashto": "ستونزمن",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "pashto": "ډاکټر",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "pashto": "مهرباني وکړه",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "pashto": "ساتنه",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "pashto": "غرمه",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "pashto": "د نبات",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "pashto": "عصري",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "pashto": "عنصر",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "pashto": "وشوه",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "pashto": "محصل",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "pashto": "کونج",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "pashto": "ګوند",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "pashto": "رسولو",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "pashto": "د چا",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "pashto": "او موقعيت",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "pashto": "حلقوي",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "pashto": "لوښه",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "pashto": "د حشراتو",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "pashto": "ګير",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "pashto": "موده",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "pashto": "ښيي",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "pashto": "راډیو",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "pashto": "خبرې وکړې",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "pashto": "اټومي",
+        "english": "atomic"
+    },
+    {
+        "number": 787,
+        "pashto": "د بشري",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "pashto": "تاريخ",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "pashto": "اغېز",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "pashto": "برقي",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "pashto": "تمه",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "pashto": "د هډوکو",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "pashto": "د ریل",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "pashto": "تصور",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "pashto": "برابر کړي",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "pashto": "موافقه",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "pashto": "په دې توګه",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "pashto": "نرم",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "pashto": "ښځه",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "pashto": "کپتان",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "pashto": "فکر",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "pashto": "ضروري",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "pashto": "تيره",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "pashto": "وزر",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "pashto": "جوړ کړي",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "pashto": "د ګاونډي",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "pashto": "سیل",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "pashto": "پچه",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "pashto": "پر ځای",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "pashto": "ګڼه ګوڼه",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "pashto": "دانه، غله، جوار",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "pashto": "په پرتله",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "pashto": "شعر",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "pashto": "تار",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "pashto": "زنګ",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "pashto": "پورې اړه لري",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "pashto": "غوښه",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "pashto": "وموښئ",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "pashto": "تيوب",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "pashto": "نامتو",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "pashto": "د ډالرو",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "pashto": "د ويالو د",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "pashto": "ويره",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "pashto": "سترګې",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "pashto": "نری",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "pashto": "د مثلث",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "pashto": "سیاره",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "pashto": "بيړه",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "pashto": "مشر",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "pashto": "مستعمره",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "pashto": "ساعت",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "pashto": "کان",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "pashto": "غوټه",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "pashto": "ننوځي",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "pashto": "لوی",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "pashto": "تازه",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "pashto": "لټون",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "pashto": "واستوي",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "pashto": "ژیړ",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "pashto": "ټوپک",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "pashto": "اجازه",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "pashto": "چاپي",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "pashto": "وژل شوي",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "pashto": "داغ",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "pashto": "دښته",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "pashto": "سوټ",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "pashto": "اوسني",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "pashto": "فشاري",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "pashto": "د ګلابو",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "pashto": "ته",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "pashto": "د بادار",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "pashto": "روان",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "pashto": "مور او پلار",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "pashto": "په غاړه",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "pashto": "ویش",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "pashto": "پاڼه",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "pashto": "موادو",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "pashto": "په ګټه",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "pashto": "سره نښلوي",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "pashto": "وروسته",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "pashto": "لګوي",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "pashto": "اعصابو",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "pashto": "وازګه",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "pashto": "خوښ",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "pashto": "اصلي",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "pashto": "برخه",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "pashto": "سټيشن",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "pashto": "داد",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "pashto": "ډوډۍ",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "pashto": "اخلي",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "pashto": "مناسب",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "pashto": "ارزانه بيه",
+        "english": "bargain"
+    },
+    {
+        "number": 873,
+        "pashto": "وړاندیز",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "pashto": "برخه",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "pashto": "برده",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "pashto": "هیلۍ",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "pashto": "فوري",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "pashto": "بازار",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "pashto": "درجو",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "pashto": "شئچې",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "pashto": "لپه",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "pashto": "ګران",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "pashto": "دښمن",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "pashto": "ځواب",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "pashto": "د څښلو",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "pashto": "واقع",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "pashto": "ملاتړ",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "pashto": "وینا",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "pashto": "ماهيت",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "pashto": "لړ",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "pashto": "د بخار",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "pashto": "تحريک",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "pashto": "لاره",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "pashto": "مايع",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "pashto": "وګورو",
+        "english": "look"
+    },
+    {
+        "number": 896,
+        "pashto": "مانا",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "pashto": "قسمت د",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "pashto": "غاښونه",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "pashto": "پوښ",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "pashto": "غاړه",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "pashto": "اکسيجن",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "pashto": "د بورې",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "pashto": "د مرګ",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "pashto": "ښایسته",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "pashto": "مهارت",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "pashto": "د ښځو",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "pashto": "موسم",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "pashto": "د حل",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "pashto": "مقناطيس",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "pashto": "د سپينو زرو",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "pashto": "مننه",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "pashto": "څانګه",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "pashto": "لوبه",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "pashto": "وروستاړي",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "pashto": "په ځانګړې توګه",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "pashto": "اينځر",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "pashto": "ډاريږي",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "pashto": "ستر",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "pashto": "خور",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "pashto": "فولادو",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "pashto": "په اړه",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "pashto": "مخ",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "pashto": "ورته",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "pashto": "الرښوونه",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "pashto": "تجربه",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "pashto": "نمره",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "pashto": "مڼه",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "pashto": "واخيست",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "pashto": "په مشرۍ د",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "pashto": "جګوالی",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "pashto": "پوښ",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "pashto": "ډله",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "pashto": "کارت",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "pashto": "باند",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "pashto": "رسۍ",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "pashto": "ټوټه",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "pashto": "ماتې ورکړه",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "pashto": "خوب",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "pashto": "ماښام",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "pashto": "حالت",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "pashto": "خواړه",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "pashto": "وسیله",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "pashto": "ټول",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "pashto": "د اساسي",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "pashto": "بوی",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "pashto": "دره",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "pashto": "او نه",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "pashto": "دوه",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "pashto": "څوکۍ",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "pashto": "ته دوام ورکړي",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "pashto": "د بنديز",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "pashto": "چارت",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "pashto": "خولۍ",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "pashto": "وپلوري",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "pashto": "برياليتوب",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "pashto": "شرکت",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "pashto": "وشمیري",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "pashto": "پيښه",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "pashto": "ځانګړي ډول",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "pashto": "تړون",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "pashto": "سویم",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "pashto": "اصطلاح",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "pashto": "برعکس",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "pashto": "ښځه",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "pashto": "بوټ",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "pashto": "اوږه",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "pashto": "د خپریدو",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "pashto": "انتظام",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "pashto": "کمپ",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "pashto": "اختراع",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "pashto": "د مالوچو",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "pashto": "لمريز کال",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "pashto": "معلومه کړي",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "pashto": "پتکی",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "pashto": "نهه",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "pashto": "لارۍ",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "pashto": "شور",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "pashto": "کچه د",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "pashto": "چانس",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "pashto": "راټول",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "pashto": "دوکان",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "pashto": "اوږد",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "pashto": "غورځوي",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "pashto": "هرڅنګه",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "pashto": "د ملکیت",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "pashto": "کالم",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "pashto": "ماليکول",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "pashto": "غوره",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "pashto": "غلط",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "pashto": "خړ",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "pashto": "تکرار",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "pashto": "ته اړتیا لري",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "pashto": "پراخ",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "pashto": "چمتو",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "pashto": "د مالګې",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "pashto": "پوزه",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "pashto": "جمع",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "pashto": "قهر",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "pashto": "ادعا",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "pashto": "وچه",
+        "english": "continent"
+    }
+]

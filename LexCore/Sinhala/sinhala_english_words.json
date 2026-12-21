@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "sinhala": "ලෙස",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "sinhala": "මම",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "sinhala": "ඔහුගේ",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "sinhala": "බව",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "sinhala": "ඔහු",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "sinhala": "විය",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "sinhala": "සඳහා",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "sinhala": "මත",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "sinhala": "ඇත",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "sinhala": "සමග",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "sinhala": "ඔවුන්",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "sinhala": "විය",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "sinhala": "දී",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "sinhala": "එක්",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "sinhala": "ඇති",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "sinhala": "මෙම",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "sinhala": "සිට",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "sinhala": "විසින්",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "sinhala": "උණුසුම්",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "sinhala": "වචනය",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "sinhala": "නමුත්",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "sinhala": "කුමක් ද",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "sinhala": "සමහර",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "sinhala": "වේ",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "sinhala": "එය",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "sinhala": "ඔබ",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "sinhala": "හෝ",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "sinhala": "තිබූ",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "sinhala": "මෙම",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "sinhala": "පිළිබඳ",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "sinhala": "කිරීමට",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "sinhala": "හා",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "sinhala": "වූ",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "sinhala": "දී",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "sinhala": "අපි",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "sinhala": "පුළුවන්",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "sinhala": "පිටතට",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "sinhala": "වෙනත්",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "sinhala": "වූහ",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "sinhala": "වන",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "sinhala": "කරන්න",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "sinhala": "ඔවුන්ගේ",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "sinhala": "කාලය",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "sinhala": "නම්",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "sinhala": "ඇත",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "sinhala": "කොහොමද",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "sinhala": "පවසයි",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "sinhala": "ක",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "sinhala": "එක් එක්",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "sinhala": "කියන්න",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "sinhala": "කරන්නේ",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "sinhala": "කට්ටලය",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "sinhala": "තුනක්",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "sinhala": "අවශ්ය",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "sinhala": "ගුවන්",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "sinhala": "හොඳින්",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "sinhala": "ද",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "sinhala": "නාට්යයේ",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "sinhala": "කුඩා",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "sinhala": "අවසානය",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "sinhala": "Put",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "sinhala": "මුල් පිටුව",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "sinhala": "කියවන්න",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "sinhala": "අත",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "sinhala": "වරාය",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "sinhala": "විශාල",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "sinhala": "අක්ෂර වින්යාස",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "sinhala": "එකතු",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "sinhala": "පවා",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "sinhala": "ඉඩම්",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "sinhala": "මෙතැන",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "sinhala": "කල යුතු",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "sinhala": "විශාල",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "sinhala": "ඉහළ",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "sinhala": "එවැනි",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "sinhala": "අනුගමනය",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "sinhala": "පනත",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "sinhala": "ඇයි",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "sinhala": "අහන්න",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "sinhala": "මිනිසුන්",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "sinhala": "වෙනස්",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "sinhala": "ගිය",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "sinhala": "ආලෝකය",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "sinhala": "කාරුණික",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "sinhala": "කපා",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "sinhala": "අවශ්යතාව",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "sinhala": "නිවසක්",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "sinhala": "පින්තූරයක්",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "sinhala": "උත්සාහ",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "sinhala": "අපට",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "sinhala": "නැවත",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "sinhala": "සත්ව",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "sinhala": "පේදුරු",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "sinhala": "මව",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "sinhala": "ලෝකයේ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "sinhala": "අසල",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "sinhala": "ඉදි",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "sinhala": "ස්වයං",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "sinhala": "පොළොව",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "sinhala": "පියා",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "sinhala": "ඕනෑම",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "sinhala": "නව",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "sinhala": "වැඩ",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "sinhala": "කොටසක්",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "sinhala": "ගත",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "sinhala": "ලබා",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "sinhala": "ස්ථානය",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "sinhala": "සිදු",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "sinhala": "සජීවී",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "sinhala": "එහිදී",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "sinhala": "පසු",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "sinhala": "ආපසු",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "sinhala": "කුඩා",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "sinhala": "පමණක්",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "sinhala": "වටයේ",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "sinhala": "මිනිසා",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "sinhala": "වසර",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "sinhala": "පැමිණි",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "sinhala": "පෙන්වන්න",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "sinhala": "සෑම",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "sinhala": "හොඳ",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "sinhala": "මට",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "sinhala": "දෙන්න",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "sinhala": "අපගේ",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "sinhala": "යටතේ",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "sinhala": "නම",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "sinhala": "ඉතා",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "sinhala": "හරහා",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "sinhala": "පමණක්",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "sinhala": "ආකෘති පත්රය",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "sinhala": "දඬුවම",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "sinhala": "මහා",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "sinhala": "හිතන්න",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "sinhala": "කියන්න",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "sinhala": "උදව්",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "sinhala": "අඩු",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "sinhala": "මාර්ගය",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "sinhala": "වෙනස්",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "sinhala": "අනෙක් අතට",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "sinhala": "හේතුව",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "sinhala": "බොහෝ",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "sinhala": "අදහස්",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "sinhala": "පෙර",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "sinhala": "පියවර",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "sinhala": "අයිතිය",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "sinhala": "පිරිමි ළමයා",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "sinhala": "පැරණි",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "sinhala": "ද",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "sinhala": "එම",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "sinhala": "ඇය",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "sinhala": "සියලු",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "sinhala": "එතන",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "sinhala": "කවදා ද",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "sinhala": "දක්වා",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "sinhala": "භාවිතය",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "sinhala": "ඔබගේ",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "sinhala": "මාර්ගය",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "sinhala": "ගැන",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "sinhala": "බොහෝ",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "sinhala": "එවකට",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "sinhala": "ඔවුන්",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "sinhala": "ලියන්න",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "sinhala": "බවත්",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "sinhala": "වැනි",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "sinhala": "එසේ",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "sinhala": "මෙම",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "sinhala": "ඇය",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "sinhala": "දිගු",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "sinhala": "කරන්න",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "sinhala": "දෙයක්",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "sinhala": "බලන්න",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "sinhala": "ඔහු",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "sinhala": "දෙකක්",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "sinhala": "ඇත",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "sinhala": "බලන්න",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "sinhala": "තව",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "sinhala": "දින",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "sinhala": "හැකි",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "sinhala": "යන්න",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "sinhala": "පැමිණ",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "sinhala": "කළා",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "sinhala": "සංඛ්යාව",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "sinhala": "ශබ්ද",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "sinhala": "කිසිදු",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "sinhala": "බොහෝ",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "sinhala": "ජනතාව",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "sinhala": "මගේ",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "sinhala": "කට",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "sinhala": "දැන",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "sinhala": "ජල",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "sinhala": "වඩා",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "sinhala": "ඇමතුම්",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "sinhala": "පළමු",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "sinhala": "කරන",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "sinhala": "හැකිය",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "sinhala": "වසා",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "sinhala": "පැත්ත",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "sinhala": "වී",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "sinhala": "දැන්",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "sinhala": "සොයා",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "sinhala": "හිස",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "sinhala": "ස්ථාවරය",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "sinhala": "ම",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "sinhala": "පිටුව",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "sinhala": "කළ යුත්තේ",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "sinhala": "රට",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "sinhala": "සොයා",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "sinhala": "පිළිතුර",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "sinhala": "පාසල්",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "sinhala": "වර්ධනය",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "sinhala": "අධ්යයනය",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "sinhala": "තවමත්",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "sinhala": "ඉගෙන",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "sinhala": "බලාගාරය",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "sinhala": "ආවරණය",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "sinhala": "ආහාර",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "sinhala": "හිරු",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "sinhala": "හතර",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "sinhala": "අතර",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "sinhala": "රාජ්ය",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "sinhala": "තබා",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "sinhala": "ඇස",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "sinhala": "කවදාවත්",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "sinhala": "පසුගිය",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "sinhala": "ඉඩ දෙන්න",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "sinhala": "කල්පනා",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "sinhala": "නගරය",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "sinhala": "ගසක්",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "sinhala": "හරස්",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "sinhala": "ගොවිපල",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "sinhala": "වෙහෙස මහන්සි වී",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "sinhala": "ආරම්භයක්",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "sinhala": "සමහරවිට",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "sinhala": "කතාව",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "sinhala": "කියත්",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "sinhala": "දුර",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "sinhala": "මුහුදු",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "sinhala": "දිනුම් ඇදීම",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "sinhala": "වම්",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "sinhala": "අග",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "sinhala": "ලකුණු",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "sinhala": "නෑ",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "sinhala": "අතර",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "sinhala": "මාධ්ය",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "sinhala": "සමීප",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "sinhala": "රාත්රී",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "sinhala": "සැබෑ",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "sinhala": "ජීවිතය",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "sinhala": "කිහිපයක්",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "sinhala": "උතුරු",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "sinhala": "පොත",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "sinhala": "රැගෙන",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "sinhala": "ගත්",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "sinhala": "විද්යාව",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "sinhala": "කන්න",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "sinhala": "කාමරය",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "sinhala": "මිතුරා",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "sinhala": "ආරම්භ",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "sinhala": "අදහස",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "sinhala": "මාළු",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "sinhala": "කඳු",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "sinhala": "නවත්වන්න",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "sinhala": "වරක්",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "sinhala": "පදනම",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "sinhala": "සවන්",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "sinhala": "අශ්වයා",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "sinhala": "සැපයුම අත්හිටුවන",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "sinhala": "වග බලා ගන්න",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "sinhala": "වොච්",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "sinhala": "වර්ණ",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "sinhala": "මුහුණ",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "sinhala": "ලී",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "sinhala": "ප්රධාන",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "sinhala": "විවෘත",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "sinhala": "පෙනේ",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "sinhala": "එකට",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "sinhala": "ඊළඟ",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "sinhala": "සුදු",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "sinhala": "දරුවන්",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "sinhala": "ආරම්භය",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "sinhala": "වී",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "sinhala": "ඇවිදින්න",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "sinhala": "උදාහරණයක්",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "sinhala": "පහසුවෙන්",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "sinhala": "කඩදාසි",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "sinhala": "පිරිසක්",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "sinhala": "සෑම විටම",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "sinhala": "සංගීතය",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "sinhala": "එම",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "sinhala": "දෙකම",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "sinhala": "ලකුණ",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "sinhala": "බොහෝ විට",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "sinhala": "ලිපිය",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "sinhala": "දක්වා",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "sinhala": "සැතපුම්",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "sinhala": "ගඟ",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "sinhala": "මෝටර් රථ",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "sinhala": "අඩි",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "sinhala": "සත්කාර",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "sinhala": "දෙවන",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "sinhala": "ඇති",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "sinhala": "තැනිතලා",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "sinhala": "දැරිය",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "sinhala": "සුපුරුදු",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "sinhala": "තරුණ",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "sinhala": "සූදානම්",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "sinhala": "ඉහත",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "sinhala": "මෙතෙක්",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "sinhala": "රතු",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "sinhala": "ලැයිස්තුව",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "sinhala": "නමුත්",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "sinhala": "හිතෙනවා",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "sinhala": "සාකච්ඡාව",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "sinhala": "පක්ෂි",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "sinhala": "ඉක්මනින්",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "sinhala": "ශරීරය",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "sinhala": "බල්ලා",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "sinhala": "පවුලේ",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "sinhala": "සෘජු",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "sinhala": "මතු",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "sinhala": "නිවාඩු",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "sinhala": "ගීතය",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "sinhala": "පියවරක්",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "sinhala": "දොර",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "sinhala": "නිෂ්පාදන",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "sinhala": "කළු",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "sinhala": "කෙටි",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "sinhala": "ඉලක්කම",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "sinhala": "පන්ති",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "sinhala": "සුළං",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "sinhala": "ප්රශ්නය",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "sinhala": "සිදු",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "sinhala": "සම්පූර්ණ",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "sinhala": "නෞකාව",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "sinhala": "ප්රදේශයේ",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "sinhala": "අර්ධ",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "sinhala": "ගල්",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "sinhala": "නියෝගයක්",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "sinhala": "ගිනි",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "sinhala": "දකුණු",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "sinhala": "ප්රශ්නය",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "sinhala": "කෑල්ලක්",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "sinhala": "පවසා",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "sinhala": "දැන",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "sinhala": "සාමාර්ථයක්",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "sinhala": "සිට",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "sinhala": "ඉහළ",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "sinhala": "මුළු",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "sinhala": "රජු",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "sinhala": "වීදි",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "sinhala": "අඟල්",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "sinhala": "ගුණ",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "sinhala": "කිසිවක්",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "sinhala": "පාඨමාලාව",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "sinhala": "ඉන්න",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "sinhala": "රෝද",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "sinhala": "පූර්ණ",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "sinhala": "බලය",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "sinhala": "නිල්",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "sinhala": "වස්තුව",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "sinhala": "තීරණය",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "sinhala": "මතුපිට",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "sinhala": "ගැඹුරු",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "sinhala": "සඳ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "sinhala": "දිවයින",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "sinhala": "අඩි",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "sinhala": "පද්ධතිය",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "sinhala": "කාර්යබහුල",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "sinhala": "ටෙස්ට්",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "sinhala": "වාර්තා",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "sinhala": "බෝට්ටු",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "sinhala": "පොදු",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "sinhala": "රන්",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "sinhala": "හැකි",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "sinhala": "තලය",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "sinhala": "වෙනුවට",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "sinhala": "වියළි",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "sinhala": "පුදුමයක්",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "sinhala": "සිනහ",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "sinhala": "දහසක්",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "sinhala": "පෙර",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "sinhala": "රන්",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "sinhala": "චෙක්පත",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "sinhala": "ක්රීඩාව",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "sinhala": "හැඩය",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "sinhala": "සමාන",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "sinhala": "උණුසුම්",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "sinhala": "මම ඔයාට ආදරේ",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "sinhala": "ගෙන එන",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "sinhala": "තාපය",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "sinhala": "හිම",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "sinhala": "ටයර්",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "sinhala": "ගෙන ඒමට",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "sinhala": "ඔව්",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "sinhala": "ඈත",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "sinhala": "පිරවීම",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "sinhala": "නැගෙනහිර",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "sinhala": "තීන්ත",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "sinhala": "භාෂාව",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "sinhala": "අතර",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "sinhala": "ඒකකය",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "sinhala": "බලය",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "sinhala": "නගරයේ",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "sinhala": "දඩ",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "sinhala": "ඇතැම්",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "sinhala": "පියාසර තහනම්",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "sinhala": "වැටීම",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "sinhala": "පෙරමුණ",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "sinhala": "ගැස්මට",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "sinhala": "අඳුරු",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "sinhala": "යන්ත්රය",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "sinhala": "සටහන",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "sinhala": "ඉන්න",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "sinhala": "සැලැස්ම",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "sinhala": "චරිතයක්",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "sinhala": "තරු",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "sinhala": "කොටුව",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "sinhala": "නාම පදයක්",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "sinhala": "ක්ෂේත්රයේ",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "sinhala": "ඉතිරි",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "sinhala": "නිවැරදි",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "sinhala": "හැකි",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "sinhala": "රාත්තල්",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "sinhala": "සිදු",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "sinhala": "රූපලාවන්ය",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "sinhala": "තැටිය",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "sinhala": "සිටගෙන",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "sinhala": "අඩංගු",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "sinhala": "ඉදිරිපස",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "sinhala": "ඉගැන්වීමට",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "sinhala": "සතියේ",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "sinhala": "අවසන්",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "sinhala": "දුන්",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "sinhala": "හරිත",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "sinhala": "අයියෝ",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "sinhala": "ඉක්මන්",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "sinhala": "සංවර්ධනය",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "sinhala": "සාගර",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "sinhala": "උණුසුම්",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "sinhala": "නිදහස්",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "sinhala": "විනාඩි",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "sinhala": "ශක්තිමත්",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "sinhala": "විශේෂ",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "sinhala": "මනස",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "sinhala": "පිටුපස",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "sinhala": "පැහැදිලි",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "sinhala": "වලිගය",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "sinhala": "නිපැයුම",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "sinhala": "ඇත්ත",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "sinhala": "අවකාශය",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "sinhala": "අසා",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "sinhala": "හොඳම",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "sinhala": "පැය",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "sinhala": "වඩා හොඳ",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "sinhala": "සැබෑ",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "sinhala": "තුළ",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "sinhala": "සියයක්",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "sinhala": "පස්",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "sinhala": "මතක තබා",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "sinhala": "පියවර",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "sinhala": "මුල්",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "sinhala": "පැවැත්වීමට",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "sinhala": "බටහිර",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "sinhala": "බිම",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "sinhala": "පොලී",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "sinhala": "ළඟා",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "sinhala": "වේගයෙන්",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "sinhala": "ක්රියා පදයෙන්",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "sinhala": "ගී ගයන්න",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "sinhala": "සවන්",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "sinhala": "හය",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "sinhala": "වගුව",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "sinhala": "සංචාරක",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "sinhala": "අඩු",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "sinhala": "අද උදෑසන",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "sinhala": "දස",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "sinhala": "සරල",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "sinhala": "කිහිපයක්",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "sinhala": "ස්වර",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "sinhala": "දෙසට",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "sinhala": "යුද්ධය",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "sinhala": "ගිහි",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "sinhala": "එරෙහිව",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "sinhala": "රටාව",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "sinhala": "මන්දගාමී",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "sinhala": "මධ්යස්ථානයක්",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "sinhala": "ආදරය",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "sinhala": "පුද්ගලයා",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "sinhala": "මුදල්",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "sinhala": "සේවය",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "sinhala": "පෙනී",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "sinhala": "මාර්ග",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "sinhala": "සිතියම",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "sinhala": "වැසි",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "sinhala": "පාලනය",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "sinhala": "පාලනය",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "sinhala": "අදින්න",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "sinhala": "සීතල",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "sinhala": "දැනුම් දීමකින්",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "sinhala": "හඬ",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "sinhala": "බලශක්ති",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "sinhala": "දඩයම",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "sinhala": "අනුමාන",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "sinhala": "ඇඳ",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "sinhala": "සහෝදරයා",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "sinhala": "බිත්තර",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "sinhala": "සවාරියක් යෑමේ",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "sinhala": "සෛල",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "sinhala": "විශ්වාස",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "sinhala": "සමහර විට",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "sinhala": "පික්",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "sinhala": "හදිසි",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "sinhala": "ගණන්",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "sinhala": "වර්ග",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "sinhala": "හේතුව",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "sinhala": "දිග",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "sinhala": "නියෝජනය",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "sinhala": "කලා",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "sinhala": "විෂය",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "sinhala": "කලාපයේ",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "sinhala": "විශාලත්වය",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "sinhala": "වෙනස් විය",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "sinhala": "පදිංචි",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "sinhala": "කතා",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "sinhala": "සිරුරේ බර",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "sinhala": "පොදු",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "sinhala": "අයිස්",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "sinhala": "කාරණය",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "sinhala": "රවුම",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "sinhala": "යුගල",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "sinhala": "ඇතුළත්",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "sinhala": "බෙදීම්",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "sinhala": "Syllable",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "sinhala": "දැනුණේ",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "sinhala": "මහා",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "sinhala": "ක්රීඞා",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "sinhala": "තවමත්",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "sinhala": "රැල්ල",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "sinhala": "පහත",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "sinhala": "හදවත",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "sinhala": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "sinhala": "වර්තමාන",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "sinhala": "බර",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "sinhala": "නැටුම්",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "sinhala": "එන්ජිම",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "sinhala": "තත්ත්වය",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "sinhala": "අත",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "sinhala": "පුරා",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "sinhala": "රුවල්",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "sinhala": "ද්රව්ය",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "sinhala": "භාගය",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "sinhala": "වනාන්තර",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "sinhala": "වාඩි",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "sinhala": "ජාතිය",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "sinhala": "කවුළුව",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "sinhala": "ගබඩා",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "sinhala": "ගිම්හාන",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "sinhala": "දුම්රිය",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "sinhala": "නින්ද",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "sinhala": "ඔප්පු",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "sinhala": "තනි වූ",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "sinhala": "කකුලක්",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "sinhala": "ව්යායාම",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "sinhala": "වෝල්",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "sinhala": "අතට උඩ පන්දුවක්",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "sinhala": "කන්ද",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "sinhala": "ප්රාර්ථනය",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "sinhala": "අහස",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "sinhala": "මණ්ඩලය",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "sinhala": "ප්රීතිය",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "sinhala": "ශීත",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "sinhala": "සෙන",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "sinhala": "ලිඛිත",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "sinhala": "වල්",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "sinhala": "මෙවලමක්",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "sinhala": "තබා",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "sinhala": "වීදුරු",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "sinhala": "තෘණ",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "sinhala": "ගව",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "sinhala": "රැකියා",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "sinhala": "වෝටර්ස් එජ්",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "sinhala": "ලකුණක්",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "sinhala": "සංචාරය",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "sinhala": "පසුගිය",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "sinhala": "මෘදු",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "sinhala": "විනෝද",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "sinhala": "දීප්තිමත්",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "sinhala": "ගෑස්",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "sinhala": "කාලගුණය",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "sinhala": "මාසය",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "sinhala": "මිලියන",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "sinhala": "වලසා",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "sinhala": "නිමි",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "sinhala": "සතුටු",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "sinhala": "බලාපොරොත්තුව",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "sinhala": "මල්",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "sinhala": "ඇදුම්",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "sinhala": "අමුතු",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "sinhala": "ගිහින්",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "sinhala": "වෘත්තීය",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "sinhala": "තනු නිර්මාණය",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "sinhala": "චාරිකාව",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "sinhala": "කාර්යාලය",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "sinhala": "හිමි",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "sinhala": "පේළි",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "sinhala": "මුඛයෙන්",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "sinhala": "හරියටම",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "sinhala": "සංකේතය",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "sinhala": "මිය",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "sinhala": "අවම වශයෙන්",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "sinhala": "කරදර",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "sinhala": "ඝෝෂා කරනවා",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "sinhala": "හැර",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "sinhala": "මෙසේ ලිවීය",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "sinhala": "බීජ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "sinhala": "ස්වරය",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "sinhala": "එක්වන",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "sinhala": "යෝජනා",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "sinhala": "පිරිසිදු",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "sinhala": "විවේකයක්",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "sinhala": "කාන්තාව",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "sinhala": "අංගනයක්",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "sinhala": "නැගීම",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "sinhala": "නරක",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "sinhala": "පහරක්",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "sinhala": "තෙල්",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "sinhala": "ලේ",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "sinhala": "ස්පර්ශ",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "sinhala": "වර්ධනය වී",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "sinhala": "සියයට",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "sinhala": "මිශ්ර",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "sinhala": "කණ්ඩායම",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "sinhala": "කම්බි",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "sinhala": "පිරිවැය",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "sinhala": "අහිමි",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "sinhala": "දුඹුරු",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "sinhala": "ඇඳීමට",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "sinhala": "වත්ත",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "sinhala": "සමාන",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "sinhala": "එවා",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "sinhala": "තෝරා",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "sinhala": "රැයකින්",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "sinhala": "සුදුසු",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "sinhala": "ප්රවාහය",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "sinhala": "සාධාරණ",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "sinhala": "බැංකු",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "sinhala": "එකතු",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "sinhala": "බේරා",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "sinhala": "පාලනය",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "sinhala": "දශම",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "sinhala": "කණ",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "sinhala": "වෙන",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "sinhala": "තරමක්",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "sinhala": "කඩා",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "sinhala": "නඩුව",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "sinhala": "මධ්යම",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "sinhala": "මරා",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "sinhala": "පුතා",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "sinhala": "විල",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "sinhala": "මොහොතක්",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "sinhala": "පරිමාණ",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "sinhala": "ශබ්ද විකාශන යන්ත්ර",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "sinhala": "වසන්ත",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "sinhala": "නිරීක්ෂණය",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "sinhala": "ළමා",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "sinhala": "කෙලින්ම",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "sinhala": "යෙදෙන ව්යාංජනාක්ෂර",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "sinhala": "ජාතිය",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "sinhala": "ශබ්ද කෝෂය",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "sinhala": "කිරි",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "sinhala": "වේගය",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "sinhala": "ක්රමය",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "sinhala": "ඉන්ද්රිය",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "sinhala": "වැටුප්",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "sinhala": "වයස අවුරුදු",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "sinhala": "කොටස",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "sinhala": "ඇඳුම",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "sinhala": "වලාකුළක්",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "sinhala": "පුදුම",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "sinhala": "නිහඬව",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "sinhala": "ගල්",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "sinhala": "ඉතා කුඩා",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "sinhala": "ක්ලයිම්බ්",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "sinhala": "සිසිල්",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "sinhala": "නිර්මාණ",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "sinhala": "දුප්පත්",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "sinhala": "ගොඩක්",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "sinhala": "අත්හදා බැලීම",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "sinhala": "පහළ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "sinhala": "ප්රධාන",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "sinhala": "යකඩ",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "sinhala": "තනි",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "sinhala": "කෙවිටේ",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "sinhala": "පැතලි",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "sinhala": "විසි",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "sinhala": "සම",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "sinhala": "සිනහව",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "sinhala": "තණතීරුව",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "sinhala": "කුහරය",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "sinhala": "වෙත පනින්න",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "sinhala": "බබා",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "sinhala": "අට",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "sinhala": "ගමේ",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "sinhala": "තරග",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "sinhala": "මූල",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "sinhala": "මිලදී",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "sinhala": "මතු",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "sinhala": "විසඳීමට",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "sinhala": "ලෝහ",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "sinhala": "යන්න",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "sinhala": "තල්ලු කරනවා",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "sinhala": "හත",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "sinhala": "ඡේදය",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "sinhala": "තුන්වන",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "sinhala": "යුතුය",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "sinhala": "පැවති",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "sinhala": "කෙස්",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "sinhala": "විස්තර",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "sinhala": "කුක්",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "sinhala": "බිම",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "sinhala": "එක්කෝ",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "sinhala": "ප්රතිඵලය",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "sinhala": "පිළිස්සුම්",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "sinhala": "කඳු",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "sinhala": "ආරක්ෂිත",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "sinhala": "බළලා",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "sinhala": "සියවසේ",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "sinhala": "සලකා",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "sinhala": "වර්ගය",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "sinhala": "නීතිය",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "sinhala": "ටිකක්",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "sinhala": "වෙරළ",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "sinhala": "පිටපතක්",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "sinhala": "වැකිය",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "sinhala": "නිහඬ",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "sinhala": "උස",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "sinhala": "වැලි",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "sinhala": "පස",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "sinhala": "රෝල්",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "sinhala": "උෂ්ණත්වය",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "sinhala": "ඇඟිල්ල",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "sinhala": "කර්මාන්තය",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "sinhala": "වටිනාකම",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "sinhala": "සටන",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "sinhala": "බොරුවක්",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "sinhala": "ගුටි",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "sinhala": "උද්දීපනය",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "sinhala": "ස්වාභාවික",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "sinhala": "දැක්ම",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "sinhala": "හැඟීමක්",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "sinhala": "ප්රාග්ධන",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "sinhala": "නෑ",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "sinhala": "පුටුවක්",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "sinhala": "අනතුර",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "sinhala": "පළතුරු",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "sinhala": "පොහොසත්",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "sinhala": "ඝන",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "sinhala": "යුද හමුදා සෙබලෙකු",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "sinhala": "ක්රියාවලිය",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "sinhala": "ක්රියාත්මක",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "sinhala": "ප්රායෝගික",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "sinhala": "වෙනම",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "sinhala": "දුෂ්කර",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "sinhala": "වෛද්යවරයා",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "sinhala": "කරුණාකර",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "sinhala": "ආරක්ෂා",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "sinhala": "දහවල්",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "sinhala": "බෝග",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "sinhala": "නවීන",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "sinhala": "මූලද්රව්යය",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "sinhala": "ඝාතකයා",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "sinhala": "ශිෂ්ය",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "sinhala": "කෙළවරේ",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "sinhala": "පක්ෂ",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "sinhala": "සැපයුම",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "sinhala": "කාගේ",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "sinhala": "සොයා",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "sinhala": "මුද්ද",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "sinhala": "චරිත",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "sinhala": "කෘමි",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "sinhala": "අල්ලා",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "sinhala": "කාලය",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "sinhala": "සඳහන්",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "sinhala": "ගුවන් විදුලි",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "sinhala": "කථා",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "sinhala": "පරමාණුවක්",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "sinhala": "මානව",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "sinhala": "ඉතිහාසය",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "sinhala": "ක්රියාත්මක",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "sinhala": "විදුලි",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "sinhala": "බලාපොරොත්තු",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "sinhala": "අස්ථි",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "sinhala": "දුම්රිය",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "sinhala": "හිතාගන්න",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "sinhala": "ලබා",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "sinhala": "එකඟ",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "sinhala": "මෙසේ",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "sinhala": "මෘදු",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "sinhala": "කාන්තාව",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "sinhala": "නායක",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "sinhala": "අනුමානය",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "sinhala": "අවශ්ය",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "sinhala": "තියුණු",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "sinhala": "වාමාංශික",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "sinhala": "නිර්මාණය",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "sinhala": "අසල්වැසියා",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "sinhala": "වොෂ්",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "sinhala": "පන්දුවට පහර දුන්",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "sinhala": "ඒ වෙනුවට",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "sinhala": "සමූහයා",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "sinhala": "ඉරිඟු",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "sinhala": "සංසන්දනය",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "sinhala": "කවිය",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "sinhala": "සංගීත",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "sinhala": "සීනුව",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "sinhala": "රඳා පවතී",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "sinhala": "මස්",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "sinhala": "එතැනයි",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "sinhala": "නළ",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "sinhala": "ප්රසිද්ධ",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "sinhala": "ඩොලර්",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "sinhala": "විෂය ධාරාව",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "sinhala": "බිය",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "sinhala": "පෙනීම",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "sinhala": "සිහින්",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "sinhala": "ත්රිකෝණය",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "sinhala": "ග්රහ",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "sinhala": "කඩිමුඩියේ",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "sinhala": "ප්රධාන",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "sinhala": "යටත් විජිතයක්",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "sinhala": "ඔරලෝසුව",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "sinhala": "බිම් බෝම්බ",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "sinhala": "ටයි පටියක්",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "sinhala": "ඇතුළු",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "sinhala": "ප්රධාන",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "sinhala": "නැවුම්",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "sinhala": "සොයන්න",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "sinhala": "එවන",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "sinhala": "කහ",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "sinhala": "තුවක්කුවක්",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "sinhala": "ඉඩ",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "sinhala": "මුද්රණය",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "sinhala": "මිය ගිය",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "sinhala": "ස්ථානයේදීම",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "sinhala": "කාන්තාර",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "sinhala": "ඇඳුම",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "sinhala": "වත්මන්",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "sinhala": "විදුලි සෝපානය",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "sinhala": "රෝස",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "sinhala": "පැමිණීමට",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "sinhala": "ස්වාමියා",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "sinhala": "මාර්ගය",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "sinhala": "මව්",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "sinhala": "වෙරළ",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "sinhala": "අංශය",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "sinhala": "පත්රය",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "sinhala": "ද්රව්යයක්",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "sinhala": "පක්ෂව",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "sinhala": "සම්බන්ධ",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "sinhala": "පශ්චාත්",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "sinhala": "වැය",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "sinhala": "හැඟීම් ඇවිස්සුවේ",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "sinhala": "මේදය",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "sinhala": "සතුටු",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "sinhala": "මුල්",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "sinhala": "කොටස",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "sinhala": "ස්ථානය",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "sinhala": "තාත්තා",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "sinhala": "පාන්",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "sinhala": "භාර",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "sinhala": "නිසි",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "sinhala": "තීරුව",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "sinhala": "ඉල්ලුමට",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "sinhala": "කොටස",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "sinhala": "වහල්",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "sinhala": "තාරාවා",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "sinhala": "ක්ෂණික",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "sinhala": "වෙළෙඳපොළ",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "sinhala": "උපාධිය",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "sinhala": "පිරවිය",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "sinhala": "කෑල්ල",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "sinhala": "ආදරණීය",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "sinhala": "සතුරා",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "sinhala": "පිළිතුරු",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "sinhala": "බීම",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "sinhala": "සිදු",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "sinhala": "සහාය",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "sinhala": "කතාව",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "sinhala": "ස්වභාවය",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "sinhala": "පරාසයක",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "sinhala": "වාෂ්ප",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "sinhala": "යෝජනාව",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "sinhala": "මාර්ගය",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "sinhala": "දියර",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "sinhala": "ලඝු-සටහන",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "sinhala": "අදහස්",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "sinhala": "ලබ්ධිය",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "sinhala": "දත්",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "sinhala": "ෂෙල්",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "sinhala": "ගෙල",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "sinhala": "ඔක්සිජන්",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "sinhala": "සීනි",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "sinhala": "මරණය",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "sinhala": "ලස්සන",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "sinhala": "නිපුණතා",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "sinhala": "කාන්තාවන්",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "sinhala": "කන්නයේ",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "sinhala": "විසඳුමක්",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "sinhala": "චුම්භකයක්",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "sinhala": "රිදී",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "sinhala": "ස්තුති",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "sinhala": "ශාඛා",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "sinhala": "තරගය",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "sinhala": "ෙපර ෙයදුම",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "sinhala": "විශේෂයෙන්",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "sinhala": "රූපය",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "sinhala": "බිය",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "sinhala": "විශාල",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "sinhala": "සහෝදරිය",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "sinhala": "වානේ",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "sinhala": "සාකච්ඡා",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "sinhala": "ඉදිරියට",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "sinhala": "සමාන",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "sinhala": "Guide",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "sinhala": "අත්දැකීම්",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "sinhala": "ස්කෝර්",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "sinhala": "ඇපල්",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "sinhala": "මිලදී ගත්",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "sinhala": "led",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "sinhala": "තණතීරුව",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "sinhala": "කබාය",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "sinhala": "මහා",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "sinhala": "කාඩ්",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "sinhala": "සංගීත කණ්ඩායම",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "sinhala": "කඹය",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "sinhala": "ස්ලිප්",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "sinhala": "ජය",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "sinhala": "සිහිනය",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "sinhala": "සවස",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "sinhala": "තත්ත්වය",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "sinhala": "ආහාර",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "sinhala": "මෙවලමක්",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "sinhala": "මුළු",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "sinhala": "මූලික",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "sinhala": "සුවඳ",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "sinhala": "නිම්නය",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "sinhala": "වත්,",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "sinhala": "ද්විත්ව",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "sinhala": "ආසන",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "sinhala": "දිගටම",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "sinhala": "දරන ඉඩම් ෙකොටස්ෙලස ෙපන්නුම් ෙකොට ඇත්තා",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "sinhala": "සටහන",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "sinhala": "තොප්පිය",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "sinhala": "විකුණා",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "sinhala": "සාර්ථකත්වය",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "sinhala": "සමාගම",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "sinhala": "අඩු",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "sinhala": "උත්සවය",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "sinhala": "විශේෂයෙන්",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "sinhala": "ගනුදෙනුව",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "sinhala": "පිහිනීම",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "sinhala": "කාලීන",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "sinhala": "ප්රතිවිරුද්ධ",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "sinhala": "බිරිඳ",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "sinhala": "සපත්තු",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "sinhala": "උරහිස්",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "sinhala": "පැතිරීම",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "sinhala": "සූදානම්",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "sinhala": "කඳවුරේ",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "sinhala": "නිර්මාණය",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "sinhala": "කපු",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "sinhala": "උපත",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "sinhala": "තීරණය",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "sinhala": "නැළියකට විකිණීම",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "sinhala": "නවය",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "sinhala": "ට්රක් රථ",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "sinhala": "ශබ්ද",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "sinhala": "මට්ටමින්",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "sinhala": "අවස්ථාවක්",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "sinhala": "රැස්",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "sinhala": "වෙළඳ සැලක්",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "sinhala": "දුර",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "sinhala": "විසි",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "sinhala": "ඔප දමන",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "sinhala": "දේපල",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "sinhala": "තීරුව",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "sinhala": "අණුවක්",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "sinhala": "තෝරා",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "sinhala": "වැරදි",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "sinhala": "අළු",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "sinhala": "නැවත",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "sinhala": "අවශ්ය",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "sinhala": "පුළුල්",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "sinhala": "සූදානම්",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "sinhala": "ලුණු",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "sinhala": "නාසය",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "sinhala": "බහු වචන",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "sinhala": "කෝපය",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "sinhala": "හිමිකම",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "sinhala": "මහාද්වීපය",
+        "english": "continent"
+    }
+]

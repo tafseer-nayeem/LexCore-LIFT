@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "slovak": "as",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "slovak": "ja",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "slovak": "jeho",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "slovak": "že",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "slovak": "sa",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "slovak": "bol",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "slovak": "pre",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "slovak": "na",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "slovak": "sú",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "slovak": "s",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "slovak": "sa",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "slovak": "byť",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "slovak": "na",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "slovak": "jeden",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "slovak": "majú",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "slovak": "tento",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "slovak": "od",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "slovak": "od",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "slovak": "hot",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "slovak": "slovo",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "slovak": "ale",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "slovak": "čo",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "slovak": "niektorí",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "slovak": "je",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "slovak": "to",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "slovak": "ste",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "slovak": "alebo",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "slovak": "mal",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "slovak": "biela",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "slovak": "z",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "slovak": "na",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "slovak": "a",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "slovak": "cesta",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "slovak": "v",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "slovak": "sme",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "slovak": "moci",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "slovak": "out",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "slovak": "ďalšie",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "slovak": "boli",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "slovak": "ktorý",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "slovak": "robiť",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "slovak": "ich",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "slovak": "čas",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "slovak": "ak",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "slovak": "vôľa",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "slovak": "ako",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "slovak": "uvedený",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "slovak": "píla",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "slovak": "každý",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "slovak": "povedať",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "slovak": "robí",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "slovak": "sada",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "slovak": "tri",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "slovak": "chcieť",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "slovak": "vzduch",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "slovak": "dobre",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "slovak": "tiež",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "slovak": "hrať",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "slovak": "malé",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "slovak": "koniec",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "slovak": "dať",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "slovak": "domáce",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "slovak": "čítať",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "slovak": "ručné",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "slovak": "prístav",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "slovak": "veľký",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "slovak": "kúzlo",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "slovak": "pridať",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "slovak": "dokonca",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "slovak": "krajiny",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "slovak": "tu",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "slovak": "musí",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "slovak": "veľký",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "slovak": "vysoká",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "slovak": "taký",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "slovak": "nasledovať",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "slovak": "akt",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "slovak": "prečo",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "slovak": "opýtať sa",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "slovak": "muži",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "slovak": "zmena",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "slovak": "šiel",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "slovak": "svetlo",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "slovak": "druh",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "slovak": "oľvek",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "slovak": "potrebujú",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "slovak": "dom",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "slovak": "obrázok",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "slovak": "skúste",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "slovak": "us",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "slovak": "znova",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "slovak": "zviera",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "slovak": "bod",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "slovak": "matka",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "slovak": "svet",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "slovak": "blízkosti",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "slovak": "stavať",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "slovak": "ja",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "slovak": "krajiny",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "slovak": "otec",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "slovak": "akýkoľvek",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "slovak": "nový",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "slovak": "práca",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "slovak": "časť",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "slovak": "sa",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "slovak": "so",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "slovak": "miesto",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "slovak": "z",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "slovak": "žiť",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "slovak": "kde",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "slovak": "po",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "slovak": "späť",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "slovak": "málo",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "slovak": "iba",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "slovak": "kolo",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "slovak": "muž",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "slovak": "rok",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "slovak": "prišiel",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "slovak": "výstava",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "slovak": "každý",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "slovak": "dobrý",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "slovak": "ma",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "slovak": "dať",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "slovak": "naše",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "slovak": "pod",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "slovak": "Názov",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "slovak": "veľmi",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "slovak": "cez",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "slovak": "len",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "slovak": "forma",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "slovak": "veta",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "slovak": "veľký",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "slovak": "myslíte",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "slovak": "hovoria",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "slovak": "pomoc",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "slovak": "nízky",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "slovak": "linka",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "slovak": "sa líšia",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "slovak": "turn",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "slovak": "príčina",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "slovak": "veľa",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "slovak": "stredná",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "slovak": "pred",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "slovak": "voria",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "slovak": "právo",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "slovak": "chlapec",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "slovak": "starý",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "slovak": "príliš",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "slovak": "rovnaký",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "slovak": "ona",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "slovak": "všetky",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "slovak": "tu",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "slovak": "kedy",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "slovak": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "slovak": "použitie",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "slovak": "vaše",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "slovak": "cesta",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "slovak": "o",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "slovak": "veľa",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "slovak": "potom",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "slovak": "je",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "slovak": "napísať",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "slovak": "by",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "slovak": "ako",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "slovak": "tak",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "slovak": "tieto",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "slovak": "nej",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "slovak": "dlho",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "slovak": "aby",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "slovak": "vec",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "slovak": "viď",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "slovak": "ho",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "slovak": "dva",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "slovak": "má",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "slovak": "hľadať",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "slovak": "viac",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "slovak": "deň",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "slovak": "mohol",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "slovak": "ísť",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "slovak": "prísť",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "slovak": "áno",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "slovak": "číslo",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "slovak": "zvuk",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "slovak": "nie",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "slovak": "najviac",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "slovak": "ľudia",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "slovak": "my",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "slovak": "cez",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "slovak": "vedieť",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "slovak": "voda",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "slovak": "ako",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "slovak": "volanie",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "slovak": "prvý",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "slovak": "kto",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "slovak": "mája",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "slovak": "dole",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "slovak": "strana",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "slovak": "bol",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "slovak": "teraz",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "slovak": "nájsť",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "slovak": "hlava",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "slovak": "stáť",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "slovak": "vlastné",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "slovak": "strana",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "slovak": "by",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "slovak": "krajiny",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "slovak": "nájdených",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "slovak": "odpoveď",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "slovak": "škola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "slovak": "rast",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "slovak": "štúdie",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "slovak": "stále",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "slovak": "učiť sa",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "slovak": "závod",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "slovak": "kryt",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "slovak": "jedlo",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "slovak": "slnko",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "slovak": "štyri",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "slovak": "medzi",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "slovak": "stáť",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "slovak": "udržať",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "slovak": "oko",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "slovak": "nikdy",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "slovak": "posledná",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "slovak": "nechajte",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "slovak": "myšlienka",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "slovak": "město",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "slovak": "strom",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "slovak": "kríž",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "slovak": "farma",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "slovak": "ťažké",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "slovak": "štart",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "slovak": "možno",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "slovak": "príbeh",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "slovak": "píla",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "slovak": "ďaleko",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "slovak": "more",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "slovak": "kresliť",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "slovak": "vľavo",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "slovak": "neskoro",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "slovak": "beh",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "slovak": "nie",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "slovak": "zatiaľ čo",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "slovak": "stlačte tlačidlo",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "slovak": "zavrieť",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "slovak": "noc",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "slovak": "skutočný",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "slovak": "život",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "slovak": "málo",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "slovak": "sever",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "slovak": "kniha",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "slovak": "niesť",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "slovak": "sa",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "slovak": "veda",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "slovak": "jesť",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "slovak": "izbu",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "slovak": "priateľ",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "slovak": "začal",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "slovak": "nápad",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "slovak": "ryby",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "slovak": "hora",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "slovak": "stop",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "slovak": "raz",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "slovak": "základné",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "slovak": "počuť",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "slovak": "kôň",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "slovak": "rez",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "slovak": "istý",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "slovak": "hodinky",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "slovak": "farba",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "slovak": "tvár",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "slovak": "drevo",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "slovak": "hlavný",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "slovak": "otvorené",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "slovak": "zdá sa",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "slovak": "spolu",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "slovak": "ďalšie",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "slovak": "biela",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "slovak": "deti",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "slovak": "začať",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "slovak": "dostal",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "slovak": "chodiť",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "slovak": "príklad",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "slovak": "jednoduchosť",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "slovak": "papier",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "slovak": "skupina",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "slovak": "vždy",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "slovak": "music",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "slovak": "tie,",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "slovak": "ako",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "slovak": "značka",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "slovak": "často",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "slovak": "list",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "slovak": "do",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "slovak": "míle",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "slovak": "rieka",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "slovak": "auto",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "slovak": "nohy",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "slovak": "starostlivosť",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "slovak": "druhej",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "slovak": "dosť",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "slovak": "prostý",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "slovak": "dievča",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "slovak": "zvyčajne",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "slovak": "mladý",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "slovak": "pripravený",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "slovak": "vyššie",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "slovak": "kedy",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "slovak": "červená",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "slovak": "zoznam",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "slovak": "hoci",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "slovak": "cítiť",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "slovak": "diskusia",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "slovak": "vták",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "slovak": "čoskoro",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "slovak": "telo",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "slovak": "pes",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "slovak": "rodina",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "slovak": "priame",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "slovak": "predstavovať",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "slovak": "odísť",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "slovak": "pieseň",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "slovak": "opatrenia",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "slovak": "dvere",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "slovak": "produkt",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "slovak": "čierna",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "slovak": "krátky",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "slovak": "číslica",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "slovak": "trieda",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "slovak": "vietor",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "slovak": "otázka",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "slovak": "stať sa",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "slovak": "kompletné",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "slovak": "loď",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "slovak": "oblasť",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "slovak": "polovica",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "slovak": "skala",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "slovak": "objednávka",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "slovak": "oheň",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "slovak": "na juh",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "slovak": "problém",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "slovak": "kus",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "slovak": "povedal",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "slovak": "vedel,",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "slovak": "prejsť",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "slovak": "od",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "slovak": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "slovak": "celá",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "slovak": "kráľ",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "slovak": "ulice",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "slovak": "inch",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "slovak": "násobiť",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "slovak": "nič",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "slovak": "kurz",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "slovak": "pobyt",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "slovak": "kolesá",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "slovak": "vedal",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "slovak": "sila",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "slovak": "modrá",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "slovak": "objekt",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "slovak": "rozhodnúť",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "slovak": "povrch",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "slovak": "hlboké",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "slovak": "mesiac",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "slovak": "ostrov",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "slovak": "noha",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "slovak": "systém",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "slovak": "zaneprázdnený",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "slovak": "skúška",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "slovak": "záznam",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "slovak": "loď",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "slovak": "spoločný",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "slovak": "zlato",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "slovak": "možné",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "slovak": "lietadlo",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "slovak": "namiesto toho",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "slovak": "suchý",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "slovak": "zaujímalo by ma,",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "slovak": "smiech",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "slovak": "tisíc",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "slovak": "pred",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "slovak": "rán",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "slovak": "skontrolovať",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "slovak": "hra",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "slovak": "tvar",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "slovak": "znamienko rovnosti",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "slovak": "horúce",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "slovak": "slečna",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "slovak": "priniesol",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "slovak": "tepla",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "slovak": "sneh",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "slovak": "pneumatika",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "slovak": "priniesť",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "slovak": "áno",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "slovak": "vzdialenej",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "slovak": "vyplniť",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "slovak": "východ",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "slovak": "maľovať",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "slovak": "jazyk",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "slovak": "medzi",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "slovak": "jednotka",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "slovak": "výkon",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "slovak": "mesto",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "slovak": "jemný",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "slovak": "isté",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "slovak": "pozrite sa",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "slovak": "spadnúť",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "slovak": "viesť",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "slovak": "krik",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "slovak": "tmavá",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "slovak": "stroj",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "slovak": "poznámka",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "slovak": "počkajte",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "slovak": "plán",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "slovak": "číslo",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "slovak": "hviezda",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "slovak": "eciálny",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "slovak": "podstatné meno",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "slovak": "polia",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "slovak": "ostatné",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "slovak": "správne",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "slovak": "schopný",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "slovak": "libra",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "slovak": "Hotovo",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "slovak": "krása",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "slovak": "pohon",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "slovak": "stál",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "slovak": "obsahovať",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "slovak": "predné",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "slovak": "učiť",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "slovak": "týždeň",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "slovak": "finále",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "slovak": "dal",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "slovak": "zelená",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "slovak": "ó",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "slovak": "rýchly",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "slovak": "rozvíjať",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "slovak": "oceán",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "slovak": "teplý",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "slovak": "voľný",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "slovak": "minúta",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "slovak": "silný",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "slovak": "špeciálny",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "slovak": "myseľ",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "slovak": "za",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "slovak": "jasný",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "slovak": "chvost",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "slovak": "vyrábať",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "slovak": "skutočnosť",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "slovak": "miesto",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "slovak": "počuť",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "slovak": "najlepšie",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "slovak": "hodín",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "slovak": "lepšia",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "slovak": "pravda",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "slovak": "počas",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "slovak": "sto",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "slovak": "päť",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "slovak": "pamätať",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "slovak": "krok",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "slovak": "čoskoro",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "slovak": "držať",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "slovak": "západ",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "slovak": "krajiny",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "slovak": "záujem",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "slovak": "dosah",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "slovak": "rýchlo",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "slovak": "sloveso",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "slovak": "spievať",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "slovak": "počúvať",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "slovak": "šesť",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "slovak": "tabuľka",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "slovak": "cestovanie",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "slovak": "menej",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "slovak": "ráno",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "slovak": "desať",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "slovak": "jednoduché",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "slovak": "viac",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "slovak": "samohláska",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "slovak": "k",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "slovak": "vojna",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "slovak": "ležal",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "slovak": "proti",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "slovak": "vzor",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "slovak": "pomaly",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "slovak": "centrum",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "slovak": "láska",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "slovak": "osoba",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "slovak": "peniaze",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "slovak": "slúžiť",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "slovak": "sa objaví",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "slovak": "cesty",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "slovak": "mapa",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "slovak": "dážď",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "slovak": "pravidlo",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "slovak": "vládnuť",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "slovak": "ťahať",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "slovak": "za studena",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "slovak": "oznámenia",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "slovak": "hlas",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "slovak": "energie",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "slovak": "lov",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "slovak": "pravdepodobné,",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "slovak": "posteľ",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "slovak": "brat",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "slovak": "vajcia",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "slovak": "jazda",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "slovak": "bunka",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "slovak": "veriť",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "slovak": "možná",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "slovak": "vybrať",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "slovak": "náhly",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "slovak": "počítať",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "slovak": "námestí",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "slovak": "dôvod",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "slovak": "dĺžka",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "slovak": "predstavovať",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "slovak": "umenie",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "slovak": "predmet",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "slovak": "región",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "slovak": "veľkosť",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "slovak": "kolísať",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "slovak": "usadiť",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "slovak": "hovoriť",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "slovak": "hmotnosť",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "slovak": "všeobecne",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "slovak": "ľad",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "slovak": "ohľadu na to,",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "slovak": "kruh",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "slovak": "pár",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "slovak": "patrí",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "slovak": "rozdeliť",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "slovak": "slabika",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "slovak": "cítil",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "slovak": "becne",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "slovak": "guľa",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "slovak": "ešte",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "slovak": "vlna",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "slovak": "pokles",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "slovak": "srdce",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "slovak": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "slovak": "prítomný",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "slovak": "ťažká",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "slovak": "tanec",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "slovak": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "slovak": "pozície",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "slovak": "paže",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "slovak": "široký",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "slovak": "plachta",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "slovak": "materiál",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "slovak": "časť",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "slovak": "les",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "slovak": "sedieť",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "slovak": "závod",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "slovak": "okno",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "slovak": "obchod",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "slovak": "leto",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "slovak": "vlak",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "slovak": "spánok",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "slovak": "ukázať",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "slovak": "osamelý",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "slovak": "noha",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "slovak": "cvičenie",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "slovak": "múr",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "slovak": "úlovok",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "slovak": "mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "slovak": "želanie",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "slovak": "obloha",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "slovak": "doska",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "slovak": "radosť",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "slovak": "zimné",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "slovak": "satelitom",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "slovak": "písomná",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "slovak": "divoký",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "slovak": "nástroj",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "slovak": "stále",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "slovak": "sklo",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "slovak": "tráva",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "slovak": "krava",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "slovak": "práca",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "slovak": "hrana",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "slovak": "znamenie",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "slovak": "návšteva",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "slovak": "okolo",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "slovak": "mäkké",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "slovak": "zábava",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "slovak": "svetlý",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "slovak": "plyn",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "slovak": "počasie",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "slovak": "mesiac",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "slovak": "miliónov",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "slovak": "nesú",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "slovak": "úprava",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "slovak": "šťastný",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "slovak": "nádeje",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "slovak": "kvetina",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "slovak": "obliekli",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "slovak": "podivný",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "slovak": "preč",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "slovak": "obchod",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "slovak": "melódie",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "slovak": "výlet",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "slovak": "kancelária",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "slovak": "príjem",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "slovak": "riadok",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "slovak": "v ústach",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "slovak": "presné",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "slovak": "symbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "slovak": "zomrieť",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "slovak": "najmenej",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "slovak": "ťažkosť",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "slovak": "kričať",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "slovak": "s výnimkou",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "slovak": "napísal",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "slovak": "semeno",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "slovak": "tón",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "slovak": "spojiť",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "slovak": "navrhnúť",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "slovak": "čistý",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "slovak": "prestávka",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "slovak": "dáma",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "slovak": "dvore",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "slovak": "stúpať",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "slovak": "zlý",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "slovak": "rana",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "slovak": "olej",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "slovak": "krv",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "slovak": "dotyk",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "slovak": "rástol",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "slovak": "centov",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "slovak": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "slovak": "tím",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "slovak": "drôt",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "slovak": "náklady",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "slovak": "stratil",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "slovak": "hnedá",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "slovak": "oblečenie",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "slovak": "záhrada",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "slovak": "rovná",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "slovak": "poslal",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "slovak": "vybrať",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "slovak": "spadol",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "slovak": "nosenie",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "slovak": "prietok",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "slovak": "veľtrh",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "slovak": "banka",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "slovak": "zbierať",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "slovak": "uložiť",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "slovak": "ovládanie",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "slovak": "desatinné",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "slovak": "ucho",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "slovak": "iný",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "slovak": "celkom",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "slovak": "zlomil",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "slovak": "puzdro",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "slovak": "stredná",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "slovak": "zabiť",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "slovak": "syn",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "slovak": "jazero",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "slovak": "áska",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "slovak": "stupnice",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "slovak": "hlasný",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "slovak": "na jar",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "slovak": "pozorovať",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "slovak": "dieťa",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "slovak": "rovný",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "slovak": "spoluhláska",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "slovak": "národ",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "slovak": "slovník",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "slovak": "mlieko",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "slovak": "rýchlosť",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "slovak": "metóda",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "slovak": "varhany",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "slovak": "zaplatiť",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "slovak": "vek",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "slovak": "časť",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "slovak": "šaty",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "slovak": "oblak",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "slovak": "prekvapenie",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "slovak": "tichý",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "slovak": "kameň",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "slovak": "tiny",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "slovak": "stúpanie",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "slovak": "v pohode",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "slovak": "design",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "slovak": "zlá",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "slovak": "veľa",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "slovak": "experimentu",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "slovak": "spodný",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "slovak": "kľúč",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "slovak": "železo",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "slovak": "jednoposteľová",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "slovak": "palicu",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "slovak": "byt",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "slovak": "dvadsať",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "slovak": "koža",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "slovak": "úsmev",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "slovak": "pokrčeniu",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "slovak": "palice",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "slovak": "skok",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "slovak": "dieťa",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "slovak": "osem",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "slovak": "obec",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "slovak": "spĺňajú",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "slovak": "koreň",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "slovak": "kúpiť",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "slovak": "zvýšiť",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "slovak": "vyriešiť",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "slovak": "kov",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "slovak": "či",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "slovak": "push",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "slovak": "sedem",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "slovak": "bod",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "slovak": "tretej",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "slovak": "musí",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "slovak": "ručné",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "slovak": "vlasy",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "slovak": "popísať",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "slovak": "kuchár",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "slovak": "podlahy",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "slovak": "buď",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "slovak": "výsledok",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "slovak": "horieť",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "slovak": "kopec",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "slovak": "bezpečný",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "slovak": "mačka",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "slovak": "storočia",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "slovak": "zvážiť",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "slovak": "typ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "slovak": "zákon",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "slovak": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "slovak": "pobrežie",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "slovak": "kópie",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "slovak": "frázy",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "slovak": "tichý",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "slovak": "vysoký",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "slovak": "piesok",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "slovak": "pôda",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "slovak": "role",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "slovak": "teplota",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "slovak": "prst",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "slovak": "priemysel",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "slovak": "hodnota",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "slovak": "boj",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "slovak": "lož",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "slovak": "poraziť",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "slovak": "vzrušovať",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "slovak": "prírodné",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "slovak": "pohľad",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "slovak": "zmysel",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "slovak": "kapitál",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "slovak": "nebude",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "slovak": "stoličky",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "slovak": "nebezpečenstvo",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "slovak": "ovocie",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "slovak": "bohatý",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "slovak": "tučný",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "slovak": "vojak",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "slovak": "proces",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "slovak": "prevádzka",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "slovak": "praxe",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "slovak": "samostatná",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "slovak": "obtiažny",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "slovak": "lekár",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "slovak": "prosím",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "slovak": "chrániť",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "slovak": "poludnie",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "slovak": "plodín",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "slovak": "moderné",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "slovak": "prvok",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "slovak": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "slovak": "študent",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "slovak": "rohu",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "slovak": "strana",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "slovak": "napájanie",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "slovak": "ktorého",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "slovak": "vyhľadať",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "slovak": "krúžok",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "slovak": "charakter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "slovak": "hmyz",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "slovak": "chytil",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "slovak": "obdobie",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "slovak": "označiť",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "slovak": "rádio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "slovak": "lúče",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "slovak": "atóm",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "slovak": "človek",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "slovak": "histórie",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "slovak": "efekt",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "slovak": "elektrické",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "slovak": "očakávať, že",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "slovak": "kosť",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "slovak": "zábradlia",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "slovak": "predstavte si",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "slovak": "poskytnúť",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "slovak": "súhlasiť",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "slovak": "teda",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "slovak": "jemný",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "slovak": "žena",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "slovak": "kapitán",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "slovak": "hádať",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "slovak": "potreby",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "slovak": "sharp",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "slovak": "krídlo",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "slovak": "vytvoriť",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "slovak": "sused",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "slovak": "pranie",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "slovak": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "slovak": "skôr",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "slovak": "dav",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "slovak": "kukurica",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "slovak": "porovnať",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "slovak": "báseň",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "slovak": "reťaz",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "slovak": "zvonček",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "slovak": "závisí",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "slovak": "mäso",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "slovak": "rub",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "slovak": "trubka",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "slovak": "slávny",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "slovak": "dolár",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "slovak": "prúd",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "slovak": "strach",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "slovak": "pohľad",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "slovak": "tenký",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "slovak": "trojuholník",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "slovak": "planéta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "slovak": "ponáhľať",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "slovak": "šéf",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "slovak": "kolónie",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "slovak": "hodiny",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "slovak": "baňa",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "slovak": "kravata",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "slovak": "vstúpiť",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "slovak": "hlavné",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "slovak": "čerstvé",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "slovak": "hľadanie",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "slovak": "odoslať",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "slovak": "žltá",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "slovak": "pištole",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "slovak": "umožňujú",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "slovak": "tlač",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "slovak": "mŕtvy",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "slovak": "miesto",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "slovak": "púšť",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "slovak": "oblek",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "slovak": "prúd",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "slovak": "výťah",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "slovak": "ruže",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "slovak": "príjazd",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "slovak": "majster",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "slovak": "dráha",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "slovak": "rodič",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "slovak": "pobrežie",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "slovak": "divízie",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "slovak": "list",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "slovak": "látka",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "slovak": "priazeň",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "slovak": "pripojiť",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "slovak": "príspevok",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "slovak": "minúť",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "slovak": "akord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "slovak": "tuk",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "slovak": "rád",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "slovak": "originál",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "slovak": "podiel",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "slovak": "stanica",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "slovak": "otec",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "slovak": "chlieb",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "slovak": "nabíjania",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "slovak": "vlastné",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "slovak": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "slovak": "ponuka",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "slovak": "segmentu",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "slovak": "otrok",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "slovak": "kačica",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "slovak": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "slovak": "trhu",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "slovak": "stupeň",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "slovak": "naplniť",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "slovak": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "slovak": "drahá",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "slovak": "nepriateľ",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "slovak": "odpovedať",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "slovak": "nápoj",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "slovak": "dôjsť",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "slovak": "podpora",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "slovak": "reč",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "slovak": "príroda",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "slovak": "rozsah",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "slovak": "pary",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "slovak": "pohyb",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "slovak": "cesta",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "slovak": "kvapalina",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "slovak": "prihlásiť",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "slovak": "znamenalo,",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "slovak": "podiel",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "slovak": "zuby",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "slovak": "škrupina",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "slovak": "krk",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "slovak": "kyslík",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "slovak": "cukor",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "slovak": "smrť",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "slovak": "pekný",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "slovak": "zručnosť",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "slovak": "ženy",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "slovak": "sezóna",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "slovak": "riešenie",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "slovak": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "slovak": "striebro",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "slovak": "ďakujem",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "slovak": "pobočka",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "slovak": "zápas",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "slovak": "prípona",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "slovak": "najmä",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "slovak": "obr",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "slovak": "strach",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "slovak": "obrovský",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "slovak": "sestra",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "slovak": "oceľ",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "slovak": "diskutovať",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "slovak": "vpred",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "slovak": "podobný",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "slovak": "sprievodca",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "slovak": "skúsenosť",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "slovak": "skóre",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "slovak": "jablko",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "slovak": "kúpil",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "slovak": "viedol",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "slovak": "rozstup",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "slovak": "kabát",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "slovak": "hmotnosť",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "slovak": "karta",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "slovak": "kapela",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "slovak": "lano",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "slovak": "sklzu",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "slovak": "víťazstvo",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "slovak": "sen",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "slovak": "večer",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "slovak": "stav",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "slovak": "zdroj",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "slovak": "náradie",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "slovak": "celkový",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "slovak": "základné",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "slovak": "vôňa",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "slovak": "údolie",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "slovak": "ani",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "slovak": "double",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "slovak": "sídlo",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "slovak": "pokračovať",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "slovak": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "slovak": "graf",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "slovak": "klobúk",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "slovak": "predaj",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "slovak": "úspech",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "slovak": "spoločnosť",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "slovak": "odčítanie",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "slovak": "udalosť",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "slovak": "najmä",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "slovak": "dohoda",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "slovak": "plávanie",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "slovak": "termín",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "slovak": "proti",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "slovak": "manželka",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "slovak": "topánky",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "slovak": "rameno",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "slovak": "spread",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "slovak": "zariadiť",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "slovak": "tábor",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "slovak": "vymyslieť",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "slovak": "bavlna",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "slovak": "narodený",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "slovak": "určiť",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "slovak": "kvart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "slovak": "deväť",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "slovak": "truck",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "slovak": "hluk",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "slovak": "úroveň",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "slovak": "šanca",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "slovak": "zhromaždiť",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "slovak": "obchod",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "slovak": "úsek",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "slovak": "hodiť",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "slovak": "lesk",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "slovak": "nehnuteľnosti",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "slovak": "stĺpec",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "slovak": "molekula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "slovak": "vyberte",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "slovak": "zle",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "slovak": "sivá",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "slovak": "opakovanie",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "slovak": "vyžadovať",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "slovak": "široký",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "slovak": "pripraviť",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "slovak": "soľ",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "slovak": "nos",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "slovak": "množné",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "slovak": "hnev",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "slovak": "reklamácie",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "slovak": "kontinent",
+        "english": "continent"
+    }
+]

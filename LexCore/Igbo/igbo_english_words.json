@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "igbo": "dị ka",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "igbo": "m",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "igbo": "ya",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "igbo": "na",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "igbo": "enye",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "igbo": "bụ",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "igbo": "n’ihi na",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "igbo": "ụfọdụ",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "igbo": "ma ọ bụrụ na",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "igbo": "ọrụ",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "igbo": "ha",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "igbo": "ịbụ",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "igbo": "na",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "igbo": "otu",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "igbo": "nwere",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "igbo": "a",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "igbo": "si",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "igbo": "site",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "igbo": "na-ekpo ọkụ",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "igbo": "okwu",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "igbo": "ma",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "igbo": "ihe",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "igbo": "ụfọdụ",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "igbo": "bụ",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "igbo": "ya",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "igbo": "ị",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "igbo": "ma ọ bụ",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "igbo": "nwere",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "igbo": "na",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "igbo": "nke",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "igbo": "na-",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "igbo": "na",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "igbo": "a",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "igbo": "na",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "igbo": "anyị",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "igbo": "ike",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "igbo": "si",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "igbo": "ọzọ",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "igbo": "ndị",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "igbo": "nke",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "igbo": "eme",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "igbo": "ha",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "igbo": "oge",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "igbo": "ma ọ bụrụ na",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "igbo": "ekpe",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "igbo": "otú",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "igbo": "kwuru",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "igbo": "ihe",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "igbo": "ọ bụla",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "igbo": "ịgwa",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "igbo": "ke",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "igbo": "set",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "igbo": "atọ",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "igbo": "chọrọ",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "igbo": "ikuku",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "igbo": "ọma",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "igbo": "na-",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "igbo": "igwu egwu",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "igbo": "obere",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "igbo": "njedebe",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "igbo": "tinye",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "igbo": "n’ụlọ",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "igbo": "na-agụ",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "igbo": "aka",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "igbo": "ọdụ ụgbọ mmiri",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "igbo": "nnukwu",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "igbo": "asụpe",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "igbo": "tinye",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "igbo": "ọbụna",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "igbo": "ala",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "igbo": "ebe a",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "igbo": "ana",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "igbo": "nnukwu",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "igbo": "elu",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "igbo": "dị",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "igbo": "na-eso",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "igbo": "eme",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "igbo": "ya mere",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "igbo": "ịjụ",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "igbo": "ndị ikom",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "igbo": "mgbanwe",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "igbo": "wee",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "igbo": "ìhè",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "igbo": "ụdị",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "igbo": "anya",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "igbo": "mkpa",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "igbo": "ụlọ",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "igbo": "foto",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "igbo": "na-agbalị",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "igbo": "anyị",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "igbo": "ọzọ",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "igbo": "anụmanụ",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "igbo": "ebe",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "igbo": "nne",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "igbo": "ụwa",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "igbo": "nso",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "igbo": "ewu",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "igbo": "onwe",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "igbo": "ụwa",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "igbo": "nna",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "igbo": "ọ bụla",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "igbo": "ọhụrụ",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "igbo": "ọrụ",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "igbo": "akụkụ",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "igbo": "nara",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "igbo": "nweta",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "igbo": "ebe",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "igbo": "mere",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "igbo": "ndụ",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "igbo": "ebe",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "igbo": "mgbe",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "igbo": "azụ",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "igbo": "obere",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "igbo": "naanị",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "igbo": "gburugburu",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "igbo": "nwoke",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "igbo": "afọ",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "igbo": "wee",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "igbo": "izi",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "igbo": "ọ bụla",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "igbo": "mma",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "igbo": "m",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "igbo": "nye",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "igbo": "anyị",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "igbo": "n’okpuru",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "igbo": "aha",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "igbo": "nnọọ",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "igbo": "site na",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "igbo": "dị nnọọ",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "igbo": "ụdị",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "igbo": "ikpe",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "igbo": "akwa",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "igbo": "chere",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "igbo": "na-ekwu",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "igbo": "aka",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "igbo": "ala",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "igbo": "akara",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "igbo": "iche",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "igbo": "N’aka",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "igbo": "kpatara",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "igbo": "ukwuu",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "igbo": "pụtara",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "igbo": "n’ihu",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "igbo": "nkwaghari",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "igbo": "nri",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "igbo": "nwa",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "igbo": "ochie",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "igbo": "oke",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "igbo": "otu",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "igbo": "ọ",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "igbo": "niile",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "igbo": "n’ebe ahụ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "igbo": "mgbe",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "igbo": "elu",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "igbo": "iji",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "igbo": "gị",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "igbo": "ụzọ",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "igbo": "banyere",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "igbo": "ọtụtụ",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "igbo": "mgbe ahụ",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "igbo": "ha",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "igbo": "dee",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "igbo": "ga-",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "igbo": "dị ka",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "igbo": "otú",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "igbo": "ndị a",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "igbo": "ya",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "igbo": "ogologo",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "igbo": "eme ka",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "igbo": "ihe",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "igbo": "ịhụ",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "igbo": "ya",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "igbo": "abụọ",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "igbo": "nwere",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "igbo": "anya",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "igbo": "ọzọ",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "igbo": "ụbọchị",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "igbo": "ike",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "igbo": "aga",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "igbo": "bịa",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "igbo": "mere",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "igbo": "ọnụ ọgụgụ",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "igbo": "ada",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "igbo": "mba",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "igbo": "kacha",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "igbo": "ndị mmadụ",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "igbo": "m",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "igbo": "n’elu",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "igbo": "mara",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "igbo": "mmiri",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "igbo": "karịa",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "igbo": "oku",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "igbo": "mbụ",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "igbo": "onye",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "igbo": "ike",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "igbo": "ala",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "igbo": "n’akụkụ",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "igbo": "kemgbe",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "igbo": "ugbu a",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "igbo": "ịchọta",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "igbo": "isi",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "igbo": "eguzo",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "igbo": "aka",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "igbo": "peeji nke",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "igbo": "kwesịrị",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "igbo": "obodo",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "igbo": "hụrụ",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "igbo": "azịza",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "igbo": "ụlọ akwụkwọ",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "igbo": "na-eto",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "igbo": "ọmụmụ",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "igbo": "ka",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "igbo": "ịmụta",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "igbo": "osisi",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "igbo": "mkpuchi",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "igbo": "nri",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "igbo": "anyanwụ",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "igbo": "anọ",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "igbo": "n’etiti",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "igbo": "ala",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "igbo": "na-",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "igbo": "anya",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "igbo": "mgbe",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "igbo": "ikpeazụ",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "igbo": "ka",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "igbo": "chere",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "igbo": "obodo",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "igbo": "osisi",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "igbo": "ịgafe",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "igbo": "ugbo",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "igbo": "ike",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "igbo": "mmalite",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "igbo": "ike",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "igbo": "akụkọ",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "igbo": "ikwo",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "igbo": "anya",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "igbo": "osimiri",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "igbo": "ise",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "igbo": "ekpe",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "igbo": "oge",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "igbo": "omume",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "igbo": "emela",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "igbo": "ebe",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "igbo": "akuko",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "igbo": "nso",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "igbo": "abalị",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "igbo": "n’ezie",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "igbo": "ndụ",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "igbo": "ole na ole",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "igbo": "ugwu",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "igbo": "akwụkwọ",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "igbo": "ebu",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "igbo": "were",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "igbo": "sayensị",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "igbo": "eri",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "igbo": "ụlọ",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "igbo": "enyi",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "igbo": "malitere",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "igbo": "echiche",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "igbo": "azụ",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "igbo": "ugwu",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "igbo": "kwụsị",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "igbo": "ozugbo",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "igbo": "isi",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "igbo": "hear",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "igbo": "ịnyịnya",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "igbo": "ịkpụ",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "igbo": "hụ",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "igbo": "na-ekiri",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "igbo": "agba",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "igbo": "ihu",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "igbo": "osisi",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "igbo": "isi",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "igbo": "oghe",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "igbo": "iyi",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "igbo": "ọnụ",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "igbo": "ọzọ",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "igbo": "ọcha",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "igbo": "ụmụ",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "igbo": "na-amalite",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "igbo": "wee",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "igbo": "na-eje ije",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "igbo": "atụ",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "igbo": "mfe",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "igbo": "akwụkwọ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "igbo": "otu",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "igbo": "mgbe nile",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "igbo": "music",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "igbo": "ndị",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "igbo": "ma",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "igbo": "akara",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "igbo": "mgbe",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "igbo": "ozi",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "igbo": "ruo mgbe",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "igbo": "mile",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "igbo": "osimiri",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "igbo": "ụgbọ ala",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "igbo": "ụkwụ",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "igbo": "nlekọta",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "igbo": "nke abụọ",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "igbo": "ezuru",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "igbo": "larịị",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "igbo": "nwa agbọghọ",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "igbo": "na-adị",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "igbo": "nwa",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "igbo": "njikere",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "igbo": "n’elu",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "igbo": "mgbe",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "igbo": "acha ọbara ọbara",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "igbo": "ndepụta",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "igbo": "ezie",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "igbo": "na-eche",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "igbo": "okwu",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "igbo": "nnụnụ",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "igbo": "anya",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "igbo": "ozu",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "igbo": "nkịta",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "igbo": "ezinụlọ",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "igbo": "kpọmkwem",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "igbo": "abụrụ",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "igbo": "ahapụ",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "igbo": "song",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "igbo": "ịlele",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "igbo": "ụzọ",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "igbo": "ngwaahịa",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "igbo": "ojii",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "igbo": "obere",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "igbo": "onuogugu",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "igbo": "otu",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "igbo": "ifufe",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "igbo": "ajụjụ",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "igbo": "eme",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "igbo": "zuru oke",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "igbo": "ụgbọ mmiri",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "igbo": "mpaghara",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "igbo": "ọkara",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "igbo": "nkume",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "igbo": "iji",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "igbo": "ọkụ",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "igbo": "ndịda",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "igbo": "nsogbu",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "igbo": "ibe",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "igbo": "gwara",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "igbo": "maara",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "igbo": "gafere",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "igbo": "ebe",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "igbo": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "igbo": "dum",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "igbo": "eze",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "igbo": "n’okporo ámá",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "igbo": "buru ibu dị sentimita",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "igbo": "mụbaa",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "igbo": "ihe",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "igbo": "N’ezie",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "igbo": "anọ",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "igbo": "wheel",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "igbo": "zuru",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "igbo": "ike",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "igbo": "acha anụnụ anụnụ",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "igbo": "ihe",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "igbo": "ikpebi",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "igbo": "n’elu",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "igbo": "miri",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "igbo": "ọnwa",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "igbo": "agwaetiti",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "igbo": "ụkwụ",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "igbo": "usoro",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "igbo": "arụsi ọrụ ike",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "igbo": "ule",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "igbo": "ndekọ",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "igbo": "ụgbọ mmiri",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "igbo": "ọsọ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "igbo": "ọlaedo",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "igbo": "kwere omume",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "igbo": "ụgbọelu",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "igbo": "itie",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "igbo": "akọrọ",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "igbo": "na-eche",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "igbo": "ochi",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "igbo": "puku",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "igbo": "gara aga",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "igbo": "efehe",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "igbo": "ịlele",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "igbo": "egwuregwu",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "igbo": "ọdịdị",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "igbo": "equate",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "igbo": "na-ekpo ọkụ",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "igbo": "igafe ihe",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "igbo": "ada",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "igbo": "okpomọkụ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "igbo": "snow",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "igbo": "taya",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "igbo": "eme",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "igbo": "ee",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "igbo": "anya",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "igbo": "ju",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "igbo": "n’ebe ọwụwa anyanwụ",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "igbo": "agba",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "igbo": "asụsụ",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "igbo": "n’etiti",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "igbo": "unit",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "igbo": "ike",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "igbo": "obodo",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "igbo": "mma",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "igbo": "ụfọdụ",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "igbo": "ofufe",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "igbo": "ada",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "igbo": "mbu",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "igbo": "mkpu",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "igbo": "gbara ọchịchịrị",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "igbo": "igwe",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "igbo": "dee",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "igbo": "chere",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "igbo": "atụmatụ",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "igbo": "ọnụ ọgụgụ",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "igbo": "kpakpando",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "igbo": "igbe",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "igbo": "aha",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "igbo": "ubi",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "igbo": "ike",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "igbo": "ziri ezi",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "igbo": "ike",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "igbo": "paụnd",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "igbo": "eme",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "igbo": "ịma mma",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "igbo": "mbanye",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "igbo": "guzoro",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "igbo": "nwere",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "igbo": "n’ihu",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "igbo": "na-akụziri",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "igbo": "izu",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "igbo": "ikpeazụ",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "igbo": "nyere",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "igbo": "akwụkwọ ndụ akwụkwọ ndụ",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "igbo": "na na na oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "igbo": "ngwa ngwa",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "igbo": "imepe",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "igbo": "oké osimiri",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "igbo": "na-ekpo ọkụ",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "igbo": "free",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "igbo": "nkeji",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "igbo": "ike",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "igbo": "pụrụ iche",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "igbo": "uche",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "igbo": "n’azụ",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "igbo": "doro anya",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "igbo": "ọdụ",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "igbo": "mepụta",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "igbo": "N’eziokwu",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "igbo": "ohere",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "igbo": "nụrụ",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "igbo": "mma",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "igbo": "awa",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "igbo": "mma",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "igbo": "ezi",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "igbo": "n’oge",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "igbo": "narị",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "igbo": "ise",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "igbo": "na-echeta",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "igbo": "nzọụkwụ",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "igbo": "n’isi",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "igbo": "jide",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "igbo": "n’ebe ọdịda anyanwụ",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "igbo": "n’ala",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "igbo": "mmasị",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "igbo": "iru",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "igbo": "ngwa-ngwa",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "igbo": "ngwaa",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "igbo": "na-abụ abụ",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "igbo": "ntị",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "igbo": "isii",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "igbo": "okpokoro",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "igbo": "njem",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "igbo": "Mpekarị",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "igbo": "ụtụtụ",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "igbo": "iri",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "igbo": "mfe",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "igbo": "ọtụtụ",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "igbo": "ụdaume",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "igbo": "n’ebe",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "igbo": "agha",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "igbo": "dina",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "igbo": "megide",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "igbo": "ụkpụrụ",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "igbo": "ngwa",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "igbo": "ebe",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "igbo": "n’anya",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "igbo": "onye",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "igbo": "ego",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "igbo": "ozi",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "igbo": "iyi",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "igbo": "okporo ụzọ",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "igbo": "map",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "igbo": "mmiri ozuzo",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "igbo": "ọchịchị",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "igbo": "akara",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "igbo": "Dọọ",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "igbo": "oyi",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "igbo": "mara",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "igbo": "olu",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "igbo": "ike",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "igbo": "ichu nta",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "igbo": "puru omume",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "igbo": "bed",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "igbo": "nwanne",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "igbo": "akwa",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "igbo": "na-agba ịnyịnya",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "igbo": "cell",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "igbo": "kwere",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "igbo": "ikekwe",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "igbo": "bulie",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "igbo": "mberede",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "igbo": "ịgụ",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "igbo": "square",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "igbo": "ihe",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "igbo": "ogologo",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "igbo": "na-anọchite anya",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "igbo": "nkà",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "igbo": "isiokwu",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "igbo": "mpaghara",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "igbo": "size",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "igbo": "iche iche",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "igbo": "dozie",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "igbo": "na-ekwu okwu",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "igbo": "arọ",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "igbo": "n’ozuzu",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "igbo": "ice",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "igbo": "okwu",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "igbo": "gburugburu",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "igbo": "ụzọ",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "igbo": "na-agụnye",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "igbo": "ike",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "igbo": "nkeji okwu",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "igbo": "chere",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "igbo": "akwa",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "igbo": "bọl",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "igbo": "ma",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "igbo": "ife",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "igbo": "dobe",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "igbo": "obi",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "igbo": "m",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "igbo": "ugbu a",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "igbo": "arọ",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "igbo": "agba egwú",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "igbo": "engine",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "igbo": "ọnọdụ",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "igbo": "ogwe aka",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "igbo": "n’obosara",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "igbo": "na-akwọpụ",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "igbo": "ihe",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "igbo": "akụkụ",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "igbo": "ọhịa",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "igbo": "ọdụ",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "igbo": "agbụrụ",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "igbo": "windo",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "igbo": "ụlọ ahịa",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "igbo": "n’oge okpomọkụ",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "igbo": "ụgbọ",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "igbo": "ụra",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "igbo": "gosi",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "igbo": "nanị",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "igbo": "ụkwụ",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "igbo": "mmega",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "igbo": "mgbidi",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "igbo": "gbutere",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "igbo": "n’ugwu",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "igbo": "chọrọ",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "igbo": "elu-igwe",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "igbo": "osisi",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "igbo": "ọṅụ",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "igbo": "oyi",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "igbo": "nọdụ",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "igbo": "dere",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "igbo": "anụ ọhịa",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "igbo": "ngwá",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "igbo": "na-",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "igbo": "iko",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "igbo": "ahịhịa",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "igbo": "ehi",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "igbo": "ọrụ",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "igbo": "ihu",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "igbo": "ịrịba ama",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "igbo": "nleta",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "igbo": "n’oge gara aga",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "igbo": "nro",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "igbo": "ọchị",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "igbo": "enwu enwu,",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "igbo": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "igbo": "ihu igwe",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "igbo": "ọnwa",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "igbo": "nde",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "igbo": "agba",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "igbo": "n’isi",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "igbo": "obi ụtọ",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "igbo": "nwere olileanya",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "igbo": "ifuru",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "igbo": "uwe",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "igbo": "iche",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "igbo": "gawara",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "igbo": "ọrụ",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "igbo": "Abụ olu ụtọ",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "igbo": "njem",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "igbo": "ọrụ",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "igbo": "enweta",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "igbo": "n’ahịrị",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "igbo": "ọnụ",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "igbo": "kpọmkwem",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "igbo": "akara",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "igbo": "anwụ",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "igbo": "dịkarịa ala,",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "igbo": "nsogbu",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "igbo": "tie mkpu",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "igbo": "ma e wezụga",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "igbo": "dere",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "igbo": "mkpụrụ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "igbo": "olu",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "igbo": "sonyere",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "igbo": "na-atụ aro",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "igbo": "dị ọcha",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "igbo": "nkwụsịtụ",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "igbo": "nwanyị",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "igbo": "na-aza èzí",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "igbo": "bilie",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "igbo": "ọjọọ",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "igbo": "igbu",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "igbo": "mmanụ",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "igbo": "ọbara",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "igbo": "metụ",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "igbo": "na-eto",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "igbo": "pasent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "igbo": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "igbo": "otu",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "igbo": "izipu",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "igbo": "na-eri",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "igbo": "furu efu",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "igbo": "na agba aja aja",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "igbo": "eyi",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "igbo": "ubi",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "igbo": "hara",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "igbo": "zitere",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "igbo": "họrọ",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "igbo": "dara",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "igbo": "kwekọrọ",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "igbo": "asọpụta",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "igbo": "mma",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "igbo": "akụ",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "igbo": "na-anakọta",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "igbo": "azọpụta",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "igbo": "akara",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "igbo": "ntụpọ",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "igbo": "ntị",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "igbo": "ọzọ",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "igbo": "nnọọ",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "igbo": "mebiri",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "igbo": "ikpe",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "igbo": "n’etiti",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "igbo": "igbu",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "igbo": "nwa",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "igbo": "ọdọ mmiri",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "igbo": "oge",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "igbo": "n’ọtụtụ na",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "igbo": "oké",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "igbo": "mmiri",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "igbo": "na-edebe",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "igbo": "nwa",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "igbo": "ogologo",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "igbo": "mgbochiume",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "igbo": "mba",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "igbo": "ọkọwa okwu",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "igbo": "mmiri ara",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "igbo": "ọsọ",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "igbo": "usoro",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "igbo": "ngwa",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "igbo": "ịkwụ ụgwọ",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "igbo": "afọ",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "igbo": "ngalaba",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "igbo": "uwe",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "igbo": "ígwé ojii",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "igbo": "anya",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "igbo": "jụụ",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "igbo": "nkume",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "igbo": "obere",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "igbo": "ọrịrị",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "igbo": "jụụ",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "igbo": "imewe",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "igbo": "ogbenye",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "igbo": "ọtụtụ",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "igbo": "nnwale",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "igbo": "ike",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "igbo": "igodo",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "igbo": "ígwè",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "igbo": "otu",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "igbo": "mkpisi",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "igbo": "larịị",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "igbo": "iri abụọ na",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "igbo": "akpụkpọ",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "igbo": "ọchị",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "igbo": "ahịrị",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "igbo": "oghere",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "igbo": "na-awụlikwa elu",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "igbo": "nwa",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "igbo": "asatọ",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "igbo": "obodo",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "igbo": "zukoro",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "igbo": "mgbọrọgwụ",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "igbo": "ịzụta",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "igbo": "bulie",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "igbo": "idozi",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "igbo": "ígwè",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "igbo": "ma",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "igbo": "Kwaa",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "igbo": "asaa",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "igbo": "paragraf",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "igbo": "atọ",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "igbo": "ga-",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "igbo": "mkpọrọgwụ",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "igbo": "ntutu isi",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "igbo": "kọwaa",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "igbo": "isi nri",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "igbo": "ebe",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "igbo": "ma",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "igbo": "N’ihi",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "igbo": "ọkụ",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "igbo": "ugwu",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "igbo": "nchebe",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "igbo": "pusi",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "igbo": "na narị afọ",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "igbo": "tụlee",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "igbo": "ụdị",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "igbo": "iwu",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "igbo": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "igbo": "n’ụsọ oké osimiri",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "igbo": "akwụkwọ",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "igbo": "okwu",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "igbo": "nkịtị",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "igbo": "ogologo",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "igbo": "aja",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "igbo": "ala",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "igbo": "mpịakọta",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "igbo": "ọnọdụ okpomọkụ",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "igbo": "aka",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "igbo": "ụlọ ọrụ",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "igbo": "uru",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "igbo": "agha",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "igbo": "ụgha",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "igbo": "uda",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "igbo": "ejikere",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "igbo": "eke",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "igbo": "ele",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "igbo": "uche",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "igbo": "isi obodo",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "igbo": "agaghị",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "igbo": "oche",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "igbo": "Ihe egwu",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "igbo": "mkpụrụ",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "igbo": "ọgaranya",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "igbo": "oké",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "igbo": "agha",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "igbo": "usoro",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "igbo": "ọrụ",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "igbo": "omume",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "igbo": "iche iche",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "igbo": "ike",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "igbo": "dọkịta",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "igbo": "biko",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "igbo": "chebe",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "igbo": "ehihie",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "igbo": "ọkụkụ",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "igbo": "n’oge a",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "igbo": "mmewere",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "igbo": "kụrụ",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "igbo": "na-amụrụ",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "igbo": "n’akụkụ",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "igbo": "otu",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "igbo": "enweta",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "igbo": "onye",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "igbo": "chọta",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "igbo": "mgbanaka",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "igbo": "agwa",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "igbo": "ahụhụ",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "igbo": "jidere",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "igbo": "oge",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "igbo": "egosi",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "igbo": "redio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "igbo": "kwuru",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "igbo": "atọm",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "igbo": "mmadụ",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "igbo": "akụkọ ihe mere eme",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "igbo": "mmetụta",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "igbo": "electric",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "igbo": "na-atụ anya",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "igbo": "ọkpụkpụ",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "igbo": "tren",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "igbo": "iche",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "igbo": "nye",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "igbo": "ekweta",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "igbo": "N’ihi ya,",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "igbo": "nwayọọ",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "igbo": "nwanyị",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "igbo": "onyeisi",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "igbo": "maa amụma",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "igbo": "dị mkpa",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "igbo": "nkọ",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "igbo": "nku",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "igbo": "ike",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "igbo": "agbata obi",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "igbo": "na-asacha",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "igbo": "ụsụ",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "igbo": "kama",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "igbo": "ìgwè mmadụ",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "igbo": "ọka",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "igbo": "tụnyere",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "igbo": "abụ",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "igbo": "eriri",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "igbo": "mgbịrịgba",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "igbo": "na-adabere",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "igbo": "anụ",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "igbo": "ite",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "igbo": "tube",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "igbo": "ama",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "igbo": "dollar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "igbo": "mmiri",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "igbo": "egwu",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "igbo": "n’anya",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "igbo": "tara",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "igbo": "triangle",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "igbo": "na mbara ala",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "igbo": "ọsọ ọsọ",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "igbo": "isi",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "igbo": "ógbè",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "igbo": "elekere",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "igbo": "m",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "igbo": "tie",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "igbo": "banye",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "igbo": "isi",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "igbo": "ọhụrụ",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "igbo": "search",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "igbo": "iziga",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "igbo": "acha odo odo",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "igbo": "égbè",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "igbo": "ekwe",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "igbo": "ebipụta",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "igbo": "nwụrụ anwụ",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "igbo": "ebe",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "igbo": "desert",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "igbo": "ekike",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "igbo": "ugbu a",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "igbo": "ebulinwu",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "igbo": "bilie",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "igbo": "na-abata",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "igbo": "ukwu",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "igbo": "akara",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "igbo": "nne na nna",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "igbo": "n’ikperé mmiri",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "igbo": "nkewa",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "igbo": "akwụkwọ",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "igbo": "umi",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "igbo": "amara",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "igbo": "ijikọ",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "igbo": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "igbo": "na-eji",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "igbo": "mmagba",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "igbo": "abụba",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "igbo": "obi ụtọ na",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "igbo": "mbụ",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "igbo": "òkè",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "igbo": "ebe",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "igbo": "papa",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "igbo": "nri",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "igbo": "ana",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "igbo": "kwesịrị ekwesị",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "igbo": "mmanya",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "igbo": "enye",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "igbo": "agba",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "igbo": "ohu",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "igbo": "ọbọgwụ",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "igbo": "ozugbo",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "igbo": "ahịa",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "igbo": "n’ókè",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "igbo": "populate",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "igbo": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "igbo": "ezigbo",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "igbo": "onye iro",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "igbo": "zaghachi",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "igbo": "ọṅụṅụ",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "igbo": "ime",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "igbo": "nkwado",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "igbo": "okwu",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "igbo": "agwa",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "igbo": "iche",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "igbo": "uzuoku",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "igbo": "ngagharị",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "igbo": "ụzọ",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "igbo": "mmiri",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "igbo": "banye",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "igbo": "pụtara",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "igbo": "quotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "igbo": "ezé",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "igbo": "iheesereese",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "igbo": "olu",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "igbo": "oxygen",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "igbo": "sugar",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "igbo": "ọnwụ",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "igbo": "mara mma",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "igbo": "nkà",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "igbo": "inyom",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "igbo": "n’oge",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "igbo": "ngwọta",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "igbo": "ndọta",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "igbo": "ọlaọcha",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "igbo": "na-ekele",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "igbo": "alaka ụlọ ọrụ",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "igbo": "egwuregwu",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "igbo": "suffix",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "igbo": "karịsịa",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "igbo": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "igbo": "egwu",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "igbo": "nnukwu",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "igbo": "nwanne nwaanyị",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "igbo": "nchara",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "igbo": "tụlee",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "igbo": "anya",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "igbo": "yiri",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "igbo": "na-eduzi",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "igbo": "ahụmahụ",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "igbo": "akara",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "igbo": "apụl",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "igbo": "zụta",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "igbo": "dugara",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "igbo": "pitch",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "igbo": "uwe",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "igbo": "uka",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "igbo": "kaadị",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "igbo": "gbalaga",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "igbo": "eriri",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "igbo": "ego",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "igbo": "imeri",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "igbo": "nrọ",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "igbo": "mgbede",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "igbo": "ọnọdụ",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "igbo": "ndepụta",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "igbo": "ngwá ọrụ",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "igbo": "mkpokọta",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "igbo": "isi",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "igbo": "ísì",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "igbo": "na ndagwurugwu",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "igbo": "ma ọ bụ",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "igbo": "abụọ",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "igbo": "oche",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "igbo": "na-",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "igbo": "gbochie",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "igbo": "chart",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "igbo": "okpu",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "igbo": "ere",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "igbo": "ịga nke ọma",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "igbo": "ụlọ ọrụ",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "igbo": "iwepu wepu",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "igbo": "ihe",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "igbo": "karịsịa",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "igbo": "ihe",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "igbo": "igwu",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "igbo": "okwu",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "igbo": "abụghị",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "igbo": "nwunye",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "igbo": "akpụkpọ ụkwụ",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "igbo": "ubu",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "igbo": "na-agbasa",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "igbo": "ndokwa",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "igbo": "mara ụlọikwuu",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "igbo": "dịrị",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "igbo": "na owu",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "igbo": "keomumu",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "igbo": "chọpụta",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "igbo": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "igbo": "itoolu",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "igbo": "gwongworo",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "igbo": "mkpọtụ",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "igbo": "larịị",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "igbo": "ohere",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "igbo": "akpọkọta",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "igbo": "ụlọ ahịa",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "igbo": "gbatia",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "igbo": "otutu",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "igbo": "na-enwu",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "igbo": "onwunwe",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "igbo": "na kọlụm",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "igbo": "molekul",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "igbo": "họrọ",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "igbo": "njọ",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "igbo": "isi awọ",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "igbo": "megharịa",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "igbo": "chọrọ",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "igbo": "sara mbara",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "igbo": "kwadebe",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "igbo": "nnu",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "igbo": "imi",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "igbo": "otutu",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "igbo": "iwe",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "igbo": "mgbarakwa",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "igbo": "kọntinent",
+        "english": "continent"
+    }
+]

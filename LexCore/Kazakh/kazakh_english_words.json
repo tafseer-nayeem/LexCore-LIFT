@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "kazakh": "ретінде",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "kazakh": "мен",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "kazakh": "оның",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "kazakh": "сол",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "kazakh": "ол",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "kazakh": "болды",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "kazakh": "үшін",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "kazakh": "бойынша",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "kazakh": "болып табылады",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "kazakh": "бірге",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "kazakh": "олар",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "kazakh": "болуы",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "kazakh": "жанында",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "kazakh": "бір",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "kazakh": "бар",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "kazakh": "осы",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "kazakh": "-дан",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "kazakh": "арқылы",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "kazakh": "ыстық",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "kazakh": "сөз",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "kazakh": "бірақ",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "kazakh": "не",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "kazakh": "кейбір",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "kazakh": "болып табылады",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "kazakh": "бұл",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "kazakh": "Сіз",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "kazakh": "немесе",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "kazakh": "болды",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "kazakh": "The",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "kazakh": "туралы",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "kazakh": "қарай",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "kazakh": "мен",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "kazakh": "а",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "kazakh": "жылы",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "kazakh": "біз",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "kazakh": "болады",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "kazakh": "жүзеге",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "kazakh": "басқа",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "kazakh": "болды",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "kazakh": "қай",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "kazakh": "істеу",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "kazakh": "олардың",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "kazakh": "уақыт",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "kazakh": "егер",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "kazakh": "ерік",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "kazakh": "қалай",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "kazakh": "деді",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "kazakh": "Егер",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "kazakh": "әрбір",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "kazakh": "айту",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "kazakh": "жасайды",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "kazakh": "орнату",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "kazakh": "үш",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "kazakh": "келеді",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "kazakh": "ауа",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "kazakh": "жақсы",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "kazakh": "Сондай-ақ,",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "kazakh": "ойын",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "kazakh": "кішкентай",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "kazakh": "соңы",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "kazakh": "қою",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "kazakh": "үй",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "kazakh": "оқу",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "kazakh": "қол",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "kazakh": "порт",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "kazakh": "үлкен",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "kazakh": "емле",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "kazakh": "қосу",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "kazakh": "тіпті",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "kazakh": "жер",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "kazakh": "мұнда",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "kazakh": "керек",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "kazakh": "үлкен",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "kazakh": "биік",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "kazakh": "сондай",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "kazakh": "орындаңыз",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "kazakh": "акт",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "kazakh": "неге",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "kazakh": "сұрау",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "kazakh": "ерлер",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "kazakh": "өзгеріс",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "kazakh": "барды",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "kazakh": "жеңіл",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "kazakh": "мейірімді",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "kazakh": "ажыратылған",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "kazakh": "мұқтаждық",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "kazakh": "үй",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "kazakh": "сурет",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "kazakh": "әрекет",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "kazakh": "бізді",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "kazakh": "қайтадан",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "kazakh": "жануар",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "kazakh": "тармақ",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "kazakh": "ана",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "kazakh": "әлем",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "kazakh": "жақын",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "kazakh": "салу",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "kazakh": "өзін-өзі",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "kazakh": "жер",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "kazakh": "әке",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "kazakh": "кез келген",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "kazakh": "жаңа",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "kazakh": "жұмыс",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "kazakh": "бөлім",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "kazakh": "қабылдау",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "kazakh": "алу",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "kazakh": "орын",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "kazakh": "құрады",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "kazakh": "тірі",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "kazakh": "қайда",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "kazakh": "кейін",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "kazakh": "артқа",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "kazakh": "кішкентай",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "kazakh": "тек",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "kazakh": "дөңгелек",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "kazakh": "адам",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "kazakh": "жыл",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "kazakh": "келді",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "kazakh": "көрсету",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "kazakh": "әрбір",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "kazakh": "жақсы",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "kazakh": "маған",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "kazakh": "беру",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "kazakh": "біздің",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "kazakh": "астында",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "kazakh": "ат",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "kazakh": "өте",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "kazakh": "арқылы",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "kazakh": "әділ",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "kazakh": "форма",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "kazakh": "сөйлем",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "kazakh": "ұлы",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "kazakh": "ойлау",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "kazakh": "айту",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "kazakh": "көмектесіңіздер",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "kazakh": "төмен",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "kazakh": "сызық",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "kazakh": "әр түрлі",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "kazakh": "бұрылу",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "kazakh": "себеп",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "kazakh": "өте",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "kazakh": "білдіреді",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "kazakh": "бұрын",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "kazakh": "ауыстыру",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "kazakh": "оң",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "kazakh": "ұл",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "kazakh": "ескі",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "kazakh": "де",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "kazakh": "бірдей",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "kazakh": "ол",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "kazakh": "барлық",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "kazakh": "ана жерде",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "kazakh": "қашан",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "kazakh": "жоғары",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "kazakh": "пайдалану",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "kazakh": "сіздің",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "kazakh": "жол",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "kazakh": "туралы",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "kazakh": "көптеген",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "kazakh": "содан кейін",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "kazakh": "оларға",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "kazakh": "жазу",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "kazakh": "еді",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "kazakh": "сияқты",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "kazakh": "осылай",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "kazakh": "осы",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "kazakh": "оның",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "kazakh": "ұзақ",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "kazakh": "жасау",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "kazakh": "нәрсе",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "kazakh": "көру",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "kazakh": "оған",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "kazakh": "екі",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "kazakh": "бар",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "kazakh": "іздеу",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "kazakh": "көбірек",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "kazakh": "күн",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "kazakh": "еді",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "kazakh": "жүру",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "kazakh": "келу",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "kazakh": "жасады",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "kazakh": "нөмір",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "kazakh": "дыбыс",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "kazakh": "жоқ",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "kazakh": "көбінесе",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "kazakh": "адамдар",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "kazakh": "менің",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "kazakh": "үстінде",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "kazakh": "білу",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "kazakh": "су",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "kazakh": "қарағанда",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "kazakh": "шақыру",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "kazakh": "бірінші",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "kazakh": "кім",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "kazakh": "мүмкін",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "kazakh": "төмен",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "kazakh": "тарап",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "kazakh": "болды",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "kazakh": "қазір",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "kazakh": "табу",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "kazakh": "бас",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "kazakh": "тұру",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "kazakh": "өз",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "kazakh": "бет",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "kazakh": "қажет",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "kazakh": "ел",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "kazakh": "табылған",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "kazakh": "жауап",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "kazakh": "мектеп",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "kazakh": "өсу",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "kazakh": "оқу",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "kazakh": "қимылсыз",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "kazakh": "үйрену",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "kazakh": "өсімдік",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "kazakh": "қақпақ",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "kazakh": "тамақ",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "kazakh": "күн",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "kazakh": "төрт",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "kazakh": "арасында",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "kazakh": "мемлекет",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "kazakh": "ұстау",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "kazakh": "көз",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "kazakh": "ешқашан да",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "kazakh": "соңғы",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "kazakh": "мүмкіндік",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "kazakh": "ой",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "kazakh": "қала",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "kazakh": "ағаш",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "kazakh": "крест",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "kazakh": "ферма",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "kazakh": "қиын",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "kazakh": "бастау",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "kazakh": "лязат",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "kazakh": "әңгіме",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "kazakh": "ара",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "kazakh": "алыс",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "kazakh": "теңіз",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "kazakh": "сурет салу",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "kazakh": "сол",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "kazakh": "кеш",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "kazakh": "жүгіру",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "kazakh": "істемеу",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "kazakh": "уақыт",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "kazakh": "баспасөз",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "kazakh": "жақын",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "kazakh": "түн",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "kazakh": "шын",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "kazakh": "өмір",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "kazakh": "бірнеше",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "kazakh": "солтүстік",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "kazakh": "кітап",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "kazakh": "Қазақстан бойынша жүк тасымалдары",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "kazakh": "алды",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "kazakh": "ғылым",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "kazakh": "жеу",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "kazakh": "бөлме",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "kazakh": "дос",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "kazakh": "бастады",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "kazakh": "идея",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "kazakh": "балық",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "kazakh": "тау",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "kazakh": "тоқта",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "kazakh": "бір рет",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "kazakh": "база",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "kazakh": "тыңдау",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "kazakh": "жылқы",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "kazakh": "кесу",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "kazakh": "сенімді",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "kazakh": "сағат",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "kazakh": "түс",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "kazakh": "бет",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "kazakh": "орман",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "kazakh": "басты",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "kazakh": "ашық",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "kazakh": "көрінуі",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "kazakh": "бірге",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "kazakh": "келесі",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "kazakh": "ақ",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "kazakh": "балалар",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "kazakh": "баста",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "kazakh": "алды",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "kazakh": "серуен",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "kazakh": "мысал",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "kazakh": "жеңілдік",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "kazakh": "қағаз",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "kazakh": "топ",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "kazakh": "әрқашан",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "kazakh": "музыка",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "kazakh": "олар",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "kazakh": "екеуі де",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "kazakh": "белгі",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "kazakh": "жиі",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "kazakh": "хат",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "kazakh": "дейін",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "kazakh": "миля",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "kazakh": "өзен",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "kazakh": "автомобиль",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "kazakh": "фут",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "kazakh": "қамқорлық",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "kazakh": "секунд",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "kazakh": "жеткілікті",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "kazakh": "анық",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "kazakh": "қыз бала",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "kazakh": "әдеттегі",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "kazakh": "жас",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "kazakh": "дайын",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "kazakh": "Жоғарыда",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "kazakh": "соңды",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "kazakh": "қызыл",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "kazakh": "тізім",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "kazakh": "дегенмен",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "kazakh": "сезу",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "kazakh": "әңгіме",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "kazakh": "құс",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "kazakh": "тез",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "kazakh": "дене",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "kazakh": "ит",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "kazakh": "отбасы",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "kazakh": "тура",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "kazakh": "қалып",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "kazakh": "қалдыру",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "kazakh": "ән",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "kazakh": "өлшеу",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "kazakh": "есік",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "kazakh": "өнім",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "kazakh": "қара",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "kazakh": "қысқа",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "kazakh": "сан",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "kazakh": "сынып",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "kazakh": "жел",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "kazakh": "сұрақ",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "kazakh": "орын",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "kazakh": "аяқталған",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "kazakh": "кеме",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "kazakh": "аудан",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "kazakh": "жарты",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "kazakh": "Rock",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "kazakh": "тапсырыс",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "kazakh": "от",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "kazakh": "оңтүстік",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "kazakh": "проблема",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "kazakh": "кесек",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "kazakh": "айтты",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "kazakh": "білген",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "kazakh": "өту",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "kazakh": "бастап",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "kazakh": "үстінен",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "kazakh": "бүтін",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "kazakh": "патша",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "kazakh": "көше",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "kazakh": "дюймдік",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "kazakh": "көбейту",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "kazakh": "ештеңе",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "kazakh": "курс",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "kazakh": "болу",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "kazakh": "дөңгелек",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "kazakh": "толық",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "kazakh": "күш",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "kazakh": "көк",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "kazakh": "зат",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "kazakh": "шешу",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "kazakh": "беті",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "kazakh": "терең",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "kazakh": "ай",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "kazakh": "арал",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "kazakh": "аяқ",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "kazakh": "жүйе",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "kazakh": "бос емес",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "kazakh": "сынақ",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "kazakh": "рекорд",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "kazakh": "қайық",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "kazakh": "ортақ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "kazakh": "алтын",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "kazakh": "мүмкін",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "kazakh": "ұшақ",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "kazakh": "Stead",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "kazakh": "құрғақ",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "kazakh": "керемет",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "kazakh": "күлкі",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "kazakh": "мың",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "kazakh": "бұрын",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "kazakh": "RAN",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "kazakh": "тексеру",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "kazakh": "ойын",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "kazakh": "кескін",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "kazakh": "теңестіру",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "kazakh": "ыстық",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "kazakh": "сағыну",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "kazakh": "әкелді",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "kazakh": "ыстық",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "kazakh": "қар",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "kazakh": "шина",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "kazakh": "әкелу",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "kazakh": "иә",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "kazakh": "алыс",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "kazakh": "толтыру",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "kazakh": "шығыс",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "kazakh": "бояу",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "kazakh": "тіл",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "kazakh": "арасында",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "kazakh": "бірлік",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "kazakh": "күш",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "kazakh": "қала",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "kazakh": "айыппұл",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "kazakh": "сенімді",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "kazakh": "шыбын",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "kazakh": "күз",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "kazakh": "қорғасын",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "kazakh": "жылау",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "kazakh": "қараңғы",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "kazakh": "машина",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "kazakh": "ескерту",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "kazakh": "күту",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "kazakh": "жоспар",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "kazakh": "сан",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "kazakh": "жұлдыз",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "kazakh": "қорап",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "kazakh": "зат есім",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "kazakh": "өріс",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "kazakh": "демалыс",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "kazakh": "дұрыс",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "kazakh": "қабілетті",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "kazakh": "қадақ",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "kazakh": "Done",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "kazakh": "сұлулық",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "kazakh": "диск",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "kazakh": "тұрды",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "kazakh": "болу",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "kazakh": "алдыңғы",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "kazakh": "үйрету",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "kazakh": "апта",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "kazakh": "соңғы",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "kazakh": "берді",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "kazakh": "жасыл",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "kazakh": "OH",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "kazakh": "жылдам",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "kazakh": "даму",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "kazakh": "мұхит",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "kazakh": "жылы",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "kazakh": "тегін",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "kazakh": "минут",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "kazakh": "күшті",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "kazakh": "арнаулы",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "kazakh": "ақыл",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "kazakh": "артында",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "kazakh": "айқын",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "kazakh": "құйрық",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "kazakh": "шығару",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "kazakh": "факт",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "kazakh": "ғарыш",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "kazakh": "естідім",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "kazakh": "ең жақсы",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "kazakh": "сағат",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "kazakh": "жақсырақ",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "kazakh": "шынайы",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "kazakh": "ішінде",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "kazakh": "жүз",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "kazakh": "бес",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "kazakh": "есте сақтау",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "kazakh": "қадам",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "kazakh": "ерте",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "kazakh": "ұстау",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "kazakh": "батыс",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "kazakh": "жер",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "kazakh": "қызығушылық",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "kazakh": "жету",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "kazakh": "жылдам",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "kazakh": "етістік",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "kazakh": "ән салу",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "kazakh": "тыңдау",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "kazakh": "алты",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "kazakh": "үстел",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "kazakh": "саяхат",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "kazakh": "аздау",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "kazakh": "таң",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "kazakh": "он",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "kazakh": "қарапайым",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "kazakh": "бірнеше",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "kazakh": "дауысты",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "kazakh": "қарай",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "kazakh": "соғыс",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "kazakh": "қою",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "kazakh": "қарсы",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "kazakh": "үлгі",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "kazakh": "баяу",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "kazakh": "орталық",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "kazakh": "махаббат",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "kazakh": "адам",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "kazakh": "ақша",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "kazakh": "қызмет ету",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "kazakh": "пайда болу",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "kazakh": "жол",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "kazakh": "карта",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "kazakh": "жаңбыр",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "kazakh": "ереже",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "kazakh": "басқару",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "kazakh": "тарт",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "kazakh": "суық",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "kazakh": "ескерту",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "kazakh": "дауыс",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "kazakh": "энергия",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "kazakh": "аңшылық",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "kazakh": "ықтимал",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "kazakh": "төсек",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "kazakh": "аға",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "kazakh": "жұмыртқа",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "kazakh": "жүру",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "kazakh": "жасуша",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "kazakh": "сену",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "kazakh": "мүмкін",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "kazakh": "жинау",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "kazakh": "кенет",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "kazakh": "санау",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "kazakh": "шаршы",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "kazakh": "себеп",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "kazakh": "ұзындық",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "kazakh": "бейнелеу",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "kazakh": "өнер",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "kazakh": "пән",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "kazakh": "аймақ",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "kazakh": "мөлшері",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "kazakh": "өзгерту",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "kazakh": "реттеуге",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "kazakh": "айту",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "kazakh": "салмақ",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "kazakh": "жалпы",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "kazakh": "мұз",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "kazakh": "мәселе",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "kazakh": "шеңбер",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "kazakh": "жұп",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "kazakh": "қамтиды",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "kazakh": "бөлу",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "kazakh": "слог",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "kazakh": "сезіндім",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "kazakh": "Grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "kazakh": "доп",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "kazakh": "тағы",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "kazakh": "толқын",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "kazakh": "тастау",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "kazakh": "жүрек",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "kazakh": "AM",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "kazakh": "қазіргі",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "kazakh": "ауыр",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "kazakh": "би",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "kazakh": "қозғалтқыш",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "kazakh": "позиция",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "kazakh": "қол",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "kazakh": "кең",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "kazakh": "жүзу",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "kazakh": "материал",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "kazakh": "фракциясы",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "kazakh": "орман",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "kazakh": "отыру",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "kazakh": "нәсіл",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "kazakh": "терезе",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "kazakh": "қойма",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "kazakh": "жаз",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "kazakh": "поезд",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "kazakh": "ұйықтау",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "kazakh": "дәлелдеу",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "kazakh": "жалғыз",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "kazakh": "аяқ",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "kazakh": "жаттығу",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "kazakh": "қабырға",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "kazakh": "аулау",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "kazakh": "Mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "kazakh": "тілек",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "kazakh": "аспан",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "kazakh": "басқарма",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "kazakh": "қуаныш",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "kazakh": "қыс",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "kazakh": "Сб",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "kazakh": "жазбаша",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "kazakh": "жабайы",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "kazakh": "аспап",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "kazakh": "сақталады",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "kazakh": "шыны",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "kazakh": "шөп",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "kazakh": "сиыр",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "kazakh": "жұмыс",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "kazakh": "Edge",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "kazakh": "белгі",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "kazakh": "бару",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "kazakh": "өткен",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "kazakh": "жұмсақ",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "kazakh": "ермек",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "kazakh": "ашық",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "kazakh": "газ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "kazakh": "ауа райы",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "kazakh": "ай",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "kazakh": "миллион",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "kazakh": "аю",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "kazakh": "финиш",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "kazakh": "бақытты",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "kazakh": "үміт",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "kazakh": "гүл",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "kazakh": "киіндіру",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "kazakh": "оғаш",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "kazakh": "кеткен",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "kazakh": "сауда",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "kazakh": "әуен",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "kazakh": "сапар",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "kazakh": "кеңсе",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "kazakh": "алу",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "kazakh": "қатар",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "kazakh": "ауыз",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "kazakh": "дәл",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "kazakh": "символы",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "kazakh": "өлу",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "kazakh": "кем дегенде",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "kazakh": "қиыншылық",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "kazakh": "айқайлау",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "kazakh": "қоспағанда",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "kazakh": "деп жазды",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "kazakh": "тұқым",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "kazakh": "үн",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "kazakh": "қосылу",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "kazakh": "ұсынамыз",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "kazakh": "таза",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "kazakh": "үзіліс",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "kazakh": "ханым",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "kazakh": "аула",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "kazakh": "көтерілу",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "kazakh": "жаман",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "kazakh": "үрлеу",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "kazakh": "мұнай",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "kazakh": "қан",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "kazakh": "жанасу",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "kazakh": "өсті",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "kazakh": "цент",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "kazakh": "араластыру",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "kazakh": "команда",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "kazakh": "сым",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "kazakh": "құны",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "kazakh": "жоғалған",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "kazakh": "қоңыр",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "kazakh": "кию",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "kazakh": "бақ",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "kazakh": "тең",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "kazakh": "жіберілген",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "kazakh": "таңдау",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "kazakh": "пала",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "kazakh": "Fit",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "kazakh": "ағыны",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "kazakh": "әділ",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "kazakh": "банк",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "kazakh": "жинау",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "kazakh": "құтқару",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "kazakh": "бақылау",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "kazakh": "ондық",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "kazakh": "құлақ",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "kazakh": "тағы",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "kazakh": "әбден",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "kazakh": "сынған",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "kazakh": "оқиға",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "kazakh": "орта",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "kazakh": "өлтіру",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "kazakh": "ұл",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "kazakh": "көл",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "kazakh": "сәт",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "kazakh": "ауқымды",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "kazakh": "қатты",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "kazakh": "көктем",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "kazakh": "байқау",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "kazakh": "бала",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "kazakh": "түзу",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "kazakh": "дауыссыз дыбыс",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "kazakh": "ұлт",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "kazakh": "сөздік",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "kazakh": "сүт",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "kazakh": "жылдамдық",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "kazakh": "әдіс",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "kazakh": "орган",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "kazakh": "төлеу",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "kazakh": "жас",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "kazakh": "бөлім",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "kazakh": "көйлек",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "kazakh": "бұлт",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "kazakh": "тосын",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "kazakh": "тыныш",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "kazakh": "тас",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "kazakh": "кішкентай",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "kazakh": "өрмелеу",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "kazakh": "салқын",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "kazakh": "жобалау",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "kazakh": "кедей",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "kazakh": "көп",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "kazakh": "эксперимент",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "kazakh": "төменгі",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "kazakh": "кілт",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "kazakh": "темір",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "kazakh": "бір",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "kazakh": "таяқ",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "kazakh": "тегіс",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "kazakh": "жиырма",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "kazakh": "тері",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "kazakh": "күлімсіреу",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "kazakh": "қыртыстарды",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "kazakh": "тесік",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "kazakh": "секіру",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "kazakh": "нәресте",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "kazakh": "сегіз",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "kazakh": "ауыл",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "kazakh": "кездестіру",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "kazakh": "түбір",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "kazakh": "сатып алу",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "kazakh": "көтеру",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "kazakh": "шешу",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "kazakh": "металл",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "kazakh": "ма",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "kazakh": "басыңыз",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "kazakh": "жеті",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "kazakh": "параграф",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "kazakh": "үшінші",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "kazakh": "міндетті",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "kazakh": "Өткізілген",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "kazakh": "шаш",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "kazakh": "сипаттау",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "kazakh": "аспаз",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "kazakh": "еден",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "kazakh": "немесе",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "kazakh": "нәтиже",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "kazakh": "күйік",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "kazakh": "төбе",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "kazakh": "қауіпсіз",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "kazakh": "мысық",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "kazakh": "ғасыр",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "kazakh": "қарау",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "kazakh": "түрі",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "kazakh": "заң",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "kazakh": "биттік",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "kazakh": "жаға",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "kazakh": "көшірме",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "kazakh": "сөйлем",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "kazakh": "тыныш",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "kazakh": "ұзын бойлы",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "kazakh": "құм",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "kazakh": "топырақ",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "kazakh": "орам",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "kazakh": "температура",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "kazakh": "саусақ",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "kazakh": "өнеркәсіп",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "kazakh": "құн",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "kazakh": "төбелес",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "kazakh": "өтірік",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "kazakh": "ұрыс",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "kazakh": "қоздыру",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "kazakh": "табиғи",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "kazakh": "көрініс",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "kazakh": "сезім",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "kazakh": "капитал",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "kazakh": "емес болады",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "kazakh": "кафедра",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "kazakh": "қауіп",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "kazakh": "жеміс",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "kazakh": "бай",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "kazakh": "қалың",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "kazakh": "солдат",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "kazakh": "процесс",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "kazakh": "басқару",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "kazakh": "практика",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "kazakh": "жеке",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "kazakh": "қиын",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "kazakh": "дәрігер",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "kazakh": "өтінемін",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "kazakh": "қорғау",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "kazakh": "талтүс",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "kazakh": "өнім",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "kazakh": "қазіргі заманғы",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "kazakh": "элемент",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "kazakh": "HIT",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "kazakh": "студент",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "kazakh": "бұрыш",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "kazakh": "партия",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "kazakh": "жабдықтау",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "kazakh": "кімнің",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "kazakh": "орналастыру",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "kazakh": "жүзік",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "kazakh": "кейіпкер",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "kazakh": "жәндік",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "kazakh": "ұстап",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "kazakh": "кезең",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "kazakh": "көрсету",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "kazakh": "радио",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "kazakh": "спица",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "kazakh": "атом",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "kazakh": "адам",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "kazakh": "тарихы",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "kazakh": "әсер",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "kazakh": "электр",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "kazakh": "күту",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "kazakh": "сүйек",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "kazakh": "рельс",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "kazakh": "елестету",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "kazakh": "қамтамасыз ету",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "kazakh": "келісу",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "kazakh": "осылайша",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "kazakh": "жұмсақ",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "kazakh": "әйел",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "kazakh": "капитан",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "kazakh": "жорамал",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "kazakh": "қажет",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "kazakh": "өткір",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "kazakh": "қанат",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "kazakh": "жасау",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "kazakh": "көрші",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "kazakh": "жуу",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "kazakh": "жарғанат",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "kazakh": "тезірек",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "kazakh": "тобыр",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "kazakh": "дән",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "kazakh": "салыстыру",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "kazakh": "өлең",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "kazakh": "жол",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "kazakh": "қоңырау",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "kazakh": "байланысты",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "kazakh": "ет",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "kazakh": "руб",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "kazakh": "түтік",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "kazakh": "атақты",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "kazakh": "доллар",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "kazakh": "ағыны",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "kazakh": "қорқыныш",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "kazakh": "көру",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "kazakh": "жұқа",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "kazakh": "үшбұрыш",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "kazakh": "планета",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "kazakh": "асығу",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "kazakh": "бас",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "kazakh": "отар",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "kazakh": "сағат",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "kazakh": "шахта",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "kazakh": "галстук",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "kazakh": "кіру",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "kazakh": "майор",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "kazakh": "жаңа",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "kazakh": "іздеу",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "kazakh": "жіберу",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "kazakh": "сары",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "kazakh": "мылтық",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "kazakh": "рұқсат ету",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "kazakh": "басу",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "kazakh": "өлі",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "kazakh": "дақ",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "kazakh": "шөл",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "kazakh": "костюм",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "kazakh": "ағымдағы",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "kazakh": "көтеру",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "kazakh": "раушан",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "kazakh": "келу",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "kazakh": "мастер",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "kazakh": "жол",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "kazakh": "ата-аналар",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "kazakh": "жаға",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "kazakh": "бөлу",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "kazakh": "табақ",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "kazakh": "зат",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "kazakh": "сыпайылық",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "kazakh": "қосылу",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "kazakh": "кейінгі",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "kazakh": "жұмсауға",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "kazakh": "аккорд",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "kazakh": "май",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "kazakh": "қуанышты",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "kazakh": "түпнұсқа",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "kazakh": "үлес",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "kazakh": "станция",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "kazakh": "әке",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "kazakh": "нан",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "kazakh": "төлем",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "kazakh": "дұрыс",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "kazakh": "бар",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "kazakh": "ұсыну",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "kazakh": "сегмент",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "kazakh": "құл",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "kazakh": "үйрек",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "kazakh": "лезде",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "kazakh": "базар",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "kazakh": "градус",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "kazakh": "толтыру",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "kazakh": "Chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "kazakh": "Құрметті",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "kazakh": "жау",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "kazakh": "жауап",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "kazakh": "сусын",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "kazakh": "пайда",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "kazakh": "қолдау",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "kazakh": "сөйлеу",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "kazakh": "табиғат",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "kazakh": "диапазон",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "kazakh": "бу",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "kazakh": "қозғалыс",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "kazakh": "соқпақ",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "kazakh": "сұйық",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "kazakh": "журнал",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "kazakh": "білдіреді",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "kazakh": "фактор",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "kazakh": "тістері",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "kazakh": "қабыршақ",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "kazakh": "мойын",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "kazakh": "оттегі",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "kazakh": "қант",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "kazakh": "өлім",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "kazakh": "әдемі",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "kazakh": "шеберлік",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "kazakh": "әйелдер",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "kazakh": "маусымы",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "kazakh": "шешім",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "kazakh": "магнит",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "kazakh": "күміс",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "kazakh": "алғыс айту",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "kazakh": "филиал",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "kazakh": "матч",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "kazakh": "жұрнақ",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "kazakh": "әсіресе",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "kazakh": "інжір",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "kazakh": "қорқады",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "kazakh": "үлкен",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "kazakh": "қарындас",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "kazakh": "болат",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "kazakh": "талқылау",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "kazakh": "алға",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "kazakh": "ұқсас",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "kazakh": "гид",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "kazakh": "тәжірибе",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "kazakh": "гол",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "kazakh": "алма",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "kazakh": "сатып",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "kazakh": "жарық диодты индикатор",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "kazakh": "қадам",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "kazakh": "пальто",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "kazakh": "масса",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "kazakh": "кәртішке",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "kazakh": "топ",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "kazakh": "арқан",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "kazakh": "таю",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "kazakh": "жеңіс",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "kazakh": "арман",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "kazakh": "кеш",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "kazakh": "жағдай",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "kazakh": "жем",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "kazakh": "аспап",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "kazakh": "жалпы",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "kazakh": "негізгі",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "kazakh": "иіс",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "kazakh": "аңғар",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "kazakh": "де,",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "kazakh": "қос",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "kazakh": "орын",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "kazakh": "жалғастыру",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "kazakh": "блок",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "kazakh": "кесте",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "kazakh": "Hat",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "kazakh": "сату",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "kazakh": "табыс",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "kazakh": "компания",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "kazakh": "шегеру",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "kazakh": "оқиға",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "kazakh": "ерекше",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "kazakh": "мәміле",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "kazakh": "жүзу",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "kazakh": "мерзім",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "kazakh": "қарама-қарсы",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "kazakh": "әйел",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "kazakh": "туфли",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "kazakh": "иық",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "kazakh": "тарату",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "kazakh": "орналастыру",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "kazakh": "лагерь",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "kazakh": "ойлап",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "kazakh": "мақта",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "kazakh": "туған",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "kazakh": "анықтау",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "kazakh": "Тоқсан",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "kazakh": "тоғыз",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "kazakh": "жүк көлігі",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "kazakh": "шу",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "kazakh": "деңгей",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "kazakh": "кездейсоқтық",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "kazakh": "жинау",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "kazakh": "дүкен",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "kazakh": "созу",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "kazakh": "лақтыру",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "kazakh": "жылтыр",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "kazakh": "меншік",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "kazakh": "колонна",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "kazakh": "молекуласы",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "kazakh": "таңдау",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "kazakh": "қате",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "kazakh": "сұр",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "kazakh": "қайталау",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "kazakh": "талап",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "kazakh": "кең",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "kazakh": "әзірлеу",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "kazakh": "тұз",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "kazakh": "мұрын",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "kazakh": "көптік",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "kazakh": "ашу",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "kazakh": "талап",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "kazakh": "құрылық",
+        "english": "continent"
+    }
+]

@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "maltese": "bħala",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "maltese": "I",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "maltese": "tiegħu",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "maltese": "li",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "maltese": "hu",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "maltese": "kien",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "maltese": "għal",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "maltese": "fuq",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "maltese": "huma",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "maltese": "ma",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "maltese": "huma",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "maltese": "jkun",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "maltese": "fi",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "maltese": "wieħed",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "maltese": "jkollhom",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "maltese": "dan",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "maltese": "minn",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "maltese": "minn",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "maltese": "sħun",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "maltese": "kelma",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "maltese": "imma",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "maltese": "liema",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "maltese": "xi",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "maltese": "huwa",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "maltese": "dan",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "maltese": "inti",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "maltese": "jew",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "maltese": "kellhom",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "maltese": "l-",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "maltese": "tal",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "maltese": "li",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "maltese": "u",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "maltese": "a",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "maltese": "fil",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "maltese": "aħna",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "maltese": "jista",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "maltese": "out",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "maltese": "oħra",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "maltese": "kienu",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "maltese": "li",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "maltese": "do",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "maltese": "tagħhom",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "maltese": "ħin",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "maltese": "jekk",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "maltese": "se",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "maltese": "kif",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "maltese": "qal",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "maltese": "l",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "maltese": "kull",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "maltese": "tell",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "maltese": "ma",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "maltese": "sett",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "maltese": "tlieta",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "maltese": "trid",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "maltese": "arja",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "maltese": "ukoll",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "maltese": "wkoll",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "maltese": "play",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "maltese": "żgħir",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "maltese": "aħħar",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "maltese": "tpoġġi",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "maltese": "domiċilju",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "maltese": "aqra",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "maltese": "idejn",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "maltese": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "maltese": "kbir",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "maltese": "jespliċitaw",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "maltese": "żid",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "maltese": "anke",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "maltese": "art",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "maltese": "hawn",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "maltese": "għandhom",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "maltese": "big",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "maltese": "għolja",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "maltese": "bħal",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "maltese": "isegwu",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "maltese": "att",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "maltese": "għaliex",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "maltese": "staqsi",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "maltese": "irġiel",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "maltese": "bidla",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "maltese": "marru",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "maltese": "dawl",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "maltese": "tip",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "maltese": "barra",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "maltese": "bżonn",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "maltese": "house",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "maltese": "stampa",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "maltese": "jippruvaw",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "maltese": "us",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "maltese": "darb’oħra",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "maltese": "annimali",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "maltese": "punt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "maltese": "omm",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "maltese": "dinja",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "maltese": "qrib",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "maltese": "jibnu",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "maltese": "awto",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "maltese": "earth",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "maltese": "missier",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "maltese": "kwalunkwe",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "maltese": "ġdida",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "maltese": "xogħol",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "maltese": "parti",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "maltese": "tieħu",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "maltese": "jiksbu",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "maltese": "post",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "maltese": "magħmula",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "maltese": "jgħixu",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "maltese": "fejn",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "maltese": "wara",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "maltese": "back",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "maltese": "ftit",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "maltese": "biss",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "maltese": "rawnd",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "maltese": "bniedem",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "maltese": "sena",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "maltese": "daħal",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "maltese": "juru",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "maltese": "kull",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "maltese": "tajba",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "maltese": "me",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "maltese": "jagħtu",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "maltese": "tagħna",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "maltese": "taħt",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "maltese": "isem",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "maltese": "ħafna",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "maltese": "permezz",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "maltese": "biss",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "maltese": "forma",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "maltese": "sentenza",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "maltese": "kbira",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "maltese": "jaħsbu",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "maltese": "jgħidu",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "maltese": "jgħinu",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "maltese": "baxxa",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "maltese": "line",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "maltese": "differenti",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "maltese": "dawran",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "maltese": "kawża",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "maltese": "ħafna",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "maltese": "jfissru",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "maltese": "qabel",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "maltese": "mossa",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "maltese": "dritt",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "maltese": "tifel",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "maltese": "qodma",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "maltese": "wisq",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "maltese": "istess",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "maltese": "hi",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "maltese": "kollha",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "maltese": "hemm",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "maltese": "meta",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "maltese": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "maltese": "użu",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "maltese": "tiegħek",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "maltese": "mod",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "maltese": "dwar",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "maltese": "ħafna",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "maltese": "imbagħad",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "maltese": "minnhom",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "maltese": "jiktbu",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "maltese": "kieku",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "maltese": "bħal",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "maltese": "hekk",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "maltese": "dawn",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "maltese": "tagħha",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "maltese": "twil",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "maltese": "jagħmlu",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "maltese": "ħaġa",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "maltese": "tara",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "maltese": "lilu",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "maltese": "tnejn",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "maltese": "għandha",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "maltese": "ħarsa",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "maltese": "aktar",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "maltese": "jum",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "maltese": "jistgħu",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "maltese": "go",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "maltese": "come",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "maltese": "għamlet",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "maltese": "numru",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "maltese": "ħoss",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "maltese": "ebda",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "maltese": "aktar",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "maltese": "nies",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "maltese": "tiegħi",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "maltese": "fuq",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "maltese": "taf",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "maltese": "ilma",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "maltese": "minn",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "maltese": "sejħa",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "maltese": "ewwel",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "maltese": "li",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "maltese": "jista",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "maltese": "isfel",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "maltese": "ġenb",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "maltese": "kien",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "maltese": "issa",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "maltese": "isibu",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "maltese": "ras",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "maltese": "toqgħod",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "maltese": "stess",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "maltese": "paġna",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "maltese": "għandhom",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "maltese": "pajjiż",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "maltese": "misjuba",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "maltese": "tweġiba",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "maltese": "iskola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "maltese": "jikbru",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "maltese": "studju",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "maltese": "xorta",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "maltese": "jitgħallmu",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "maltese": "impjant",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "maltese": "kopertura",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "maltese": "ikel",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "maltese": "xemx",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "maltese": "erbgħa",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "maltese": "bejn",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "maltese": "istat",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "maltese": "iżommu",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "maltese": "għajn",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "maltese": "qatt",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "maltese": "aħħar",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "maltese": "let",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "maltese": "ħasbu",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "maltese": "belt",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "maltese": "siġra",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "maltese": "jaqsmu",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "maltese": "farm",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "maltese": "diffiċli",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "maltese": "bidu",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "maltese": "jista",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "maltese": "istorja",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "maltese": "serrieq",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "maltese": "ferm",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "maltese": "baħar",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "maltese": "jiġbed",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "maltese": "xellug",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "maltese": "tard",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "maltese": "medda",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "maltese": "ma",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "maltese": "filwaqt li",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "maltese": "istampa",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "maltese": "qrib",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "maltese": "lejl",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "maltese": "reali",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "maltese": "ħajja",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "maltese": "ftit",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "maltese": "tramuntana",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "maltese": "ktieb",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "maltese": "twettaq",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "maltese": "ħa",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "maltese": "xjenza",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "maltese": "jieklu",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "maltese": "kamra",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "maltese": "ħabib",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "maltese": "beda",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "maltese": "idea",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "maltese": "ħut",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "maltese": "muntanji",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "maltese": "tieqaf",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "maltese": "ladarba",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "maltese": "bażi",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "maltese": "tisma",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "maltese": "żiemel",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "maltese": "qatgħa",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "maltese": "żgur",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "maltese": "watch",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "maltese": "kulur",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "maltese": "wiċċ",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "maltese": "injam",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "maltese": "prinċipali",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "maltese": "miftuħa",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "maltese": "jidhru",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "maltese": "flimkien",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "maltese": "li jmiss",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "maltese": "abjad",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "maltese": "tfal",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "maltese": "tibda",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "maltese": "ltqajna",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "maltese": "jimxu",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "maltese": "eżempju",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "maltese": "faċilità",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "maltese": "karta",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "maltese": "grupp",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "maltese": "dejjem",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "maltese": "mużika",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "maltese": "dawk",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "maltese": "kemm",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "maltese": "marka",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "maltese": "spiss",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "maltese": "ittra",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "maltese": "sakemm",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "maltese": "mile",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "maltese": "xmara",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "maltese": "karozza",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "maltese": "saqajn",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "maltese": "kura",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "maltese": "tieni",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "maltese": "biżżejjed",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "maltese": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "maltese": "girl",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "maltese": "soltu",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "maltese": "żgħażagħ",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "maltese": "lest",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "maltese": "hawn fuq",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "maltese": "qatt",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "maltese": "aħmar",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "maltese": "lista",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "maltese": "għalkemm",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "maltese": "jħossu",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "maltese": "talk",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "maltese": "għasfur",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "maltese": "dalwaqt",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "maltese": "korp",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "maltese": "klieb",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "maltese": "familja",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "maltese": "dirett",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "maltese": "joħolqu",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "maltese": "tħalli",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "maltese": "kanzunetta",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "maltese": "ikejlu",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "maltese": "bieb",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "maltese": "prodott",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "maltese": "iswed",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "maltese": "qasir",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "maltese": "numerali",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "maltese": "klassi",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "maltese": "riħ",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "maltese": "kwistjoni",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "maltese": "jiġri",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "maltese": "kompluta",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "maltese": "vapur",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "maltese": "żona",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "maltese": "nofs",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "maltese": "blat",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "maltese": "ordni",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "maltese": "nar",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "maltese": "nofsinhar",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "maltese": "problema",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "maltese": "biċċa",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "maltese": "told",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "maltese": "kien jaf",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "maltese": "jgħaddu",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "maltese": "peress",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "maltese": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "maltese": "kollu",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "maltese": "king",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "maltese": "toroq",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "maltese": "pulzier",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "maltese": "immoltiplika",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "maltese": "xejn",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "maltese": "kors",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "maltese": "waqfa",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "maltese": "rota",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "maltese": "sħiħa",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "maltese": "forza",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "maltese": "blu",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "maltese": "oġġett",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "maltese": "tiddeċiedi",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "maltese": "wiċċ",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "maltese": "fond",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "maltese": "qamar",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "maltese": "gżira",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "maltese": "sieq",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "maltese": "sistema",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "maltese": "okkupati",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "maltese": "tal",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "maltese": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "maltese": "dgħajsa",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "maltese": "komuni",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "maltese": "deheb",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "maltese": "possibbli",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "maltese": "pjan",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "maltese": "minfloku",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "maltese": "xott",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "maltese": "wonder",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "maltese": "tidħaq",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "maltese": "elf",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "maltese": "ilu",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "maltese": "dam",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "maltese": "jiċċekkjaw",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "maltese": "logħba",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "maltese": "forma",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "maltese": "qabblet",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "maltese": "sħun",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "maltese": "jitilfu",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "maltese": "miġjuba",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "maltese": "sħana",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "maltese": "borra",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "maltese": "tajer",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "maltese": "iġibu",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "maltese": "iva",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "maltese": "bogħod",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "maltese": "imla",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "maltese": "lvant",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "maltese": "żebgħa",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "maltese": "lingwa",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "maltese": "fost",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "maltese": "unità",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "maltese": "qawwa",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "maltese": "belt",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "maltese": "multa",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "maltese": "ċerti",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "maltese": "fly",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "maltese": "jaqgħu",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "maltese": "ċomb",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "maltese": "cry",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "maltese": "dlam",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "maltese": "magna",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "maltese": "nota",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "maltese": "stenna",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "maltese": "pjan",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "maltese": "figura",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "maltese": "stilla",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "maltese": "kaxxa",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "maltese": "nom",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "maltese": "qasam",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "maltese": "bqija",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "maltese": "korretta",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "maltese": "kapaċi",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "maltese": "lira",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "maltese": "isir",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "maltese": "sbuħija",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "maltese": "drive",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "maltese": "kien",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "maltese": "fihom",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "maltese": "quddiem",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "maltese": "jgħallmu",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "maltese": "ġimgħa",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "maltese": "finali",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "maltese": "taw",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "maltese": "aħdar",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "maltese": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "maltese": "malajr",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "maltese": "jiżviluppaw",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "maltese": "oċean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "maltese": "sħun",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "maltese": "ħielsa",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "maltese": "minuta",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "maltese": "qawwija",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "maltese": "speċjali",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "maltese": "mind",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "maltese": "wara",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "maltese": "ċara",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "maltese": "denb",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "maltese": "jipproduċu",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "maltese": "fatt",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "maltese": "ispazju",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "maltese": "jinstemgħu",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "maltese": "aħjar",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "maltese": "siegħa",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "maltese": "aħjar",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "maltese": "veru",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "maltese": "matul",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "maltese": "mitt",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "maltese": "ħamsa",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "maltese": "ftakar",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "maltese": "pass",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "maltese": "kmieni",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "maltese": "istiva",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "maltese": "punent",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "maltese": "art",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "maltese": "interess",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "maltese": "jilħqu",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "maltese": "fast",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "maltese": "li",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "maltese": "nijet",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "maltese": "jisimgħu",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "maltese": "sitta",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "maltese": "tabella",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "maltese": "ivvjaġġar",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "maltese": "inqas",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "maltese": "filgħodu",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "maltese": "għaxar",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "maltese": "sempliċi",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "maltese": "diversi",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "maltese": "vokali",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "maltese": "lejn",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "maltese": "gwerra",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "maltese": "jistabbilixxu",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "maltese": "kontra",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "maltese": "mudell",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "maltese": "bil-mod",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "maltese": "ċentru",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "maltese": "imħabba",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "maltese": "persuna",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "maltese": "flus",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "maltese": "jservu",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "maltese": "jidhru",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "maltese": "triq",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "maltese": "mappa",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "maltese": "xita",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "maltese": "regola",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "maltese": "jirregolaw",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "maltese": "iġbed",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "maltese": "kiesaħ",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "maltese": "avviż",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "maltese": "vuċi",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "maltese": "enerġija",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "maltese": "kaċċa",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "maltese": "probabbli",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "maltese": "sodda",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "maltese": "ħuh",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "maltese": "bajd",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "maltese": "rikba",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "maltese": "ċellula",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "maltese": "jemmnu",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "maltese": "forsi",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "maltese": "pick",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "maltese": "f’daqqa",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "maltese": "għadd",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "maltese": "kwadru",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "maltese": "raġuni",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "maltese": "tul",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "maltese": "jirrappreżentaw",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "maltese": "arti",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "maltese": "suġġett",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "maltese": "reġjun",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "maltese": "daqs",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "maltese": "jvarjaw",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "maltese": "joqgħod",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "maltese": "jitkellmu",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "maltese": "piż",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "maltese": "ġenerali",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "maltese": "silġ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "maltese": "kwistjoni",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "maltese": "ċirku",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "maltese": "par",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "maltese": "jinkludu",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "maltese": "firda",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "maltese": "sillaba",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "maltese": "ħass",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "maltese": "grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "maltese": "logħob",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "maltese": "għadhom",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "maltese": "mewġa",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "maltese": "qatra",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "maltese": "qalb",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "maltese": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "maltese": "preżenti",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "maltese": "tqil",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "maltese": "żfin",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "maltese": "magna",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "maltese": "pożizzjoni",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "maltese": "driegħ",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "maltese": "wiesgħa",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "maltese": "qlugħ",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "maltese": "materjal",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "maltese": "frazzjoni",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "maltese": "foresta",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "maltese": "ipoġġu",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "maltese": "razza",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "maltese": "tieqa",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "maltese": "maħżen",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "maltese": "sajf",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "maltese": "ferrovija",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "maltese": "irqad",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "maltese": "jipprova",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "maltese": "isolati",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "maltese": "riġel",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "maltese": "eżerċizzju",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "maltese": "ħajt",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "maltese": "qabda",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "maltese": "impunjazzjoni",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "maltese": "tixtieq",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "maltese": "sema",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "maltese": "abbord",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "maltese": "ferħ",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "maltese": "xitwa",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "maltese": "sib",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "maltese": "miktub",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "maltese": "selvaġġi",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "maltese": "istrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "maltese": "miżmuma",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "maltese": "ħġieġ",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "maltese": "ħaxix",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "maltese": "baqra",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "maltese": "xogħol",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "maltese": "tarf",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "maltese": "sinjal",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "maltese": "żjara",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "maltese": "passat",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "maltese": "soft",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "maltese": "gost",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "maltese": "bright",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "maltese": "gass",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "maltese": "temp",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "maltese": "xahar",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "maltese": "miljun",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "maltese": "iġorru",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "maltese": "finitura",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "maltese": "kuntenti",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "maltese": "tama",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "maltese": "fjura",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "maltese": "b’saqaf",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "maltese": "stramba",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "maltese": "marret",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "maltese": "kummerċ",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "maltese": "melodija",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "maltese": "vjaġġ",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "maltese": "uffiċċju",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "maltese": "jirċievu",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "maltese": "ringiela",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "maltese": "ħalq",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "maltese": "eżatt",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "maltese": "simbolu",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "maltese": "jmutu",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "maltese": "inqas",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "maltese": "trouble",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "maltese": "shout",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "maltese": "ħlief",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "maltese": "kiteb",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "maltese": "żerriegħa",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "maltese": "tone",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "maltese": "jissieħbu",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "maltese": "jissuġġerixxu",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "maltese": "nadif",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "maltese": "waqfa",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "maltese": "mara",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "maltese": "tarzna",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "maltese": "lok",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "maltese": "ħażina",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "maltese": "daqqa",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "maltese": "żejt",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "maltese": "demm",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "maltese": "tmissx",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "maltese": "kiber",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "maltese": "ċenteżmu",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "maltese": "taħlita",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "maltese": "tim",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "maltese": "wajer",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "maltese": "ispiża",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "maltese": "mitlufa",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "maltese": "kannella",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "maltese": "jilbsu",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "maltese": "ġnien",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "maltese": "ugwali",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "maltese": "mibgħuta",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "maltese": "jagħżlu",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "maltese": "waqgħet",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "maltese": "tajbin",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "maltese": "fluss",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "maltese": "ġust",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "maltese": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "maltese": "jiġbru",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "maltese": "jiffranka",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "maltese": "kontroll",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "maltese": "informazzjoni",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "maltese": "widna",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "maltese": "inkella",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "maltese": "pjuttost",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "maltese": "kissru",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "maltese": "każ",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "maltese": "nofs",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "maltese": "joqtlu",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "maltese": "iben",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "maltese": "lag",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "maltese": "mument",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "maltese": "iskala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "maltese": "qawwi",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "maltese": "rebbiegħa",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "maltese": "josservaw",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "maltese": "tfal",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "maltese": "dritta",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "maltese": "konsonanti",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "maltese": "nazzjon",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "maltese": "dizzjunarju",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "maltese": "ħalib",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "maltese": "veloċità",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "maltese": "metodu",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "maltese": "organu",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "maltese": "tħallas",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "maltese": "età",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "maltese": "taqsima",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "maltese": "libsa",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "maltese": "sħaba",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "maltese": "sorpriża",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "maltese": "kwieta",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "maltese": "ġebel",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "maltese": "ċkejkna",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "maltese": "tluq",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "maltese": "jibred",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "maltese": "disinn",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "maltese": "foqra",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "maltese": "lott",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "maltese": "esperiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "maltese": "qiegħ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "maltese": "ċavetta",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "maltese": "ħadid",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "maltese": "wieħed",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "maltese": "stick",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "maltese": "ċatt",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "maltese": "għoxrin",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "maltese": "ġilda",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "maltese": "daħka",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "maltese": "titkemmex",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "maltese": "toqba",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "maltese": "jaqbżu",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "maltese": "baby",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "maltese": "tmienja",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "maltese": "raħal",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "maltese": "jissodisfaw",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "maltese": "għerq",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "maltese": "jixtru",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "maltese": "jgħollu",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "maltese": "isolvu",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "maltese": "metall",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "maltese": "jekk",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "maltese": "timbotta",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "maltese": "seba",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "maltese": "paragrafu",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "maltese": "tielet",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "maltese": "għandhom",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "maltese": "miżmuma",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "maltese": "xagħar",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "maltese": "jiddeskrivu",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "maltese": "kok",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "maltese": "art",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "maltese": "jew",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "maltese": "riżultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "maltese": "burn",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "maltese": "hill",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "maltese": "sikur",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "maltese": "qattus",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "maltese": "seklu",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "maltese": "jikkunsidraw",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "maltese": "tip",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "maltese": "liġi",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "maltese": "daqsxejn",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "maltese": "kosta",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "maltese": "kopja",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "maltese": "frażi",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "maltese": "siekta",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "maltese": "tall",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "maltese": "ramel",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "maltese": "ħamrija",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "maltese": "romblu",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "maltese": "temperatura",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "maltese": "finger",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "maltese": "industrija",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "maltese": "valur",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "maltese": "ġlieda",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "maltese": "jimteddu",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "maltese": "taħbit",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "maltese": "eċitati",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "maltese": "naturali",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "maltese": "fehma",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "maltese": "sens",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "maltese": "kapital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "maltese": "mhux se",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "maltese": "president",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "maltese": "periklu",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "maltese": "frott",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "maltese": "sinjuri",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "maltese": "ħoxna",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "maltese": "suldat",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "maltese": "proċess",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "maltese": "joperaw",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "maltese": "prattika",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "maltese": "separata",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "maltese": "diffiċli",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "maltese": "tabib",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "maltese": "jekk jogħġbok",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "maltese": "jipproteġu",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "maltese": "nofsinhar",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "maltese": "uċuħ tar-raba",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "maltese": "modern",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "maltese": "element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "maltese": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "maltese": "istudent",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "maltese": "kantuniera",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "maltese": "parti",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "maltese": "provvista",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "maltese": "li",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "maltese": "lokalizzar",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "maltese": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "maltese": "karattru",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "maltese": "insetti",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "maltese": "maqbuda",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "maltese": "perjodu",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "maltese": "jindikaw",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "maltese": "radju",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "maltese": "Tkellem",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "maltese": "atomu",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "maltese": "bniedem",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "maltese": "istorja",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "maltese": "effett",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "maltese": "elettriku",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "maltese": "jistennew",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "maltese": "għadam",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "maltese": "ferrovija",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "maltese": "jimmaġina",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "maltese": "jipprovdu",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "maltese": "jaqblu",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "maltese": "b’hekk",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "maltese": "ġentili",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "maltese": "mara",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "maltese": "kaptan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "maltese": "raden",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "maltese": "meħtieġ",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "maltese": "sharp",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "maltese": "ġwienaħ",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "maltese": "joħolqu",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "maltese": "proxxmu",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "maltese": "aħsel",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "maltese": "maġina",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "maltese": "pjuttost",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "maltese": "folla",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "maltese": "qamħ",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "maltese": "iqabblu",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "maltese": "poeżija",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "maltese": "sekwenza",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "maltese": "qanpiena",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "maltese": "jiddependu",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "maltese": "laħam",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "maltese": "Togħrokx",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "maltese": "tubu",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "maltese": "famuż",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "maltese": "dollaru",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "maltese": "nixxiegħa",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "maltese": "biża",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "maltese": "vista",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "maltese": "irqiq",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "maltese": "trijanglu",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "maltese": "pjaneta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "maltese": "hurry",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "maltese": "kap",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "maltese": "kolonja",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "maltese": "arloġġ",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "maltese": "minjiera",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "maltese": "tie",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "maltese": "jidħol",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "maltese": "maġġuri",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "maltese": "frisk",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "maltese": "tfittxija",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "maltese": "tibgħat",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "maltese": "isfar",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "maltese": "gun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "maltese": "jippermettu",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "maltese": "istampar",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "maltese": "mejta",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "maltese": "post",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "maltese": "deżert",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "maltese": "libsa",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "maltese": "attwali",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "maltese": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "maltese": "tela",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "maltese": "jaslu",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "maltese": "kaptan",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "maltese": "binarju",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "maltese": "ġenitur",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "maltese": "shore",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "maltese": "diviżjoni",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "maltese": "folja",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "maltese": "sustanza",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "maltese": "favur",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "maltese": "jgħaqqdu",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "maltese": "wara",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "maltese": "jonfqu",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "maltese": "korda",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "maltese": "xaħam",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "maltese": "ferħan",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "maltese": "oriġinali",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "maltese": "sehem",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "maltese": "istazzjon",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "maltese": "dad",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "maltese": "ħobż",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "maltese": "ħlas",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "maltese": "xierqa",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "maltese": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "maltese": "offerta",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "maltese": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "maltese": "slave",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "maltese": "papra",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "maltese": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "maltese": "suq",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "maltese": "grad",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "maltese": "timla",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "maltese": "flieles",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "maltese": "għażiż",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "maltese": "ghadu",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "maltese": "risposta",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "maltese": "xarba",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "maltese": "jseħħu",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "maltese": "appoġġ",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "maltese": "diskors",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "maltese": "natura",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "maltese": "firxa",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "maltese": "fwar",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "maltese": "mozzjoni",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "maltese": "triq",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "maltese": "likwidu",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "maltese": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "maltese": "fisser",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "maltese": "kwozjent",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "maltese": "snien",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "maltese": "qoxra",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "maltese": "għonq",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "maltese": "ossiġnu",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "maltese": "zokkor",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "maltese": "mewt",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "maltese": "pretty",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "maltese": "ħiliet",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "maltese": "nisa",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "maltese": "istaġun",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "maltese": "soluzzjoni",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "maltese": "kalamita",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "maltese": "fidda",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "maltese": "nirringrazzja",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "maltese": "fergħa",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "maltese": "logħba",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "maltese": "suffiss",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "maltese": "speċjalment",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "maltese": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "maltese": "jibżgħu",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "maltese": "enormi",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "maltese": "sister",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "maltese": "azzar",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "maltese": "jiddiskutu",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "maltese": "quddiem",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "maltese": "simili",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "maltese": "gwida",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "maltese": "esperjenza",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "maltese": "F’ħin",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "maltese": "tuffieħ",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "maltese": "mixtrija",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "maltese": "wassal",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "maltese": "żift",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "maltese": "kowt",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "maltese": "massa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "maltese": "karta",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "maltese": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "maltese": "ħabel",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "maltese": "slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "maltese": "win",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "maltese": "ħolma",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "maltese": "filgħaxija",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "maltese": "kundizzjoni",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "maltese": "għalf",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "maltese": "għodda",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "maltese": "total",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "maltese": "bażiku",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "maltese": "riħa",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "maltese": "wied",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "maltese": "lanqas",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "maltese": "double",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "maltese": "sedil",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "maltese": "tkompli",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "maltese": "blokk",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "maltese": "grafika",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "maltese": "kpiepel",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "maltese": "jbiegħu",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "maltese": "suċċess",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "maltese": "kumpanija",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "maltese": "naqqas",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "maltese": "avveniment",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "maltese": "partikolari",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "maltese": "jittrattaw",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "maltese": "jgħum",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "maltese": "tul",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "maltese": "oppost",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "maltese": "mara",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "maltese": "żarbun",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "maltese": "ispalla",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "maltese": "tixrid",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "maltese": "tirranġa",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "maltese": "camp",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "maltese": "nivvintaw",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "maltese": "qoton",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "maltese": "Mwieled",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "maltese": "jiddeterminaw",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "maltese": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "maltese": "disa",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "maltese": "trakk",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "maltese": "istorbju",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "maltese": "livell",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "maltese": "ċans",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "maltese": "jiġbru",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "maltese": "shop",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "maltese": "stretch",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "maltese": "tarmi",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "maltese": "shine",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "maltese": "proprjetà",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "maltese": "kolonna",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "maltese": "molekula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "maltese": "tagħżel",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "maltese": "ħażin",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "maltese": "griż",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "maltese": "irrepeti",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "maltese": "jeħtieġu",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "maltese": "wiesgħa",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "maltese": "jippreparaw",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "maltese": "melħ",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "maltese": "imnieħer",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "maltese": "plurali",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "maltese": "rabja",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "maltese": "pretensjoni",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "maltese": "kontinent",
+        "english": "continent"
+    }
+]

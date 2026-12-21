@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "bosnian": "kao",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "bosnian": "ja",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "bosnian": "svoje",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "bosnian": "da",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "bosnian": "on",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "bosnian": "je",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "bosnian": "za",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "bosnian": "na",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "bosnian": "su",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "bosnian": "s",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "bosnian": "oni",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "bosnian": "biti",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "bosnian": "u",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "bosnian": "jedan",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "bosnian": "imaju",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "bosnian": "ovo",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "bosnian": "iz",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "bosnian": "po",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "bosnian": "hot",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "bosnian": "reč",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "bosnian": "ali",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "bosnian": "ono što",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "bosnian": "neki",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "bosnian": "je",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "bosnian": "to",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "bosnian": "te",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "bosnian": "ili",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "bosnian": "imao",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "bosnian": "u",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "bosnian": "od",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "bosnian": "u",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "bosnian": "i",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "bosnian": "a",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "bosnian": "u",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "bosnian": "smo",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "bosnian": "moći",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "bosnian": "out",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "bosnian": "druge",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "bosnian": "bili",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "bosnian": "koja",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "bosnian": "do",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "bosnian": "svoje",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "bosnian": "vrijeme",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "bosnian": "ako je",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "bosnian": "će",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "bosnian": "kako",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "bosnian": ", rekao je",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "bosnian": "an",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "bosnian": "svaka",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "bosnian": "reci",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "bosnian": "radi",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "bosnian": "set",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "bosnian": "tri",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "bosnian": "želim",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "bosnian": "zraka",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "bosnian": "dobro",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "bosnian": "također",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "bosnian": "igrati",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "bosnian": "male",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "bosnian": "kraj",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "bosnian": "put",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "bosnian": "Početna",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "bosnian": "čitati",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "bosnian": "ruku",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "bosnian": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "bosnian": "velike",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "bosnian": "piše",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "bosnian": "dodati",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "bosnian": "čak i",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "bosnian": "zemljišta",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "bosnian": "ovdje",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "bosnian": "mora",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "bosnian": "velika",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "bosnian": "visok",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "bosnian": "kao što",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "bosnian": "slijediti",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "bosnian": "čin",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "bosnian": "zašto",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "bosnian": "pitati",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "bosnian": "muškarci",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "bosnian": "promjene",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "bosnian": "otišao",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "bosnian": "svjetlo",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "bosnian": "vrste",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "bosnian": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "bosnian": "treba",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "bosnian": "kuća",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "bosnian": "slika",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "bosnian": "pokušati",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "bosnian": "nas",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "bosnian": "opet",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "bosnian": "životinja",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "bosnian": "tačka",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "bosnian": "majka",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "bosnian": "svijetu",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "bosnian": "u blizini",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "bosnian": "graditi",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "bosnian": "self",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "bosnian": "Earth",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "bosnian": "otac",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "bosnian": "bilo koji",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "bosnian": "novi",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "bosnian": "rada",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "bosnian": "dio",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "bosnian": "uzeti",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "bosnian": "dobiti",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "bosnian": "mjesto",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "bosnian": "napravio",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "bosnian": "živjeti",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "bosnian": "gdje",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "bosnian": "nakon",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "bosnian": "Natrag",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "bosnian": "malo",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "bosnian": "samo",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "bosnian": "okrugli",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "bosnian": "man",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "bosnian": "godine",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "bosnian": "došao",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "bosnian": "show",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "bosnian": "svaka",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "bosnian": "dobro",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "bosnian": "me",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "bosnian": "daju",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "bosnian": "našim",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "bosnian": "pod",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "bosnian": "ime",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "bosnian": "vrlo",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "bosnian": "kroz",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "bosnian": "samo",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "bosnian": "oblik",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "bosnian": "kazna",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "bosnian": "veliki",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "bosnian": "mislim",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "bosnian": "kažu",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "bosnian": "pomoći",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "bosnian": "niska",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "bosnian": "line",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "bosnian": "razlikuju",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "bosnian": "red",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "bosnian": "uzrok",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "bosnian": "mnogo",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "bosnian": "znači",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "bosnian": "prije",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "bosnian": "potez",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "bosnian": "pravo",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "bosnian": "boy",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "bosnian": "Staro",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "bosnian": "previše",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "bosnian": "isto",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "bosnian": "ona",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "bosnian": "sve",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "bosnian": "postoji",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "bosnian": "kada",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "bosnian": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "bosnian": "koristiti",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "bosnian": "svoje",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "bosnian": "način",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "bosnian": "oko",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "bosnian": "mnogim",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "bosnian": "onda",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "bosnian": "ih",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "bosnian": "pišu",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "bosnian": "bi",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "bosnian": "kao što",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "bosnian": "tako",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "bosnian": "ove",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "bosnian": "nju",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "bosnian": "duga",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "bosnian": "napraviti",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "bosnian": "stvar",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "bosnian": "vidjeti",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "bosnian": "ga",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "bosnian": "dva",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "bosnian": "ima",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "bosnian": "pogledaj",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "bosnian": "više",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "bosnian": "dan",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "bosnian": "mogao",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "bosnian": "ići",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "bosnian": "dolaze",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "bosnian": "učinio",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "bosnian": "broj",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "bosnian": "zvuk",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "bosnian": "ne",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "bosnian": "većina",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "bosnian": "ljudi",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "bosnian": "moj",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "bosnian": "više",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "bosnian": "znam",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "bosnian": "vode",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "bosnian": "od",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "bosnian": "Call",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "bosnian": "prvi",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "bosnian": "koji",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "bosnian": "može",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "bosnian": "down",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "bosnian": "strani",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "bosnian": "bilo",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "bosnian": "sada",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "bosnian": "naći",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "bosnian": "glava",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "bosnian": "stand",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "bosnian": "vlastitih",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "bosnian": "stranicu",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "bosnian": "treba",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "bosnian": "zemlja",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "bosnian": "pronađeno",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "bosnian": "odgovor",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "bosnian": "škole",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "bosnian": "raste",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "bosnian": "studija",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "bosnian": "još",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "bosnian": "uče",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "bosnian": "postrojenja",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "bosnian": "poklopac",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "bosnian": "hrane",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "bosnian": "sunce",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "bosnian": "četiri",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "bosnian": "između",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "bosnian": "države",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "bosnian": "zadržati",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "bosnian": "eye",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "bosnian": "nikada",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "bosnian": "zadnji",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "bosnian": "neka",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "bosnian": "mislio",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "bosnian": "Grad",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "bosnian": "stablo",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "bosnian": "prelaze",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "bosnian": "Farm",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "bosnian": "tvrd",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "bosnian": "Početak",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "bosnian": "možda",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "bosnian": "priča",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "bosnian": "testera",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "bosnian": "sada",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "bosnian": "more",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "bosnian": "izvući",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "bosnian": "lijevo",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "bosnian": "krajem",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "bosnian": "Run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "bosnian": "ne",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "bosnian": "a",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "bosnian": "pritisnite",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "bosnian": "close",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "bosnian": "noć",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "bosnian": "real",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "bosnian": "život",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "bosnian": "nekoliko",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "bosnian": "North",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "bosnian": "knjiga",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "bosnian": "nose",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "bosnian": "uzeo",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "bosnian": "nauke",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "bosnian": "jesti",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "bosnian": "soba",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "bosnian": "prijatelj",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "bosnian": "počela",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "bosnian": "ideja",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "bosnian": "ribe",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "bosnian": "planine",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "bosnian": "zaustaviti",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "bosnian": "jednom",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "bosnian": "baza",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "bosnian": "čuti",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "bosnian": "konja",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "bosnian": "cut",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "bosnian": "siguran",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "bosnian": "gledati",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "bosnian": "u boji",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "bosnian": "lice",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "bosnian": "drvo",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "bosnian": "glavni",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "bosnian": "Open",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "bosnian": "izgleda",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "bosnian": "zajedno",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "bosnian": "sljedeći",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "bosnian": "bela",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "bosnian": "djecu",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "bosnian": "počinje",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "bosnian": "dobio",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "bosnian": "hoda",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "bosnian": "primjer",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "bosnian": "ublažiti",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "bosnian": "papira",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "bosnian": "group",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "bosnian": "uvijek",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "bosnian": "Glazba",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "bosnian": "te",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "bosnian": "oba",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "bosnian": "Mark",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "bosnian": "često",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "bosnian": "pismo",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "bosnian": "do",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "bosnian": "Mile",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "bosnian": "River",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "bosnian": "auto",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "bosnian": "stopala",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "bosnian": "njegu",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "bosnian": "drugi",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "bosnian": "dovoljno",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "bosnian": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "bosnian": "girl",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "bosnian": "uobičajeni",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "bosnian": "mladi",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "bosnian": "spreman",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "bosnian": "iznad",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "bosnian": "ikad",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "bosnian": "crvena",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "bosnian": "popis",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "bosnian": "iako",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "bosnian": "osjećaju",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "bosnian": "razgovor",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "bosnian": "ptica",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "bosnian": "uskoro",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "bosnian": "tijelo",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "bosnian": "pas",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "bosnian": "obiteljska",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "bosnian": "direktna",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "bosnian": "pose",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "bosnian": "ostaviti",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "bosnian": "song",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "bosnian": "izmjeriti",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "bosnian": "vrata",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "bosnian": "proizvod",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "bosnian": "black",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "bosnian": "Ukratko",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "bosnian": "brojka",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "bosnian": "klase",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "bosnian": "Vjetar",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "bosnian": "pitanje",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "bosnian": "dogoditi",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "bosnian": "potpune",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "bosnian": "brod",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "bosnian": "području",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "bosnian": "pola",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "bosnian": "rock",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "bosnian": "kako bi",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "bosnian": "požara",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "bosnian": "jug",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "bosnian": "problem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "bosnian": "komad",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "bosnian": "rekao",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "bosnian": "znao",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "bosnian": "prolaze",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "bosnian": "s obzirom",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "bosnian": "Top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "bosnian": "cijeli",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "bosnian": "kralj",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "bosnian": "Street",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "bosnian": "inča",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "bosnian": "pomnožite",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "bosnian": "ništa",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "bosnian": "Naravno",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "bosnian": "ostati",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "bosnian": "kotača",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "bosnian": "punu",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "bosnian": "snagu",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "bosnian": "blue",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "bosnian": "objekta",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "bosnian": "odlučiti",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "bosnian": "površinu",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "bosnian": "duboko",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "bosnian": "moon",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "bosnian": "otok",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "bosnian": "stopala",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "bosnian": "sustav",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "bosnian": "zauzet",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "bosnian": "test",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "bosnian": "zapis",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "bosnian": "boat",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "bosnian": "zajedničke",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "bosnian": "zlato",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "bosnian": "moguć",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "bosnian": "avion",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "bosnian": "Stead",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "bosnian": "suho",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "bosnian": "Pitam",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "bosnian": "laugh",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "bosnian": "hiljada",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "bosnian": "prije",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "bosnian": "Ran",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "bosnian": "provjeriti",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "bosnian": "igra",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "bosnian": "oblik",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "bosnian": "izjednačavaju",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "bosnian": "hot",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "bosnian": "promašaj",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "bosnian": "donio",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "bosnian": "toplota",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "bosnian": "snijeg",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "bosnian": "gume",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "bosnian": "donijeti",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "bosnian": "da",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "bosnian": "udaljene",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "bosnian": "popuniti",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "bosnian": "East",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "bosnian": "bojiti",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "bosnian": "jezik",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "bosnian": "među",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "bosnian": "jedinica",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "bosnian": "snaga",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "bosnian": "grad",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "bosnian": "u redu",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "bosnian": "određene",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "bosnian": "fly",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "bosnian": "pasti",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "bosnian": "vodi",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "bosnian": "Cry",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "bosnian": "dark",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "bosnian": "mašina",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "bosnian": "note",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "bosnian": "čekati",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "bosnian": "plan",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "bosnian": "Slika",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "bosnian": "star",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "bosnian": "box",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "bosnian": "imenica",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "bosnian": "terenu",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "bosnian": "ostalo",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "bosnian": "ispravan",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "bosnian": "u stanju",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "bosnian": "pound",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "bosnian": "Gotovo",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "bosnian": "ljepote",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "bosnian": "pogon",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "bosnian": "stajao",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "bosnian": "sadrže",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "bosnian": "prednji",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "bosnian": "naučiti",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "bosnian": "sedmica",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "bosnian": "konačne",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "bosnian": "dao",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "bosnian": "zelena",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "bosnian": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "bosnian": "brzo",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "bosnian": "razvijaju",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "bosnian": "Ocean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "bosnian": "toplo",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "bosnian": "free",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "bosnian": "minute",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "bosnian": "jaka",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "bosnian": "posebnim",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "bosnian": "uma",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "bosnian": "iza",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "bosnian": "jasno",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "bosnian": "rep",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "bosnian": "proizvode",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "bosnian": "činjenica",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "bosnian": "prostora",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "bosnian": "čuo",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "bosnian": "najbolji",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "bosnian": "sata",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "bosnian": "bolje",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "bosnian": "istina",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "bosnian": "vrijeme",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "bosnian": "stotinu",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "bosnian": "pet",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "bosnian": "zapamtite",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "bosnian": "korak",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "bosnian": "rano",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "bosnian": "držite",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "bosnian": "West",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "bosnian": "terenu",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "bosnian": "interesa",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "bosnian": "dostići",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "bosnian": "brzo",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "bosnian": "glagol",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "bosnian": "pjevati",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "bosnian": "slušati",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "bosnian": "šest",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "bosnian": "stol",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "bosnian": "putovanja",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "bosnian": "manje",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "bosnian": "jutro",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "bosnian": "deset",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "bosnian": "jednostavna",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "bosnian": "nekoliko",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "bosnian": "samoglasnik",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "bosnian": "ka",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "bosnian": "rat",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "bosnian": "ležala",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "bosnian": "protiv",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "bosnian": "obrazac",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "bosnian": "spor",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "bosnian": "centar",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "bosnian": "love",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "bosnian": "osoba",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "bosnian": "novac",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "bosnian": "služe",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "bosnian": "pojavljuju",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "bosnian": "putu",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "bosnian": "Karta",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "bosnian": "kiše",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "bosnian": "pravilo",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "bosnian": "upravljaju",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "bosnian": "povući",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "bosnian": "hladno",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "bosnian": "najave",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "bosnian": "glas",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "bosnian": "energije",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "bosnian": "Hunt",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "bosnian": "vjerojatno",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "bosnian": "krevet",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "bosnian": "brata",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "bosnian": "jaje",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "bosnian": "Ride",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "bosnian": "cell",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "bosnian": "vjeruju",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "bosnian": "Možda",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "bosnian": "pick",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "bosnian": "naglo",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "bosnian": "računati",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "bosnian": "trg",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "bosnian": "razlog",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "bosnian": "dužina",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "bosnian": "predstavljaju",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "bosnian": "art",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "bosnian": "predmet",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "bosnian": "regija",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "bosnian": "veličina",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "bosnian": "variraju",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "bosnian": "izmirenje",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "bosnian": "govori",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "bosnian": "težina",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "bosnian": "General",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "bosnian": "ice",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "bosnian": "pitanje",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "bosnian": "krug",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "bosnian": "par",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "bosnian": "uključuju",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "bosnian": "divide",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "bosnian": "slog",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "bosnian": "osećao",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "bosnian": "Grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "bosnian": "lopta",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "bosnian": "Još",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "bosnian": "wave",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "bosnian": "drop",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "bosnian": "srce",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "bosnian": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "bosnian": "prisutni",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "bosnian": "Heavy",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "bosnian": "ples",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "bosnian": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "bosnian": "položaj",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "bosnian": "ruku",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "bosnian": "širok",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "bosnian": "Sail",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "bosnian": "materijala",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "bosnian": "frakcija",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "bosnian": "Forest",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "bosnian": "sjediti",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "bosnian": "rase",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "bosnian": "prozor",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "bosnian": "Store",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "bosnian": "ljeto",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "bosnian": "voz",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "bosnian": "spavanje",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "bosnian": "dokazati",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "bosnian": "Lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "bosnian": "nogu",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "bosnian": "vježbe",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "bosnian": "zid",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "bosnian": "Catch",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "bosnian": "Mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "bosnian": "žele",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "bosnian": "Sky",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "bosnian": "board",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "bosnian": "Joy",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "bosnian": "zime",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "bosnian": "Sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "bosnian": "pisani",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "bosnian": "Wild",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "bosnian": "instrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "bosnian": "čuva",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "bosnian": "staklo",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "bosnian": "trave",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "bosnian": "krava",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "bosnian": "posao",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "bosnian": "edge",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "bosnian": "znak",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "bosnian": "Posjeti",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "bosnian": "prošlost",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "bosnian": "soft",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "bosnian": "zabava",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "bosnian": "svijetle",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "bosnian": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "bosnian": "Vrijeme",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "bosnian": "mjesec",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "bosnian": "milijuna",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "bosnian": "snositi",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "bosnian": "Završi",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "bosnian": "sretan",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "bosnian": "nadam se da",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "bosnian": "Flower",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "bosnian": "odijevanje",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "bosnian": "čudno",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "bosnian": "gone",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "bosnian": "trgovinu",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "bosnian": "melody",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "bosnian": "putovanje",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "bosnian": "ured",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "bosnian": "primaju",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "bosnian": "red",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "bosnian": "usta",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "bosnian": "tačan",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "bosnian": "simbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "bosnian": "umrijeti",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "bosnian": "najmanje",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "bosnian": "nevolje",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "bosnian": "Shout",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "bosnian": "osim",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "bosnian": "napisao",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "bosnian": "sjemena",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "bosnian": "ton",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "bosnian": "pristupiti",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "bosnian": "ukazuju",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "bosnian": "clean",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "bosnian": "break",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "bosnian": "Lady",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "bosnian": "dvorište",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "bosnian": "rasti",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "bosnian": "loše",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "bosnian": "udarac",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "bosnian": "ulja",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "bosnian": "krvi",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "bosnian": "dodirnite",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "bosnian": "rastao",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "bosnian": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "bosnian": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "bosnian": "team",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "bosnian": "žice",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "bosnian": "troškova",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "bosnian": "izgubio",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "bosnian": "smeđe",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "bosnian": "nose",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "bosnian": "vrt",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "bosnian": "jednake",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "bosnian": "poslao",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "bosnian": "odaberite",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "bosnian": "pao",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "bosnian": "odgovarati",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "bosnian": "protok",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "bosnian": "Fair",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "bosnian": "banke",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "bosnian": "prikuplja",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "bosnian": "spasiti",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "bosnian": "kontrole",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "bosnian": "decimalni",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "bosnian": "uho",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "bosnian": "ostalo",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "bosnian": "sasvim",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "bosnian": "slomio",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "bosnian": "slučaju",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "bosnian": "srednji",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "bosnian": "ubiti",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "bosnian": "sina",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "bosnian": "jezera",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "bosnian": "trenutak",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "bosnian": "skale",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "bosnian": "glasno",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "bosnian": "proljeće",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "bosnian": "poštuju",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "bosnian": "dijete",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "bosnian": "straight",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "bosnian": "suglasnik",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "bosnian": "nacije",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "bosnian": "rječnik",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "bosnian": "mlijeka",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "bosnian": "brzina",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "bosnian": "metoda",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "bosnian": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "bosnian": "platiti",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "bosnian": "Starost",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "bosnian": "odjeljku",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "bosnian": "dress",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "bosnian": "Cloud",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "bosnian": "iznenađenje",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "bosnian": "mirna",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "bosnian": "kamena",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "bosnian": "maleni",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "bosnian": "penjanje",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "bosnian": "Cool",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "bosnian": "dizajn",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "bosnian": "loše",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "bosnian": "mnogo",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "bosnian": "eksperiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "bosnian": "dnu",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "bosnian": "ključ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "bosnian": "željeza",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "bosnian": "jedan",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "bosnian": "stick",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "bosnian": "stan",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "bosnian": "dvadeset",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "bosnian": "kože",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "bosnian": "smile",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "bosnian": "gužvanja",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "bosnian": "rupa",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "bosnian": "skočiti",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "bosnian": "baby",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "bosnian": "osam",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "bosnian": "sela",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "bosnian": "Meet",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "bosnian": "root",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "bosnian": "kupiti",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "bosnian": "podizanje",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "bosnian": "riješiti",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "bosnian": "metala",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "bosnian": "da li je",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "bosnian": "push",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "bosnian": "sedam",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "bosnian": "stava",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "bosnian": "treći",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "bosnian": "će",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "bosnian": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "bosnian": "kosu",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "bosnian": "opisuju",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "bosnian": "kuvarica",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "bosnian": "kat",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "bosnian": "bilo",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "bosnian": "rezultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "bosnian": "burn",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "bosnian": "Hill",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "bosnian": "sigurno",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "bosnian": "cat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "bosnian": "stoljeća",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "bosnian": "razmotriti",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "bosnian": "Tip",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "bosnian": "Zakon",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "bosnian": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "bosnian": "obale",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "bosnian": "kopija",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "bosnian": "frazu",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "bosnian": "Silent",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "bosnian": "visok",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "bosnian": "pijesak",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "bosnian": "zemljišta",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "bosnian": "Roll",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "bosnian": "temperature",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "bosnian": "prst",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "bosnian": "industriju",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "bosnian": "vrijednost",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "bosnian": "borba",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "bosnian": "laž",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "bosnian": "tukli",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "bosnian": "uzbuditi",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "bosnian": "prirodni",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "bosnian": "Pogledaj",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "bosnian": "smislu",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "bosnian": "kapitala",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "bosnian": "neće",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "bosnian": "stolica",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "bosnian": "opasnosti",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "bosnian": "voća",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "bosnian": "bogata",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "bosnian": "debljine",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "bosnian": "vojnik",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "bosnian": "proces",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "bosnian": "rade",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "bosnian": "praksi",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "bosnian": "odvojena",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "bosnian": "težak",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "bosnian": "doktor",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "bosnian": "molim",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "bosnian": "štite",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "bosnian": "podne",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "bosnian": "Crop",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "bosnian": "moderne",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "bosnian": "element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "bosnian": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "bosnian": "student",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "bosnian": "kutak",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "bosnian": "stranka",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "bosnian": "napajanja",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "bosnian": "čije",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "bosnian": "locirati",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "bosnian": "Ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "bosnian": "karakter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "bosnian": "insekata",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "bosnian": "uhvaćen",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "bosnian": "periodu",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "bosnian": "ukazuju",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "bosnian": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "bosnian": "krakova",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "bosnian": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "bosnian": "ljudskih",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "bosnian": "Istorija",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "bosnian": "učinak",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "bosnian": "električni",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "bosnian": "očekujem",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "bosnian": "kosti",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "bosnian": "rail",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "bosnian": "zamislite",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "bosnian": "pružaju",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "bosnian": "slažu",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "bosnian": "na taj način",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "bosnian": "blagim",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "bosnian": "žena",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "bosnian": "kapetan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "bosnian": "Valjda",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "bosnian": "potrebno",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "bosnian": "oštre",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "bosnian": "krilo",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "bosnian": "stvoriti",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "bosnian": "susjed",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "bosnian": "pranje",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "bosnian": "šišmiš",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "bosnian": "radije",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "bosnian": "publika",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "bosnian": "kukuruz",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "bosnian": "usporediti",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "bosnian": "pesma",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "bosnian": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "bosnian": "Bell",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "bosnian": "zavisi",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "bosnian": "meso",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "bosnian": "rub",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "bosnian": "tube",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "bosnian": "poznati",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "bosnian": "dolara",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "bosnian": "stream",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "bosnian": "straha",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "bosnian": "vida",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "bosnian": "tanka",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "bosnian": "trokut",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "bosnian": "planet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "bosnian": "požuri",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "bosnian": "glavni",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "bosnian": "kolonija",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "bosnian": "sat",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "bosnian": "mine",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "bosnian": "tie",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "bosnian": "ući",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "bosnian": "glavni",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "bosnian": "svježe",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "bosnian": "Pretraga",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "bosnian": "pošalji",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "bosnian": "žut",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "bosnian": "pištolj",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "bosnian": "omogućiti",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "bosnian": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "bosnian": "mrtav",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "bosnian": "mjesto",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "bosnian": "pustinja",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "bosnian": "odijelo",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "bosnian": "struja",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "bosnian": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "bosnian": "ruža",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "bosnian": "doći",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "bosnian": "master",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "bosnian": "track",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "bosnian": "roditelj",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "bosnian": "shore",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "bosnian": "Division",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "bosnian": "list",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "bosnian": "supstance",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "bosnian": "favorizuje",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "bosnian": "povezivanje",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "bosnian": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "bosnian": "potrošiti",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "bosnian": "akord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "bosnian": "mast",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "bosnian": "zadovoljan",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "bosnian": "original",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "bosnian": "Share",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "bosnian": "stanice",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "bosnian": "Tata",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "bosnian": "kruh",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "bosnian": "napunite",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "bosnian": "pravi",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "bosnian": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "bosnian": "ponuda",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "bosnian": "Segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "bosnian": "slave",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "bosnian": "Duck",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "bosnian": "Instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "bosnian": "tržište",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "bosnian": "stupanj",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "bosnian": "naseliti",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "bosnian": "Chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "bosnian": "drag",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "bosnian": "neprijatelj",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "bosnian": "odgovori",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "bosnian": "piće",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "bosnian": "doći",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "bosnian": "podrška",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "bosnian": "govora",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "bosnian": "prirode",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "bosnian": "Raspon",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "bosnian": "pare",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "bosnian": "Motion",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "bosnian": "put",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "bosnian": "tekućina",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "bosnian": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "bosnian": "značilo",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "bosnian": "kvocijent",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "bosnian": "zubi",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "bosnian": "Shell",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "bosnian": "vrat",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "bosnian": "kisika",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "bosnian": "šećera",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "bosnian": "smrt",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "bosnian": "prilično",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "bosnian": "vještina",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "bosnian": "žene",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "bosnian": "sezona",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "bosnian": "rješenje",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "bosnian": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "bosnian": "srebro",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "bosnian": "thank",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "bosnian": "ogranak",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "bosnian": "meč",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "bosnian": "sufiks",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "bosnian": "posebno",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "bosnian": "smokva",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "bosnian": "strah",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "bosnian": "ogromna",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "bosnian": "sestra",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "bosnian": "čelika",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "bosnian": "razgovarati",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "bosnian": "naprijed",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "bosnian": "slično",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "bosnian": "guide",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "bosnian": "iskustvo",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "bosnian": "rezultat",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "bosnian": "Apple",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "bosnian": "kupio",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "bosnian": "na čelu",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "bosnian": "pitch",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "bosnian": "kaput",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "bosnian": "mase",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "bosnian": "karticu",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "bosnian": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "bosnian": "rope",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "bosnian": "Slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "bosnian": "win",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "bosnian": "sanjati",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "bosnian": "večer",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "bosnian": "stanje",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "bosnian": "hraniti",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "bosnian": "alat",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "bosnian": "ukupno",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "bosnian": "Osnovni",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "bosnian": "miris",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "bosnian": "dolina",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "bosnian": "ni",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "bosnian": "Double",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "bosnian": "sjedište",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "bosnian": "nastavljaju",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "bosnian": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "bosnian": "grafikon",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "bosnian": "šešir",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "bosnian": "prodati",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "bosnian": "uspjeh",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "bosnian": "društva",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "bosnian": "oduzmite",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "bosnian": "događaja",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "bosnian": "posebno",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "bosnian": "dogovor",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "bosnian": "Swim",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "bosnian": "termin",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "bosnian": "suprotno",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "bosnian": "supruga",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "bosnian": "cipela",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "bosnian": "ramena",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "bosnian": "namaz",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "bosnian": "organizirati",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "bosnian": "kamp",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "bosnian": "izmišljati",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "bosnian": "pamuk",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "bosnian": "Born",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "bosnian": "odredi",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "bosnian": "Quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "bosnian": "devet",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "bosnian": "kamion",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "bosnian": "buke",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "bosnian": "nivo",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "bosnian": "šanse",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "bosnian": "okupljaju",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "bosnian": "shop",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "bosnian": "stretch",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "bosnian": "baciti",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "bosnian": "sjaj",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "bosnian": "imovinu",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "bosnian": "kolonu",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "bosnian": "molekula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "bosnian": "odaberite",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "bosnian": "u redu",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "bosnian": "siva",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "bosnian": "ponavljanja",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "bosnian": "zahtijevaju",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "bosnian": "široko",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "bosnian": "pripremi",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "bosnian": "soli",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "bosnian": "nos",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "bosnian": "množini",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "bosnian": "bes",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "bosnian": "tvrdnja",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "bosnian": "kontinenta",
+        "english": "continent"
+    }
+]

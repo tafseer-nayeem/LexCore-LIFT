@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "khmer": "ដូចជា",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "khmer": "ខ្ញុំ",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "khmer": "របស់គាត់",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "khmer": "ថា",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "khmer": "លោកបាន",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "khmer": "គឺ",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "khmer": "សម្រាប់",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "khmer": "នៅលើ",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "khmer": "មាន",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "khmer": "ជាមួយនឹង",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "khmer": "ពួកគេ",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "khmer": "ជាការ",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "khmer": "នៅ",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "khmer": "មួយ",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "khmer": "មាន",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "khmer": "នេះ",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "khmer": "ពី",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "khmer": "ដោយ",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "khmer": "ក្តៅ",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "khmer": "ពាក្យ",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "khmer": "ប៉ុន្តែការ",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "khmer": "អ្វីដែល",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "khmer": "មួយចំនួន",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "khmer": "គឺ",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "khmer": "វា",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "khmer": "អ្នក",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "khmer": "ឬ",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "khmer": "មាន",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "khmer": "នេះ",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "khmer": "នៃ",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "khmer": "ដើម្បី",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "khmer": "និង",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "khmer": "មួយ",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "khmer": "នៅក្នុង",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "khmer": "យើង",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "khmer": "អាច",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "khmer": "ចេញ",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "khmer": "ផ្សេងទៀត",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "khmer": "នាក់",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "khmer": "ដែល",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "khmer": "ធ្វើបាន",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "khmer": "របស់ពួកគេ",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "khmer": "ពេលវេលា",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "khmer": "ប្រសិនបើ",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "khmer": "នឹង",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "khmer": "របៀប",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "khmer": "និយាយថា:",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "khmer": "មួយ",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "khmer": "គ្នា",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "khmer": "ប្រាប់",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "khmer": "មិន",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "khmer": "សំណុំ",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "khmer": "បីនាក់",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "khmer": "ចង់បាន",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "khmer": "ខ្យល់",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "khmer": "ល្អ",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "khmer": "ក៏",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "khmer": "លេង",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "khmer": "តូច",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "khmer": "ចុងបញ្ចប់",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "khmer": "ដាក់",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "khmer": "ផ្ទះ",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "khmer": "អាន",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "khmer": "ដៃ",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "khmer": "កំពង់ផែ",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "khmer": "ដែលមានទំហំធំ",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "khmer": "អក្ខរាវិរុទ្ធ",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "khmer": "បន្ថែម",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "khmer": "សូម្បីតែ",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "khmer": "ដី",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "khmer": "នៅទីនេះ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "khmer": "ត្រូវ",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "khmer": "ធំ",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "khmer": "ខ្ពស់",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "khmer": "ដូច",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "khmer": "តាម",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "khmer": "សកម្មភាព",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "khmer": "ហេតុអ្វីបានជា",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "khmer": "សួរ",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "khmer": "បុរស",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "khmer": "ការផ្លាស់ប្តូរ",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "khmer": "បានទៅ",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "khmer": "ពន្លឺ",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "khmer": "ប្រភេទ",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "khmer": "បិទ",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "khmer": "ត្រូវការ",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "khmer": "ផ្ទះ",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "khmer": "រូបភាព",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "khmer": "ព្យាយាម",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "khmer": "ពួកយើង",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "khmer": "ជាថ្មីម្តងទៀត",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "khmer": "សត្វ",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "khmer": "ចំណុច",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "khmer": "ម្តាយ",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "khmer": "ពិភពលោក",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "khmer": "នៅក្បែរ",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "khmer": "កសាង",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "khmer": "ដោយខ្លួនឯង",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "khmer": "ផែនដី",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "khmer": "ឪពុក",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "khmer": "ណាមួយឡើយ",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "khmer": "ថ្មី",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "khmer": "ការងារធ្វើ",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "khmer": "ជាផ្នែកមួយ",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "khmer": "យក",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "khmer": "ទទួលបាន",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "khmer": "កន្លែង",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "khmer": "បានធ្វើ",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "khmer": "រស់នៅ",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "khmer": "ដែលជាកន្លែងដែល",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "khmer": "បន្ទាប់ពី",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "khmer": "ត្រឡប់មកវិញ",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "khmer": "តិចតួច",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "khmer": "តែមួយគត់",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "khmer": "ជុំ",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "khmer": "បុរសម្នាក់",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "khmer": "កាលពីឆ្នាំ",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "khmer": "បានមក",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "khmer": "ការបង្ហាញ",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "khmer": "ជារៀងរាល់",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "khmer": "ល្អ",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "khmer": "រូបខ្ញុំ",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "khmer": "ផ្តល់ឱ្យ",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "khmer": "របស់យើង",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "khmer": "ក្រោមការ",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "khmer": "ឈ្មោះ",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "khmer": "យ៉ាងខ្លាំង",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "khmer": "តាមរយៈការ",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "khmer": "គ្រាន់តែ",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "khmer": "សំណុំបែបបទ",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "khmer": "ការកាត់ទោស",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "khmer": "ដ៏អស្ចារ្យ",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "khmer": "គិត",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "khmer": "និយាយ",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "khmer": "ជួយ",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "khmer": "ទាប",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "khmer": "បន្ទាត់",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "khmer": "ខុសគ្នា",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "khmer": "វេន",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "khmer": "មូលហេតុ",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "khmer": "ច្រើន",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "khmer": "មានន័យថា",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "khmer": "មុនពេល",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "khmer": "ការផ្លាស់ប្តូរ",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "khmer": "សិទ្ធិ",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "khmer": "ក្មេងប្រុសម្នាក់",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "khmer": "អាយុ",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "khmer": "ផងដែរ",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "khmer": "ដូចគ្នា",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "khmer": "នាងបាន",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "khmer": "ទាំងអស់",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "khmer": "នៅទីនោះ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "khmer": "ពេល",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "khmer": "ឡើង",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "khmer": "ប្រើ",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "khmer": "របស់អ្នក",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "khmer": "វិធី",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "khmer": "អំពី",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "khmer": "ជាច្រើន",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "khmer": "បន្ទាប់មក",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "khmer": "ពួកគេ",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "khmer": "សរសេរ",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "khmer": "នឹង",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "khmer": "ដូចជា",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "khmer": "ដូច្នេះ",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "khmer": "ទាំងនេះ",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "khmer": "របស់នាង",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "khmer": "ជាយូរមកហើយ",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "khmer": "ធ្វើឱ្យ",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "khmer": "រឿង",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "khmer": "សូមមើល",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "khmer": "គាត់ថា",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "khmer": "ពីរនាក់",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "khmer": "មាន",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "khmer": "មើល",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "khmer": "ច្រើនទៀត",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "khmer": "ថ្ងៃ",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "khmer": "អាចធ្វើបាន",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "khmer": "ចូលទៅ",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "khmer": "មក",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "khmer": "ធ្វើ",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "khmer": "ចំនួន",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "khmer": "សំឡេង",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "khmer": "គ្មាន",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "khmer": "ច្រើនបំផុត",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "khmer": "មានមនុស្ស",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "khmer": "របស់ខ្ញុំ",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "khmer": "ជាង",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "khmer": "ដឹង",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "khmer": "ទឹក",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "khmer": "ជាង",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "khmer": "ការហៅ",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "khmer": "ជាលើកដំបូង",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "khmer": "ដែល",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "khmer": "អាច",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "khmer": "ចុះ",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "khmer": "ភាគីម្ខាង",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "khmer": "បាន",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "khmer": "ឥឡូវនេះ",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "khmer": "ស្វែងរក",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "khmer": "ក្បាល",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "khmer": "ឈរ",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "khmer": "ផ្ទាល់ខ្លួន",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "khmer": "ទំព័រ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "khmer": "គួរ",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "khmer": "ប្រទេស",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "khmer": "បានរកឃើញ",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "khmer": "ចម្លើយ",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "khmer": "សាលារៀន",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "khmer": "ការកើនឡើង",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "khmer": "ការសិក្សា",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "khmer": "នៅតែមាន",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "khmer": "រៀន",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "khmer": "រោងចក្រ",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "khmer": "គម្រប",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "khmer": "អាហារ",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "khmer": "ព្រះអាទិត្យ",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "khmer": "បួននាក់",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "khmer": "រវាង",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "khmer": "រដ្ឋ",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "khmer": "រក្សា",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "khmer": "ភ្នែក",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "khmer": "មិនដែល",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "khmer": "ចុងក្រោយ",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "khmer": "អនុញ្ញាតឱ្យ",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "khmer": "គិតថា",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "khmer": "ទីក្រុង",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "khmer": "ដើម",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "khmer": "ឆ្លងកាត់",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "khmer": "កសិដ្ឋាន",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "khmer": "ការលំបាក",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "khmer": "ការចាប់ផ្តើម",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "khmer": "អាច",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "khmer": "រឿង",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "khmer": "ឃើញ",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "khmer": "ឆ្ងាយ",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "khmer": "សមុទ្រ",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "khmer": "គូរ",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "khmer": "ចាកចេញ",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "khmer": "ចុង",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "khmer": "ការរត់",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "khmer": "ធ្វើមិនបាន",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "khmer": "ខណៈពេលដែល",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "khmer": "សារពត៌មាន",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "khmer": "ជិតស្និទ្ធ",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "khmer": "យប់",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "khmer": "ពិតប្រាកដ",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "khmer": "ជីវិត",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "khmer": "ប៉ុន្មាន",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "khmer": "ភាគខាងជើង",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "khmer": "សៀវភៅ",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "khmer": "អនុវត្ត",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "khmer": "បានយក",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "khmer": "វិទ្យាសាស្រ្ត",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "khmer": "បរិភោគ",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "khmer": "បន្ទប់",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "khmer": "មិត្តភក្តិ",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "khmer": "ចាប់ផ្តើម",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "khmer": "គំនិត",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "khmer": "ត្រី",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "khmer": "ភ្នំ",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "khmer": "បញ្ឈប់",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "khmer": "ម្តង",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "khmer": "មូលដ្ឋាន",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "khmer": "ឮ",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "khmer": "សេះ",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "khmer": "កាត់",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "khmer": "ប្រាកដថា",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "khmer": "មើល",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "khmer": "ពណ៌",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "khmer": "មុខ",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "khmer": "ឈើ",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "khmer": "ដ៏សំខាន់",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "khmer": "ការបើកចំហរ",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "khmer": "ហាក់ដូចជា",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "khmer": "រួមគ្នា",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "khmer": "បន្ទាប់ទៀត",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "khmer": "ពណ៌ស",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "khmer": "កុមារ",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "khmer": "ចាប់ផ្តើម",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "khmer": "ទទួលបាន",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "khmer": "ដើរ",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "khmer": "ឧទាហរណ៏",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "khmer": "បន្ធូរបន្ថយ",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "khmer": "ក្រដាស",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "khmer": "ក្រុម",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "khmer": "តែងតែ",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "khmer": "តន្ត្រី",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "khmer": "អ្នកដែល",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "khmer": "ទាំងពីរ",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "khmer": "សញ្ញា",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "khmer": "ជាញឹកញាប់",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "khmer": "លិខិត",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "khmer": "រហូតដល់",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "khmer": "ម៉ា",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "khmer": "ទឹកទន្លេ",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "khmer": "រថយន្ត",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "khmer": "ជើង",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "khmer": "ការថែរក្សា",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "khmer": "លើកទីពីរ",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "khmer": "គ្រប់គ្រាន់",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "khmer": "ធម្មតា",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "khmer": "ក្មេងស្រី",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "khmer": "ធម្មតា",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "khmer": "វ័យក្មេង",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "khmer": "ត្រៀមខ្លួនជាស្រេច",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "khmer": "ខាងលើ",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "khmer": "មិនធ្លាប់មាន",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "khmer": "ពណ៌ក្រហម",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "khmer": "បញ្ជី",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "khmer": "ទោះបីជា",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "khmer": "មានអារម្មណ៍ថា",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "khmer": "ការពិភាក្សា",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "khmer": "បក្សី",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "khmer": "ឆាប់",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "khmer": "រាងកាយ",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "khmer": "ឆ្កែ",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "khmer": "ក្រុមគ្រួសារ",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "khmer": "ដោយផ្ទាល់",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "khmer": "បង្ក",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "khmer": "ទុកឱ្យ",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "khmer": "បទចម្រៀង",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "khmer": "វាស់",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "khmer": "ទ្វារ",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "khmer": "ផលិតផល",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "khmer": "ពណ៌ខ្មៅ",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "khmer": "ខ្លី",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "khmer": "លេខ",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "khmer": "ថ្នាក់",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "khmer": "ខ្យល់",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "khmer": "សំណួរ",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "khmer": "កើតឡើង",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "khmer": "ពេញលេញ",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "khmer": "នាវា",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "khmer": "តំបន់",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "khmer": "ពាក់កណ្តាល",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "khmer": "រ៉ុក",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "khmer": "ការបញ្ជាទិញ",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "khmer": "ភ្លើង",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "khmer": "ភាគខាងត្បូង",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "khmer": "បញ្ហា",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "khmer": "ដុំ",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "khmer": "បានប្រាប់",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "khmer": "បានដឹងថា",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "khmer": "ហុច",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "khmer": "ចាប់តាំងពី",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "khmer": "កំពូល",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "khmer": "ទាំងមូល",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "khmer": "ស្តេច",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "khmer": "តាមផ្លូវ",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "khmer": "អ៊ីញ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "khmer": "គុណ",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "khmer": "គ្មានអ្វី",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "khmer": "ពិតណាស់",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "khmer": "ស្នាក់",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "khmer": "កង់",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "khmer": "ពេញលេញ",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "khmer": "កម្លាំង",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "khmer": "ខៀវ",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "khmer": "វត្ថុ",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "khmer": "សម្រេចចិត្ត",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "khmer": "ផ្ទៃ",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "khmer": "ជ្រៅ",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "khmer": "ព្រះច័ន្ទ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "khmer": "កោះ",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "khmer": "ជើង",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "khmer": "ប្រព័ន្ធ",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "khmer": "រវល់",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "khmer": "ការធ្វើតេស្ត",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "khmer": "កំណត់ត្រា",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "khmer": "ទូក",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "khmer": "ជារឿងធម្មតា",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "khmer": "មាស",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "khmer": "អាចធ្វើបាន",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "khmer": "យន្តហោះ",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "khmer": "ជំនួស",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "khmer": "ស្ងួត",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "khmer": "ឆ្ងល់",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "khmer": "សើច",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "khmer": "ពាន់នាក់",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "khmer": "មុន",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "khmer": "រត់",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "khmer": "ពិនិត្យមើល",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "khmer": "ការលេងហ្គេម",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "khmer": "រូបរាង",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "khmer": "ស្មើ",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "khmer": "ក្តៅ",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "khmer": "បាត់",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "khmer": "នាំយក",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "khmer": "កំដៅ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "khmer": "ព្រិល",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "khmer": "សំបកកង់",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "khmer": "នាំយក",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "khmer": "បាទ",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "khmer": "ឆ្ងាយ",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "khmer": "បំពេញ",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "khmer": "ខាងកើត",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "khmer": "គូរ",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "khmer": "ភាសា",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "khmer": "ក្នុងចំណោម",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "khmer": "អង្គភាព",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "khmer": "អំណាច",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "khmer": "ទីក្រុង",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "khmer": "ការផាកពិន័យ",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "khmer": "ជាក់លាក់",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "khmer": "ការហោះហើរ",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "khmer": "ធ្លាក់ចុះ",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "khmer": "នាំ",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "khmer": "យំ",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "khmer": "ងងឹត",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "khmer": "ម៉ាស៊ីន",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "khmer": "ចំណាំ",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "khmer": "រង់ចាំ",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "khmer": "ផែនការ",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "khmer": "តួលេខ",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "khmer": "តារា",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "khmer": "ប្រអប់",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "khmer": "នាម",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "khmer": "វាល",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "khmer": "នៅសល់",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "khmer": "ត្រឹមត្រូវ",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "khmer": "អាច",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "khmer": "ផោន",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "khmer": "ធ្វើ",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "khmer": "សម្រស់",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "khmer": "ដ្រាយ",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "khmer": "ឈរ",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "khmer": "មាន",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "khmer": "ផ្នែកខាងមុខ",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "khmer": "បង្រៀន",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "khmer": "សប្តាហ៍",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "khmer": "ចុងក្រោយ",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "khmer": "បានផ្ដល់ឱ្យ",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "khmer": "ពណ៌បៃតង",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "khmer": "អូ!",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "khmer": "រហ័ស",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "khmer": "ការអភិវឌ្ឍ",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "khmer": "សមុទ្រ",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "khmer": "ក្តៅ",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "khmer": "ដោយឥតគិតថ្លៃ",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "khmer": "នាទី",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "khmer": "យ៉ាងខ្លាំង",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "khmer": "ពិសេស",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "khmer": "ចិត្ត",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "khmer": "នៅពីក្រោយ",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "khmer": "ច្បាស់លាស់",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "khmer": "កន្ទុយ",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "khmer": "ផលិត",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "khmer": "ជាការពិត",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "khmer": "ចន្លោះ",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "khmer": "ឮ",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "khmer": "ល្អបំផុត",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "khmer": "ម៉ោង",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "khmer": "កាន់តែប្រសើរឡើង",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "khmer": "ជាការពិត",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "khmer": "ក្នុងអំឡុងពេល",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "khmer": "រយ",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "khmer": "ប្រាំ",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "khmer": "ចងចាំ",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "khmer": "ជំហាន",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "khmer": "ដើម",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "khmer": "កាន់",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "khmer": "ភាគខាងលិច",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "khmer": "ដី",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "khmer": "ការប្រាក់",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "khmer": "ឈានដល់",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "khmer": "មានល្បឿនលឿន",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "khmer": "កិរិយាសព្ទ",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "khmer": "ច្រៀង",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "khmer": "ស្តាប់",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "khmer": "ប្រាំមួយ",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "khmer": "តារាង",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "khmer": "ការធ្វើដំណើរ",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "khmer": "តិច",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "khmer": "ព្រឹក",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "khmer": "ដប់",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "khmer": "សាមញ្ញ",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "khmer": "ជាច្រើន",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "khmer": "ស្រៈ",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "khmer": "ឆ្ពោះទៅកាន់",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "khmer": "សង្រ្គាម",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "khmer": "ដាក់",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "khmer": "ប្រឆាំងនឹង",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "khmer": "គំរូ",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "khmer": "យឺត",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "khmer": "កណ្តាល",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "khmer": "ក្ដីស្រឡាញ់",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "khmer": "មនុស្សម្នាក់",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "khmer": "លុយ",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "khmer": "បម្រើ",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "khmer": "លេចឡើង",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "khmer": "ផ្លូវ",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "khmer": "ផែនទី",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "khmer": "ភ្លៀង",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "khmer": "ច្បាប់",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "khmer": "គ្រប់គ្រង",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "khmer": "ទាញ",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "khmer": "ជំងឺផ្តាសាយ",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "khmer": "សេចក្តីជូនដំណឹង",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "khmer": "សំលេង",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "khmer": "ថាមពល",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "khmer": "ប្រមាញ់",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "khmer": "ទំនង",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "khmer": "គ្រែ",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "khmer": "ប្អូនប្រុស",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "khmer": "ស៊ុត",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "khmer": "ជិះ",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "khmer": "កោសិកា",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "khmer": "ជឿ",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "khmer": "ប្រហែលជា",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "khmer": "យក",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "khmer": "រំពេច",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "khmer": "រាប់",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "khmer": "ការ៉េ",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "khmer": "មូលហេតុ",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "khmer": "ប្រវែង",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "khmer": "តំណាង",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "khmer": "សិល្បៈ",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "khmer": "ប្រធានបទ",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "khmer": "តំបន់",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "khmer": "ទំហំ",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "khmer": "ខុសគ្នា",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "khmer": "ដោះស្រាយ",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "khmer": "និយាយ",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "khmer": "ទំងន់",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "khmer": "ទូទៅ",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "khmer": "ទឹកកក",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "khmer": "បញ្ហា",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "khmer": "រង្វង់",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "khmer": "គូ",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "khmer": "រួមបញ្ចូល",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "khmer": "ចេក",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "khmer": "ព្យាង្គ",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "khmer": "មានអារម្មណ៍ថា",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "khmer": "ធំ",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "khmer": "បាល់",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "khmer": "នៅឡើយទេ",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "khmer": "រលក",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "khmer": "ធ្លាក់ចុះ",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "khmer": "បេះដូង",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "khmer": "ព្រឹក",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "khmer": "បច្ចុប្បន្ន",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "khmer": "ធ្ងន់",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "khmer": "ការរាំ",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "khmer": "ម៉ាស៊ីន",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "khmer": "ទីតាំង",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "khmer": "ដៃ",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "khmer": "ទូលាយ",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "khmer": "បើកក្ដោង",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "khmer": "សម្ភារៈ",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "khmer": "ប្រភាគ",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "khmer": "ព្រៃឈើ",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "khmer": "អង្គុយ",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "khmer": "ការប្រណាំង",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "khmer": "បង្អួច",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "khmer": "ហាង",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "khmer": "នៅរដូវក្តៅ",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "khmer": "រថភ្លើង",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "khmer": "ការដេក",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "khmer": "បង្ហាញ",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "khmer": "តែ",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "khmer": "ជើង",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "khmer": "ការធ្វើលំហាត់ប្រាណ",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "khmer": "ជញ្ជាំង",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "khmer": "ចាប់",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "khmer": "ភ្នំ",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "khmer": "មានបំណងចង់",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "khmer": "មេឃ",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "khmer": "ក្រុមប្រឹក្សាភិបាល",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "khmer": "សេចក្ដីអំណរ",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "khmer": "រដូវរងារ",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "khmer": "រ៏",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "khmer": "បានសរសេរ",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "khmer": "ព្រៃ",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "khmer": "ឧបករណ៍",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "khmer": "រក្សាទុក",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "khmer": "កញ្ចក់",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "khmer": "ស្មៅ",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "khmer": "គោ",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "khmer": "ការងារ",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "khmer": "គែម",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "khmer": "សញ្ញា",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "khmer": "ដំណើរទស្សនកិច្ច",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "khmer": "អតីតកាល",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "khmer": "ទន់",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "khmer": "ភាពសប្បាយរីករាយ",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "khmer": "ភ្លឺ",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "khmer": "ឧស្ម័ន",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "khmer": "អាកាសធាតុ",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "khmer": "ខែ",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "khmer": "លាននាក់",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "khmer": "សូមថ្លែង",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "khmer": "បញ្ចប់",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "khmer": "រីករាយ",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "khmer": "សង្ឃឹម",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "khmer": "ផ្កា",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "khmer": "ទំនុកបំរុង",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "khmer": "ចម្លែក",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "khmer": "បានយាងចាកចេញទៅ",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "khmer": "ពាណិជ្ជកម្ម",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "khmer": "បត",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "khmer": "ការធ្វើដំណើរ",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "khmer": "ការិយាល័",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "khmer": "ទទួលបាន",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "khmer": "ជួរដេក",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "khmer": "មាត់",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "khmer": "ពិតប្រាកដ",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "khmer": "និមិត្តសញ្ញា",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "khmer": "ស្លាប់",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "khmer": "យ៉ាងហោចណាស់",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "khmer": "បញ្ហា",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "khmer": "ការស្រែក",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "khmer": "លើកលែងតែ",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "khmer": "សរសេរ",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "khmer": "ពូជ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "khmer": "សម្លេង",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "khmer": "ចូលរួម",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "khmer": "ផ្ដល់យោបល់",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "khmer": "ស្អាត",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "khmer": "សម្រាក",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "khmer": "ស្ត្រី",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "khmer": "ក្នុង yard",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "khmer": "កើនឡើង",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "khmer": "អាក្រក់",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "khmer": "ខ្លែងហើរ",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "khmer": "ប្រេង",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "khmer": "ឈាម",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "khmer": "ប៉ះ",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "khmer": "បានកើនឡើង",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "khmer": "រយ",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "khmer": "លាយ",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "khmer": "ក្រុមការងារ",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "khmer": "លួស",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "khmer": "ការចំណាយ",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "khmer": "បាត់បង់",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "khmer": "ត្នោត",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "khmer": "ពាក់",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "khmer": "សួន",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "khmer": "ស្មើ",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "khmer": "បានផ្ញើរ",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "khmer": "ជ្រើសយក",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "khmer": "បានធ្លាក់ចុះ",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "khmer": "សម",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "khmer": "ហូរ",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "khmer": "យុត្តិធម៌",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "khmer": "ធនាគារ",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "khmer": "ប្រមូល",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "khmer": "រក្សាទុក",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "khmer": "ការត្រួតពិនិត្យ",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "khmer": "ទសភាគ",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "khmer": "ត្រចៀក",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "khmer": "ផ្សេងទៀត",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "khmer": "ជាការពិត",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "khmer": "បាក់",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "khmer": "ករណី",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "khmer": "កណ្តាល",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "khmer": "សម្លាប់",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "khmer": "កូនប្រុស",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "khmer": "បឹង",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "khmer": "ពេល",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "khmer": "ខ្នាត",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "khmer": "ខ្លាំង",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "khmer": "និទាឃរដូវ",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "khmer": "សង្កេត",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "khmer": "កូនក្មេង",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "khmer": "ត្រង់",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "khmer": "ព្យញ្ជនៈ",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "khmer": "ប្រទេស",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "khmer": "វចនានុក្រម",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "khmer": "ទឹកដោះគោ",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "khmer": "ល្បឿន",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "khmer": "វិធីសាស្រ្ត",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "khmer": "សរីរាង្គ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "khmer": "បង់",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "khmer": "អាយុ",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "khmer": "ផ្នែក",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "khmer": "សម្លៀកបំពាក់",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "khmer": "ពពក",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "khmer": "ការភ្ញាក់ផ្អើល",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "khmer": "ស្ងាត់",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "khmer": "ដុំថ្ម",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "khmer": "តូច",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "khmer": "ឡើង",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "khmer": "ត្រជាក់",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "khmer": "ការរចនា",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "khmer": "ជនក្រីក្រ",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "khmer": "ច្រើន",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "khmer": "ពិសោធន៍",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "khmer": "បាត",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "khmer": "គន្លឹះ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "khmer": "ជាតិដែក",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "khmer": "នៅលីវ",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "khmer": "ឈើ",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "khmer": "ផ្ទះល្វែង",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "khmer": "ម្ភៃ",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "khmer": "ស្បែក",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "khmer": "ស្នាមញញឹម",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "khmer": "ផ្នត់",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "khmer": "រន្ធ",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "khmer": "លោត",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "khmer": "ទារក",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "khmer": "ប្រាំបី",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "khmer": "ភូមិ",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "khmer": "ជួប",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "khmer": "ជា root",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "khmer": "ទិញ",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "khmer": "បង្កើន",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "khmer": "ដោះស្រាយ",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "khmer": "ដែក",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "khmer": "ថាតើ",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "khmer": "ការជំរុញ",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "khmer": "ចំនួនប្រាំពីរ",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "khmer": "កថាខ័ណ្ឌ",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "khmer": "ទីបី",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "khmer": "នឹង",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "khmer": "លើក",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "khmer": "សក់",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "khmer": "ពិពណ៌នា",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "khmer": "ចំអិន",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "khmer": "ជាន់",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "khmer": "ទាំង",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "khmer": "លទ្ធផល",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "khmer": "ដុត",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "khmer": "ភ្នំ",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "khmer": "សុវត្ថភាព",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "khmer": "ឆ្មា",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "khmer": "សតវត្សរ៍",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "khmer": "ពិចារណា",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "khmer": "ប្រភេទ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "khmer": "ច្បាប់",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "khmer": "បន្តិច",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "khmer": "ឆ្នេរ",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "khmer": "ច្បាប់ចម្លង",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "khmer": "ឃ្លា",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "khmer": "ស្ងៀម",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "khmer": "កម្ពស់",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "khmer": "ការបូមខ្សាច់",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "khmer": "ដី",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "khmer": "វិលជុំ",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "khmer": "សីតុណ្ហាភាព",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "khmer": "ម្រាមដៃ",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "khmer": "ឧស្សាហកម្ម",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "khmer": "តម្លៃ",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "khmer": "ការប្រយុទ្ធ",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "khmer": "កុហក",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "khmer": "ផ្តួល",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "khmer": "រំភើប",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "khmer": "ធម្មជាតិ",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "khmer": "ទិដ្ឋភាព",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "khmer": "យល់",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "khmer": "មូលធន",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "khmer": "នឹងមិន",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "khmer": "កៅអី",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "khmer": "ះថាក់",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "khmer": "ផ្លែឈើ",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "khmer": "សំបូរបែប",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "khmer": "ក្រាស់",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "khmer": "ទាហាន",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "khmer": "ដំណើរការ",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "khmer": "ប្រតិបត្តិការ",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "khmer": "ការអនុវត្តន៍",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "khmer": "ដោយឡែក",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "khmer": "ការលំបាក",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "khmer": "គ្រូពេទ្យ",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "khmer": "សូម",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "khmer": "ការពារ",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "khmer": "ថ្ងៃត្រង់",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "khmer": "ដំណាំ",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "khmer": "សម័យទំនើប",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "khmer": "ធាតុ",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "khmer": "បុក",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "khmer": "សិស្ស",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "khmer": "ជ្រុង",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "khmer": "គណបក្ស",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "khmer": "ការផ្គត់ផ្គង់",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "khmer": "ដែល",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "khmer": "ទីតាំង",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "khmer": "ចិញ្ចៀន",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "khmer": "តួអក្សរ",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "khmer": "សត្វល្អិត",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "khmer": "ចាប់បាន",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "khmer": "អំឡុងពេល",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "khmer": "បង្ហាញថា",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "khmer": "វិទ្យុ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "khmer": "និយាយ",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "khmer": "អាតូម",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "khmer": "មនុស្ស",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "khmer": "ប្រវត្តិសាស្រ្ត",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "khmer": "ផលប៉ះពាល់",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "khmer": "អគ្គិសនី",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "khmer": "រំពឹងថានឹងមាន",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "khmer": "ឆ្អឹង",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "khmer": "ផ្លូវរថភ្លើង",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "khmer": "ស្រមៃ",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "khmer": "ផ្តល់នូវការ",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "khmer": "យល់ព្រម",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "khmer": "ដូច្នេះ",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "khmer": "សុភាពរាប",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "khmer": "ស្រ្តីម្នាក់",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "khmer": "ប្រធានក្រុម",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "khmer": "ទាយ",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "khmer": "ចាំបាច់",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "khmer": "ស្រួច",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "khmer": "ស្លាប",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "khmer": "បង្កើត",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "khmer": "អ្នកជិតខាង",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "khmer": "លាងសមាត",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "khmer": "ក្រុមហ៊ុនថ្នាំជក់",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "khmer": "ជា",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "khmer": "ហ្វូងមនុស្ស",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "khmer": "ពោត",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "khmer": "ប្រៀបធៀប",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "khmer": "កំណាព្យ",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "khmer": "ខ្សែអក្សរ",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "khmer": "កណ្ដឹង",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "khmer": "អាស្រ័យ",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "khmer": "សាច់",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "khmer": "លុប",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "khmer": "បំពង់",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "khmer": "ដ៏ល្បីល្បាញ",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "khmer": "ប្រាក់ដុល្លារ",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "khmer": "ស្ទ្រីម",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "khmer": "ការភ័យខ្លាច",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "khmer": "មើលឃើញ",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "khmer": "ស្តើង",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "khmer": "ត្រីកោណ",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "khmer": "ភពផែនដី",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "khmer": "ប្រញាប់",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "khmer": "ប្រធាន",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "khmer": "អាណានិគម",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "khmer": "នាឡិកា",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "khmer": "អណ្តូងរ៉ែ",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "khmer": "ស្មើ",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "khmer": "ចូល",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "khmer": "ដ៏សំខាន់មួយ",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "khmer": "ស្រស់",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "khmer": "ស្វែងរក",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "khmer": "ផ្ញើ",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "khmer": "លឿង",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "khmer": "កាំភ្លើង",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "khmer": "អនុញ្ញាតឱ្យ",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "khmer": "បោះពុម្ព",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "khmer": "ស្លាប់",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "khmer": "កន្លែង",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "khmer": "វាលខ្សាច់",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "khmer": "ឈុត",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "khmer": "បច្ចុប្បន្ន",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "khmer": "ការលើក",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "khmer": "បានកើនឡើង",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "khmer": "មកដល់",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "khmer": "មេ",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "khmer": "បទ",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "khmer": "មេ",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "khmer": "ច្រាំង",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "khmer": "ផ្នែក",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "khmer": "សន្លឹក",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "khmer": "សារធាតុ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "khmer": "អនុគ្រោះ",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "khmer": "ការតភ្ជាប់",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "khmer": "ក្រោយ",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "khmer": "ចំណាយ",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "khmer": "អង្កត់ធ្នូ",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "khmer": "ជាតិខ្លាញ់",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "khmer": "រីករាយ",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "khmer": "ដើម",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "khmer": "ចំណែក",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "khmer": "ស្ថានីយ៍",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "khmer": "ឪពុក",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "khmer": "នំបុ័ង",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "khmer": "សាក",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "khmer": "បានត្រឹមត្រូវ",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "khmer": "របារ",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "khmer": "ការផ្តល់ជូន",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "khmer": "ចម្រៀក",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "khmer": "ទាសករ",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "khmer": "ទា",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "khmer": "បន្ទាន់",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "khmer": "ទីផ្សារ",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "khmer": "សញ្ញាប័ត្រ",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "khmer": "ផ្ទុក",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "khmer": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "khmer": "ជាទីស្រឡាញ់",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "khmer": "សត្រូវ",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "khmer": "ឆ្លើយតប",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "khmer": "ភេសជ្ជៈ",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "khmer": "កើតមានឡើង",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "khmer": "ការគាំទ្រ",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "khmer": "សុន្ទរកថា",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "khmer": "ធម្មជាតិ",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "khmer": "ជួរ",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "khmer": "ចំហាយ",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "khmer": "ចលនា",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "khmer": "ផ្លូវ",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "khmer": "រាវ",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "khmer": "ចូល",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "khmer": "មានន័យថា",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "khmer": "ផលចែក",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "khmer": "ធ្មេញ",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "khmer": "សែល",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "khmer": "ក",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "khmer": "អុកស៊ីសែន",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "khmer": "ជាតិស្ករ",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "khmer": "ការស្លាប់",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "khmer": "ស្អាត",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "khmer": "ជំនាញ",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "khmer": "ស្ត្រី",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "khmer": "រដូវកាល",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "khmer": "ដំណោះស្រាយ",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "khmer": "មេដែក",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "khmer": "ប្រាក់",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "khmer": "ថ្លែងអំណរគុណ",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "khmer": "សាខា",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "khmer": "ការប្រកួត",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "khmer": "បច្ច័យ",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "khmer": "ជាពិសេស",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "khmer": "ល្វា",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "khmer": "ខ្លាច",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "khmer": "ដ៏ធំ",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "khmer": "បងស្រី",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "khmer": "ដែកថែប",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "khmer": "ពិភាក្សា",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "khmer": "ទៅមុខ",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "khmer": "ស្រដៀងគ្នា",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "khmer": "ណែនាំ",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "khmer": "បទពិសោធន៏",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "khmer": "ពិន្ទុ",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "khmer": "ផ្លែប៉ោម",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "khmer": "ទិញ",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "khmer": "ដឹកនាំ",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "khmer": "ទីលានប្រកួត",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "khmer": "ថ្នាំកូត",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "khmer": "ដ៏ធំ",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "khmer": "កាត",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "khmer": "ក្រុម",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "khmer": "មិនទាន់មានច្បាប់ប្រឆាំង",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "khmer": "ប័ណ្ណ",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "khmer": "ជ័យជម្នះ",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "khmer": "សុបិន្ត",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "khmer": "ល្ងាច",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "khmer": "លក្ខខណ្ឌ",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "khmer": "មតិព័ត៌មាន",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "khmer": "ឧបករណ៍",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "khmer": "ចំនួនសរុប",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "khmer": "មូលដ្ឋាន",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "khmer": "ក្លិន",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "khmer": "ជ្រលងភ្នំ",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "khmer": "ក៏មិនមែនជា",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "khmer": "ពីរដង",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "khmer": "កៅអី",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "khmer": "បន្ត",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "khmer": "ប្លុក",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "khmer": "តារាង",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "khmer": "មួក",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "khmer": "លក់",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "khmer": "ភាពជោគជ័យ",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "khmer": "ក្រុមហ៊ុន",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "khmer": "ដក",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "khmer": "ព្រឹត្តិការណ៍",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "khmer": "ពិសេស",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "khmer": "កិច្ចព្រមព្រៀង",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "khmer": "ហែលទឹក",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "khmer": "រយៈពេល",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "khmer": "ផ្ទុយ",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "khmer": "ប្រពន្ធ",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "khmer": "ស្បែកជើង",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "khmer": "ស្មា",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "khmer": "ការរីករាលដាល",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "khmer": "រៀបចំ",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "khmer": "ជំរំ",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "khmer": "ប្រឌិត",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "khmer": "កប្បាស",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "khmer": "កើត",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "khmer": "កំណត់",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "khmer": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "khmer": "ប្រាំបួន",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "khmer": "ឡាន",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "khmer": "សំលេងរំខាន",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "khmer": "កម្រិត",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "khmer": "ឱកាស",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "khmer": "ប្រមូលផ្តុំ",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "khmer": "ហាង",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "khmer": "កំណាត់",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "khmer": "បោះ",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "khmer": "ចែងចាំង",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "khmer": "ទ្រព្យសម្បត្ដិ",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "khmer": "ជួរឈរ",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "khmer": "ម៉ូលេគុល",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "khmer": "ជ្រើស",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "khmer": "ខុស",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "khmer": "ពណ៌ប្រផេះ",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "khmer": "ម្តងទៀត",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "khmer": "តម្រូវឱ្យមាន",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "khmer": "ទូលំទូលាយ",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "khmer": "រៀបចំ",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "khmer": "អំបិល",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "khmer": "ច្រមុះ",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "khmer": "ពហុវចនៈ",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "khmer": "កំហឹង",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "khmer": "ពាក្យបណ្តឹង",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "khmer": "ទ្វីប",
+        "english": "continent"
+    }
+]

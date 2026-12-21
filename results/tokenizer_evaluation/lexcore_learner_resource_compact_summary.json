@@ -1,0 +1,27 @@
+{
+  "n_languages": 105,
+  "ngsl_token_coverage_pct": {
+    "mean": 87.10380952380952,
+    "median": 87.19,
+    "min": 78.0,
+    "max": 87.33
+  },
+  "cefrj_token_coverage_pct": {
+    "mean": 94.52457142857143,
+    "median": 94.59,
+    "min": 87.17,
+    "max": 94.95
+  },
+  "learner_resource_macro_token_coverage_pct": {
+    "mean": 90.81419047619048,
+    "median": 90.89,
+    "min": 82.58500000000001,
+    "max": 91.14
+  },
+  "learner_resource_min_token_coverage_pct": {
+    "mean": 87.10380952380952,
+    "median": 87.19,
+    "min": 78.0,
+    "max": 87.33
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "transformers_version": "4.57.6",
+  "tiktoken_version": "0.12.0",
+  "normalization": "strip_then_lowercase",
+  "macro_average": "mean_of_per_language_strr_rounded_to_one_decimal",
+  "hf_revisions": {
+    "openai/gpt-oss-120b": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+    "CohereLabs/aya-expanse-32b": "b306ea27e360683b50c005d7fcbad6a242317910",
+    "mistralai/Ministral-3-14B-Base-2512": "5b0ceedbb42dff466ae60b258ba296f32da51384",
+    "meta-llama/Llama-3.1-70B": "349b2ddb53ce8f2849a6c168a81980ab25258dac",
+    "Qwen/Qwen3-32B": "9216db5781bf21249d130ec9da846c4624c16137",
+    "google/gemma-3-27b-pt": "9fe3c4ebc93fbadb14913801536d022054ef11cc",
+    "allenai/Olmo-3-1125-32B": "c2b61dae89a1ad10e4ad5653d0e46b590902607b",
+    "deepseek-ai/DeepSeek-V3.2": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+  }
+}

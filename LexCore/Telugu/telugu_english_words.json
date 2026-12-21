@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "telugu": "గా",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "telugu": "నేను",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "telugu": "తన",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "telugu": "ఆ",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "telugu": "అతను",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "telugu": "ఉంది",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "telugu": "కోసం",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "telugu": "న",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "telugu": "ఉన్నాయి",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "telugu": "తో",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "telugu": "వారు",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "telugu": "ఉంటుంది",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "telugu": "వద్ద",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "telugu": "ఒకటి",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "telugu": "కలిగి",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "telugu": "ఈ",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "telugu": "నుండి",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "telugu": "ద్వారా",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "telugu": "వేడి",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "telugu": "పదం",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "telugu": "కానీ",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "telugu": "ఏమి",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "telugu": "కొన్ని",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "telugu": "ఉంది",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "telugu": "ఇది",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "telugu": "మీరు",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "telugu": "లేదా",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "telugu": "వచ్చింది",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "telugu": "ది",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "telugu": "యొక్క",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "telugu": "కు",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "telugu": "మరియు",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "telugu": "ఒక",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "telugu": "లో",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "telugu": "మేము",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "telugu": "చెయ్యవచ్చు",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "telugu": "అవుట్",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "telugu": "ఇతర",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "telugu": "ఉన్నాయి",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "telugu": "ఇది",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "telugu": "చేయండి",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "telugu": "వారి",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "telugu": "సమయం",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "telugu": "ఉంటే",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "telugu": "రెడీ",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "telugu": "ఎలా",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "telugu": "అన్నాడు",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "telugu": "ఒక",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "telugu": "ప్రతి",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "telugu": "చెప్పండి",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "telugu": "చేస్తుంది",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "telugu": "సెట్",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "telugu": "మూడు",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "telugu": "కావలసిన",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "telugu": "గాలి",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "telugu": "బాగా",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "telugu": "కూడా",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "telugu": "ప్లే",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "telugu": "చిన్న",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "telugu": "ముగింపు",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "telugu": "చాలు",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "telugu": "హోమ్",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "telugu": "చదవడానికి",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "telugu": "చేతి",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "telugu": "పోర్ట్",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "telugu": "పెద్ద",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "telugu": "అక్షరక్రమ",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "telugu": "జోడించండి",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "telugu": "కూడా",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "telugu": "భూమి",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "telugu": "ఇక్కడ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "telugu": "తప్పక",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "telugu": "పెద్ద",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "telugu": "అధిక",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "telugu": "ఇటువంటి",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "telugu": "అనుసరించండి",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "telugu": "చట్టం",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "telugu": "ఎందుకు",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "telugu": "గోవా",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "telugu": "పురుషులు",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "telugu": "మార్పు",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "telugu": "వెళ్ళింది",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "telugu": "కాంతి",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "telugu": "రకం",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "telugu": "ఆఫ్",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "telugu": "అవసరం",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "telugu": "ఇల్లు",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "telugu": "చిత్రాన్ని",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "telugu": "ప్రయత్నించండి",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "telugu": "మాకు",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "telugu": "మళ్ళీ",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "telugu": "జంతు",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "telugu": "పాయింట్",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "telugu": "తల్లి",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "telugu": "ప్రపంచ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "telugu": "సమీపంలో",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "telugu": "నిర్మించడానికి",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "telugu": "స్వీయ",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "telugu": "భూమి",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "telugu": "తండ్రి",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "telugu": "ఏ",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "telugu": "కొత్త",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "telugu": "పని",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "telugu": "భాగం",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "telugu": "పడుతుంది",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "telugu": "పొందండి",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "telugu": "స్థలం",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "telugu": "తయారు",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "telugu": "నివసిస్తున్నారు",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "telugu": "పేరు",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "telugu": "తర్వాత",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "telugu": "తిరిగి",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "telugu": "చిన్న",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "telugu": "మాత్రమే",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "telugu": "రౌండ్",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "telugu": "మనిషి",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "telugu": "సంవత్సరం",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "telugu": "వచ్చింది",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "telugu": "షో",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "telugu": "ప్రతి",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "telugu": "మంచి",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "telugu": "నాకు",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "telugu": "ఇవ్వాలని",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "telugu": "మా",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "telugu": "కింద",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "telugu": "పేరు",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "telugu": "చాలా",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "telugu": "ద్వారా",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "telugu": "కేవలం",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "telugu": "రూపం",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "telugu": "వాక్యం",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "telugu": "గొప్ప",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "telugu": "అనుకుంటున్నాను",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "telugu": "సే",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "telugu": "సహాయం",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "telugu": "తక్కువ",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "telugu": "లైన్",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "telugu": "తేడా",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "telugu": "మలుపు",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "telugu": "కారణం",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "telugu": "చాలా",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "telugu": "అర్థం",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "telugu": "ముందు",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "telugu": "తరలింపు",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "telugu": "కుడి",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "telugu": "బాయ్",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "telugu": "పాత",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "telugu": "చాలా",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "telugu": "అదే",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "telugu": "ఆమె",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "telugu": "అన్ని",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "telugu": "అక్కడ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "telugu": "ఉన్నప్పుడు",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "telugu": "అప్",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "telugu": "ఉపయోగం",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "telugu": "మీ",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "telugu": "మార్గం",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "telugu": "గురించి",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "telugu": "అనేక",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "telugu": "అప్పుడు",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "telugu": "వాటిని",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "telugu": "రాయడానికి",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "telugu": "చేస్తాను",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "telugu": "వంటి",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "telugu": "కాబట్టి",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "telugu": "ఈ",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "telugu": "ఆమె యొక్క",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "telugu": "దీర్ఘ",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "telugu": "తయారు",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "telugu": "విషయం",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "telugu": "చూడండి",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "telugu": "అతనికి",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "telugu": "రెండు",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "telugu": "ఉంది",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "telugu": "చూడండి",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "telugu": "మరింత",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "telugu": "రోజు",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "telugu": "అనుకొనుట",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "telugu": "వెళ్ళి",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "telugu": "వచ్చిన",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "telugu": "చేసింది",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "telugu": "సంఖ్య",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "telugu": "శబ్దము",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "telugu": "ఏ",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "telugu": "అత్యంత",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "telugu": "ప్రజలు",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "telugu": "నా",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "telugu": "పైగా",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "telugu": "తెలుసు",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "telugu": "నీటి",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "telugu": "కంటే",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "telugu": "కాల్",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "telugu": "మొదటి",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "telugu": "ఎవరు",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "telugu": "మే",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "telugu": "డౌన్",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "telugu": "వైపు",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "telugu": "ఉన్నాయి",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "telugu": "ఇప్పుడు",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "telugu": "కనుగొనేందుకు",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "telugu": "తల",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "telugu": "స్టాండ్",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "telugu": "సొంత",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "telugu": "పేజీ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "telugu": "తప్పక",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "telugu": "దేశం",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "telugu": "దొరకలేదు",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "telugu": "సమాధానం",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "telugu": "పాఠశాల",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "telugu": "పెరుగుతాయి",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "telugu": "అధ్యయనం",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "telugu": "ఇప్పటికీ",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "telugu": "తెలుసుకోవడానికి",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "telugu": "మొక్క",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "telugu": "కవర్",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "telugu": "ఆహార",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "telugu": "సూర్యుడు",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "telugu": "నాలుగు",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "telugu": "మధ్య",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "telugu": "రాష్ట్ర",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "telugu": "ఉంచేందుకు",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "telugu": "కంటి",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "telugu": "ఎప్పుడూ",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "telugu": "గత",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "telugu": "వీలు",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "telugu": "ఆలోచన",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "telugu": "నగరం",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "telugu": "చెట్టు",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "telugu": "క్రాస్",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "telugu": "వ్యవసాయ",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "telugu": "హార్డ్",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "telugu": "ప్రారంభం",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "telugu": "వాటిని",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "telugu": "కథ",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "telugu": "రంపపు",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "telugu": "ఇప్పటివరకు",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "telugu": "సముద్ర",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "telugu": "డ్రా",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "telugu": "ఎడమ",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "telugu": "చివరి",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "telugu": "రన్",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "telugu": "చేయలేను",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "telugu": "అయితే",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "telugu": "పత్రికా",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "telugu": "దగ్గరగా",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "telugu": "రాత్రి",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "telugu": "నిజ",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "telugu": "జీవితం",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "telugu": "కొన్ని",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "telugu": "ఉత్తర",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "telugu": "పుస్తకం",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "telugu": "తీసుకు",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "telugu": "పట్టింది",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "telugu": "సైన్స్",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "telugu": "తినడానికి",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "telugu": "గది",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "telugu": "స్నేహితుడు",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "telugu": "ప్రారంభమైంది",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "telugu": "ఆలోచన",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "telugu": "చేప",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "telugu": "పర్వతము",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "telugu": "ఆపడానికి",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "telugu": "ఒకసారి",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "telugu": "బేస్",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "telugu": "విను",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "telugu": "గుర్రం",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "telugu": "కట్",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "telugu": "ఖచ్చితంగా",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "telugu": "చూడటానికి",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "telugu": "రంగు",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "telugu": "ముఖం",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "telugu": "చెక్క",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "telugu": "ప్రధాన",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "telugu": "ఓపెన్",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "telugu": "అనిపించవచ్చు",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "telugu": "కలిసి",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "telugu": "తదుపరి",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "telugu": "తెలుపు",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "telugu": "పిల్లలు",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "telugu": "ప్రారంభం",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "telugu": "వచ్చింది",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "telugu": "నడిచి",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "telugu": "ఉదాహరణకు",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "telugu": "సులభం",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "telugu": "కాగితం",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "telugu": "సమూహం",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "telugu": "ఎల్లప్పుడూ",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "telugu": "సంగీతం",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "telugu": "ఆ",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "telugu": "రెండు",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "telugu": "మార్క్",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "telugu": "తరచుగా",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "telugu": "లేఖ",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "telugu": "వరకు",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "telugu": "మైలు",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "telugu": "నది",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "telugu": "కారు",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "telugu": "అడుగుల",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "telugu": "సంరక్షణ",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "telugu": "రెండవ",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "telugu": "తగినంత",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "telugu": "సాదా",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "telugu": "అమ్మాయి",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "telugu": "సాధారణ",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "telugu": "యువ",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "telugu": "సిద్ధంగా",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "telugu": "పైన",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "telugu": "ఎప్పుడూ",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "telugu": "ఎరుపు",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "telugu": "జాబితా",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "telugu": "అయితే",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "telugu": "అనుభూతి",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "telugu": "చర్చ",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "telugu": "పక్షి",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "telugu": "త్వరలో",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "telugu": "శరీర",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "telugu": "కుక్క",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "telugu": "కుటుంబం",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "telugu": "ప్రత్యక్ష",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "telugu": "భంగిమలో",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "telugu": "వదిలి",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "telugu": "పాట",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "telugu": "కొలవటానికి",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "telugu": "తలుపు",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "telugu": "ఉత్పత్తి",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "telugu": "నలుపు",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "telugu": "చిన్న",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "telugu": "సంఖ్యా",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "telugu": "తరగతి",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "telugu": "గాలి",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "telugu": "ప్రశ్న",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "telugu": "జరిగే",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "telugu": "పూర్తి",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "telugu": "ఓడ",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "telugu": "ప్రాంతం",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "telugu": "సగం",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "telugu": "రాక్",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "telugu": "ఆర్డర్",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "telugu": "అగ్ని",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "telugu": "దక్షిణ",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "telugu": "సమస్య",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "telugu": "ముక్క",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "telugu": "చెప్పారు",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "telugu": "తెలుసు",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "telugu": "పాస్",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "telugu": "నుండి",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "telugu": "టాప్",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "telugu": "మొత్తం",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "telugu": "రాజు",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "telugu": "వీధి",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "telugu": "అంగుళం",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "telugu": "గుణిస్తారు",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "telugu": "ఏమీ",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "telugu": "కోర్సు",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "telugu": "ఉండడానికి",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "telugu": "చక్రం",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "telugu": "పూర్తి",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "telugu": "శక్తి",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "telugu": "నీలం",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "telugu": "వస్తువు",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "telugu": "నిర్ణయించుకుంటారు",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "telugu": "ఉపరితల",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "telugu": "లోతైన",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "telugu": "చంద్రుడు",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "telugu": "ద్వీపం",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "telugu": "అడుగు",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "telugu": "వ్యవస్థ",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "telugu": "బిజీగా",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "telugu": "పరీక్ష",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "telugu": "రికార్డు",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "telugu": "పడవ",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "telugu": "సాధారణ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "telugu": "బంగారు",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "telugu": "సాధ్యం",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "telugu": "విమానం",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "telugu": "మారుగా",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "telugu": "పొడి",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "telugu": "ఆశ్చర్యానికి",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "telugu": "నవ్వు",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "telugu": "వేల",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "telugu": "క్రితం",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "telugu": "నడిచింది",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "telugu": "తనిఖీ",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "telugu": "గేమ్",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "telugu": "ఆకారం",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "telugu": "పోల్చుతారు",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "telugu": "వేడి",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "telugu": "మిస్",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "telugu": "తీసుకువచ్చారు",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "telugu": "వేడి",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "telugu": "మంచు",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "telugu": "టైర్",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "telugu": "తీసుకుని",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "telugu": "అవును",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "telugu": "సుదూర",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "telugu": "పూరించడానికి",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "telugu": "తూర్పు",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "telugu": "పెయింట్",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "telugu": "భాష",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "telugu": "మధ్య",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "telugu": "యూనిట్",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "telugu": "శక్తి",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "telugu": "పట్టణం",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "telugu": "జరిమానా",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "telugu": "కొన్ని",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "telugu": "ఫ్లై",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "telugu": "వస్తాయి",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "telugu": "దారి",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "telugu": "క్రై",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "telugu": "కృష్ణ",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "telugu": "యంత్రం",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "telugu": "గమనిక",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "telugu": "వేచి",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "telugu": "ప్రణాళిక",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "telugu": "ఫిగర్",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "telugu": "స్టార్",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "telugu": "బాక్స్",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "telugu": "నామవాచకం",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "telugu": "ఫీల్డ్",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "telugu": "మిగిలిన",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "telugu": "సరైన",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "telugu": "సామర్థ్యం",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "telugu": "పౌండ్",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "telugu": "పూర్తయింది",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "telugu": "అందం",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "telugu": "డ్రైవ్",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "telugu": "నిలిచి",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "telugu": "కలిగి",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "telugu": "ముందు",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "telugu": "బోధించడానికి",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "telugu": "వారం",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "telugu": "ఆఖరి",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "telugu": "ఇచ్చింది",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "telugu": "ఆకుపచ్చ",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "telugu": "ఓహ్",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "telugu": "శీఘ్ర",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "telugu": "అభివృద్ధి",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "telugu": "సముద్ర",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "telugu": "వెచ్చని",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "telugu": "ఉచిత",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "telugu": "నిమిషం",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "telugu": "బలమైన",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "telugu": "ప్రత్యేక",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "telugu": "మనసు",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "telugu": "వెనుక",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "telugu": "స్పష్టమైన",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "telugu": "తోక",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "telugu": "ఉత్పత్తి",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "telugu": "నిజానికి",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "telugu": "స్పేస్",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "telugu": "విన్న",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "telugu": "ఉత్తమ",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "telugu": "గంట",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "telugu": "మంచి",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "telugu": "నిజమైన",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "telugu": "సమయంలో",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "telugu": "వంద",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "telugu": "ఐదు",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "telugu": "గుర్తు",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "telugu": "అడుగు",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "telugu": "ప్రారంభ",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "telugu": "పట్టి",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "telugu": "పశ్చిమ",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "telugu": "భూమి",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "telugu": "వడ్డీ",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "telugu": "చేరుకోవడానికి",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "telugu": "ఫాస్ట్",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "telugu": "క్రియ",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "telugu": "పాడే",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "telugu": "వినండి",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "telugu": "ఆరు",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "telugu": "పట్టిక",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "telugu": "ప్రయాణ",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "telugu": "తక్కువ",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "telugu": "ఉదయం",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "telugu": "పది",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "telugu": "సాధారణ",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "telugu": "అనేక",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "telugu": "అచ్చు",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "telugu": "వైపు",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "telugu": "యుద్ధం",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "telugu": "లే",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "telugu": "వ్యతిరేకంగా",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "telugu": "నమూనా",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "telugu": "నెమ్మదిగా",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "telugu": "సెంటర్",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "telugu": "ప్రేమ",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "telugu": "వ్యక్తి",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "telugu": "డబ్బు",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "telugu": "సర్వ్",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "telugu": "టెలిఫోన్",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "telugu": "రోడ్డు",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "telugu": "మాప్",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "telugu": "వర్షం",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "telugu": "పాలన",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "telugu": "పాలించే",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "telugu": "పుల్",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "telugu": "చల్లని",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "telugu": "నోటీసు",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "telugu": "వాయిస్",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "telugu": "శక్తి",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "telugu": "వేట",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "telugu": "మూడింటిని",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "telugu": "మంచం",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "telugu": "సోదరుడు",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "telugu": "గుడ్డు",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "telugu": "రైడ్",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "telugu": "సెల్",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "telugu": "నమ్మకం",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "telugu": "బహుశా",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "telugu": "ఎంచుకోండి",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "telugu": "ఆకస్మిక",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "telugu": "కౌంట్",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "telugu": "చదరపు",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "telugu": "కారణం",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "telugu": "పొడవు",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "telugu": "య",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "telugu": "కళ",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "telugu": "విషయం",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "telugu": "ప్రాంతం",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "telugu": "పరిమాణం",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "telugu": "మారుతుంటాయి",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "telugu": "స్థిరపడేందుకు",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "telugu": "మాట్లాడటం",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "telugu": "బరువు",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "telugu": "సాధారణ",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "telugu": "మంచు",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "telugu": "విషయం",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "telugu": "సర్కిల్",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "telugu": "జత",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "telugu": "ఉన్నాయి",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "telugu": "విభజన",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "telugu": "అక్షరం",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "telugu": "భావించాడు",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "telugu": "గ్రాండ్",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "telugu": "బంతి",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "telugu": "ఇంకా",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "telugu": "అల",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "telugu": "డ్రాప్",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "telugu": "గుండె",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "telugu": "ఉన్నాను",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "telugu": "ప్రస్తుతం",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "telugu": "భారీ",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "telugu": "డ్యాన్స్",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "telugu": "ఇంజిన్",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "telugu": "స్థానం",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "telugu": "చేయి",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "telugu": "విస్తృత",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "telugu": "ప్రయాణమయ్యారు",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "telugu": "పదార్థం",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "telugu": "భిన్నం",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "telugu": "అటవీ",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "telugu": "కూర్చుని",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "telugu": "రేసు",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "telugu": "విండో",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "telugu": "స్టోర్",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "telugu": "వేసవి",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "telugu": "రైలు",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "telugu": "నిద్ర",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "telugu": "రుజువు",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "telugu": "ఒంటరి",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "telugu": "లెగ్",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "telugu": "వ్యాయామం",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "telugu": "గోడ",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "telugu": "క్యాచ్",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "telugu": "మౌంట్",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "telugu": "అనుకుంటున్నారా",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "telugu": "ఆకాశంలో",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "telugu": "బోర్డు",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "telugu": "ఆనందం",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "telugu": "శీతాకాలంలో",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "telugu": "శని",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "telugu": "రాసిన",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "telugu": "అడవి",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "telugu": "వాయిద్యం",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "telugu": "ఉంచింది",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "telugu": "గాజు",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "telugu": "గడ్డి",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "telugu": "ఆవు",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "telugu": "ఉద్యోగం",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "telugu": "అంచు",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "telugu": "సైన్",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "telugu": "పర్యటన",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "telugu": "గత",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "telugu": "సాఫ్ట్",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "telugu": "సరదాగా",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "telugu": "బ్రైట్",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "telugu": "గ్యాస్",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "telugu": "వాతావరణ",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "telugu": "నెల",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "telugu": "మిలియన్",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "telugu": "భరించలేదని",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "telugu": "ముగింపు",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "telugu": "సంతోషంగా",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "telugu": "ఆశిస్తున్నాము",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "telugu": "పుష్పం",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "telugu": "దుస్తులు ధరింపజేయు",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "telugu": "వింత",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "telugu": "వెళ్లిపోవడంతో",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "telugu": "వాణిజ్య",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "telugu": "శ్రావ్యత",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "telugu": "యాత్ర",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "telugu": "కార్యాలయం",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "telugu": "అందుకుంటారు",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "telugu": "వరుసగా",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "telugu": "నోరు",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "telugu": "ఖచ్చితమైన",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "telugu": "చిహ్నం",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "telugu": "చనిపోయే",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "telugu": "కనీసం",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "telugu": "ఇబ్బంది",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "telugu": "అరవడం",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "telugu": "తప్ప",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "telugu": "వ్రాసారు",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "telugu": "విత్తనం",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "telugu": "టోన్",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "telugu": "చేరడానికి",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "telugu": "సూచిస్తున్నాయి",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "telugu": "శుభ్రంగా",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "telugu": "విరామం",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "telugu": "లేడీ",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "telugu": "యార్డ్",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "telugu": "పెరగడం",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "telugu": "చెడు",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "telugu": "దెబ్బ",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "telugu": "చమురు",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "telugu": "రక్త",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "telugu": "టచ్",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "telugu": "పెరిగింది",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "telugu": "శాతం",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "telugu": "కలపాలి",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "telugu": "జట్టు",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "telugu": "వైర్",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "telugu": "ధర",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "telugu": "కోల్పోయింది",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "telugu": "గోధుమ",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "telugu": "ధరిస్తారు",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "telugu": "తోట",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "telugu": "సమాన",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "telugu": "పంపిన",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "telugu": "ఎంచుకోండి",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "telugu": "పడిపోయింది",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "telugu": "సరిపోయే",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "telugu": "ప్రవాహం",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "telugu": "న్యాయమైన",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "telugu": "బ్యాంకు",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "telugu": "సేకరించడానికి",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "telugu": "సేవ్",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "telugu": "నియంత్రణ",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "telugu": "దశాంశ",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "telugu": "చెవి",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "telugu": "వేరే",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "telugu": "చాలా",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "telugu": "విరిగింది",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "telugu": "కేసు",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "telugu": "మధ్య",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "telugu": "చంపడానికి",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "telugu": "కుమారుడు",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "telugu": "సరస్సు",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "telugu": "క్షణం",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "telugu": "స్థాయి",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "telugu": "బిగ్గరగా",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "telugu": "వసంత",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "telugu": "గమనించి",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "telugu": "పిల్లల",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "telugu": "నేరుగా",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "telugu": "హల్లు",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "telugu": "దేశం",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "telugu": "నిఘంటువు",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "telugu": "పాలు",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "telugu": "వేగం",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "telugu": "పద్ధతి",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "telugu": "అవయవ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "telugu": "చెల్లించటానికి",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "telugu": "వయస్సు",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "telugu": "విభాగం",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "telugu": "దుస్తుల",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "telugu": "క్లౌడ్",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "telugu": "ఆశ్చర్యం",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "telugu": "నిశ్శబ్ద",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "telugu": "రాయి",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "telugu": "చిన్న",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "telugu": "ఆరోహణను",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "telugu": "చల్లని",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "telugu": "డిజైన్",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "telugu": "పేద",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "telugu": "చాలా",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "telugu": "ప్రయోగం",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "telugu": "దిగువ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "telugu": "కీ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "telugu": "ఇనుము",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "telugu": "ఒకే",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "telugu": "స్టిక్",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "telugu": "ఫ్లాట్",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "telugu": "ఇరవై",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "telugu": "చర్మం",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "telugu": "చిరునవ్వు",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "telugu": "క్రీజ్",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "telugu": "రంధ్రం",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "telugu": "జంప్",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "telugu": "బేబీ",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "telugu": "ఎనిమిది",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "telugu": "గ్రామం",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "telugu": "మీట్",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "telugu": "రూట్",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "telugu": "కొనుగోలు",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "telugu": "పెంచడానికి",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "telugu": "పరిష్కరించడానికి",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "telugu": "మెటల్",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "telugu": "లేదో",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "telugu": "పుష్",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "telugu": "ఏడు",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "telugu": "పేరా",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "telugu": "మూడో",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "telugu": "వలెను",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "telugu": "ఒక్కొక",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "telugu": "జుట్టు",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "telugu": "వర్ణించేందుకు",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "telugu": "కుక్",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "telugu": "ఫ్లోర్",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "telugu": "గాని",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "telugu": "ఫలితంగా",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "telugu": "బర్న్",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "telugu": "కొండ",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "telugu": "సురక్షితంగా",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "telugu": "పిల్లి",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "telugu": "శతాబ్దం",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "telugu": "పరిగణలోకి",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "telugu": "రకం",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "telugu": "చట్టం",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "telugu": "బిట్",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "telugu": "తీరం",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "telugu": "ప్రతిని",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "telugu": "పదబంధం",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "telugu": "నిశ్శబ్ద",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "telugu": "పొడవైన",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "telugu": "ఇసుక",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "telugu": "మట్టి",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "telugu": "రోల్",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "telugu": "ఉష్ణోగ్రత",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "telugu": "వేలు",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "telugu": "పరిశ్రమ",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "telugu": "విలువ",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "telugu": "పోరాటం",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "telugu": "అబద్ధం",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "telugu": "ఓడించింది",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "telugu": "ఉత్సుకతను",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "telugu": "సహజ",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "telugu": "వీక్షణ",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "telugu": "భావం",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "telugu": "రాజధాని",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "telugu": "రెడీ",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "telugu": "కుర్చీ",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "telugu": "ప్రమాదం",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "telugu": "పండు",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "telugu": "రిచ్",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "telugu": "మందపాటి",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "telugu": "సైనికుడు",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "telugu": "ప్రక్రియ",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "telugu": "పనిచేస్తాయి",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "telugu": "ఆచరణలో",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "telugu": "ప్రత్యేక",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "telugu": "కష్టం",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "telugu": "డాక్టర్",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "telugu": "దయచేసి",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "telugu": "రక్షించేందుకు",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "telugu": "మధ్యాహ్నం",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "telugu": "పంట",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "telugu": "ఆధునిక",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "telugu": "మూలకం",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "telugu": "హిట్",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "telugu": "విద్యార్థి",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "telugu": "మూలలో",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "telugu": "పార్టీ",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "telugu": "సరఫరా",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "telugu": "దీని",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "telugu": "గుర్తించడం",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "telugu": "రింగ్",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "telugu": "పాత్ర",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "telugu": "క్రిమి",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "telugu": "క్యాచ్",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "telugu": "కాలం",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "telugu": "సూచిస్తున్నాయి",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "telugu": "రేడియో",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "telugu": "మాట్లాడారు",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "telugu": "అణువు",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "telugu": "మానవ",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "telugu": "చరిత్ర",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "telugu": "ప్రభావం",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "telugu": "విద్యుత్",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "telugu": "ఆశించే",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "telugu": "ఎముక",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "telugu": "రైలు",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "telugu": "ఊహించే",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "telugu": "అందించేందుకు",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "telugu": "అంగీకరిస్తున్నారు",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "telugu": "అందువలన",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "telugu": "సున్నితమైన",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "telugu": "మహిళ",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "telugu": "కెప్టెన్",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "telugu": "అంచనా",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "telugu": "అవసరం",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "telugu": "పదునైన",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "telugu": "వింగ్",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "telugu": "సృష్టించడానికి",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "telugu": "పొరుగు",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "telugu": "వాష్",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "telugu": "బ్యాట్",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "telugu": "కాకుండా",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "telugu": "గుంపు",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "telugu": "మొక్కజొన్న",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "telugu": "సరిపోల్చండి",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "telugu": "పద్యం",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "telugu": "స్ట్రింగ్",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "telugu": "బెల్",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "telugu": "ఆధారపడి",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "telugu": "మాంసం",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "telugu": "రబ్",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "telugu": "ట్యూబ్",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "telugu": "ప్రసిద్ధ",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "telugu": "డాలర్",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "telugu": "స్ట్రీమ్",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "telugu": "భయము",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "telugu": "దృష్టి",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "telugu": "సన్నని",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "telugu": "త్రిభుజం",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "telugu": "గ్రహం",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "telugu": "అత్యవసరము",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "telugu": "చీఫ్",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "telugu": "కాలనీ",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "telugu": "గడియారం",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "telugu": "మైన్",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "telugu": "టై",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "telugu": "నమోదు",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "telugu": "ప్రధాన",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "telugu": "తాజా",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "telugu": "శోధన",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "telugu": "పంపండి",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "telugu": "పసుపు",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "telugu": "తుపాకీ",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "telugu": "అనుమతిస్తాయి",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "telugu": "ముద్రణ",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "telugu": "చనిపోయిన",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "telugu": "స్పాట్",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "telugu": "ఎడారి",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "telugu": "దావా",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "telugu": "ప్రస్తుత",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "telugu": "లిఫ్ట్",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "telugu": "గులాబీ",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "telugu": "చేరు",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "telugu": "మాస్టర్",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "telugu": "ట్రాక్",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "telugu": "పేరెంట్",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "telugu": "తీరం",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "telugu": "విభజన",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "telugu": "షీట్",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "telugu": "పదార్ధం",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "telugu": "మొగ్గుచూపుతున్నారు",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "telugu": "కనెక్ట్",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "telugu": "పోస్ట్",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "telugu": "ఖర్చు",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "telugu": "తీగ",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "telugu": "కొవ్వు",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "telugu": "ఆనందంగా",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "telugu": "అసలు",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "telugu": "వాటా",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "telugu": "స్టేషన్",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "telugu": "తండ్రి",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "telugu": "బ్రెడ్",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "telugu": "వసూలు",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "telugu": "సరైన",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "telugu": "బార్",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "telugu": "ఆఫర్",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "telugu": "సెగ్మెంట్",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "telugu": "బానిస",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "telugu": "డక్",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "telugu": "తక్షణ",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "telugu": "మార్కెట్",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "telugu": "డిగ్రీ",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "telugu": "జనసాంద్రత",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "telugu": "చిక్",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "telugu": "ప్రియమైన",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "telugu": "శత్రువు",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "telugu": "ప్రత్యుత్తరం",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "telugu": "పానీయం",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "telugu": "సంభవించవచ్చు",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "telugu": "మద్దతు",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "telugu": "ప్రసంగం",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "telugu": "ప్రకృతి",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "telugu": "పరిధి",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "telugu": "ఆవిరి",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "telugu": "చలన",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "telugu": "మార్గం",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "telugu": "ద్రవ",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "telugu": "లాగిన్",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "telugu": "అర్థం",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "telugu": "కోశంట్",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "telugu": "పళ్ళు",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "telugu": "షెల్",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "telugu": "మెడ",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "telugu": "ఆక్సిజన్",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "telugu": "చక్కెర",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "telugu": "మరణం",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "telugu": "అందంగా",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "telugu": "నైపుణ్యం",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "telugu": "మహిళలు",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "telugu": "సీజన్",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "telugu": "పరిష్కారం",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "telugu": "అయస్కాంతం",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "telugu": "వెండి",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "telugu": "ధన్యవాదాలు",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "telugu": "శాఖ",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "telugu": "మ్యాచ్",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "telugu": "ప్రత్యయం",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "telugu": "ముఖ్యంగా",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "telugu": "అత్తి",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "telugu": "భయపడ్డారు",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "telugu": "భారీ",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "telugu": "సోదరి",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "telugu": "స్టీల్",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "telugu": "చర్చించడానికి",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "telugu": "ముందుకు",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "telugu": "ఇదే",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "telugu": "మార్గనిర్దేశం",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "telugu": "అనుభవం",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "telugu": "స్కోరు",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "telugu": "ఆపిల్",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "telugu": "కొనుగోలు",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "telugu": "దారితీసింది",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "telugu": "పిచ్",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "telugu": "కోటు",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "telugu": "మాస్",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "telugu": "కార్డ్",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "telugu": "బ్యాండ్",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "telugu": "తాడు",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "telugu": "స్లిప్",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "telugu": "విజయం",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "telugu": "కావాలని",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "telugu": "సాయంత్రం",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "telugu": "పరిస్థితి",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "telugu": "ఫీడ్",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "telugu": "సాధనం",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "telugu": "మొత్తం",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "telugu": "ప్రాథమిక",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "telugu": "వాసన",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "telugu": "లోయలో",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "telugu": "లేదా",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "telugu": "డబుల్",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "telugu": "సీటు",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "telugu": "కొనసాగుతుంది",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "telugu": "బ్లాక్",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "telugu": "చార్ట్",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "telugu": "టోపీ",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "telugu": "అమ్మే",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "telugu": "విజయం",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "telugu": "సంస్థ",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "telugu": "వ్యవకలనం",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "telugu": "ఈవెంట్",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "telugu": "ప్రత్యేక",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "telugu": "ఒప్పందం",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "telugu": "ఈత",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "telugu": "పదం",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "telugu": "వ్యతిరేక",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "telugu": "భార్య",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "telugu": "షూ",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "telugu": "భుజం",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "telugu": "స్ప్రెడ్",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "telugu": "ఏర్పాట్లు",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "telugu": "శిబిరం",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "telugu": "కనుగొనడమే",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "telugu": "పత్తి",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "telugu": "పుట్టినప్పటి",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "telugu": "గుర్తించడానికి",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "telugu": "కొలత గల పాత్ర",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "telugu": "తొమ్మిది",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "telugu": "ట్రక్",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "telugu": "శబ్దం",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "telugu": "స్థాయి",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "telugu": "క్రీడల్లో అవకాశాలు",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "telugu": "సేకరించడానికి",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "telugu": "షాప్",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "telugu": "సాగిన",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "telugu": "త్రో",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "telugu": "బాగా చేయు",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "telugu": "ఆస్తి",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "telugu": "కాలమ్",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "telugu": "అణువు",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "telugu": "ఎంచుకోండి",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "telugu": "తప్పు",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "telugu": "బూడిద",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "telugu": "రిపీట్",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "telugu": "అవసరం",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "telugu": "విస్తృత",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "telugu": "సిద్ధం",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "telugu": "ఉప్పు",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "telugu": "ముక్కు",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "telugu": "బహువచనం",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "telugu": "కోపం",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "telugu": "దావా",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "telugu": "ఖండం",
+        "english": "continent"
+    }
+]

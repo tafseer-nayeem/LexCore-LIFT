@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "norwegian": "som",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "norwegian": "jeg",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "norwegian": "hans",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "norwegian": "at",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "norwegian": "han",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "norwegian": "var",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "norwegian": "for",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "norwegian": "på",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "norwegian": "er",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "norwegian": "med",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "norwegian": "de",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "norwegian": "være",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "norwegian": "på",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "norwegian": "ett",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "norwegian": "har",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "norwegian": "dette",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "norwegian": "fra",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "norwegian": "etter",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "norwegian": "varm",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "norwegian": "ordet",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "norwegian": "men",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "norwegian": "Hva",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "norwegian": "noen",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "norwegian": "er",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "norwegian": "den",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "norwegian": "du",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "norwegian": "eller",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "norwegian": "hadde",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "norwegian": "den",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "norwegian": "av",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "norwegian": "til",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "norwegian": "og",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "norwegian": "en",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "norwegian": "i",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "norwegian": "vi",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "norwegian": "kan",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "norwegian": "ut",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "norwegian": "andre",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "norwegian": "var",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "norwegian": "som",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "norwegian": "gjøre",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "norwegian": "deres",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "norwegian": "tid",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "norwegian": "hvis",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "norwegian": "vil",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "norwegian": "hvordan",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "norwegian": "sa",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "norwegian": "en",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "norwegian": "hver",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "norwegian": "fortelle",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "norwegian": "gjør",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "norwegian": "sett",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "norwegian": "tre",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "norwegian": "ønsker",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "norwegian": "luft",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "norwegian": "godt",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "norwegian": "også",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "norwegian": "spille",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "norwegian": "liten",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "norwegian": "ende",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "norwegian": "sette",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "norwegian": "hjem",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "norwegian": "lese",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "norwegian": "hånd",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "norwegian": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "norwegian": "stor",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "norwegian": "stave",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "norwegian": "legge",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "norwegian": "selv",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "norwegian": "landet",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "norwegian": "her",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "norwegian": "må",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "norwegian": "big",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "norwegian": "høy",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "norwegian": "slik",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "norwegian": "følg",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "norwegian": "handle",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "norwegian": "hvorfor",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "norwegian": "spør",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "norwegian": "menn",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "norwegian": "endring",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "norwegian": "gikk",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "norwegian": "lys",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "norwegian": "kind",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "norwegian": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "norwegian": "trenger",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "norwegian": "huset",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "norwegian": "bilde",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "norwegian": "prøve",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "norwegian": "oss",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "norwegian": "igjen",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "norwegian": "dyr",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "norwegian": "punkt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "norwegian": "mor",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "norwegian": "verden",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "norwegian": "nær",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "norwegian": "bygge",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "norwegian": "selv",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "norwegian": "jorden",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "norwegian": "far",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "norwegian": "noen",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "norwegian": "ny",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "norwegian": "arbeid",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "norwegian": "del",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "norwegian": "ta",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "norwegian": "få",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "norwegian": "sted",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "norwegian": "gjort",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "norwegian": "leve",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "norwegian": "der",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "norwegian": "etter",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "norwegian": "tilbake",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "norwegian": "lite",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "norwegian": "bare",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "norwegian": "runde",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "norwegian": "mann",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "norwegian": "år",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "norwegian": "kom",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "norwegian": "vis",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "norwegian": "alle",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "norwegian": "god",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "norwegian": "meg",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "norwegian": "gi",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "norwegian": "vår",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "norwegian": "etter",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "norwegian": "navn",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "norwegian": "veldig",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "norwegian": "gjennom",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "norwegian": "bare",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "norwegian": "skjema",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "norwegian": "setning",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "norwegian": "stor",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "norwegian": "tror",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "norwegian": "si",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "norwegian": "hjelpe",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "norwegian": "lav",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "norwegian": "etter",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "norwegian": "avvike",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "norwegian": "sving",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "norwegian": "årsaken",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "norwegian": "mye",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "norwegian": "mener",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "norwegian": "før",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "norwegian": "flytte",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "norwegian": "høyre",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "norwegian": "gutt",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "norwegian": "gammel",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "norwegian": "også",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "norwegian": "samme",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "norwegian": "hun",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "norwegian": "alle",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "norwegian": "det",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "norwegian": "når",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "norwegian": "opp",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "norwegian": "bruk",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "norwegian": "din",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "norwegian": "måte",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "norwegian": "om",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "norwegian": "mange",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "norwegian": "deretter",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "norwegian": "dem",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "norwegian": "skrive",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "norwegian": "ville",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "norwegian": "som",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "norwegian": "så",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "norwegian": "disse",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "norwegian": "henne",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "norwegian": "lang",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "norwegian": "gjøre",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "norwegian": "ting",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "norwegian": "se",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "norwegian": "ham",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "norwegian": "to",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "norwegian": "har",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "norwegian": "se",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "norwegian": "mer",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "norwegian": "dag",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "norwegian": "kunne",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "norwegian": "gå",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "norwegian": "kommer",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "norwegian": "gjorde",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "norwegian": "nummer",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "norwegian": "høres",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "norwegian": "no",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "norwegian": "mest",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "norwegian": "folk",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "norwegian": "min",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "norwegian": "løpet",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "norwegian": "vet",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "norwegian": "vann",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "norwegian": "enn",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "norwegian": "samtale",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "norwegian": "første",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "norwegian": "som",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "norwegian": "kan",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "norwegian": "ned",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "norwegian": "side",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "norwegian": "vært",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "norwegian": "nå",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "norwegian": "finne",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "norwegian": "hode",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "norwegian": "stå",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "norwegian": "egen",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "norwegian": "side",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "norwegian": "bør",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "norwegian": "landet",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "norwegian": "funnet",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "norwegian": "svar",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "norwegian": "skole",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "norwegian": "vokse",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "norwegian": "studien",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "norwegian": "fortsatt",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "norwegian": "lære",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "norwegian": "anlegg",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "norwegian": "dekselet",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "norwegian": "mat",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "norwegian": "sol",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "norwegian": "fire",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "norwegian": "mellom",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "norwegian": "stat",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "norwegian": "holde",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "norwegian": "øye",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "norwegian": "aldri",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "norwegian": "siste",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "norwegian": "la",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "norwegian": "trodde",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "norwegian": "by",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "norwegian": "tre",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "norwegian": "krysse",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "norwegian": "gård",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "norwegian": "vanskelig",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "norwegian": "start",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "norwegian": "kanskje",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "norwegian": "historien",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "norwegian": "sag",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "norwegian": "langt",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "norwegian": "sea",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "norwegian": "tegne",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "norwegian": "venstre",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "norwegian": "sent",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "norwegian": "kjøre",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "norwegian": "ikke gjør",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "norwegian": "mens",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "norwegian": "trykk",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "norwegian": "nær",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "norwegian": "natt",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "norwegian": "real",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "norwegian": "livet",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "norwegian": "noen",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "norwegian": "nord",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "norwegian": "bok",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "norwegian": "bære",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "norwegian": "tok",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "norwegian": "vitenskap",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "norwegian": "spise",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "norwegian": "rom",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "norwegian": "venn",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "norwegian": "begynte",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "norwegian": "ide",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "norwegian": "fisk",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "norwegian": "fjellet",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "norwegian": "stoppe",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "norwegian": "gang",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "norwegian": "basen",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "norwegian": "høre",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "norwegian": "hest",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "norwegian": "kutt",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "norwegian": "sikker",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "norwegian": "se",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "norwegian": "farge",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "norwegian": "ansikt",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "norwegian": "tre",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "norwegian": "hoved",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "norwegian": "åpent",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "norwegian": "synes",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "norwegian": "sammen",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "norwegian": "neste",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "norwegian": "hvit",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "norwegian": "barn",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "norwegian": "begynne",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "norwegian": "fikk",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "norwegian": "gå",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "norwegian": "eksempel",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "norwegian": "lette",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "norwegian": "papir",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "norwegian": "gruppe",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "norwegian": "alltid",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "norwegian": "musikk",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "norwegian": "de",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "norwegian": "både",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "norwegian": "mark",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "norwegian": "ofte",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "norwegian": "brev",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "norwegian": "før",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "norwegian": "mile",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "norwegian": "elv",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "norwegian": "bil",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "norwegian": "føtter",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "norwegian": "omsorg",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "norwegian": "andre",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "norwegian": "nok",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "norwegian": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "norwegian": "jente",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "norwegian": "vanlig",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "norwegian": "ung",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "norwegian": "klar",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "norwegian": "ovenfor",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "norwegian": "noensinne",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "norwegian": "red",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "norwegian": "liste",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "norwegian": "skjønt",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "norwegian": "føler",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "norwegian": "diskusjon",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "norwegian": "fugl",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "norwegian": "snart",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "norwegian": "kroppen",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "norwegian": "hund",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "norwegian": "familie",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "norwegian": "direkte",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "norwegian": "posere",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "norwegian": "forlate",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "norwegian": "sangen",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "norwegian": "måle",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "norwegian": "dør",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "norwegian": "produkt",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "norwegian": "svart",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "norwegian": "kort",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "norwegian": "tall",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "norwegian": "klasse",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "norwegian": "vind",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "norwegian": "spørsmål",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "norwegian": "skje",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "norwegian": "komplett",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "norwegian": "skip",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "norwegian": "område",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "norwegian": "halv",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "norwegian": "stein",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "norwegian": "rekkefølge",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "norwegian": "brann",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "norwegian": "sør",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "norwegian": "problem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "norwegian": "piece",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "norwegian": "fortalte",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "norwegian": "visste",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "norwegian": "passere",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "norwegian": "siden",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "norwegian": "toppen",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "norwegian": "hele",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "norwegian": "king",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "norwegian": "street",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "norwegian": "tommers",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "norwegian": "multiplisere",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "norwegian": "ingenting",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "norwegian": "kurs",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "norwegian": "opphold",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "norwegian": "wheel",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "norwegian": "fullt",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "norwegian": "kraft",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "norwegian": "blå",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "norwegian": "objekt",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "norwegian": "bestemme",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "norwegian": "overflaten",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "norwegian": "dyp",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "norwegian": "månen",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "norwegian": "øy",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "norwegian": "foten",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "norwegian": "system",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "norwegian": "opptatt",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "norwegian": "test",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "norwegian": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "norwegian": "båt",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "norwegian": "felles",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "norwegian": "gull",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "norwegian": "mulig",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "norwegian": "planet",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "norwegian": "stedet",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "norwegian": "tørk",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "norwegian": "rart",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "norwegian": "latter",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "norwegian": "tusen",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "norwegian": "siden",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "norwegian": "Ran",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "norwegian": "sjekk",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "norwegian": "spill",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "norwegian": "form",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "norwegian": "likestille",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "norwegian": "hot",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "norwegian": "savner",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "norwegian": "brakte",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "norwegian": "hete",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "norwegian": "snø",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "norwegian": "dekk",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "norwegian": "bringe",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "norwegian": "ja",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "norwegian": "fjernt",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "norwegian": "fylle",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "norwegian": "øst",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "norwegian": "maling",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "norwegian": "språk",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "norwegian": "blant",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "norwegian": "enhet",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "norwegian": "makt",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "norwegian": "byen",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "norwegian": "bot",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "norwegian": "viss",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "norwegian": "fly",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "norwegian": "høst",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "norwegian": "føre",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "norwegian": "gråte",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "norwegian": "mørk",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "norwegian": "maskin",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "norwegian": "notat",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "norwegian": "vente",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "norwegian": "planen",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "norwegian": "figur",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "norwegian": "stjerners",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "norwegian": "boks",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "norwegian": "substantiv",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "norwegian": "felt",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "norwegian": "resten",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "norwegian": "riktig",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "norwegian": "stand",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "norwegian": "pund",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "norwegian": "gjort",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "norwegian": "skjønnhet",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "norwegian": "kjøring",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "norwegian": "sto",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "norwegian": "inneholde",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "norwegian": "foran",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "norwegian": "undervise",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "norwegian": "uke",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "norwegian": "endelig",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "norwegian": "ga",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "norwegian": "grønn",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "norwegian": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "norwegian": "rask",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "norwegian": "utvikle",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "norwegian": "ocean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "norwegian": "varm",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "norwegian": "gratis",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "norwegian": "minutt",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "norwegian": "sterk",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "norwegian": "spesiell",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "norwegian": "sinn",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "norwegian": "bak",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "norwegian": "klar",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "norwegian": "halen",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "norwegian": "produsere",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "norwegian": "faktisk",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "norwegian": "plass",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "norwegian": "hørt",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "norwegian": "beste",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "norwegian": "time",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "norwegian": "bedre",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "norwegian": "SANT",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "norwegian": "under",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "norwegian": "hundre",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "norwegian": "fem",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "norwegian": "huske",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "norwegian": "trinn",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "norwegian": "tidlig",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "norwegian": "holde",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "norwegian": "vest",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "norwegian": "bakken",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "norwegian": "interesse",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "norwegian": "nå",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "norwegian": "rask",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "norwegian": "verb",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "norwegian": "synge",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "norwegian": "lytte",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "norwegian": "seks",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "norwegian": "bord",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "norwegian": "reise",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "norwegian": "mindre",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "norwegian": "morgen",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "norwegian": "ti",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "norwegian": "enkel",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "norwegian": "flere",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "norwegian": "vokal",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "norwegian": "mot",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "norwegian": "krig",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "norwegian": "lå",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "norwegian": "mot",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "norwegian": "mønster",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "norwegian": "langsom",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "norwegian": "senter",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "norwegian": "elsker",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "norwegian": "personer",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "norwegian": "penger",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "norwegian": "tjene",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "norwegian": "vises",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "norwegian": "vei",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "norwegian": "kartet",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "norwegian": "regn",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "norwegian": "regelen",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "norwegian": "regulerer",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "norwegian": "trekke",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "norwegian": "kaldt",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "norwegian": "varsel",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "norwegian": "stemme",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "norwegian": "energi",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "norwegian": "jakt",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "norwegian": "sannsynlig",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "norwegian": "seng",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "norwegian": "bror",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "norwegian": "egg",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "norwegian": "ride",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "norwegian": "celle",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "norwegian": "tror",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "norwegian": "kanskje",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "norwegian": "plukke",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "norwegian": "plutselige",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "norwegian": "teller",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "norwegian": "square",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "norwegian": "grunnen",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "norwegian": "lengde",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "norwegian": "representerer",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "norwegian": "kunst",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "norwegian": "lagt",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "norwegian": "region",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "norwegian": "størrelse",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "norwegian": "variere",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "norwegian": "bosette",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "norwegian": "snakke",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "norwegian": "vekt",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "norwegian": "generell",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "norwegian": "is",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "norwegian": "saken",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "norwegian": "sirkel",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "norwegian": "pair",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "norwegian": "inkludere",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "norwegian": "dividere",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "norwegian": "stavelse",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "norwegian": "følte",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "norwegian": "grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "norwegian": "ballen",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "norwegian": "ennå",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "norwegian": "wave",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "norwegian": "slipp",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "norwegian": "hjerte",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "norwegian": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "norwegian": "stede",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "norwegian": "tung",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "norwegian": "dans",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "norwegian": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "norwegian": "stilling",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "norwegian": "arm",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "norwegian": "wide",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "norwegian": "seil",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "norwegian": "material",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "norwegian": "brøkdel",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "norwegian": "skog",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "norwegian": "sitte",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "norwegian": "veddeløp",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "norwegian": "vindu",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "norwegian": "butikken",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "norwegian": "sommer",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "norwegian": "tog",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "norwegian": "søvn",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "norwegian": "bevise",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "norwegian": "lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "norwegian": "leg",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "norwegian": "trening",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "norwegian": "veggen",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "norwegian": "fangst",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "norwegian": "mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "norwegian": "ønsker",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "norwegian": "himmel",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "norwegian": "brett",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "norwegian": "glede",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "norwegian": "vinter",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "norwegian": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "norwegian": "skrevet",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "norwegian": "vill",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "norwegian": "instrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "norwegian": "holdt",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "norwegian": "glass",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "norwegian": "gress",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "norwegian": "ku",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "norwegian": "jobb",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "norwegian": "kanten",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "norwegian": "skilt",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "norwegian": "besøk",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "norwegian": "fortid",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "norwegian": "myk",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "norwegian": "moro",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "norwegian": "lyse",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "norwegian": "gass",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "norwegian": "vær",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "norwegian": "måned",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "norwegian": "millioner",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "norwegian": "bære",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "norwegian": "ferdig",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "norwegian": "lykkelig",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "norwegian": "håper",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "norwegian": "blomst",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "norwegian": "ikle",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "norwegian": "merkelig",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "norwegian": "borte",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "norwegian": "handel",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "norwegian": "melodi",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "norwegian": "tur",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "norwegian": "kontor",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "norwegian": "motta",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "norwegian": "rad",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "norwegian": "munn",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "norwegian": "eksakte",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "norwegian": "symbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "norwegian": "dø",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "norwegian": "minst",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "norwegian": "trøbbel",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "norwegian": "rop",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "norwegian": "bortsett fra",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "norwegian": "skrev",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "norwegian": "seedet",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "norwegian": "tonen",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "norwegian": "bli med",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "norwegian": "foreslå",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "norwegian": "ren",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "norwegian": "pause",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "norwegian": "damen",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "norwegian": "tunet",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "norwegian": "stige",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "norwegian": "dårlig",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "norwegian": "slag",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "norwegian": "olje",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "norwegian": "blod",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "norwegian": "røre",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "norwegian": "vokste",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "norwegian": "prosent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "norwegian": "bland",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "norwegian": "teamet",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "norwegian": "ledning",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "norwegian": "kostnader",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "norwegian": "tapt",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "norwegian": "brun",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "norwegian": "slitasje",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "norwegian": "hage",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "norwegian": "lik",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "norwegian": "sendt",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "norwegian": "velge",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "norwegian": "falt",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "norwegian": "passe",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "norwegian": "flyte",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "norwegian": "rettferdig",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "norwegian": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "norwegian": "samle",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "norwegian": "spare",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "norwegian": "kontroll",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "norwegian": "desimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "norwegian": "øret",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "norwegian": "annet",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "norwegian": "ganske",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "norwegian": "brøt",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "norwegian": "case",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "norwegian": "midten",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "norwegian": "drepe",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "norwegian": "sønn",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "norwegian": "innsjø",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "norwegian": "øyeblikk",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "norwegian": "skala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "norwegian": "høyt",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "norwegian": "våren",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "norwegian": "observere",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "norwegian": "barn",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "norwegian": "rett",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "norwegian": "konsonant",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "norwegian": "nasjon",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "norwegian": "ordbok",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "norwegian": "melk",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "norwegian": "hastighet",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "norwegian": "metode",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "norwegian": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "norwegian": "betale",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "norwegian": "alder",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "norwegian": "seksjon",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "norwegian": "kjole",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "norwegian": "skyen",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "norwegian": "overraskelse",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "norwegian": "stille",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "norwegian": "stein",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "norwegian": "tiny",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "norwegian": "klatre",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "norwegian": "kult",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "norwegian": "utforming",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "norwegian": "dårlig",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "norwegian": "mye",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "norwegian": "eksperiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "norwegian": "bunnen",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "norwegian": "nøkkel",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "norwegian": "jern",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "norwegian": "enslig",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "norwegian": "stick",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "norwegian": "flat",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "norwegian": "tjue",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "norwegian": "hud",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "norwegian": "smil",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "norwegian": "krøll",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "norwegian": "hull",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "norwegian": "hopp",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "norwegian": "babyen",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "norwegian": "åtte",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "norwegian": "landsby",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "norwegian": "møtes",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "norwegian": "rot",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "norwegian": "kjøpe",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "norwegian": "heve",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "norwegian": "løse",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "norwegian": "metall",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "norwegian": "enten",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "norwegian": "Push",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "norwegian": "syv",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "norwegian": "avsnitt",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "norwegian": "tredje",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "norwegian": "skal",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "norwegian": "holdt",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "norwegian": "hår",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "norwegian": "beskrive",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "norwegian": "kokk",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "norwegian": "etasje",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "norwegian": "enten",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "norwegian": "resultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "norwegian": "brenne",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "norwegian": "hill",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "norwegian": "trygg",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "norwegian": "katt",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "norwegian": "århundre",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "norwegian": "vurdere",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "norwegian": "typen",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "norwegian": "lov",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "norwegian": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "norwegian": "kysten",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "norwegian": "kopi",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "norwegian": "frase",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "norwegian": "taus",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "norwegian": "høyt",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "norwegian": "sand",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "norwegian": "jord",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "norwegian": "rulle",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "norwegian": "temperatur",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "norwegian": "fingeren",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "norwegian": "industrien",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "norwegian": "verdi",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "norwegian": "kampen",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "norwegian": "løgn",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "norwegian": "slå",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "norwegian": "opphisse",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "norwegian": "naturlig",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "norwegian": "visning",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "norwegian": "følelse",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "norwegian": "kapital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "norwegian": "vil ikke",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "norwegian": "stol",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "norwegian": "fare",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "norwegian": "frukt",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "norwegian": "rik",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "norwegian": "tykk",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "norwegian": "soldat",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "norwegian": "prosessen",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "norwegian": "betjene",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "norwegian": "praksis",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "norwegian": "separat",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "norwegian": "vanskelig",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "norwegian": "lege",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "norwegian": "Vennligst",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "norwegian": "beskytte",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "norwegian": "noon",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "norwegian": "avling",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "norwegian": "moderne",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "norwegian": "element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "norwegian": "rammet",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "norwegian": "studenten",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "norwegian": "hjørne",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "norwegian": "fest",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "norwegian": "forsyning",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "norwegian": "hvis",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "norwegian": "isere",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "norwegian": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "norwegian": "karakter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "norwegian": "insekt",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "norwegian": "fanget",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "norwegian": "periode",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "norwegian": "indikere",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "norwegian": "radioen",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "norwegian": "snakket",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "norwegian": "atomet",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "norwegian": "menneskelig",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "norwegian": "historie",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "norwegian": "effekt",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "norwegian": "elektrisk",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "norwegian": "forvente",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "norwegian": "bein",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "norwegian": "skinne",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "norwegian": "forestille",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "norwegian": "gi",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "norwegian": "enig",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "norwegian": "dermed",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "norwegian": "skånsom",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "norwegian": "kvinne",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "norwegian": "kaptein",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "norwegian": "gjett",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "norwegian": "nødvendig",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "norwegian": "skarp",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "norwegian": "vinge",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "norwegian": "skape",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "norwegian": "nabo",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "norwegian": "vask",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "norwegian": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "norwegian": "heller",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "norwegian": "folkemengde",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "norwegian": "mais",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "norwegian": "sammenligne",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "norwegian": "dikt",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "norwegian": "streng",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "norwegian": "bell",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "norwegian": "avhenge",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "norwegian": "kjøtt",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "norwegian": "gni",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "norwegian": "tube",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "norwegian": "berømt",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "norwegian": "dollar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "norwegian": "stream",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "norwegian": "frykt",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "norwegian": "synet",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "norwegian": "tynn",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "norwegian": "trekant",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "norwegian": "planet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "norwegian": "skynde",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "norwegian": "sjef",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "norwegian": "koloni",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "norwegian": "klokke",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "norwegian": "gruve",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "norwegian": "slips",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "norwegian": "inn",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "norwegian": "stor",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "norwegian": "frisk",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "norwegian": "søk",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "norwegian": "send",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "norwegian": "gul",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "norwegian": "pistol",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "norwegian": "tillate",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "norwegian": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "norwegian": "døde",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "norwegian": "sted",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "norwegian": "ørkenen",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "norwegian": "drakt",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "norwegian": "nåværende",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "norwegian": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "norwegian": "rose",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "norwegian": "ankomme",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "norwegian": "mester",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "norwegian": "spor",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "norwegian": "forelder",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "norwegian": "shore",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "norwegian": "divisjon",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "norwegian": "ark",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "norwegian": "substans",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "norwegian": "favorisere",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "norwegian": "koble",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "norwegian": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "norwegian": "bruke",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "norwegian": "akkord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "norwegian": "fett",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "norwegian": "glad",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "norwegian": "opprinnelige",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "norwegian": "aksje",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "norwegian": "stasjonen",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "norwegian": "pappa",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "norwegian": "brød",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "norwegian": "belaste",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "norwegian": "riktig",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "norwegian": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "norwegian": "tilbudet",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "norwegian": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "norwegian": "slave",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "norwegian": "and",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "norwegian": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "norwegian": "markedet",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "norwegian": "grad",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "norwegian": "befolke",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "norwegian": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "norwegian": "kjære",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "norwegian": "fiende",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "norwegian": "svar",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "norwegian": "drikke",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "norwegian": "forekomme",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "norwegian": "støtte",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "norwegian": "tale",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "norwegian": "natur",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "norwegian": "range",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "norwegian": "steam",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "norwegian": "bevegelse",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "norwegian": "bane",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "norwegian": "væske",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "norwegian": "logg",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "norwegian": "ment",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "norwegian": "kvotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "norwegian": "tenner",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "norwegian": "shell",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "norwegian": "halsen",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "norwegian": "oksygen",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "norwegian": "sukker",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "norwegian": "død",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "norwegian": "pen",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "norwegian": "ferdighet",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "norwegian": "kvinner",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "norwegian": "sesong",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "norwegian": "løsning",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "norwegian": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "norwegian": "sølv",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "norwegian": "takk",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "norwegian": "gren",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "norwegian": "kamp",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "norwegian": "suffiks",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "norwegian": "spesielt",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "norwegian": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "norwegian": "redd",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "norwegian": "stor",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "norwegian": "søster",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "norwegian": "stål",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "norwegian": "diskutere",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "norwegian": "frem",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "norwegian": "lignende",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "norwegian": "veilede",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "norwegian": "erfaring",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "norwegian": "poengsum",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "norwegian": "eple",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "norwegian": "kjøpt",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "norwegian": "ledet",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "norwegian": "banen",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "norwegian": "frakk",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "norwegian": "masse",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "norwegian": "kortet",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "norwegian": "bandet",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "norwegian": "tau",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "norwegian": "slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "norwegian": "vinne",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "norwegian": "drømme",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "norwegian": "kveld",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "norwegian": "tilstand",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "norwegian": "fôr",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "norwegian": "verktøy",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "norwegian": "totalt",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "norwegian": "grunnleggende",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "norwegian": "lukt",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "norwegian": "dalen",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "norwegian": "eller",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "norwegian": "dobbel",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "norwegian": "sete",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "norwegian": "fortsette",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "norwegian": "blokk",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "norwegian": "diagram",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "norwegian": "hat",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "norwegian": "selge",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "norwegian": "suksess",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "norwegian": "selskap",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "norwegian": "subtrahere",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "norwegian": "hendelse",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "norwegian": "særlig",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "norwegian": "avtale",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "norwegian": "svømmetur",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "norwegian": "term",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "norwegian": "motsatt",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "norwegian": "kone",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "norwegian": "shoe",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "norwegian": "skulder",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "norwegian": "spredningen",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "norwegian": "arrangere",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "norwegian": "leir",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "norwegian": "oppfinne",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "norwegian": "bomull",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "norwegian": "Født",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "norwegian": "bestemme",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "norwegian": "kvart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "norwegian": "ni",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "norwegian": "lastebil",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "norwegian": "støy",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "norwegian": "nivå",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "norwegian": "sjanse",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "norwegian": "samle",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "norwegian": "butikk",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "norwegian": "stretch",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "norwegian": "kaste",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "norwegian": "skinne",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "norwegian": "eiendom",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "norwegian": "kolonne",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "norwegian": "molekyl",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "norwegian": "velg",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "norwegian": "galt",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "norwegian": "grå",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "norwegian": "gjenta",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "norwegian": "krever",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "norwegian": "bred",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "norwegian": "forberede",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "norwegian": "saltet",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "norwegian": "nese",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "norwegian": "flertall",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "norwegian": "sinne",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "norwegian": "krav",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "norwegian": "kontinentet",
+        "english": "continent"
+    }
+]

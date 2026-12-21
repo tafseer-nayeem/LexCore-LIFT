@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "swedish": "som",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "swedish": "jag",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "swedish": "hans",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "swedish": "att",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "swedish": "han",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "swedish": "var",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "swedish": "för",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "swedish": "på",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "swedish": "är",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "swedish": "med",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "swedish": "de",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "swedish": "vara",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "swedish": "vid",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "swedish": "ett",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "swedish": "ha",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "swedish": "detta",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "swedish": "från",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "swedish": "genom",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "swedish": "het",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "swedish": "ord",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "swedish": "men",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "swedish": "vad",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "swedish": "några",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "swedish": "är",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "swedish": "den",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "swedish": "du",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "swedish": "eller",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "swedish": "hade",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "swedish": "den",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "swedish": "av",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "swedish": "till",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "swedish": "och",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "swedish": "en",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "swedish": "i",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "swedish": "vi",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "swedish": "kan",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "swedish": "ut",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "swedish": "andra",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "swedish": "var",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "swedish": "vilken",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "swedish": "göra",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "swedish": "deras",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "swedish": "tid",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "swedish": "om",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "swedish": "kommer",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "swedish": "hur",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "swedish": "sa",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "swedish": "ett",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "swedish": "varje",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "swedish": "berätta",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "swedish": "gör",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "swedish": "uppsättning",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "swedish": "tre",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "swedish": "vill",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "swedish": "luft",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "swedish": "väl",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "swedish": "också",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "swedish": "spela",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "swedish": "liten",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "swedish": "ände",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "swedish": "sätta",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "swedish": "hem",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "swedish": "läsa",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "swedish": "sidan",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "swedish": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "swedish": "stor",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "swedish": "stava",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "swedish": "lägg",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "swedish": "även",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "swedish": "mark",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "swedish": "här",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "swedish": "must",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "swedish": "stor",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "swedish": "hög",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "swedish": "sådan",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "swedish": "följ",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "swedish": "handling",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "swedish": "varför",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "swedish": "be",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "swedish": "män",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "swedish": "förändring",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "swedish": "gick",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "swedish": "ljus",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "swedish": "slag",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "swedish": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "swedish": "behöver",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "swedish": "hus",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "swedish": "bilden",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "swedish": "försök",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "swedish": "oss",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "swedish": "igen",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "swedish": "djur",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "swedish": "punkt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "swedish": "mor",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "swedish": "världen",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "swedish": "nära",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "swedish": "bygga",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "swedish": "själv",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "swedish": "jord",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "swedish": "far",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "swedish": "någon",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "swedish": "ny",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "swedish": "arbete",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "swedish": "delen",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "swedish": "ta",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "swedish": "få",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "swedish": "plats",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "swedish": "gjort",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "swedish": "lever",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "swedish": "där",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "swedish": "efter",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "swedish": "tillbaka",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "swedish": "liten",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "swedish": "endast",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "swedish": "rund",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "swedish": "människa",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "swedish": "år",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "swedish": "kom",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "swedish": "visar",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "swedish": "varje",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "swedish": "bra",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "swedish": "mig",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "swedish": "ge",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "swedish": "vår",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "swedish": "enligt",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "swedish": "namn",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "swedish": "mycket",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "swedish": "genom",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "swedish": "bara",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "swedish": "formulär",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "swedish": "meningen",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "swedish": "bra",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "swedish": "tro",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "swedish": "säga",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "swedish": "hjälpa",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "swedish": "låg",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "swedish": "linje",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "swedish": "skiljer",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "swedish": "tur",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "swedish": "orsak",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "swedish": "mycket",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "swedish": "betyda",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "swedish": "före",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "swedish": "drag",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "swedish": "höger",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "swedish": "pojke",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "swedish": "gammal",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "swedish": "alltför",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "swedish": "samma",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "swedish": "hon",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "swedish": "alla",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "swedish": "där",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "swedish": "när",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "swedish": "upp",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "swedish": "använda",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "swedish": "din",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "swedish": "sätt",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "swedish": "ca",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "swedish": "många",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "swedish": "cykelverkstad",
+        "english": "bicycle shop"
+    },
+    {
+        "number": 161,
+        "swedish": "dem",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "swedish": "skriva",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "swedish": "skulle",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "swedish": "liknande",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "swedish": "så",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "swedish": "dessa",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "swedish": "hennes",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "swedish": "lång",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "swedish": "göra",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "swedish": "sak",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "swedish": "se",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "swedish": "honom",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "swedish": "två",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "swedish": "har",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "swedish": "ser",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "swedish": "mer",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "swedish": "dag",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "swedish": "kunde",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "swedish": "gå",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "swedish": "komma",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "swedish": "gjorde",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "swedish": "antal",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "swedish": "sund",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "swedish": "nej",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "swedish": "mest",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "swedish": "människor",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "swedish": "min",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "swedish": "över",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "swedish": "vet",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "swedish": "vatten",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "swedish": "än",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "swedish": "samtal",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "swedish": "först",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "swedish": "som",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "swedish": "får",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "swedish": "ner",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "swedish": "sida",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "swedish": "varit",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "swedish": "nu",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "swedish": "hitta",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "swedish": "huvud",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "swedish": "stå",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "swedish": "egen",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "swedish": "sida",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "swedish": "bör",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "swedish": "land",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "swedish": "funnen",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "swedish": "svar",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "swedish": "skola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "swedish": "växa",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "swedish": "studie",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "swedish": "fortfarande",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "swedish": "lära",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "swedish": "växt",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "swedish": "lock",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "swedish": "mat",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "swedish": "sol",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "swedish": "fyra",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "swedish": "mellan",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "swedish": "tillstånd",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "swedish": "hålla",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "swedish": "öga",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "swedish": "aldrig",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "swedish": "sista",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "swedish": "låt",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "swedish": "trodde",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "swedish": "ort",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "swedish": "träd",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "swedish": "korsa",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "swedish": "gård",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "swedish": "hård",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "swedish": "start",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "swedish": "kanske",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "swedish": "berättelse",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "swedish": "sågen",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "swedish": "långt",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "swedish": "hav",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "swedish": "rita",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "swedish": "vänster",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "swedish": "sen",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "swedish": "köra",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "swedish": "inte",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "swedish": "medan",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "swedish": "tryck",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "swedish": "nära",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "swedish": "natt",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "swedish": "verklig",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "swedish": "liv",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "swedish": "några",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "swedish": "norr",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "swedish": "boken",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "swedish": "bära",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "swedish": "tog",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "swedish": "vetenskap",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "swedish": "äta",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "swedish": "rum",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "swedish": "vän",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "swedish": "började",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "swedish": "idé",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "swedish": "fisk",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "swedish": "berg",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "swedish": "stoppa",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "swedish": "en gång",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "swedish": "bas",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "swedish": "höra",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "swedish": "häst",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "swedish": "snitt",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "swedish": "säker",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "swedish": "klocka",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "swedish": "färg",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "swedish": "ansikte",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "swedish": "trä",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "swedish": "huvud",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "swedish": "öppen",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "swedish": "tyckas",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "swedish": "tillsammans",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "swedish": "nästa",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "swedish": "vit",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "swedish": "barn",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "swedish": "börja",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "swedish": "fick",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "swedish": "gå",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "swedish": "exempel",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "swedish": "lindra",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "swedish": "papper",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "swedish": "grupp",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "swedish": "alltid",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "swedish": "musik",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "swedish": "de som",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "swedish": "båda",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "swedish": "märke",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "swedish": "ofta",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "swedish": "bokstav",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "swedish": "tills",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "swedish": "mil",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "swedish": "flod",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "swedish": "bil",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "swedish": "fot",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "swedish": "vård",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "swedish": "andra",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "swedish": "tillräckligt",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "swedish": "vanlig",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "swedish": "flicka",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "swedish": "vanligt",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "swedish": "ung",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "swedish": "klar",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "swedish": "ovan",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "swedish": "någonsin",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "swedish": "röd",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "swedish": "lista",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "swedish": "though",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "swedish": "känna",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "swedish": "diskussion",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "swedish": "fågel",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "swedish": "snart",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "swedish": "kropp",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "swedish": "hund",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "swedish": "familj",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "swedish": "direkt",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "swedish": "pose",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "swedish": "lämna",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "swedish": "sång",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "swedish": "mäta",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "swedish": "dörr",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "swedish": "produkt",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "swedish": "svart",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "swedish": "kort",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "swedish": "siffran",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "swedish": "klass",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "swedish": "vind",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "swedish": "fråga",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "swedish": "hända",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "swedish": "fullständig",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "swedish": "skepp",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "swedish": "område",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "swedish": "halv",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "swedish": "vagga",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "swedish": "för",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "swedish": "eld",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "swedish": "söder",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "swedish": "problemet",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "swedish": "stycke",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "swedish": "sa",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "swedish": "visste",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "swedish": "passera",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "swedish": "sedan",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "swedish": "topp",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "swedish": "hela",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "swedish": "kung",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "swedish": "gata",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "swedish": "tum",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "swedish": "multiplicera",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "swedish": "ingenting",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "swedish": "Naturligtvis",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "swedish": "bo",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "swedish": "hjul",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "swedish": "fullständig",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "swedish": "kraft",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "swedish": "blå",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "swedish": "objektet",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "swedish": "besluta",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "swedish": "yta",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "swedish": "djup",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "swedish": "månen",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "swedish": "ö",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "swedish": "fot",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "swedish": "systemet",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "swedish": "upptagen",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "swedish": "testet",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "swedish": "register",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "swedish": "båt",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "swedish": "batteri",
+        "english": "battery"
+    },
+    {
+        "number": 373,
+        "swedish": "guld",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "swedish": "möjlig",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "swedish": "plan",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "swedish": "stead",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "swedish": "torka",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "swedish": "undra",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "swedish": "skratt",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "swedish": "tusen",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "swedish": "sedan",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "swedish": "ran",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "swedish": "ta",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "swedish": "spel",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "swedish": "form",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "swedish": "likställa",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "swedish": "het",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "swedish": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "swedish": "bringas",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "swedish": "hetta",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "swedish": "snö",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "swedish": "däcket",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "swedish": "bringa",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "swedish": "ja",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "swedish": "avlägsen",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "swedish": "fylla",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "swedish": "öst",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "swedish": "måla",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "swedish": "språk",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "swedish": "bland",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "swedish": "enhet",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "swedish": "kraft",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "swedish": "stad",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "swedish": "fin",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "swedish": "viss",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "swedish": "flyga",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "swedish": "falla",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "swedish": "bly",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "swedish": "rop",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "swedish": "mörk",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "swedish": "maskin",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "swedish": "anteckning",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "swedish": "vänta",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "swedish": "planen",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "swedish": "figur",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "swedish": "stjärna",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "swedish": "låda",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "swedish": "subst",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "swedish": "fält",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "swedish": "resten",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "swedish": "korrekt",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "swedish": "kunna",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "swedish": "pund",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "swedish": "klar",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "swedish": "skönhet",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "swedish": "enhet",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "swedish": "stod",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "swedish": "innehålla",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "swedish": "främre",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "swedish": "undervisa",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "swedish": "vecka",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "swedish": "slutlig",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "swedish": "gav",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "swedish": "grön",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "swedish": "ack",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "swedish": "sammanfattning",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "swedish": "utveckla",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "swedish": "ocean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "swedish": "varm",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "swedish": "fri",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "swedish": "minut",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "swedish": "stark",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "swedish": "speciell",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "swedish": "sinne",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "swedish": "bakom",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "swedish": "klar",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "swedish": "svans",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "swedish": "producera",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "swedish": "faktum",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "swedish": "space",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "swedish": "hört",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "swedish": "bäst",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "swedish": "timme",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "swedish": "bättre",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "swedish": "SANT",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "swedish": "under",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "swedish": "hundra",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "swedish": "fem",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "swedish": "minnas",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "swedish": "steg",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "swedish": "tidig",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "swedish": "håll",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "swedish": "väster",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "swedish": "jord",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "swedish": "intresse",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "swedish": "nå",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "swedish": "snabb",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "swedish": "verb",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "swedish": "sjunger",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "swedish": "lyssna",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "swedish": "sex",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "swedish": "tabell",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "swedish": "resor",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "swedish": "mindre",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "swedish": "morgon",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "swedish": "tio",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "swedish": "enkel",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "swedish": "flera",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "swedish": "vokal",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "swedish": "mot",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "swedish": "krig",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "swedish": "låg",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "swedish": "mot",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "swedish": "mönster",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "swedish": "långsam",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "swedish": "centrum",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "swedish": "kärlek",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "swedish": "personen",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "swedish": "pengar",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "swedish": "tjäna",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "swedish": "synas",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "swedish": "väg",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "swedish": "karta",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "swedish": "regn",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "swedish": "regel",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "swedish": "regera",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "swedish": "dra",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "swedish": "förkylning",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "swedish": "meddelande",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "swedish": "röst",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "swedish": "energi",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "swedish": "jakt",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "swedish": "trolig",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "swedish": "bädd",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "swedish": "bror",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "swedish": "ägg",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "swedish": "ritt",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "swedish": "cell",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "swedish": "tro",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "swedish": "kanske",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "swedish": "plocka",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "swedish": "plötslig",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "swedish": "räkna",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "swedish": "kvadrat",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "swedish": "anledningen",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "swedish": "längd",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "swedish": "representerar",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "swedish": "teknikområdet",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "swedish": "ämne",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "swedish": "region",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "swedish": "storlek",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "swedish": "varierar",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "swedish": "sedimentera",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "swedish": "tala",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "swedish": "vikt",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "swedish": "allmän",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "swedish": "is",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "swedish": "materia",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "swedish": "cirkel",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "swedish": "par",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "swedish": "inkluderar",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "swedish": "divide",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "swedish": "stavelse",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "swedish": "kände",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "swedish": "stors",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "swedish": "boll",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "swedish": "ännu",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "swedish": "våg",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "swedish": "släpp",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "swedish": "hjärta",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "swedish": "jag",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "swedish": "föreliggande",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "swedish": "tung",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "swedish": "dans",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "swedish": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "swedish": "ställning",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "swedish": "beväpnar",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "swedish": "bred",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "swedish": "segel",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "swedish": "materialet",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "swedish": "fraktion",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "swedish": "skog",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "swedish": "sitta",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "swedish": "ras",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "swedish": "fönster",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "swedish": "lagra",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "swedish": "sommar",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "swedish": "tåg",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "swedish": "sömn",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "swedish": "bevisa",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "swedish": "ensam",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "swedish": "ben",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "swedish": "övning",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "swedish": "vägg",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "swedish": "fångst",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "swedish": "fäste",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "swedish": "vill",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "swedish": "himmelsblå",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "swedish": "ombord",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "swedish": "glädje",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "swedish": "vinter",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "swedish": "satellit",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "swedish": "skriven",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "swedish": "vild",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "swedish": "instrumentet",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "swedish": "hålls",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "swedish": "glas",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "swedish": "gräs",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "swedish": "ko",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "swedish": "jobb",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "swedish": "kanten",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "swedish": "tecken",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "swedish": "besök",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "swedish": "förbi",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "swedish": "mjuk",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "swedish": "kul",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "swedish": "ljust",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "swedish": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "swedish": "väder",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "swedish": "månad",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "swedish": "miljoner",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "swedish": "bära",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "swedish": "yta",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "swedish": "lycklig",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "swedish": "hoppas",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "swedish": "blombud",
+        "english": "flower delivery"
+    },
+    {
+        "number": 597,
+        "swedish": "kläder",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "swedish": "främmande",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "swedish": "borta",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "swedish": "handel",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "swedish": "melodi",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "swedish": "resa",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "swedish": "kontor",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "swedish": "motta",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "swedish": "rad",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "swedish": "mun",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "swedish": "exakta",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "swedish": "symbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "swedish": "dö",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "swedish": "minst",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "swedish": "besvär",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "swedish": "rop",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "swedish": "utom",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "swedish": "skrev",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "swedish": "frö",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "swedish": "ton",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "swedish": "ansluta",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "swedish": "föreslår",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "swedish": "ren",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "swedish": "paus",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "swedish": "damen",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "swedish": "gård",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "swedish": "stiga",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "swedish": "dålig",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "swedish": "smäll",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "swedish": "olja",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "swedish": "blod",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "swedish": "Rör",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "swedish": "växte",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "swedish": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "swedish": "blanda",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "swedish": "lag",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "swedish": "tråd",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "swedish": "kostnad",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "swedish": "förlorat",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "swedish": "brun",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "swedish": "slitage",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "swedish": "trädgård",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "swedish": "lika",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "swedish": "skickat",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "swedish": "välja",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "swedish": "föll",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "swedish": "passa",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "swedish": "flöde",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "swedish": "verkligt",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "swedish": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "swedish": "samla",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "swedish": "spara",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "swedish": "kontroll",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "swedish": "decimala",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "swedish": "örat",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "swedish": "annars",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "swedish": "ganska",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "swedish": "bröt",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "swedish": "fall",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "swedish": "mitten",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "swedish": "döda",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "swedish": "son",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "swedish": "sjö",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "swedish": "ögonblick",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "swedish": "skala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "swedish": "högt",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "swedish": "fjäder",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "swedish": "observera",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "swedish": "barn",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "swedish": "rak",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "swedish": "konsonant",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "swedish": "nation",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "swedish": "ordbok",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "swedish": "mjölk",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "swedish": "hastighet",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "swedish": "metod",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "swedish": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "swedish": "betala",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "swedish": "okänd",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "swedish": "sektion",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "swedish": "klänning",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "swedish": "moln",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "swedish": "överraskning",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "swedish": "ro",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "swedish": "sten",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "swedish": "liten",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "swedish": "klättra",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "swedish": "sval",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "swedish": "konstruktion",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "swedish": "dålig",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "swedish": "mycket",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "swedish": "experiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "swedish": "botten",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "swedish": "nyckel",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "swedish": "järn",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "swedish": "singel",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "swedish": "pinne",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "swedish": "platt",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "swedish": "tjugo",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "swedish": "hud",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "swedish": "le",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "swedish": "veck",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "swedish": "hål",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "swedish": "hoppa",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "swedish": "barn",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "swedish": "åtta",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "swedish": "by",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "swedish": "möts",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "swedish": "rot",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "swedish": "köpa",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "swedish": "höja",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "swedish": "lösa",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "swedish": "metall",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "swedish": "huruvida",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "swedish": "tryck",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "swedish": "sju",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "swedish": "punkt",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "swedish": "tredje",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "swedish": "skall",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "swedish": "vänt",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "swedish": "hår",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "swedish": "beskriva",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "swedish": "kock",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "swedish": "våningen",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "swedish": "antingen",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "swedish": "resultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "swedish": "bränna",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "swedish": "kulle",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "swedish": "säker",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "swedish": "cat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "swedish": "talet",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "swedish": "överväga",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "swedish": "typ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "swedish": "lag",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "swedish": "bitars",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "swedish": "kust",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "swedish": "kopia",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "swedish": "fras",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "swedish": "tyst",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "swedish": "tall",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "swedish": "sand",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "swedish": "jord",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "swedish": "rulle",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "swedish": "temperatur",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "swedish": "finger",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "swedish": "industrin",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "swedish": "värde",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "swedish": "slagsmål",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "swedish": "lie",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "swedish": "slå",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "swedish": "excitera",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "swedish": "naturlig",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "swedish": "vy",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "swedish": "känsla",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "swedish": "kapital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "swedish": "kommer inte",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "swedish": "stol",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "swedish": "fara",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "swedish": "frukt",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "swedish": "rik",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "swedish": "tjock",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "swedish": "soldat",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "swedish": "processen",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "swedish": "fungera",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "swedish": "praktiken",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "swedish": "separat",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "swedish": "svårt",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "swedish": "läkare",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "swedish": "vänligen",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "swedish": "skydda",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "swedish": "middagstid",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "swedish": "gröda",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "swedish": "moderna",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "swedish": "elementet",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "swedish": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "swedish": "studenten",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "swedish": "hörn",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "swedish": "parti",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "swedish": "försörjning",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "swedish": "vars",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "swedish": "lokalisera",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "swedish": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "swedish": "karaktär",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "swedish": "insekt",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "swedish": "fångad",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "swedish": "period",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "swedish": "indikerar",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "swedish": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "swedish": "talade",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "swedish": "atomen",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "swedish": "humant",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "swedish": "historia",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "swedish": "effekt",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "swedish": "elektrisk",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "swedish": "förvänta",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "swedish": "ben",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "swedish": "skena",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "swedish": "föreställa sig",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "swedish": "tillhandahålla",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "swedish": "enas",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "swedish": "sålunda",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "swedish": "mild",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "swedish": "kvinna",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "swedish": "kapten",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "swedish": "gissa",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "swedish": "nödvändig",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "swedish": "skarp",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "swedish": "vinge",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "swedish": "skapa",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "swedish": "granne",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "swedish": "tvätt",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "swedish": "slagträ",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "swedish": "snarare",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "swedish": "publiken",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "swedish": "majs",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "swedish": "jämföra",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "swedish": "dikt",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "swedish": "sträng",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "swedish": "klocka",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "swedish": "bero",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "swedish": "kött",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "swedish": "gnida",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "swedish": "röret",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "swedish": "känd",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "swedish": "dollarn",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "swedish": "ström",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "swedish": "rädsla",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "swedish": "syn",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "swedish": "tunn",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "swedish": "triangel",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "swedish": "planet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "swedish": "skynda",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "swedish": "chef",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "swedish": "koloni",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "swedish": "klocka",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "swedish": "gruva",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "swedish": "slips",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "swedish": "ange",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "swedish": "större",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "swedish": "färsk",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "swedish": "sök",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "swedish": "skicka",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "swedish": "gul",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "swedish": "pistol",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "swedish": "tillåta",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "swedish": "tryck",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "swedish": "död",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "swedish": "fläck",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "swedish": "öken",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "swedish": "kostym",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "swedish": "ström",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "swedish": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "swedish": "ros",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "swedish": "anländer",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "swedish": "mästare",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "swedish": "spår",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "swedish": "förälder",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "swedish": "stranden",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "swedish": "delning",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "swedish": "ark",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "swedish": "substans",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "swedish": "gynna",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "swedish": "ansluta",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "swedish": "inlägg",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "swedish": "spendera",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "swedish": "ackord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "swedish": "fett",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "swedish": "glad",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "swedish": "original",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "swedish": "andel",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "swedish": "station",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "swedish": "pappa",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "swedish": "bröd",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "swedish": "debitera",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "swedish": "ordentlig",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "swedish": "baren",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "swedish": "erbjudandet",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "swedish": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "swedish": "slav",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "swedish": "anka",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "swedish": "omedelbar",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "swedish": "marknad",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "swedish": "grad",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "swedish": "befolka",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "swedish": "fågelunge",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "swedish": "kära",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "swedish": "fiende",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "swedish": "svara",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "swedish": "dryck",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "swedish": "inträffa",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "swedish": "stöd",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "swedish": "tal",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "swedish": "natur",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "swedish": "intervall",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "swedish": "ånga",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "swedish": "rörelse",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "swedish": "bana",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "swedish": "vätska",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "swedish": "logga",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "swedish": "innebar",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "swedish": "kvoten",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "swedish": "tänder",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "swedish": "skal",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "swedish": "hals",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "swedish": "syre",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "swedish": "socker",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "swedish": "död",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "swedish": "ganska",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "swedish": "Förmåga",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "swedish": "kvinnor",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "swedish": "säsong",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "swedish": "lösning",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "swedish": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "swedish": "silver",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "swedish": "tack",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "swedish": "gren",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "swedish": "matchen",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "swedish": "suffixet",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "swedish": "speciellt",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "swedish": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "swedish": "rädd",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "swedish": "enormt",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "swedish": "syster",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "swedish": "stål",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "swedish": "diskutera",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "swedish": "framåt",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "swedish": "liknande",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "swedish": "guide",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "swedish": "erfarenhet",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "swedish": "poäng",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "swedish": "äpple",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "swedish": "köpt",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "swedish": "ledde",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "swedish": "tonhöjd",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "swedish": "kappa",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "swedish": "massa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "swedish": "kort",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "swedish": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "swedish": "rep",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "swedish": "halka",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "swedish": "win",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "swedish": "dröm",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "swedish": "kväll",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "swedish": "tillstånd",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "swedish": "foder",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "swedish": "verktyg",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "swedish": "totalt",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "swedish": "grundläggande",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "swedish": "lukt",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "swedish": "dal",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "swedish": "eller",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "swedish": "dubbel",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "swedish": "säte",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "swedish": "fortsätta",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "swedish": "blocket",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "swedish": "diagram",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "swedish": "keps",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "swedish": "sälja",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "swedish": "framgång",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "swedish": "företaget",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "swedish": "subtrahera",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "swedish": "händelse",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "swedish": "särskilt",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "swedish": "affär",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "swedish": "simma",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "swedish": "term",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "swedish": "motsatt",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "swedish": "fru",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "swedish": "sko",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "swedish": "innovation",
+        "english": "innovation"
+    },
+    {
+        "number": 967,
+        "swedish": "spridning",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "swedish": "ordna",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "swedish": "läger",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "swedish": "uppfinna",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "swedish": "bomull",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "swedish": "Född",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "swedish": "bestämma",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "swedish": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "swedish": "nio",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "swedish": "lastbil",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "swedish": "buller",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "swedish": "nivå",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "swedish": "chans",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "swedish": "samla",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "swedish": "butik",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "swedish": "sträcka",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "swedish": "kasta",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "swedish": "glans",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "swedish": "egenskap",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "swedish": "kolonn",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "swedish": "molekyl",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "swedish": "välj",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "swedish": "fel",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "swedish": "grå",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "swedish": "upprepning",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "swedish": "kräva",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "swedish": "bred",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "swedish": "förbereda",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "swedish": "salt",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "swedish": "näsa",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "swedish": "plural",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "swedish": "ilska",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "swedish": "krav",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "swedish": "kontinent",
+        "english": "continent"
+    }
+]

@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "javanese": "minangka",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "javanese": "aku",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "javanese": "kang",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "javanese": "sing",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "javanese": "piyambakipun",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "javanese": "ana",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "javanese": "kanggo",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "javanese": "ing",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "javanese": "sing",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "javanese": "karo",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "javanese": "padha",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "javanese": "dadi",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "javanese": "ing",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "javanese": "siji",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "javanese": "duwe",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "javanese": "iki",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "javanese": "saka",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "javanese": "dening",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "javanese": "panas",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "javanese": "tembung",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "javanese": "nanging",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "javanese": "apa",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "javanese": "sawetara",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "javanese": "punika",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "javanese": "iku",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "javanese": "sampeyan",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "javanese": "utawa",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "javanese": "wis",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "javanese": "ing",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "javanese": "saka",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "javanese": "kanggo",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "javanese": "lan",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "javanese": "sing",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "javanese": "ing",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "javanese": "kita",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "javanese": "bisa",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "javanese": "metu",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "javanese": "liyane",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "javanese": "padha",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "javanese": "kang",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "javanese": "apa",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "javanese": "sing",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "javanese": "wektu",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "javanese": "yen",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "javanese": "bakal",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "javanese": "carane",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "javanese": "ngandika",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "javanese": "lan",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "javanese": "saben",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "javanese": "ngomong",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "javanese": "ora",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "javanese": "pesawat",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "javanese": "telung",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "javanese": "pengin",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "javanese": "udhara",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "javanese": "uga",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "javanese": "uga",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "javanese": "muter",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "javanese": "cilik",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "javanese": "mburi",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "javanese": "sijine",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "javanese": "ngarep",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "javanese": "maca",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "javanese": "tangan",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "javanese": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "javanese": "gedhe",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "javanese": "Nulis",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "javanese": "nambah",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "javanese": "malah",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "javanese": "tanah",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "javanese": "kene",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "javanese": "kudu",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "javanese": "amba",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "javanese": "dhuwur",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "javanese": "kayata",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "javanese": "tindakake",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "javanese": "tumindak",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "javanese": "kok",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "javanese": "takon",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "javanese": "wong",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "javanese": "pangowahan",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "javanese": "tindak",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "javanese": "cahya",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "javanese": "jenis",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "javanese": "mati",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "javanese": "kudu",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "javanese": "house",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "javanese": "gambar",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "javanese": "nyoba",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "javanese": "kita",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "javanese": "maneh",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "javanese": "kewan",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "javanese": "titik",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "javanese": "ibune",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "javanese": "donya",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "javanese": "cedhak",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "javanese": "mbangun",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "javanese": "poto",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "javanese": "bumi",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "javanese": "rama",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "javanese": "sembarang",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "javanese": "anyar",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "javanese": "karya",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "javanese": "part",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "javanese": "njupuk",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "javanese": "njaluk",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "javanese": "Panggonan",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "javanese": "digawe",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "javanese": "manggon",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "javanese": "ngendi",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "javanese": "sawise",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "javanese": "bali",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "javanese": "sethitik",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "javanese": "mung",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "javanese": "babak",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "javanese": "wong",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "javanese": "taun",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "javanese": "teka",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "javanese": "gambar",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "javanese": "saben",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "javanese": "apik",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "javanese": "kula",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "javanese": "menehi",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "javanese": "kita",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "javanese": "ing",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "javanese": "jeneng",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "javanese": "banget",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "javanese": "liwat",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "javanese": "mung",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "javanese": "wangun",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "javanese": "ukara",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "javanese": "gedhe",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "javanese": "mikir",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "javanese": "ngomong",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "javanese": "bantuan",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "javanese": "kurang",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "javanese": "baris",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "javanese": "beda-beda",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "javanese": "siji",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "javanese": "sabab",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "javanese": "akeh",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "javanese": "tegese",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "javanese": "sadurunge",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "javanese": "pamindhahan",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "javanese": "tengen",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "javanese": "cah lanang",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "javanese": "lawas",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "javanese": "banget",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "javanese": "padha",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "javanese": "dheweke",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "javanese": "kabeh",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "javanese": "ana",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "javanese": "nalika",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "javanese": "munggah",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "javanese": "nggunakake",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "javanese": "Panjenengan",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "javanese": "cara",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "javanese": "babagan",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "javanese": "akeh",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "javanese": "banjur",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "javanese": "wong",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "javanese": "nulis",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "javanese": "ngatur",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "javanese": "kaya",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "javanese": "supaya",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "javanese": "iki",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "javanese": "dheweke",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "javanese": "dawa",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "javanese": "nggawe",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "javanese": "bab",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "javanese": "ndeleng",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "javanese": "wong",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "javanese": "loro",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "javanese": "wis",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "javanese": "katon",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "javanese": "liyane",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "javanese": "dina",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "javanese": "bisa",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "javanese": "pindhah",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "javanese": "teka",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "javanese": "iya",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "javanese": "nomer",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "javanese": "muni",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "javanese": "ora",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "javanese": "paling",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "javanese": "wong",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "javanese": "sandi",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "javanese": "liwat",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "javanese": "ngerti",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "javanese": "banyu",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "javanese": "saka",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "javanese": "telpon",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "javanese": "pisanan",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "javanese": "sing",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "javanese": "bisa",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "javanese": "mudhun",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "javanese": "sisih",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "javanese": "wis",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "javanese": "saiki",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "javanese": "nemokake",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "javanese": "sirah",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "javanese": "ngadeg",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "javanese": "dhewe",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "javanese": "kaca",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "javanese": "ngirim",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "javanese": "negara",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "javanese": "ketemu",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "javanese": "jawaban",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "javanese": "sekolah",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "javanese": "tuwuh",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "javanese": "sinau",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "javanese": "isih",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "javanese": "sinau",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "javanese": "tanduran",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "javanese": "tutup",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "javanese": "pangan",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "javanese": "srengenge",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "javanese": "papat",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "javanese": "antarane",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "javanese": "negara",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "javanese": "tetep",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "javanese": "mripat",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "javanese": "tau",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "javanese": "pungkasan",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "javanese": "supaya",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "javanese": "panginten",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "javanese": "kutha",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "javanese": "wit",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "javanese": "nglintasi",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "javanese": "farm",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "javanese": "hard",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "javanese": "wiwitan",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "javanese": "bisa uga",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "javanese": "crita",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "javanese": "saw",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "javanese": "adoh",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "javanese": "segara",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "javanese": "tarik",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "javanese": "ngiwa",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "javanese": "pungkasan",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "javanese": "roto",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "javanese": "ora",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "javanese": "nalika",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "javanese": "penet",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "javanese": "cedhak",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "javanese": "wengi",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "javanese": "nyata",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "javanese": "urip",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "javanese": "sawetara",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "javanese": "lor",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "javanese": "buku",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "javanese": "nindakake",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "javanese": "njupuk",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "javanese": "ilmu",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "javanese": "mangan",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "javanese": "kamar",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "javanese": "kanca",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "javanese": "wiwit",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "javanese": "idea",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "javanese": "iwak",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "javanese": "gunung",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "javanese": "mungkasi",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "javanese": "sapisan",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "javanese": "dasar",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "javanese": "krungu",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "javanese": "jaran",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "javanese": "Motong",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "javanese": "manawa",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "javanese": "nonton",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "javanese": "werna",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "javanese": "pasuryan",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "javanese": "kayu",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "javanese": "utama",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "javanese": "mbukak",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "javanese": "koyone",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "javanese": "bebarengan",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "javanese": "sabanjure",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "javanese": "putih",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "javanese": "anak",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "javanese": "miwiti",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "javanese": "tak",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "javanese": "lumaku",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "javanese": "tuladha",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "javanese": "ease",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "javanese": "kertas",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "javanese": "klompok",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "javanese": "tansah",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "javanese": "music",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "javanese": "sing",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "javanese": "loro",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "javanese": "tandha",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "javanese": "asring",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "javanese": "huruf",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "javanese": "nganti",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "javanese": "mil",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "javanese": "kali",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "javanese": "montor",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "javanese": "kaki",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "javanese": "care",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "javanese": "kapindho",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "javanese": "cukup",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "javanese": "kosong",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "javanese": "prawan",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "javanese": "biasanipun",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "javanese": "enom",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "javanese": "siap",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "javanese": "ndhuwur",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "javanese": "tau",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "javanese": "abang",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "javanese": "dhaftar",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "javanese": "sanadyan",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "javanese": "aran",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "javanese": "Dhiskusi",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "javanese": "manuk",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "javanese": "rauh",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "javanese": "awak",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "javanese": "asu",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "javanese": "kulawarga",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "javanese": "langsung",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "javanese": "nuduhke",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "javanese": "ninggalake",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "javanese": "song",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "javanese": "ngukur",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "javanese": "lawang",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "javanese": "produk",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "javanese": "ireng",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "javanese": "short",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "javanese": "angka",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "javanese": "kelas",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "javanese": "angin",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "javanese": "Pitakonan",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "javanese": "kelakon",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "javanese": "lengkap",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "javanese": "kapal",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "javanese": "area",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "javanese": "setengah",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "javanese": "watu",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "javanese": "supaya",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "javanese": "geni",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "javanese": "kidul",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "javanese": "masalah",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "javanese": "Piece",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "javanese": "marang",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "javanese": "sumurup",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "javanese": "pass",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "javanese": "wiwit",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "javanese": "ndhuwur",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "javanese": "kabèh",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "javanese": "king",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "javanese": "werna",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "javanese": "inch",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "javanese": "Multiply",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "javanese": "boten",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "javanese": "mesthi",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "javanese": "tetep",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "javanese": "setir",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "javanese": "lengkap",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "javanese": "pasukan",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "javanese": "biru",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "javanese": "obyek",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "javanese": "arep",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "javanese": "lumahing",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "javanese": "jero",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "javanese": "rembulan",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "javanese": "pulo",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "javanese": "mlaku",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "javanese": "sistem",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "javanese": "sibuk",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "javanese": "test",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "javanese": "rekaman",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "javanese": "baita",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "javanese": "umum",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "javanese": "emas",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "javanese": "bisa",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "javanese": "bidang",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "javanese": "nggentosi",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "javanese": "garing",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "javanese": "wonder",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "javanese": "ngguyu",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "javanese": "ewu",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "javanese": "ago",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "javanese": "mlayu",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "javanese": "mriksa",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "javanese": "permainan",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "javanese": "wangun",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "javanese": "equate",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "javanese": "panas",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "javanese": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "javanese": "nggawa",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "javanese": "panas",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "javanese": "salju",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "javanese": "ban",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "javanese": "nggawa",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "javanese": "ya",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "javanese": "adoh",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "javanese": "isi",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "javanese": "wétan",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "javanese": "Paint",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "javanese": "basa",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "javanese": "antarane",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "javanese": "unit",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "javanese": "daya",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "javanese": "kutha",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "javanese": "nggoleki",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "javanese": "tartamtu",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "javanese": "fly",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "javanese": "tiba",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "javanese": "mimpin",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "javanese": "mewek",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "javanese": "peteng",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "javanese": "machine",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "javanese": "cathetan",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "javanese": "ngenteni",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "javanese": "rencana",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "javanese": "tokoh",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "javanese": "lintang",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "javanese": "kothak",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "javanese": "tembung",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "javanese": "lapangan",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "javanese": "liyane",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "javanese": "bener",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "javanese": "bisa",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "javanese": "pound",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "javanese": "wis",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "javanese": "kaendahan",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "javanese": "drive",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "javanese": "jumeneng",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "javanese": "ngemot",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "javanese": "ngarep",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "javanese": "mulang",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "javanese": "minggu",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "javanese": "pungkasan",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "javanese": "marang",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "javanese": "ijo",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "javanese": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "javanese": "cepet",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "javanese": "berkembang",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "javanese": "segara",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "javanese": "anget",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "javanese": "free",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "javanese": "menit",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "javanese": "kuwat",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "javanese": "khusus",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "javanese": "atine",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "javanese": "konco",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "javanese": "cetha",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "javanese": "buntut",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "javanese": "gawé",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "javanese": "kasunyatan",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "javanese": "papan",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "javanese": "krungu",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "javanese": "paling",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "javanese": "jam",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "javanese": "luwih apik",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "javanese": "bener",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "javanese": "sak",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "javanese": "atus",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "javanese": "limang",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "javanese": "elinga",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "javanese": "langkah",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "javanese": "awal",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "javanese": "terus",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "javanese": "kulon",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "javanese": "lemah",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "javanese": "kapentingan",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "javanese": "tekan",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "javanese": "cepet",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "javanese": "kriyo",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "javanese": "sing",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "javanese": "ngrungokake",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "javanese": "enem",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "javanese": "Tabel",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "javanese": "travel",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "javanese": "kurang",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "javanese": "esuk",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "javanese": "sepuluh",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "javanese": "prasaja",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "javanese": "sawetara",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "javanese": "aksara",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "javanese": "menyang",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "javanese": "perang",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "javanese": "lay",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "javanese": "marang",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "javanese": "pola",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "javanese": "alon",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "javanese": "tengah",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "javanese": "tresna",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "javanese": "wong",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "javanese": "dhuwit",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "javanese": "ngawula",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "javanese": "katon",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "javanese": "dalan",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "javanese": "peta",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "javanese": "udan",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "javanese": "aturan",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "javanese": "mrentah",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "javanese": "narik",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "javanese": "kadhemen",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "javanese": "kabar",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "javanese": "swara",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "javanese": "energi",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "javanese": "goleki",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "javanese": "kemungkinan",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "javanese": "amben",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "javanese": "adik",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "javanese": "endhog",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "javanese": "kulo",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "javanese": "sel",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "javanese": "pracaya",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "javanese": "mbok menawa",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "javanese": "Pick",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "javanese": "dadakan",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "javanese": "Count",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "javanese": "kothak",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "javanese": "alesan",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "javanese": "dawa",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "javanese": "makili",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "javanese": "gambar",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "javanese": "subyek",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "javanese": "wilayah",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "javanese": "ukuran",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "javanese": "beda-beda",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "javanese": "dumunung",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "javanese": "nganggo",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "javanese": "bobot",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "javanese": "umum",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "javanese": "Ès",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "javanese": "prakara",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "javanese": "bunder",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "javanese": "pasangan",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "javanese": "kalebu",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "javanese": "dibagi",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "javanese": "syllable",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "javanese": "felt",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "javanese": "grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "javanese": "werni",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "javanese": "durung",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "javanese": "gelombang",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "javanese": "nyelehake",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "javanese": "jantung",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "javanese": "aku",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "javanese": "saiki",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "javanese": "heavy",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "javanese": "tari",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "javanese": "engine",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "javanese": "posisi",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "javanese": "lengen",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "javanese": "sudhut",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "javanese": "sail",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "javanese": "materi",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "javanese": "sekedhik",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "javanese": "alas",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "javanese": "njagong",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "javanese": "lomba",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "javanese": "jendhela",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "javanese": "nyimpen",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "javanese": "panas",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "javanese": "Sepur",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "javanese": "turu",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "javanese": "mbuktekaken",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "javanese": "Lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "javanese": "wentis",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "javanese": "ngleksanani",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "javanese": "tembok",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "javanese": "nyekel",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "javanese": "gunung",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "javanese": "pengin",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "javanese": "langit",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "javanese": "Papan",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "javanese": "bungah",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "javanese": "mangsa",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "javanese": "agangan",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "javanese": "ditulis",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "javanese": "alam bébas",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "javanese": "instrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "javanese": "katahan",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "javanese": "kaca",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "javanese": "suket",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "javanese": "cow",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "javanese": "proyek",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "javanese": "pinggiran",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "javanese": "tandha",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "javanese": "riko",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "javanese": "kepungkur",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "javanese": "alus",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "javanese": "fun",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "javanese": "padhang",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "javanese": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "javanese": "cuaca",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "javanese": "sasi",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "javanese": "yuta",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "javanese": "metokake",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "javanese": "Rampung",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "javanese": "seneng",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "javanese": "Mugi",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "javanese": "kembang",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "javanese": "nglambeni",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "javanese": "aneh",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "javanese": "ical",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "javanese": "perdagangan",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "javanese": "melodi",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "javanese": "trip",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "javanese": "kantor",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "javanese": "nampa",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "javanese": "saurutan",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "javanese": "tutuk",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "javanese": "pas",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "javanese": "simbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "javanese": "mati",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "javanese": "paling",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "javanese": "alangan",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "javanese": "bengok",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "javanese": "kajaba",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "javanese": "wrote",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "javanese": "winih",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "javanese": "Nada",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "javanese": "nggabungake",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "javanese": "suggest",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "javanese": "resik",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "javanese": "break",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "javanese": "Lady",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "javanese": "yard",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "javanese": "munggah",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "javanese": "ala",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "javanese": "jotosan",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "javanese": "lenga",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "javanese": "getih",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "javanese": "demek",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "javanese": "tansaya",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "javanese": "sen",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "javanese": "nyampur",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "javanese": "tim",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "javanese": "kabel",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "javanese": "biaya",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "javanese": "ilang",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "javanese": "coklat",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "javanese": "nyandhang",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "javanese": "Taman",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "javanese": "witjaksono",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "javanese": "dikirim",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "javanese": "milih",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "javanese": "ambruk",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "javanese": "pas",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "javanese": "mili",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "javanese": "padha",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "javanese": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "javanese": "ngumpulake",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "javanese": "nyimpen",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "javanese": "kontrol",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "javanese": "desimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "javanese": "kuping",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "javanese": "liya",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "javanese": "cukup",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "javanese": "nyuwil",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "javanese": "cilik",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "javanese": "tengah",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "javanese": "matèni",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "javanese": "son",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "javanese": "lake",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "javanese": "wayahe",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "javanese": "ukuran",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "javanese": "sora",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "javanese": "spring",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "javanese": "mirsani",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "javanese": "anak",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "javanese": "sakcara",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "javanese": "consonant",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "javanese": "bangsa",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "javanese": "kamus",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "javanese": "susu",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "javanese": "kacepetan",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "javanese": "cara",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "javanese": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "javanese": "mbayar",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "javanese": "umur",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "javanese": "bagean",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "javanese": "sugih",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "javanese": "maya",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "javanese": "surprise",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "javanese": "sepi",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "javanese": "watu",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "javanese": "cilik",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "javanese": "menek",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "javanese": "kelangan",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "javanese": "desain",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "javanese": "miskin",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "javanese": "kathah",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "javanese": "eksprimen",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "javanese": "ngisor",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "javanese": "tombol",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "javanese": "wesi",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "javanese": "single",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "javanese": "kelet",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "javanese": "flat",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "javanese": "puluh",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "javanese": "kulit",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "javanese": "eseman",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "javanese": "crease",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "javanese": "bolongan",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "javanese": "mlumpat",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "javanese": "baby",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "javanese": "wolung",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "javanese": "desa",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "javanese": "ketemu",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "javanese": "oyod",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "javanese": "tuku",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "javanese": "mundhakaken",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "javanese": "ngatasi",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "javanese": "logam",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "javanese": "apa",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "javanese": "push",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "javanese": "pitung",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "javanese": "paragraf",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "javanese": "katelu",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "javanese": "badhe",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "javanese": "ngawontenaken",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "javanese": "rambute",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "javanese": "njlèntrèhaké",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "javanese": "cook",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "javanese": "lantai",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "javanese": "salah siji",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "javanese": "asil",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "javanese": "diobong",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "javanese": "gunung",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "javanese": "aman",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "javanese": "cat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "javanese": "abad",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "javanese": "nimbang",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "javanese": "Tipe",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "javanese": "hukum",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "javanese": "dicokot",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "javanese": "pesisir",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "javanese": "salinan",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "javanese": "tembung",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "javanese": "bisu",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "javanese": "dhuwur",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "javanese": "wedhi",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "javanese": "lemah",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "javanese": "muter",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "javanese": "suhu",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "javanese": "driji",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "javanese": "industri",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "javanese": "Nilai",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "javanese": "perang",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "javanese": "ngapusi",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "javanese": "ngalahake",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "javanese": "nyenengake",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "javanese": "alam",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "javanese": "tampilan",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "javanese": "raos",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "javanese": "ibukutha",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "javanese": "bakal ora",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "javanese": "dhingklik",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "javanese": "bebaya",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "javanese": "woh",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "javanese": "sugih",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "javanese": "nglukis",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "javanese": "prajurit",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "javanese": "proses",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "javanese": "operate",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "javanese": "laku",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "javanese": "kapisah",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "javanese": "angel",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "javanese": "dhokter",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "javanese": "please",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "javanese": "nglindhungi",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "javanese": "noon",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "javanese": "potong",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "javanese": "modern",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "javanese": "unsur",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "javanese": "mejet",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "javanese": "mahasiswa",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "javanese": "sudhut",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "javanese": "katelu",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "javanese": "sumber",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "javanese": "kang",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "javanese": "nemokake",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "javanese": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "javanese": "karakter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "javanese": "serangga",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "javanese": "kejiret",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "javanese": "periode",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "javanese": "nunjukaké",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "javanese": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "javanese": "ngandika",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "javanese": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "javanese": "manungsa",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "javanese": "Sajarah",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "javanese": "efek",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "javanese": "elektrik",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "javanese": "nyana",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "javanese": "balung",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "javanese": "ril",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "javanese": "mbayangno",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "javanese": "nyedhiyani",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "javanese": "setuju",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "javanese": "mangkono",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "javanese": "lanang",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "javanese": "wadon",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "javanese": "kapten",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "javanese": "guess",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "javanese": "perlu",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "javanese": "cetha",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "javanese": "swiwi",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "javanese": "nggawe",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "javanese": "pepadhamu",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "javanese": "wisuh",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "javanese": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "javanese": "mandan",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "javanese": "akeh",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "javanese": "jagung",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "javanese": "mbandhingaké",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "javanese": "geguritan",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "javanese": "senar",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "javanese": "lonceng",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "javanese": "gumantung",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "javanese": "meat",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "javanese": "samubarang kang angel",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "javanese": "tabung",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "javanese": "misuwur",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "javanese": "dollar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "javanese": "stream",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "javanese": "wedi",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "javanese": "ngarsane",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "javanese": "lancip",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "javanese": "triangle",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "javanese": "planet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "javanese": "cepet-cepet",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "javanese": "pangareping",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "javanese": "koloni",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "javanese": "jam",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "javanese": "mine",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "javanese": "dasi",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "javanese": "ketik",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "javanese": "utama",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "javanese": "seger",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "javanese": "search",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "javanese": "ngirim",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "javanese": "kuning",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "javanese": "gun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "javanese": "ngidini",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "javanese": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "javanese": "mati",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "javanese": "titik",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "javanese": "ara-ara samun",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "javanese": "miturut",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "javanese": "saiki",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "javanese": "angkat",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "javanese": "wungu",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "javanese": "teka",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "javanese": "master",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "javanese": "trek",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "javanese": "tiyang sepah",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "javanese": "Shore",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "javanese": "divisi",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "javanese": "sheet",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "javanese": "inti",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "javanese": "sih",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "javanese": "nyambung",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "javanese": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "javanese": "nglampahi",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "javanese": "penghubung",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "javanese": "lemak",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "javanese": "bungah",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "javanese": "asli",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "javanese": "nuduhake",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "javanese": "stasiun",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "javanese": "bapak",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "javanese": "roti",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "javanese": "ngisi daya",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "javanese": "suwene",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "javanese": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "javanese": "nawarake",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "javanese": "babagan",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "javanese": "budhak",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "javanese": "bebek",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "javanese": "cepet",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "javanese": "pasar",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "javanese": "sarjana",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "javanese": "populate",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "javanese": "cah ayu",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "javanese": "dear",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "javanese": "mungsuh",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "javanese": "reply",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "javanese": "ngombe",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "javanese": "kedaden",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "javanese": "support",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "javanese": "wicara",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "javanese": "alam",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "javanese": "sawetara",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "javanese": "uap",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "javanese": "gerakan",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "javanese": "path",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "javanese": "Cairan",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "javanese": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "javanese": "temenan",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "javanese": "Quotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "javanese": "untu",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "javanese": "Nihan",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "javanese": "gulu",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "javanese": "oksigen",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "javanese": "gula",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "javanese": "pati",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "javanese": "cantik",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "javanese": "skill sing",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "javanese": "wanita",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "javanese": "mangsa",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "javanese": "solusi",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "javanese": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "javanese": "salaka",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "javanese": "thank",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "javanese": "cabang",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "javanese": "match",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "javanese": "seselan",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "javanese": "utamané",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "javanese": "anjir",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "javanese": "wedi",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "javanese": "ageng",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "javanese": "adhine",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "javanese": "baja",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "javanese": "ngrembag",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "javanese": "maju",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "javanese": "padha",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "javanese": "Pandhuan",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "javanese": "pengalaman",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "javanese": "skor",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "javanese": "apel",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "javanese": "tuku",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "javanese": "mimpin",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "javanese": "Jarak",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "javanese": "jas",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "javanese": "massa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "javanese": "kertu",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "javanese": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "javanese": "tali",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "javanese": "mlebukake",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "javanese": "menang",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "javanese": "ngimpi",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "javanese": "sore",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "javanese": "kawontenan",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "javanese": "feed",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "javanese": "alat",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "javanese": "gunggung",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "javanese": "dhasar",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "javanese": "mambu",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "javanese": "lembah",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "javanese": "utawa",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "javanese": "pindho",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "javanese": "jog",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "javanese": "terus",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "javanese": "pemblokiran",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "javanese": "grafik",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "javanese": "kupluk",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "javanese": "ngedol",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "javanese": "sukses",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "javanese": "perusahaan",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "javanese": "nyuda",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "javanese": "acara",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "javanese": "tartamtu",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "javanese": "menehi hasil",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "javanese": "nglangi",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "javanese": "term",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "javanese": "ngelawan",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "javanese": "bojo",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "javanese": "spatu",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "javanese": "Pundhak",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "javanese": "panyebaran",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "javanese": "ngatur",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "javanese": "camp",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "javanese": "makna",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "javanese": "katun",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "javanese": "Mijil",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "javanese": "nemtokake",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "javanese": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "javanese": "sangang",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "javanese": "truk",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "javanese": "gangguan",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "javanese": "tingkat",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "javanese": "kasempatan",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "javanese": "klumpukne",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "javanese": "toko",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "javanese": "babagan",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "javanese": "uncalan",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "javanese": "jenenge sing kawentar",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "javanese": "property",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "javanese": "asli",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "javanese": "molekul",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "javanese": "pilih",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "javanese": "salah",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "javanese": "werna abu-abu",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "javanese": "baleni",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "javanese": "mbutuhake",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "javanese": "godhongé amba",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "javanese": "nyiapake",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "javanese": "uyah",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "javanese": "irung",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "javanese": "jamak",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "javanese": "nesu",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "javanese": "pratelan",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "javanese": "bawana",
+        "english": "continent"
+    }
+]

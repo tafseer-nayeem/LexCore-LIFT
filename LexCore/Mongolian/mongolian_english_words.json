@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "mongolian": "гэж",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "mongolian": "би",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "mongolian": "өөрийн",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "mongolian": "гэж",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "mongolian": "тэр",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "mongolian": "байсан",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "mongolian": "нь",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "mongolian": "дээр",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "mongolian": "байна",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "mongolian": "нь",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "mongolian": "тэд",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "mongolian": "байх",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "mongolian": "үед",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "mongolian": "нэг",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "mongolian": "байна",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "mongolian": "энэ нь",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "mongolian": "нь",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "mongolian": "өөр",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "mongolian": "халуун",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "mongolian": "үг",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "mongolian": "харин",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "mongolian": "ямар",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "mongolian": "зарим нь",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "mongolian": "нь",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "mongolian": "энэ нь",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "mongolian": "Хэрэв та",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "mongolian": "буюу",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "mongolian": "байсан",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "mongolian": "олон тоо",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "mongolian": "-ийн",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "mongolian": "нь",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "mongolian": "болон",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "mongolian": "нь",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "mongolian": "нь",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "mongolian": "бид",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "mongolian": "болох",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "mongolian": "гарах",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "mongolian": "бусад",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "mongolian": "байсан",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "mongolian": "нь",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "mongolian": "хийх",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "mongolian": "тэдний",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "mongolian": "цаг",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "mongolian": "Хэрэв",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "mongolian": "нь",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "mongolian": "хэрхэн",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "mongolian": "гэж хэлсэн",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "mongolian": "нь",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "mongolian": "тус бүр",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "mongolian": "хэлэх",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "mongolian": "вэ",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "mongolian": "багц",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "mongolian": "гурван",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "mongolian": "хүсэж байна",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "mongolian": "агаар",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "mongolian": "сайн",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "mongolian": "мөн",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "mongolian": "тоглох",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "mongolian": "жижиг",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "mongolian": "эцсийн",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "mongolian": "тавих",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "mongolian": "Нүүр хуудас",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "mongolian": "уншсан",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "mongolian": "гар",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "mongolian": "порт",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "mongolian": "их хэмжээний",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "mongolian": "ид шид",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "mongolian": "нэмэх",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "mongolian": "тэр ч байтугай",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "mongolian": "газар",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "mongolian": "энд",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "mongolian": "байх ёстой",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "mongolian": "том",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "mongolian": "өндөр",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "mongolian": "зэрэг",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "mongolian": "дагах",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "mongolian": "акт",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "mongolian": "яагаад",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "mongolian": "асуух",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "mongolian": "эрэгтэй",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "mongolian": "өөрчлөлт",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "mongolian": "явав",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "mongolian": "гэрэл",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "mongolian": "төрөл",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "mongolian": "унтраах",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "mongolian": "хэрэгтэй",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "mongolian": "байшин",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "mongolian": "зураг",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "mongolian": "оролдох",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "mongolian": "АНУ-ын",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "mongolian": "дахин",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "mongolian": "мал, амьтны",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "mongolian": "цэг",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "mongolian": "ээж нь",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "mongolian": "дэлхийн",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "mongolian": "ойролцоо",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "mongolian": "барих",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "mongolian": "өөрөө",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "mongolian": "дэлхий",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "mongolian": "аав нь",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "mongolian": "ямар ч",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "mongolian": "шинэ",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "mongolian": "ажил",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "mongolian": "хэсэг",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "mongolian": "барих",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "mongolian": "авах",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "mongolian": "газар",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "mongolian": "хийсэн",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "mongolian": "амьдарч байна",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "mongolian": "хаана",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "mongolian": "дараа",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "mongolian": "буцааж",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "mongolian": "бага",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "mongolian": "нь зөвхөн",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "mongolian": "дугуй",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "mongolian": "хүн",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "mongolian": "жил",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "mongolian": "ирсэн",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "mongolian": "шоу",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "mongolian": "бүх",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "mongolian": "сайн",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "mongolian": "намайг",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "mongolian": "өгөх",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "mongolian": "манай",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "mongolian": "дагуу",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "mongolian": "нэр",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "mongolian": "маш их",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "mongolian": "дамжуулан",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "mongolian": "зүгээр л",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "mongolian": "хэлбэр",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "mongolian": "өгүүлбэр",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "mongolian": "агуу их",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "mongolian": "гэж боддог",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "mongolian": "гэж хэлэх",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "mongolian": "туслах",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "mongolian": "бага",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "mongolian": "мөр нь",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "mongolian": "өөр өөр",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "mongolian": "ээлж",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "mongolian": "шалтгаан нь",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "mongolian": "маш их",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "mongolian": "гэсэн үг",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "mongolian": "өмнө нь",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "mongolian": "алхам",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "mongolian": "эрх",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "mongolian": "хүү",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "mongolian": "хуучин",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "mongolian": "мөн",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "mongolian": "нэг",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "mongolian": "тэр",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "mongolian": "бүх",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "mongolian": "энд",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "mongolian": "үед",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "mongolian": "дээр",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "mongolian": "ашиглах",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "mongolian": "таны",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "mongolian": "арга зам",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "mongolian": "тухай",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "mongolian": "олон",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "mongolian": "дараа нь",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "mongolian": "тэднийг",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "mongolian": "бичих",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "mongolian": "тэр нь",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "mongolian": "шиг",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "mongolian": "тийм",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "mongolian": "эдгээр",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "mongolian": "түүнийг",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "mongolian": "урт",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "mongolian": "хийх",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "mongolian": "зүйл",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "mongolian": "-г үзнэ үү",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "mongolian": "Түүнийг",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "mongolian": "хоёр",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "mongolian": "байна",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "mongolian": "харах",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "mongolian": "дэлгэрэнгүй",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "mongolian": "өдөр",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "mongolian": "болох",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "mongolian": "явах",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "mongolian": "ирэх",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "mongolian": "байсан",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "mongolian": "тоо",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "mongolian": "сонсогдож",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "mongolian": "ямар ч",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "mongolian": "хамгийн их",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "mongolian": "хүн",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "mongolian": "Миний",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "mongolian": "дээр",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "mongolian": "мэдэх",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "mongolian": "ус",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "mongolian": "илүү",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "mongolian": "дуудлага",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "mongolian": "эхний",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "mongolian": "хүн",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "mongolian": "болох",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "mongolian": "доош нь",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "mongolian": "тал",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "mongolian": "байсан",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "mongolian": "яг одоо",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "mongolian": "олох",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "mongolian": "дарга",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "mongolian": "зогсож",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "mongolian": "өөрийн",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "mongolian": "хуудас",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "mongolian": "байх ёстой",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "mongolian": "улс орон",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "mongolian": "олдлоо",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "mongolian": "хариулт нь",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "mongolian": "сургууль",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "mongolian": "ургадаг",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "mongolian": "судалгаа",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "mongolian": "хэвээр",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "mongolian": "сурах",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "mongolian": "ургамал",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "mongolian": "хамгаалах",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "mongolian": "хоол хүнс",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "mongolian": "нар",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "mongolian": "дөрвөн",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "mongolian": "хооронд",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "mongolian": "улсын",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "mongolian": "байлгах",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "mongolian": "нүдний",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "mongolian": "хэзээ ч",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "mongolian": "өнгөрсөн",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "mongolian": "зөвшөөрөх",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "mongolian": "гэж бодсон",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "mongolian": "хот",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "mongolian": "мод",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "mongolian": "гаталж",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "mongolian": "аж ахуй",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "mongolian": "хатуу",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "mongolian": "эхлэл",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "mongolian": "байж болох юм",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "mongolian": "түүх",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "mongolian": "харсан",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "mongolian": "хол",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "mongolian": "далайн",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "mongolian": "зурж",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "mongolian": "зүүн",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "mongolian": "сүүлээр",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "mongolian": "урсгал",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "mongolian": "хийж чадахгүй",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "mongolian": "харин",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "mongolian": "гэж сонгоод",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "mongolian": "ойр",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "mongolian": "шөнө",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "mongolian": "бодит",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "mongolian": "амьдрал",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "mongolian": "хэдэн",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "mongolian": "хойд",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "mongolian": "ном",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "mongolian": "авч явах",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "mongolian": "авч",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "mongolian": "шинжлэх ухаан",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "mongolian": "идэж",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "mongolian": "өрөө",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "mongolian": "найз нь",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "mongolian": "эхэлсэн",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "mongolian": "санаа",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "mongolian": "загас",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "mongolian": "уулын",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "mongolian": "зогсоох",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "mongolian": "нэг удаа",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "mongolian": "үндсэн",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "mongolian": "сонсооч",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "mongolian": "морь",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "mongolian": "тайрах",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "mongolian": "байгаа эсэхийг",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "mongolian": "харах",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "mongolian": "өнгө",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "mongolian": "нүүр",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "mongolian": "мод",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "mongolian": "үндсэн",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "mongolian": "нээлттэй",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "mongolian": "шиг санагддаг",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "mongolian": "хамтдаа",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "mongolian": "дараагийн",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "mongolian": "цагаан",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "mongolian": "хүүхдүүд",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "mongolian": "эхлэх",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "mongolian": "авсан",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "mongolian": "алхах",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "mongolian": "жишээ нь",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "mongolian": "хөнгөвчлөх",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "mongolian": "цаас",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "mongolian": "бүлэг",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "mongolian": "үргэлж",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "mongolian": "дуу хөгжим",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "mongolian": "тэдгээр",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "mongolian": "аль аль нь",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "mongolian": "тэмдэг",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "mongolian": "нь ихэвчлэн",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "mongolian": "бичиг",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "mongolian": "хүртэл",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "mongolian": "милийн",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "mongolian": "голын",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "mongolian": "машины",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "mongolian": "хөл",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "mongolian": "тусламж",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "mongolian": "хоёр дахь",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "mongolian": "хангалттай",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "mongolian": "энгийн",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "mongolian": "охин",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "mongolian": "ердийн",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "mongolian": "залуу",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "mongolian": "бэлэн",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "mongolian": "Дээр дурдсан",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "mongolian": "хэзээ нэгэн цагт",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "mongolian": "улаан",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "mongolian": "жагсаалт",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "mongolian": "Хэдийгээр",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "mongolian": "мэдрэх",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "mongolian": "хэлэлцүүлэг",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "mongolian": "шувуу",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "mongolian": "удахгүй",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "mongolian": "байгууллага",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "mongolian": "нохой",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "mongolian": "гэр бүл",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "mongolian": "шууд",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "mongolian": "загвар",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "mongolian": "орхих",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "mongolian": "дуу",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "mongolian": "хэмжих",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "mongolian": "хаалга",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "mongolian": "бүтээгдэхүүн",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "mongolian": "хар",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "mongolian": "богино",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "mongolian": "тооны нэр",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "mongolian": "анги",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "mongolian": "салхины",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "mongolian": "асуулт",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "mongolian": "болох",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "mongolian": "бүрэн",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "mongolian": "хөлөг онгоц",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "mongolian": "газар",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "mongolian": "тэн хагас нь",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "mongolian": "чулуулгийн",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "mongolian": "зэрэг",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "mongolian": "гал түймэр",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "mongolian": "урд",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "mongolian": "асуудал",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "mongolian": "хэсэг",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "mongolian": "гэж хэлсэн",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "mongolian": "мэдэж байсан",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "mongolian": "өнгөрөх",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "mongolian": "Учир нь",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "mongolian": "дээд",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "mongolian": "бүхэлд нь",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "mongolian": "хаан",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "mongolian": "гудамж,",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "mongolian": "инчийн",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "mongolian": "үржүүлэх",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "mongolian": "юу ч биш",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "mongolian": "Мэдээж",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "mongolian": "байх",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "mongolian": "дугуй",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "mongolian": "бүрэн",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "mongolian": "хүч",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "mongolian": "хөх",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "mongolian": "объект",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "mongolian": "шийдвэр",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "mongolian": "газрын гадаргын",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "mongolian": "гүн гүнзгий",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "mongolian": "сар",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "mongolian": "арал",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "mongolian": "хөл",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "mongolian": "систем",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "mongolian": "завгүй",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "mongolian": "туршилтын",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "mongolian": "бичлэг",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "mongolian": "завь",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "mongolian": "нийтлэг",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "mongolian": "алт",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "mongolian": "аль болох",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "mongolian": "нисэх онгоц",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "mongolian": "Үүний оронд",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "mongolian": "хуурай,",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "mongolian": "гайхдаг",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "mongolian": "инээд",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "mongolian": "мянган",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "mongolian": "өмнө",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "mongolian": "гүйж",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "mongolian": "шалгах",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "mongolian": "тоглоом",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "mongolian": "хэлбэр",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "mongolian": "тэнцэхгүй",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "mongolian": "халуун",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "mongolian": "өнгөрөөх",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "mongolian": "авчирсан",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "mongolian": "дулаан",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "mongolian": "цас",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "mongolian": "дугуй",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "mongolian": "авчрах",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "mongolian": "Хэрэв тийм бол",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "mongolian": "холын",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "mongolian": "бөглөх",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "mongolian": "зүүн",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "mongolian": "будаг",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "mongolian": "хэл",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "mongolian": "дунд",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "mongolian": "нэгж",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "mongolian": "эрчим хүч",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "mongolian": "хот",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "mongolian": "нарийн",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "mongolian": "тодорхой",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "mongolian": "ялаа",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "mongolian": "унах",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "mongolian": "хүргэдэг",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "mongolian": "хашхирах",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "mongolian": "харанхуй",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "mongolian": "машин",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "mongolian": "тэмдэглэл",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "mongolian": "хүлээх",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "mongolian": "төлөвлөгөө",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "mongolian": "зураг",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "mongolian": "од",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "mongolian": "хайрцаг",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "mongolian": "нэр үг",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "mongolian": "талбар",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "mongolian": "Бусад нь",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "mongolian": "зөв",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "mongolian": "боломжтой",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "mongolian": "фунт",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "mongolian": "хийгдсэн",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "mongolian": "гоо сайхан",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "mongolian": "хөтөч",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "mongolian": "зогсов",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "mongolian": "агуулсан",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "mongolian": "нүүр",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "mongolian": "заах",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "mongolian": "долоо хоног",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "mongolian": "эцсийн",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "mongolian": "өгсөн",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "mongolian": "ногоон",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "mongolian": "өө",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "mongolian": "хурдан",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "mongolian": "боловсруулах",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "mongolian": "далай",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "mongolian": "дулаан",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "mongolian": "чөлөөт",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "mongolian": "минут",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "mongolian": "хүчтэй",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "mongolian": "тусгай",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "mongolian": "оюун ухаан",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "mongolian": "ард нь",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "mongolian": "тодорхой",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "mongolian": "сүүл",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "mongolian": "үйлдвэрлэх",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "mongolian": "нь",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "mongolian": "орон зай",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "mongolian": "сонслоо",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "mongolian": "хамгийн сайн",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "mongolian": "цаг",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "mongolian": "сайн",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "mongolian": "үнэн",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "mongolian": "үед",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "mongolian": "зуун",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "mongolian": "таван",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "mongolian": "санаж",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "mongolian": "алхам",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "mongolian": "эрт",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "mongolian": "барих",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "mongolian": "баруун тийш",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "mongolian": "газрын",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "mongolian": "хүү",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "mongolian": "хүрэх",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "mongolian": "хурдан",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "mongolian": "үйл үг",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "mongolian": "дуулах",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "mongolian": "сонсох",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "mongolian": "зургаан",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "mongolian": "хүснэгт",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "mongolian": "аялал жуулчлалын",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "mongolian": "бага",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "mongolian": "өглөө",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "mongolian": "арван",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "mongolian": "энгийн",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "mongolian": "хэд хэдэн",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "mongolian": "эгшиг",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "mongolian": "рүү",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "mongolian": "дайн",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "mongolian": "тавих",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "mongolian": "эсрэг",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "mongolian": "хэв маяг",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "mongolian": "удаан",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "mongolian": "төв",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "mongolian": "хайр",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "mongolian": "хүн",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "mongolian": "мөнгө",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "mongolian": "үйлчлэх",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "mongolian": "гарч ирэх",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "mongolian": "авто зам",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "mongolian": "газрын зураг",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "mongolian": "бороо",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "mongolian": "дүрэм",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "mongolian": "удирдах",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "mongolian": "татах",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "mongolian": "хүйтэн",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "mongolian": "мэдээлэл",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "mongolian": "дуу хоолой",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "mongolian": "эрчим хүчний",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "mongolian": "ан",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "mongolian": "магадлалтай",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "mongolian": "ор",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "mongolian": "ах дүү",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "mongolian": "өндөг",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "mongolian": "явах",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "mongolian": "эсийн",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "mongolian": "гэдэгт итгэдэг",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "mongolian": "магадгүй",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "mongolian": "түүх",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "mongolian": "гэнэт",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "mongolian": "тоо",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "mongolian": "дөрвөлжин",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "mongolian": "шалтгаан нь",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "mongolian": "урт",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "mongolian": "төлөөлөх",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "mongolian": "урлаг",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "mongolian": "хичээл",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "mongolian": "бүс нутаг",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "mongolian": "хэмжээ",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "mongolian": "өөр өөр",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "mongolian": "барагдуулах",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "mongolian": "үг хэлэх",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "mongolian": "жин",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "mongolian": "ерөнхий",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "mongolian": "мөс",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "mongolian": "асуудал",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "mongolian": "тойрог",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "mongolian": "хос",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "mongolian": "оруулах",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "mongolian": "хуваагдал",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "mongolian": "үет",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "mongolian": "эсгий",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "mongolian": "их",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "mongolian": "бөмбөг",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "mongolian": "одоогоор",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "mongolian": "долгионы",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "mongolian": "унагаах",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "mongolian": "зүрхний",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "mongolian": "байна",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "mongolian": "өнөөгийн",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "mongolian": "хүнд",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "mongolian": "бүжгийн",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "mongolian": "хөдөлгүүр",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "mongolian": "албан тушаал",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "mongolian": "гар",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "mongolian": "өргөн",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "mongolian": "онгоцны далбаа",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "mongolian": "материал",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "mongolian": "хэсэг",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "mongolian": "ой",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "mongolian": "суух",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "mongolian": "уралдаан",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "mongolian": "цонх",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "mongolian": "дэлгүүр",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "mongolian": "зуны",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "mongolian": "галт тэрэг",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "mongolian": "унтах",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "mongolian": "нотлох",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "mongolian": "цорын ганц",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "mongolian": "хөлөө",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "mongolian": "дасгал",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "mongolian": "ханын",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "mongolian": "барих",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "mongolian": "холбох",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "mongolian": "хүсвэл",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "mongolian": "тэнгэр",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "mongolian": "ТУЗ-ийн",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "mongolian": "баяр хөөр",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "mongolian": "өвөл",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "mongolian": "орохдоо",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "mongolian": "бичсэн",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "mongolian": "зэрлэг",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "mongolian": "арга хэрэгсэл",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "mongolian": "хадгалах",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "mongolian": "шилэн",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "mongolian": "өвс",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "mongolian": "үнээ",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "mongolian": "ажил",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "mongolian": "зах",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "mongolian": "тэмдэг",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "mongolian": "айлчлал",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "mongolian": "өнгөрсөн",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "mongolian": "зөөлөн",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "mongolian": "хөгжилтэй",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "mongolian": "гэрэл гэгээтэй",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "mongolian": "хий",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "mongolian": "цаг агаар",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "mongolian": "сарын",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "mongolian": "сая",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "mongolian": "үүрэх",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "mongolian": "барианы",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "mongolian": "аз жаргалтай",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "mongolian": "гэдэгт найдаж байна",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "mongolian": "цэцэг",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "mongolian": "хувцаслан",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "mongolian": "хачин",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "mongolian": "илааршсан",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "mongolian": "гадаад худалдааны",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "mongolian": "аялгуу",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "mongolian": "аялал",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "mongolian": "оффис",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "mongolian": "хүлээн авах",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "mongolian": "эгнээ",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "mongolian": "агшин",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "mongolian": "яг",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "mongolian": "тэмдэг",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "mongolian": "үхэх",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "mongolian": "наад зах нь",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "mongolian": "гай",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "mongolian": "орө",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "mongolian": "бусад",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "mongolian": "бичсэн",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "mongolian": "үрийн",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "mongolian": "ая",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "mongolian": "нэгдэхийг",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "mongolian": "санал болгож байна",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "mongolian": "цэвэр",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "mongolian": "завсарлага",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "mongolian": "эмэгтэй",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "mongolian": "талбай",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "mongolian": "босох",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "mongolian": "муу",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "mongolian": "цохилт",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "mongolian": "газрын тос",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "mongolian": "цусны",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "mongolian": "барих",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "mongolian": "өссөн",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "mongolian": "хувь",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "mongolian": "холино",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "mongolian": "баг",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "mongolian": "утас",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "mongolian": "зардал",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "mongolian": "алдагдсан",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "mongolian": "бор",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "mongolian": "өмсөж",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "mongolian": "цэцэрлэг",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "mongolian": "тэнцүү",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "mongolian": "илгээсэн",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "mongolian": "сонгох",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "mongolian": "буурсан",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "mongolian": "таарах",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "mongolian": "урсгал",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "mongolian": "шударга",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "mongolian": "банк",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "mongolian": "цуглуулах,",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "mongolian": "хадгалах",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "mongolian": "хяналтын",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "mongolian": "аравтын",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "mongolian": "чихний",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "mongolian": "өөр",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "mongolian": "яг",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "mongolian": "эвдсэн",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "mongolian": "хэрэг",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "mongolian": "дунд",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "mongolian": "алах",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "mongolian": "хүү",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "mongolian": "нүүр",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "mongolian": "мөч",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "mongolian": "хэмжээний",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "mongolian": "чанга",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "mongolian": "хавар",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "mongolian": "ажиглах",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "mongolian": "хүүхэд",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "mongolian": "шулуун",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "mongolian": "гийгүүлэгч",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "mongolian": "улс орон",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "mongolian": "Ончтой үр дүн",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "mongolian": "сүү",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "mongolian": "хурд",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "mongolian": "арга",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "mongolian": "байгууллага",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "mongolian": "төлөх",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "mongolian": "нас",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "mongolian": "хэсэг",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "mongolian": "хувцас",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "mongolian": "үүл",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "mongolian": "гайхуулах",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "mongolian": "нам гүм",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "mongolian": "чулуу",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "mongolian": "жижигхэн",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "mongolian": "өсөх",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "mongolian": "сэрүүн",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "mongolian": "зураг төсөл",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "mongolian": "ядуу",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "mongolian": "маш их",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "mongolian": "туршилт",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "mongolian": "доод",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "mongolian": "гол",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "mongolian": "төмрийн",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "mongolian": "нэг",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "mongolian": "мод",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "mongolian": "хавтгай",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "mongolian": "хорин",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "mongolian": "арьс",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "mongolian": "инээмсэглэл",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "mongolian": "уртасгахад",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "mongolian": "нүх",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "mongolian": "үсрэх",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "mongolian": "хүүхэд",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "mongolian": "найман",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "mongolian": "тосгон",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "mongolian": "хангасан",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "mongolian": "эх",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "mongolian": "худалдан авах",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "mongolian": "өсөлт",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "mongolian": "шийдвэрлэх",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "mongolian": "металл",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "mongolian": "эсэх",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "mongolian": "түлхэх",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "mongolian": "долоон",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "mongolian": "догол",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "mongolian": "гурав дахь",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "mongolian": "болно",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "mongolian": "зохион байгуулав",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "mongolian": "үс",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "mongolian": "тайлбарлах",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "mongolian": "тогооч",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "mongolian": "шал",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "mongolian": "аль нэг",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "mongolian": "үр дүн",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "mongolian": "шарах",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "mongolian": "толгой",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "mongolian": "аюулгүй",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "mongolian": "муур",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "mongolian": "зууны",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "mongolian": "авч үзэх",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "mongolian": "төрөл",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "mongolian": "хууль",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "mongolian": "хэсэг",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "mongolian": "эрэг",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "mongolian": "хуулбар",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "mongolian": "өгүүлбэр",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "mongolian": "чимээгүй",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "mongolian": "өндөр",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "mongolian": "элс,",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "mongolian": "хөрс",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "mongolian": "өнхрөх",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "mongolian": "температур",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "mongolian": "хуруу",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "mongolian": "аж үйлдвэрийн",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "mongolian": "үнэ цэнэ",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "mongolian": "тэмцэл",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "mongolian": "худал",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "mongolian": "зодож",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "mongolian": "сэтгэл татна",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "mongolian": "байгалийн",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "mongolian": "харах",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "mongolian": "мэдрэмж",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "mongolian": "капитал",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "mongolian": "тийм юм байхгүй",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "mongolian": "дарга",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "mongolian": "аюул",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "mongolian": "жимс",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "mongolian": "баян",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "mongolian": "зузаан",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "mongolian": "цэрэг",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "mongolian": "үйл явц",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "mongolian": "үйл ажиллагаа явуулах",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "mongolian": "практик",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "mongolian": "тус тусад нь",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "mongolian": "хүнд хэцүү",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "mongolian": "эмч,",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "mongolian": "үү",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "mongolian": "хамгаалах,",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "mongolian": "үд",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "mongolian": "газар тариалан",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "mongolian": "орчин үеийн",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "mongolian": "элемент",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "mongolian": "хит",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "mongolian": "оюутан",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "mongolian": "булангийн",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "mongolian": "нам",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "mongolian": "хангамж",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "mongolian": "нь",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "mongolian": "олох",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "mongolian": "бөгж",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "mongolian": "тэмдэгт",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "mongolian": "шавьж",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "mongolian": "татлаа",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "mongolian": "хугацаа",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "mongolian": "харуулж байна",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "mongolian": "радио",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "mongolian": "ярьсан",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "mongolian": "атомын",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "mongolian": "хүний",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "mongolian": "түүх",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "mongolian": "үр нөлөө",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "mongolian": "цахилгаан",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "mongolian": "найдах",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "mongolian": "ясны",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "mongolian": "төмөр замын",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "mongolian": "төсөөлж",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "mongolian": "өгөх",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "mongolian": "санал нэгтэй",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "mongolian": "ийн",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "mongolian": "зөөлөн",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "mongolian": "эмэгтэй",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "mongolian": "ахмад",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "mongolian": "таах",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "mongolian": "шаардлагатай",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "mongolian": "хурц",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "mongolian": "жигүүр",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "mongolian": "бий болгох",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "mongolian": "хөрш",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "mongolian": "угаалгын",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "mongolian": "Бат",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "mongolian": "харин",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "mongolian": "олон хүн",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "mongolian": "эрдэнэ шиш",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "mongolian": "харьцуулах",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "mongolian": "шүлэг",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "mongolian": "мөр",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "mongolian": "хонх",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "mongolian": "хамааралтай",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "mongolian": "мах",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "mongolian": "урэх",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "mongolian": "хоолой",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "mongolian": "алдартай",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "mongolian": "доллар",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "mongolian": "гол",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "mongolian": "айдас",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "mongolian": "нүдний хараа",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "mongolian": "нимгэн",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "mongolian": "гурвалжин",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "mongolian": "гариг",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "mongolian": "яарах",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "mongolian": "ерөнхий",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "mongolian": "колони",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "mongolian": "цаг",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "mongolian": "уул уурхайн",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "mongolian": "зангиа",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "mongolian": "оруул",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "mongolian": "гол",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "mongolian": "шинэ",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "mongolian": "хайлт",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "mongolian": "илгээх",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "mongolian": "шар",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "mongolian": "буу",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "mongolian": "боломж олгох",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "mongolian": "хэвлэх",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "mongolian": "нас барсан",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "mongolian": "спот",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "mongolian": "цөлийн",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "mongolian": "нэхэмжлэл",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "mongolian": "одоогийн",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "mongolian": "өргөгч",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "mongolian": "өссөн",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "mongolian": "ирэх",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "mongolian": "мастер",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "mongolian": "зам",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "mongolian": "эцэг, эх",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "mongolian": "эрэг",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "mongolian": "хэлтэс",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "mongolian": "хуудас",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "mongolian": "бодис",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "mongolian": "хайр",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "mongolian": "холбох",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "mongolian": "дараах",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "mongolian": "зарцуулах",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "mongolian": "хөвч",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "mongolian": "өөх",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "mongolian": "баяртай",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "mongolian": "эх",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "mongolian": "эзлэх хувь",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "mongolian": "газар",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "mongolian": "аав",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "mongolian": "талх",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "mongolian": "үнэ",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "mongolian": "зөв",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "mongolian": "бар",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "mongolian": "санал болгох",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "mongolian": "хэсэг",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "mongolian": "боол",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "mongolian": "нугас",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "mongolian": "шуурхай",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "mongolian": "зах зээлийн",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "mongolian": "зэрэг",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "mongolian": "нутагшуулах",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "mongolian": "дэгдээхэйн",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "mongolian": "хайрт",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "mongolian": "дайсан",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "mongolian": "хариулах",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "mongolian": "ундаа",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "mongolian": "тохиолддог",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "mongolian": "дэмжлэг үзүүлэх",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "mongolian": "хэл яриа",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "mongolian": "мөн чанар",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "mongolian": "хүрээ",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "mongolian": "уурын",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "mongolian": "хөдөлгөөн",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "mongolian": "зам",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "mongolian": "шингэн",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "mongolian": "гуалин",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "mongolian": "гэсэн үг",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "mongolian": "коэффицентийг",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "mongolian": "шүд",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "mongolian": "бүрхүүл",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "mongolian": "хүзүү",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "mongolian": "хүчилтөрөгчийн",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "mongolian": "элсэн чихэр,",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "mongolian": "үхэл",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "mongolian": "нэлээн",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "mongolian": "ур чадвар",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "mongolian": "эмэгтэйчүүд",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "mongolian": "улирал",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "mongolian": "Үүний шийдэл нь",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "mongolian": "соронз",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "mongolian": "мөнгөн",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "mongolian": "талархлын",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "mongolian": "салбар",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "mongolian": "Хүсч байгаа эд зүйлс",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "mongolian": "дагавар",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "mongolian": "ялангуяа",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "mongolian": "инжрийн",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "mongolian": "айдаг",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "mongolian": "асар их",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "mongolian": "эгч",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "mongolian": "ган",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "mongolian": "хэлэлцэх",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "mongolian": "урагш",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "mongolian": "ижил төстэй",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "mongolian": "чиглүүлэх",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "mongolian": "туршлага",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "mongolian": "оноо",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "mongolian": "алим",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "mongolian": "худалдан авсан",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "mongolian": "удирдуулсан",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "mongolian": "давирхай",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "mongolian": "цув",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "mongolian": "олон нийтийн",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "mongolian": "карт",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "mongolian": "хамтлаг",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "mongolian": "олс",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "mongolian": "хуудас",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "mongolian": "хожил",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "mongolian": "мөрөөдөж",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "mongolian": "орой",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "mongolian": "нөхцөл байдал",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "mongolian": "малын тэжээл",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "mongolian": "арга хэрэгсэл",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "mongolian": "нийт",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "mongolian": "үндсэн",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "mongolian": "үнэр",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "mongolian": "хөндий",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "mongolian": "ч",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "mongolian": "давхар",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "mongolian": "суудал",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "mongolian": "үргэлжлүүлэх",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "mongolian": "блок",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "mongolian": "зураг",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "mongolian": "малгай",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "mongolian": "борлуулах",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "mongolian": "амжилт",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "mongolian": "компани нь",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "mongolian": "хасах",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "mongolian": "үйл явдал",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "mongolian": "ялангуяа",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "mongolian": "хэмжээ",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "mongolian": "усанд сэлж",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "mongolian": "цаг",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "mongolian": "эсрэг",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "mongolian": "эхнэр",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "mongolian": "гутал",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "mongolian": "мөрөн",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "mongolian": "тархах",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "mongolian": "зохион байгуулах",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "mongolian": "бааз",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "mongolian": "зохион бүтээх",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "mongolian": "хөвөн",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "mongolian": "төрөлхийн",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "mongolian": "тодорхойлох",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "mongolian": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "mongolian": "есөн",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "mongolian": "ачааны машин",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "mongolian": "дуу чимээ",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "mongolian": "түвшин",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "mongolian": "боломж",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "mongolian": "цуглуулах",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "mongolian": "дэлгүүр",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "mongolian": "сунгах",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "mongolian": "хаях",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "mongolian": "гэрэл",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "mongolian": "үл хөдлөх хөрөнгийн",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "mongolian": "багана",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "mongolian": "молекул",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "mongolian": "гэж сонгоод",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "mongolian": "буруу",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "mongolian": "саарал",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "mongolian": "давтан",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "mongolian": "шаардлагатай",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "mongolian": "өргөн",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "mongolian": "бэлтгэх",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "mongolian": "давс",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "mongolian": "хамар",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "mongolian": "олон тооны",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "mongolian": "уур хилэн",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "mongolian": "нэхэмжлэл",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "mongolian": "тив",
+        "english": "continent"
+    }
+]

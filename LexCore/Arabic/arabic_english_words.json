@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "arabic": "كما",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "arabic": "أنا",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "arabic": "له",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "arabic": "أن",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "arabic": "هو",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "arabic": "كان",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "arabic": "إلى",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "arabic": "في",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "arabic": "هي",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "arabic": "مع",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "arabic": "هم",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "arabic": "يكون",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "arabic": "في",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "arabic": "واحد",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "arabic": "ديك",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "arabic": "هذا",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "arabic": "من",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "arabic": "بواسطة",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "arabic": "حار",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "arabic": "كلمة",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "arabic": "لكن",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "arabic": "ما",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "arabic": "بعض",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "arabic": "هو",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "arabic": "هو",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "arabic": "أنت",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "arabic": "أو",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "arabic": "كان",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "arabic": "و",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "arabic": "من",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "arabic": "إلى",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "arabic": "و",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "arabic": "و",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "arabic": "في",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "arabic": "نحن",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "arabic": "علبة",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "arabic": "خارج",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "arabic": "البعض",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "arabic": "و",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "arabic": "التي",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "arabic": "القيام",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "arabic": "من",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "arabic": "الوقت",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "arabic": "إذا",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "arabic": "سوف",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "arabic": "كيف",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "arabic": "قال",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "arabic": "و",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "arabic": "كل",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "arabic": "أقول",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "arabic": "لا",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "arabic": "مجموعة",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "arabic": "ثلاثة",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "arabic": "تريد",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "arabic": "هواء",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "arabic": "جيد",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "arabic": "أيضا",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "arabic": "لعب",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "arabic": "صغير",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "arabic": "نهاية",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "arabic": "وضع",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "arabic": "المنزل",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "arabic": "قرأ",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "arabic": "يد",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "arabic": "ميناء",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "arabic": "كبير",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "arabic": "تهجى",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "arabic": "إضافة",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "arabic": "حتى",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "arabic": "الأرض",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "arabic": "هنا",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "arabic": "يجب",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "arabic": "كبير",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "arabic": "ارتفاع",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "arabic": "مثل",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "arabic": "تابع",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "arabic": "فعل",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "arabic": "لماذا",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "arabic": "تطلب",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "arabic": "الرجال",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "arabic": "تغيير",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "arabic": "ذهب",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "arabic": "ضوء",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "arabic": "نوع",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "arabic": "بعيدا",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "arabic": "تحتاج",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "arabic": "منزل",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "arabic": "صور",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "arabic": "محاولة",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "arabic": "لنا",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "arabic": "مرة أخرى",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "arabic": "الحيوان",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "arabic": "نقطة",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "arabic": "أم",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "arabic": "العالم",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "arabic": "قرب",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "arabic": "بناء",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "arabic": "النفس",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "arabic": "أرض",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "arabic": "الأب",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "arabic": "أي",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "arabic": "جديدة",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "arabic": "العمل",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "arabic": "جزء",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "arabic": "أخذ",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "arabic": "الحصول على",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "arabic": "مكان",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "arabic": "مصنوع",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "arabic": "حي",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "arabic": "حيث",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "arabic": "بعد",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "arabic": "ظهر",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "arabic": "القليل",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "arabic": "فقط",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "arabic": "جولة",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "arabic": "رجل",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "arabic": "عام",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "arabic": "جاء",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "arabic": "المعرض",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "arabic": "كل",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "arabic": "جيد",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "arabic": "أنا",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "arabic": "منح",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "arabic": "لدينا",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "arabic": "تحت",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "arabic": "اسم",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "arabic": "جدا",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "arabic": "من خلال",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "arabic": "فقط",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "arabic": "شكل",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "arabic": "عقوبة",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "arabic": "عظيم",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "arabic": "اعتقد",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "arabic": "قول",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "arabic": "مساعدة",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "arabic": "منخفض",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "arabic": "خط",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "arabic": "اختلف",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "arabic": "منعطف",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "arabic": "السبب",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "arabic": "كثيرا",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "arabic": "متوسط",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "arabic": "قبل",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "arabic": "خطوة",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "arabic": "الحق",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "arabic": "صبي",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "arabic": "قديم",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "arabic": "أيضا",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "arabic": "نفسه",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "arabic": "هي",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "arabic": "كل",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "arabic": "هناك",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "arabic": "عندما",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "arabic": "فوق",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "arabic": "استخدام",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "arabic": "ك",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "arabic": "طريق",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "arabic": "حول",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "arabic": "كثير",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "arabic": "ثم",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "arabic": "هم",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "arabic": "إرسال",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "arabic": "أراد",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "arabic": "مثل",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "arabic": "هكذا",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "arabic": "هؤلاء",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "arabic": "لها",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "arabic": "طويل",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "arabic": "جعل",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "arabic": "شيء",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "arabic": "شاهد",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "arabic": "له",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "arabic": "اثنين",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "arabic": "لديه",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "arabic": "بحث",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "arabic": "أكثر",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "arabic": "يوم",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "arabic": "يمكن",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "arabic": "تذهب",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "arabic": "جاء",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "arabic": "لم",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "arabic": "عدد",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "arabic": "صوت",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "arabic": "لا",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "arabic": "أكثر",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "arabic": "الناس",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "arabic": "لي",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "arabic": "على",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "arabic": "تعرف",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "arabic": "ماء",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "arabic": "من",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "arabic": "دعوة",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "arabic": "الأول",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "arabic": "الذي",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "arabic": "قد",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "arabic": "إلى",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "arabic": "الجانب",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "arabic": "كان",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "arabic": "الآن",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "arabic": "اكتشاف",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "arabic": "رئيس",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "arabic": "الوقوف",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "arabic": "الخاصة",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "arabic": "الصفحة",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "arabic": "ينبغي",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "arabic": "بلد",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "arabic": "أسس",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "arabic": "الجواب",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "arabic": "المدرسة",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "arabic": "تنمو",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "arabic": "دراسة",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "arabic": "لا يزال",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "arabic": "تعلم",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "arabic": "مصنع",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "arabic": "غطاء",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "arabic": "غذاء",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "arabic": "شمس",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "arabic": "أربعة",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "arabic": "بين",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "arabic": "دولة",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "arabic": "احتفظ",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "arabic": "العين",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "arabic": "أبدا",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "arabic": "آخر",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "arabic": "سمح",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "arabic": "يعتقد",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "arabic": "المدينة",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "arabic": "شجرة",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "arabic": "عبور",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "arabic": "مزرعة",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "arabic": "شاق",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "arabic": "بداية",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "arabic": "قد",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "arabic": "قصة",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "arabic": "منشار",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "arabic": "الآن",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "arabic": "بحر",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "arabic": "رسم",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "arabic": "غادر",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "arabic": "متأخر",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "arabic": "تشغيل",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "arabic": "لا",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "arabic": "في حين",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "arabic": "الصحافة",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "arabic": "قريب",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "arabic": "الليل",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "arabic": "حقيقية",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "arabic": "حياة",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "arabic": "قليل",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "arabic": "شمال",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "arabic": "كتاب",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "arabic": "حمل",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "arabic": "استغرق",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "arabic": "علم",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "arabic": "أكل",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "arabic": "غرفة",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "arabic": "صديق",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "arabic": "بدأ",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "arabic": "فكرة",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "arabic": "سمك",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "arabic": "الجبل",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "arabic": "توقف",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "arabic": "مرة واحدة",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "arabic": "قاعدة",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "arabic": "سمع",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "arabic": "الحصان",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "arabic": "قطع",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "arabic": "بالتأكيد",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "arabic": "راقب",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "arabic": "لون",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "arabic": "وجه",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "arabic": "الخشب",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "arabic": "رئيسي",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "arabic": "مفتوحة",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "arabic": "يبدو",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "arabic": "معا",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "arabic": "المقبل",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "arabic": "أبيض",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "arabic": "الأطفال",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "arabic": "بدأ",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "arabic": "حصلت",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "arabic": "سير",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "arabic": "مثال",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "arabic": "سهولة",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "arabic": "ورق",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "arabic": "مجموعة",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "arabic": "دائما",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "arabic": "الموسيقى",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "arabic": "تلك",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "arabic": "كلا",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "arabic": "علامة",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "arabic": "غالبا",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "arabic": "الرسالة",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "arabic": "حتى",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "arabic": "ميل",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "arabic": "النهر",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "arabic": "سيارة",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "arabic": "قدم",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "arabic": "الرعاية",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "arabic": "ثان",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "arabic": "بما فيه الكفاية",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "arabic": "سهل",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "arabic": "فتاة",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "arabic": "معتاد",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "arabic": "الشباب",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "arabic": "جاهزة",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "arabic": "فوق",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "arabic": "أبدا",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "arabic": "أحمر",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "arabic": "قائمة",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "arabic": "على الرغم من",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "arabic": "إحساس",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "arabic": "الحديث",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "arabic": "طائر",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "arabic": "قريبا",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "arabic": "هيئة",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "arabic": "الكلب",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "arabic": "عائلة",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "arabic": "مباشر",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "arabic": "أربك",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "arabic": "ترك",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "arabic": "أغنية",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "arabic": "قياس",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "arabic": "باب",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "arabic": "نتاج",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "arabic": "أسود",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "arabic": "قصير",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "arabic": "الأرقام",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "arabic": "الفئة",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "arabic": "الرياح",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "arabic": "السؤال",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "arabic": "يحدث",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "arabic": "كاملة",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "arabic": "سفينة",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "arabic": "منطقة",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "arabic": "نصف",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "arabic": "صخرة",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "arabic": "النظام",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "arabic": "النار",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "arabic": "الجنوب",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "arabic": "مشكلة",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "arabic": "قطعة",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "arabic": "قال",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "arabic": "عرف",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "arabic": "تمر",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "arabic": "منذ",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "arabic": "أعلى",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "arabic": "ككل",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "arabic": "ملك",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "arabic": "شارع",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "arabic": "بوصة",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "arabic": "مضاعفة",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "arabic": "لا شيء",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "arabic": "بالطبع",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "arabic": "إقامة",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "arabic": "عجلة",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "arabic": "كامل",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "arabic": "قوة",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "arabic": "الأزرق",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "arabic": "موضوع",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "arabic": "تقرر",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "arabic": "سطح",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "arabic": "عميق",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "arabic": "ضوء القمر",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "arabic": "الجزيرة",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "arabic": "القدم",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "arabic": "نظام",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "arabic": "مشغول",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "arabic": "اختبار",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "arabic": "سجل",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "arabic": "قارب",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "arabic": "مشترك",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "arabic": "الذهب",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "arabic": "ممكن",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "arabic": "طائرة",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "arabic": "بدلا",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "arabic": "جاف",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "arabic": "عجب",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "arabic": "الضحك",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "arabic": "ألف",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "arabic": "منذ",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "arabic": "ركض",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "arabic": "تحقق",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "arabic": "لعبة",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "arabic": "شكل",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "arabic": "مساواة",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "arabic": "حار",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "arabic": "ملكة جمال",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "arabic": "جلبت",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "arabic": "حرارة",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "arabic": "ثلج",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "arabic": "إطار العجلة",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "arabic": "جلب",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "arabic": "نعم",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "arabic": "بعيد",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "arabic": "شغل",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "arabic": "الشرق",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "arabic": "الطلاء",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "arabic": "اللغة",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "arabic": "بين",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "arabic": "وحدة",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "arabic": "قوة",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "arabic": "مدينة",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "arabic": "غرامة",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "arabic": "معين",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "arabic": "يطير",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "arabic": "سقط",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "arabic": "قيادة",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "arabic": "صرخة",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "arabic": "مظلم",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "arabic": "آلة",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "arabic": "مذكرة",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "arabic": "انتظر",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "arabic": "خطة",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "arabic": "الرقم",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "arabic": "نجمة",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "arabic": "صندوق",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "arabic": "إسم",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "arabic": "الحقل",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "arabic": "بقية",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "arabic": "صحيح",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "arabic": "قادرة",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "arabic": "الجنيه",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "arabic": "منجز",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "arabic": "الجمال",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "arabic": "محرك",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "arabic": "وقفت",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "arabic": "تحتوي على",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "arabic": "الجبهة",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "arabic": "تعليم",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "arabic": "أسبوع",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "arabic": "نهائي",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "arabic": "أعطى",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "arabic": "الأخضر",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "arabic": "يا",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "arabic": "سريع",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "arabic": "تطوير",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "arabic": "المحيط",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "arabic": "الحارة",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "arabic": "حر",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "arabic": "دقيقة",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "arabic": "قوي",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "arabic": "خاص",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "arabic": "عقل",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "arabic": "خلف",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "arabic": "واضح",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "arabic": "ذيل",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "arabic": "إنتاج",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "arabic": "حقيقة",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "arabic": "الفضاء",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "arabic": "سمعت",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "arabic": "أفضل",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "arabic": "ساعة",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "arabic": "أفضل",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "arabic": "صحيح",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "arabic": "خلال",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "arabic": "مائة",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "arabic": "خمسة",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "arabic": "تذكر",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "arabic": "خطوة",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "arabic": "في وقت مبكر",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "arabic": "عقد",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "arabic": "غرب",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "arabic": "أرض",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "arabic": "مصلحة",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "arabic": "الوصول",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "arabic": "بسرعة",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "arabic": "الفعل",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "arabic": "الغناء",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "arabic": "استمع",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "arabic": "ستة",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "arabic": "الجدول",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "arabic": "السفر",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "arabic": "أقل",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "arabic": "الصباح",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "arabic": "عشرة",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "arabic": "بسيطة",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "arabic": "عدة",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "arabic": "حرف لين",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "arabic": "نحو",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "arabic": "حرب",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "arabic": "وضع",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "arabic": "ضد",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "arabic": "نمط",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "arabic": "بطيئة",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "arabic": "مركز",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "arabic": "الحب",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "arabic": "شخص",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "arabic": "المال",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "arabic": "خدمة",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "arabic": "تظهر",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "arabic": "طريق",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "arabic": "خريطة",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "arabic": "مطر",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "arabic": "حكم",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "arabic": "الحكم",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "arabic": "سحب",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "arabic": "بارد",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "arabic": "إشعار",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "arabic": "صوت",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "arabic": "الطاقة",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "arabic": "مطاردة",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "arabic": "محتمل",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "arabic": "قاع",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "arabic": "شقيق",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "arabic": "البيض",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "arabic": "ركوب",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "arabic": "خلية",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "arabic": "اعتقد",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "arabic": "ربما",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "arabic": "اختيار",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "arabic": "مفاجئ",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "arabic": "عد",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "arabic": "مربع",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "arabic": "سبب",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "arabic": "طول",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "arabic": "تمثيل",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "arabic": "فن",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "arabic": "الموضوع",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "arabic": "منطقة",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "arabic": "حجم",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "arabic": "تختلف",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "arabic": "حل",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "arabic": "الكلام",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "arabic": "الوزن",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "arabic": "عام",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "arabic": "الجليد",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "arabic": "مسألة",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "arabic": "دائرة",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "arabic": "زوج",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "arabic": "تضمن",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "arabic": "الفجوة",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "arabic": "مقطع لفظي",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "arabic": "شعر",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "arabic": "الكبرى",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "arabic": "كرة",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "arabic": "بعد",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "arabic": "موجة",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "arabic": "إسقاط",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "arabic": "قلب",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "arabic": "صباحا",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "arabic": "الحاضر",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "arabic": "ثقيلة",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "arabic": "رقص",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "arabic": "محرك",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "arabic": "موقف",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "arabic": "الذراع",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "arabic": "واسع",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "arabic": "الشراع",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "arabic": "مادة",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "arabic": "جزء",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "arabic": "الغابات",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "arabic": "الجلوس",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "arabic": "سباق",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "arabic": "نافذة",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "arabic": "متجر",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "arabic": "الصيف",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "arabic": "قطار",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "arabic": "نوم",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "arabic": "إثبات",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "arabic": "وحيد",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "arabic": "الساق",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "arabic": "ممارسة",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "arabic": "جدار",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "arabic": "مزلاج",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "arabic": "جبل",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "arabic": "رغب",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "arabic": "سماء",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "arabic": "مجلس الإدارة",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "arabic": "الفرح",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "arabic": "شتاء",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "arabic": "السبت",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "arabic": "مكتوبة",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "arabic": "بري",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "arabic": "أداة",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "arabic": "أبقى",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "arabic": "زجاج",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "arabic": "العشب",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "arabic": "بقرة",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "arabic": "العمل",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "arabic": "حافة",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "arabic": "علامة",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "arabic": "زيارة",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "arabic": "الماضي",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "arabic": "لينة",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "arabic": "مرح",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "arabic": "مشرق",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "arabic": "الغاز",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "arabic": "الطقس",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "arabic": "شهر",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "arabic": "مليون",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "arabic": "تحمل",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "arabic": "نهاية",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "arabic": "سعيدة",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "arabic": "نأمل",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "arabic": "زهرة",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "arabic": "كسا",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "arabic": "غريب",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "arabic": "ذهب",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "arabic": "تجارة",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "arabic": "لحن",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "arabic": "رحلة",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "arabic": "مكتب",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "arabic": "تلقي",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "arabic": "الصف",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "arabic": "فم",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "arabic": "بالضبط",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "arabic": "رمز",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "arabic": "مات",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "arabic": "الأقل",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "arabic": "مشكلة",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "arabic": "صيحة",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "arabic": "إلا",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "arabic": "كتب",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "arabic": "بذرة",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "arabic": "نغمة",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "arabic": "انضمام",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "arabic": "اقترح",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "arabic": "نظيف",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "arabic": "استراحة",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "arabic": "سيدة",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "arabic": "ساحة",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "arabic": "الارتفاع",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "arabic": "سيئة",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "arabic": "ضربة",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "arabic": "زيت",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "arabic": "الدم",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "arabic": "لمس",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "arabic": "نما",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "arabic": "المائة",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "arabic": "مزيج",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "arabic": "فريق",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "arabic": "سلك",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "arabic": "التكلفة",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "arabic": "فقدت",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "arabic": "أسمر",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "arabic": "ارتداء",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "arabic": "حديقة",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "arabic": "متساو",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "arabic": "أرسلت",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "arabic": "اختيار",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "arabic": "سقط",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "arabic": "تناسب",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "arabic": "تدفق",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "arabic": "عادل",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "arabic": "البنك",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "arabic": "جمع",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "arabic": "حفظ",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "arabic": "السيطرة",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "arabic": "العشري",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "arabic": "إذن",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "arabic": "آخر",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "arabic": "تماما",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "arabic": "حطم",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "arabic": "حالة",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "arabic": "وسط",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "arabic": "قتل",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "arabic": "ابن",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "arabic": "بحيرة",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "arabic": "لحظة",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "arabic": "على نطاق و",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "arabic": "بصوت عال",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "arabic": "الربيع",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "arabic": "رصد",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "arabic": "طفل",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "arabic": "مباشرة",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "arabic": "متوافق",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "arabic": "الأمة",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "arabic": "قاموس",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "arabic": "حليب",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "arabic": "السرعة",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "arabic": "طريقة",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "arabic": "عضو",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "arabic": "دفع",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "arabic": "العمر",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "arabic": "القسم",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "arabic": "فستان",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "arabic": "سحابة",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "arabic": "مفاجأة",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "arabic": "هادئ",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "arabic": "حجر",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "arabic": "صغير",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "arabic": "تسلق",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "arabic": "بارد",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "arabic": "تصميم",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "arabic": "فقير",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "arabic": "الكثير",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "arabic": "تجربة",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "arabic": "أسفل",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "arabic": "مفتاح",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "arabic": "حديد",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "arabic": "احد",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "arabic": "عصا",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "arabic": "شقة",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "arabic": "عشرون",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "arabic": "الجلد",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "arabic": "الابتسامة",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "arabic": "تجعد",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "arabic": "حفرة",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "arabic": "القفزة",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "arabic": "طفل",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "arabic": "ثمانية",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "arabic": "قرية",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "arabic": "تلبية",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "arabic": "الجذر",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "arabic": "شراء",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "arabic": "رفع",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "arabic": "حل",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "arabic": "المعادن",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "arabic": "سواء",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "arabic": "دفع",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "arabic": "سبعة",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "arabic": "فقرة",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "arabic": "الثالث",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "arabic": "يجب",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "arabic": "عقدت",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "arabic": "الشعر",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "arabic": "وصف",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "arabic": "طبخ",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "arabic": "الطابق",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "arabic": "كل",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "arabic": "نتيجة",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "arabic": "حرق",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "arabic": "التل",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "arabic": "آمنة",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "arabic": "القط",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "arabic": "القرن",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "arabic": "النظر",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "arabic": "نوع",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "arabic": "القانون",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "arabic": "لقمة",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "arabic": "الساحل",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "arabic": "نسخة",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "arabic": "العبارة",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "arabic": "الصمت",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "arabic": "طويل",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "arabic": "رمل",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "arabic": "التربة",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "arabic": "لفة",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "arabic": "درجة الحرارة",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "arabic": "إصبع",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "arabic": "صناعة",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "arabic": "قيمة",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "arabic": "المعركة",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "arabic": "كذبة",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "arabic": "فوز",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "arabic": "أثار",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "arabic": "طبيعي",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "arabic": "رأي",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "arabic": "المعنى",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "arabic": "العاصمة",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "arabic": "سوف لا",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "arabic": "كرسي",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "arabic": "خطر",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "arabic": "الفاكهة",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "arabic": "غني",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "arabic": "سميك",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "arabic": "جندي",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "arabic": "عملية",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "arabic": "العمل",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "arabic": "ممارسة",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "arabic": "منفصلة",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "arabic": "الصعب",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "arabic": "الطبيب",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "arabic": "الرجاء",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "arabic": "حماية",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "arabic": "ظهرا",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "arabic": "محصول",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "arabic": "الحديث",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "arabic": "عنصر",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "arabic": "ضرب",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "arabic": "طالب",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "arabic": "ركن",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "arabic": "حزب",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "arabic": "تزويد",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "arabic": "الذي",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "arabic": "حدد",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "arabic": "عصابة",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "arabic": "حرف",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "arabic": "الحشرة",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "arabic": "اشتعلت",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "arabic": "فترة",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "arabic": "تشير",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "arabic": "راديو",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "arabic": "وتحدث",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "arabic": "ذرة",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "arabic": "بشري",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "arabic": "التاريخ",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "arabic": "تأثير",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "arabic": "كهربائي",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "arabic": "توقع",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "arabic": "العظام",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "arabic": "سكة حديدية",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "arabic": "تخيل",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "arabic": "توفير",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "arabic": "توافق",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "arabic": "وبالتالي",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "arabic": "لطيف",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "arabic": "امرأة",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "arabic": "نقيب",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "arabic": "تخمين",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "arabic": "الضرورة",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "arabic": "حاد",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "arabic": "جناح",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "arabic": "خلق",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "arabic": "الجيران",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "arabic": "غسل",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "arabic": "خفاش",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "arabic": "بالأحرى",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "arabic": "الحشد",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "arabic": "الذرة",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "arabic": "مقارنة",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "arabic": "قصيدة",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "arabic": "سلسلة",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "arabic": "جرس",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "arabic": "تعتمد",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "arabic": "اللحوم",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "arabic": "فرك",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "arabic": "أنبوب",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "arabic": "الشهيرة",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "arabic": "الدولار",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "arabic": "تيار",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "arabic": "خوف",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "arabic": "مشهد",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "arabic": "رقيق",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "arabic": "مثلث",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "arabic": "كوكب",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "arabic": "عجل",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "arabic": "رئيس",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "arabic": "مستعمرة",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "arabic": "على مدار الساعة",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "arabic": "منجم",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "arabic": "ربطة عنق",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "arabic": "دخول",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "arabic": "الرئيسية",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "arabic": "جديدة",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "arabic": "البحث",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "arabic": "إرسال",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "arabic": "الأصفر",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "arabic": "بندقية",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "arabic": "السماح",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "arabic": "طباعة",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "arabic": "ميت",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "arabic": "بقعة",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "arabic": "صحراء",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "arabic": "دعوى",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "arabic": "التيار",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "arabic": "رفع",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "arabic": "ارتفع",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "arabic": "وصول",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "arabic": "سيد",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "arabic": "المسار",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "arabic": "الأم",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "arabic": "الشاطئ",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "arabic": "تقسيم",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "arabic": "ورقة",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "arabic": "مادة",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "arabic": "صالح",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "arabic": "اتصال",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "arabic": "آخر",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "arabic": "أنفق",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "arabic": "وتر",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "arabic": "دهن",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "arabic": "سعيد",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "arabic": "الأصلي",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "arabic": "حصة",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "arabic": "محطة",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "arabic": "أب",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "arabic": "الخبز",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "arabic": "تهمة",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "arabic": "السليم",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "arabic": "شريط",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "arabic": "العرض",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "arabic": "قطاع",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "arabic": "الرقيق",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "arabic": "بط",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "arabic": "لحظة",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "arabic": "سوق",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "arabic": "درجة",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "arabic": "أهل",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "arabic": "كتكوت",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "arabic": "عزيزتي",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "arabic": "العدو",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "arabic": "الرد",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "arabic": "شراب",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "arabic": "تحدث",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "arabic": "دعم",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "arabic": "خطاب",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "arabic": "الطبيعة",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "arabic": "مجموعة",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "arabic": "البخار",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "arabic": "الحركة",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "arabic": "مسار",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "arabic": "السائل",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "arabic": "تسجيل",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "arabic": "مقصود",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "arabic": "حاصل",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "arabic": "أسنان",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "arabic": "قذيفة",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "arabic": "الرقبة",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "arabic": "الأكسجين",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "arabic": "السكر",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "arabic": "الموت",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "arabic": "جميل",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "arabic": "مهارة",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "arabic": "النساء",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "arabic": "الموسم",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "arabic": "حل",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "arabic": "مغناطيس",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "arabic": "فضة",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "arabic": "شكرا",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "arabic": "فرع",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "arabic": "مباراة",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "arabic": "لاحقة",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "arabic": "خاصة",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "arabic": "تين",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "arabic": "خائف",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "arabic": "ضخم",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "arabic": "شقيقة",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "arabic": "الصلب",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "arabic": "بحث",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "arabic": "إلى الأمام",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "arabic": "مماثل",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "arabic": "توجيه",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "arabic": "التجربة",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "arabic": "النتيجة",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "arabic": "تفاحة",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "arabic": "اشترى",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "arabic": "أدى",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "arabic": "رمية",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "arabic": "معطف",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "arabic": "كتلة",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "arabic": "بطاقة",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "arabic": "فرقة",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "arabic": "حبل",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "arabic": "انزلاق",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "arabic": "الفوز",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "arabic": "حلم",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "arabic": "مساء",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "arabic": "حالة",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "arabic": "علف",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "arabic": "أداة",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "arabic": "الكل",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "arabic": "الأساسية",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "arabic": "رائحة",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "arabic": "الوادي",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "arabic": "ولا",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "arabic": "ضعف",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "arabic": "مقعد",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "arabic": "تواصل",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "arabic": "كتلة",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "arabic": "جدول",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "arabic": "قبعة",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "arabic": "بيع",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "arabic": "نجاح",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "arabic": "شركة",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "arabic": "طرح",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "arabic": "حدث",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "arabic": "خاصة",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "arabic": "صفقة",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "arabic": "السباحة",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "arabic": "مصطلح",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "arabic": "العكس",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "arabic": "زوجة",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "arabic": "حذاء",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "arabic": "الكتف",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "arabic": "انتشار",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "arabic": "رتب",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "arabic": "مخيم",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "arabic": "اختراع",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "arabic": "قطن",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "arabic": "الولادة",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "arabic": "حدد",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "arabic": "رابعا",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "arabic": "تسعة",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "arabic": "شاحنة",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "arabic": "الضوضاء",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "arabic": "مستوى",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "arabic": "فرصة",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "arabic": "جمع",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "arabic": "متجر",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "arabic": "امتداد",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "arabic": "رمي",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "arabic": "تألق",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "arabic": "الملكية",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "arabic": "عمود",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "arabic": "جزيء",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "arabic": "اختر",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "arabic": "خاطئ",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "arabic": "رمادي",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "arabic": "كرر",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "arabic": "تتطلب",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "arabic": "واسع",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "arabic": "إعداد",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "arabic": "ملح",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "arabic": "الأنف",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "arabic": "الجمع",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "arabic": "غضب",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "arabic": "مطالبة",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "arabic": "القارة",
+        "english": "continent"
+    }
+]

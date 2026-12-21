@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "catalan": "com",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "catalan": "I",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "catalan": "seva",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "catalan": "que",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "catalan": "ell",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "catalan": "era",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "catalan": "per",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "catalan": "en",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "catalan": "són",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "catalan": "amb",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "catalan": "que",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "catalan": "ser",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "catalan": "en",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "catalan": "significarà",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "catalan": "tenir",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "catalan": "aquest",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "catalan": "des",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "catalan": "per",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "catalan": "calenta",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "catalan": "paraula",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "catalan": "però",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "catalan": "ho",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "catalan": "alguns",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "catalan": "és",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "catalan": "el",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "catalan": "vostè",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "catalan": "o",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "catalan": "tingut",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "catalan": "la",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "catalan": "d’",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "catalan": "a",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "catalan": "i",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "catalan": "ella",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "catalan": "en",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "catalan": "nosaltres",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "catalan": "pot",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "catalan": "sortida",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "catalan": "un altre",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "catalan": "eren",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "catalan": "que",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "catalan": "fer",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "catalan": "seva",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "catalan": "temps",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "catalan": "si",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "catalan": "ho farà",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "catalan": "com",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "catalan": "dit",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "catalan": "ocupat",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "catalan": "cada",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "catalan": "dir",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "catalan": "fa",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "catalan": "conjunt",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "catalan": "mar",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "catalan": "voler",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "catalan": "aire",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "catalan": "bé",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "catalan": "també",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "catalan": "jugar",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "catalan": "petit",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "catalan": "fi",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "catalan": "posar",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "catalan": "casa",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "catalan": "llegir",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "catalan": "mà",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "catalan": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "catalan": "gran",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "catalan": "lletrejar",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "catalan": "afegir",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "catalan": "fins i tot",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "catalan": "terra",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "catalan": "aquí",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "catalan": "ha",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "catalan": "gran",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "catalan": "alta",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "catalan": "tals",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "catalan": "segueixi",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "catalan": "acte",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "catalan": "per què",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "catalan": "preguntar",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "catalan": "homes",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "catalan": "canvi",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "catalan": "es va anar",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "catalan": "llum",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "catalan": "tipus",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "catalan": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "catalan": "necessitarà",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "catalan": "casa",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "catalan": "foto",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "catalan": "tractar",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "catalan": "nosaltres",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "catalan": "nou",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "catalan": "animals",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "catalan": "punt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "catalan": "mare",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "catalan": "món",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "catalan": "a prop",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "catalan": "construir",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "catalan": "acte",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "catalan": "terra",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "catalan": "pare",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "catalan": "qualsevol",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "catalan": "nou",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "catalan": "treball",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "catalan": "part",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "catalan": "prendre",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "catalan": "aconseguir",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "catalan": "lloc",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "catalan": "fet",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "catalan": "viure",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "catalan": "on",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "catalan": "després",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "catalan": "esquena",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "catalan": "poc",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "catalan": "només",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "catalan": "ronda",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "catalan": "home",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "catalan": "anys",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "catalan": "vi",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "catalan": "espectacle",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "catalan": "cada",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "catalan": "bona",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "catalan": "em",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "catalan": "donar",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "catalan": "nostra",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "catalan": "sota",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "catalan": "nom",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "catalan": "molt",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "catalan": "a través",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "catalan": "només",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "catalan": "forma",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "catalan": "frase",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "catalan": "gran",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "catalan": "pensar",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "catalan": "dir",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "catalan": "ajudar",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "catalan": "sota",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "catalan": "línia",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "catalan": "diferir",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "catalan": "al seu torn,",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "catalan": "causa",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "catalan": "molt",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "catalan": "significarà",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "catalan": "abans",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "catalan": "moviment",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "catalan": "dret",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "catalan": "nen",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "catalan": "edat",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "catalan": "massa",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "catalan": "mateixa",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "catalan": "ella",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "catalan": "tot",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "catalan": "hi",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "catalan": "quan",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "catalan": "fins",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "catalan": "ús",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "catalan": "seva",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "catalan": "camí",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "catalan": "sobre",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "catalan": "molts",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "catalan": "a continuació,",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "catalan": "ells",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "catalan": "escriure",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "catalan": "faria",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "catalan": "com",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "catalan": "així",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "catalan": "aquests",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "catalan": "seva",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "catalan": "llarg",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "catalan": "fer",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "catalan": "cosa",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "catalan": "veure",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "catalan": "ell",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "catalan": "2:00",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "catalan": "té",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "catalan": "buscar",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "catalan": "més",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "catalan": "dia",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "catalan": "podia",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "catalan": "anar",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "catalan": "venir",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "catalan": "va fer",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "catalan": "nombre",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "catalan": "so",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "catalan": "no",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "catalan": "més",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "catalan": "persones",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "catalan": "el meu",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "catalan": "sobre",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "catalan": "saber",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "catalan": "aigua",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "catalan": "que",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "catalan": "anomenada",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "catalan": "primer",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "catalan": "que",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "catalan": "pot",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "catalan": "baix",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "catalan": "costat",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "catalan": "estat",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "catalan": "ara",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "catalan": "trobar",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "catalan": "cap",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "catalan": "de peu",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "catalan": "propi",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "catalan": "pàgina",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "catalan": "ha",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "catalan": "país",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "catalan": "trobat",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "catalan": "resposta",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "catalan": "escola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "catalan": "créixer",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "catalan": "estudi",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "catalan": "encara",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "catalan": "aprendre",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "catalan": "planta",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "catalan": "coberta",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "catalan": "aliments",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "catalan": "sol",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "catalan": "saber",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "catalan": "entre",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "catalan": "estat",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "catalan": "mantenir",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "catalan": "ull",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "catalan": "mai",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "catalan": "última",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "catalan": "deixar que",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "catalan": "pensat",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "catalan": "ciutat",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "catalan": "arbre",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "catalan": "creuar",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "catalan": "granja",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "catalan": "dur",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "catalan": "inici",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "catalan": "podria",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "catalan": "història",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "catalan": "serra",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "catalan": "ara",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "catalan": "mar",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "catalan": "dibuixar",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "catalan": "esquerra",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "catalan": "tarda",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "catalan": "run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "catalan": "no",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "catalan": "mentre",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "catalan": "premsa",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "catalan": "prop",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "catalan": "nit",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "catalan": "reals",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "catalan": "vida",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "catalan": "pocs",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "catalan": "nord",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "catalan": "llibre",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "catalan": "portar",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "catalan": "prendre",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "catalan": "ciència",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "catalan": "menjar",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "catalan": "habitació",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "catalan": "amic",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "catalan": "començar",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "catalan": "idea",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "catalan": "peixos",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "catalan": "muntanya",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "catalan": "aturi",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "catalan": "un cop",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "catalan": "base",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "catalan": "escoltar",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "catalan": "cavall",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "catalan": "tall",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "catalan": "segur",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "catalan": "veure",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "catalan": "de color",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "catalan": "cara",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "catalan": "fusta",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "catalan": "principal",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "catalan": "oberta",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "catalan": "sembla",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "catalan": "junts",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "catalan": "següent",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "catalan": "blanc",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "catalan": "nens",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "catalan": "començar",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "catalan": "aconseguit",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "catalan": "caminar",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "catalan": "exemple",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "catalan": "alleujar",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "catalan": "paper",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "catalan": "grup",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "catalan": "sempre",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "catalan": "música",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "catalan": "els",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "catalan": "tant",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "catalan": "marca",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "catalan": "sovint",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "catalan": "carta",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "catalan": "fins",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "catalan": "milla",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "catalan": "riu",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "catalan": "cotxe",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "catalan": "peus",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "catalan": "cura",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "catalan": "segon",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "catalan": "suficient",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "catalan": "pla",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "catalan": "noia",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "catalan": "habitual",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "catalan": "jove",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "catalan": "llest",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "catalan": "per sobre de",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "catalan": "mai",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "catalan": "vermell",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "catalan": "llista",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "catalan": "encara",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "catalan": "sentir",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "catalan": "xerrada",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "catalan": "ocell",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "catalan": "aviat",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "catalan": "cos",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "catalan": "gos",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "catalan": "família",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "catalan": "directa",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "catalan": "plantejar",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "catalan": "deixar",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "catalan": "cançó",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "catalan": "mesurar",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "catalan": "porta",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "catalan": "producte",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "catalan": "negre",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "catalan": "curta",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "catalan": "numeral",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "catalan": "classe",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "catalan": "vent",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "catalan": "pregunta",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "catalan": "succeir",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "catalan": "completa",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "catalan": "vaixell",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "catalan": "zona",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "catalan": "mitjà",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "catalan": "roca",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "catalan": "fi",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "catalan": "foc",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "catalan": "sud",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "catalan": "problema",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "catalan": "peça",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "catalan": "dit",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "catalan": "sabia",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "catalan": "passar",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "catalan": "des",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "catalan": "superior",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "catalan": "tot",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "catalan": "rei",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "catalan": "carrer",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "catalan": "polzades",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "catalan": "multiplicar",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "catalan": "res",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "catalan": "curs",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "catalan": "quedar",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "catalan": "roda",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "catalan": "complet",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "catalan": "força",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "catalan": "blau",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "catalan": "objecte",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "catalan": "decidir",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "catalan": "superfície",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "catalan": "profunda",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "catalan": "lluna",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "catalan": "illa",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "catalan": "peu",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "catalan": "sistema",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "catalan": "ocupat",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "catalan": "prova",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "catalan": "registre",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "catalan": "vaixell",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "catalan": "comú",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "catalan": "or",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "catalan": "possible",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "catalan": "pla",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "catalan": "lloc",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "catalan": "seca",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "catalan": "pregunto",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "catalan": "riure",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "catalan": "mil",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "catalan": "fa",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "catalan": "córrer",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "catalan": "comprovar",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "catalan": "joc",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "catalan": "forma",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "catalan": "equiparar",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "catalan": "calenta",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "catalan": "senyoreta",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "catalan": "portat",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "catalan": "calor",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "catalan": "neu",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "catalan": "pneumàtics",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "catalan": "portar",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "catalan": "si",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "catalan": "distant",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "catalan": "omplir",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "catalan": "a l’est",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "catalan": "pintar",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "catalan": "idioma",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "catalan": "entre",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "catalan": "unitat",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "catalan": "poder",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "catalan": "ciutat",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "catalan": "fina",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "catalan": "certa",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "catalan": "volar",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "catalan": "caure",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "catalan": "conduir",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "catalan": "crit",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "catalan": "fosc",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "catalan": "màquina",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "catalan": "nota",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "catalan": "esperar",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "catalan": "pla de",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "catalan": "figura",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "catalan": "estrella",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "catalan": "quadre",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "catalan": "substantiu",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "catalan": "terreny",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "catalan": "resta",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "catalan": "correcta",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "catalan": "capaç",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "catalan": "lliura",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "catalan": "done",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "catalan": "bellesa",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "catalan": "unitat",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "catalan": "destacat",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "catalan": "contenir",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "catalan": "davant",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "catalan": "ensenyar",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "catalan": "setmana",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "catalan": "definitiva",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "catalan": "va donar",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "catalan": "verd",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "catalan": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "catalan": "ràpid",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "catalan": "desenvolupar",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "catalan": "oceà",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "catalan": "calenta",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "catalan": "lliure",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "catalan": "minuts",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "catalan": "fort",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "catalan": "especial",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "catalan": "ment",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "catalan": "darrere",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "catalan": "clar",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "catalan": "cua",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "catalan": "produeix",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "catalan": "fet",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "catalan": "espai",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "catalan": "sentit",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "catalan": "millor",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "catalan": "hores",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "catalan": "millor",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "catalan": "cert",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "catalan": "durant",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "catalan": "cent",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "catalan": "llit",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "catalan": "recordar",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "catalan": "pas",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "catalan": "primerenca",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "catalan": "mantenir",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "catalan": "oest",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "catalan": "sòl",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "catalan": "interès",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "catalan": "arribar",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "catalan": "ràpid",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "catalan": "verb",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "catalan": "cantar",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "catalan": "escoltar",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "catalan": "passeig",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "catalan": "taula",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "catalan": "viatges",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "catalan": "menys",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "catalan": "demà",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "catalan": "estrany",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "catalan": "simple",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "catalan": "diversos",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "catalan": "vocal",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "catalan": "cap",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "catalan": "guerra",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "catalan": "establir",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "catalan": "contra",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "catalan": "patró",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "catalan": "lenta",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "catalan": "centre",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "catalan": "estimar",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "catalan": "persona",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "catalan": "diners",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "catalan": "servir",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "catalan": "apareixerà",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "catalan": "carretera",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "catalan": "mapa",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "catalan": "pluja",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "catalan": "regla",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "catalan": "governar",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "catalan": "halar",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "catalan": "fred",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "catalan": "avís",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "catalan": "veu",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "catalan": "energia",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "catalan": "caça",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "catalan": "probable",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "catalan": "llit",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "catalan": "germà",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "catalan": "ou",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "catalan": "passeig",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "catalan": "cel · lular",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "catalan": "creure",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "catalan": "potser",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "catalan": "recollir",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "catalan": "sobtada",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "catalan": "comptar",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "catalan": "plaça",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "catalan": "raó",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "catalan": "longitud",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "catalan": "representar",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "catalan": "art",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "catalan": "subjecte",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "catalan": "regió",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "catalan": "mida",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "catalan": "variar",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "catalan": "resoldre",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "catalan": "parlar",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "catalan": "pes",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "catalan": "en general",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "catalan": "gel",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "catalan": "qüestió",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "catalan": "cercle",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "catalan": "parell",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "catalan": "incloure",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "catalan": "bretxa",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "catalan": "síl · laba",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "catalan": "sentit",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "catalan": "grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "catalan": "bola",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "catalan": "encara",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "catalan": "onada",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "catalan": "caure",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "catalan": "cor",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "catalan": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "catalan": "aquest",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "catalan": "pesada",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "catalan": "dansa",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "catalan": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "catalan": "posició",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "catalan": "braç",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "catalan": "àmplia",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "catalan": "vela",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "catalan": "materials",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "catalan": "fracció",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "catalan": "bosc",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "catalan": "seure",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "catalan": "carrera",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "catalan": "finestra",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "catalan": "botiga",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "catalan": "estiu",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "catalan": "tren",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "catalan": "somni",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "catalan": "demostrar",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "catalan": "solitari",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "catalan": "cama",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "catalan": "exercici",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "catalan": "paret",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "catalan": "captures",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "catalan": "muntatge",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "catalan": "desitjos",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "catalan": "cel",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "catalan": "bord",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "catalan": "alegria",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "catalan": "hivern",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "catalan": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "catalan": "escrit",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "catalan": "salvatge",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "catalan": "instrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "catalan": "guardat",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "catalan": "vidre",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "catalan": "herba",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "catalan": "vaca",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "catalan": "treball",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "catalan": "vora",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "catalan": "signe",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "catalan": "visita",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "catalan": "passat",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "catalan": "suau",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "catalan": "diversió",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "catalan": "brillant",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "catalan": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "catalan": "temps",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "catalan": "mes",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "catalan": "milions",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "catalan": "suportar",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "catalan": "acabat",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "catalan": "feliç",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "catalan": "espere",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "catalan": "flor",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "catalan": "vestir",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "catalan": "estrany",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "catalan": "s’ha anat",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "catalan": "comerç",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "catalan": "melodia",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "catalan": "viatge",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "catalan": "oficina",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "catalan": "rebre",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "catalan": "fila",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "catalan": "boca",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "catalan": "exacta",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "catalan": "símbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "catalan": "morir",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "catalan": "menys",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "catalan": "problemes",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "catalan": "crit",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "catalan": "excepte",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "catalan": "escriure",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "catalan": "llavors",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "catalan": "to",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "catalan": "unir-se",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "catalan": "suggerir",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "catalan": "neta",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "catalan": "ruptura",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "catalan": "dama",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "catalan": "pati",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "catalan": "augmentant",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "catalan": "dolent",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "catalan": "cop",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "catalan": "oli",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "catalan": "sang",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "catalan": "tocar",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "catalan": "créixer",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "catalan": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "catalan": "barrejar",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "catalan": "equip",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "catalan": "filferro",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "catalan": "cost",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "catalan": "perdut",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "catalan": "brown",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "catalan": "desgast",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "catalan": "jardí",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "catalan": "igual",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "catalan": "enviat",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "catalan": "triar",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "catalan": "caure",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "catalan": "encaixar",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "catalan": "fluir",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "catalan": "just",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "catalan": "banc",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "catalan": "recollir",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "catalan": "guardar",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "catalan": "el control",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "catalan": "decimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "catalan": "sentit",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "catalan": "altres",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "catalan": "bastant",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "catalan": "trencar",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "catalan": "cas",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "catalan": "mitjà",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "catalan": "matar",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "catalan": "fill",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "catalan": "llac",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "catalan": "moment",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "catalan": "escala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "catalan": "en veu alta",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "catalan": "primavera",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "catalan": "observar",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "catalan": "nen",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "catalan": "recta",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "catalan": "consonant",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "catalan": "nació",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "catalan": "diccionari",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "catalan": "llet",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "catalan": "velocitat",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "catalan": "mètode",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "catalan": "òrgan",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "catalan": "pagar",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "catalan": "edat",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "catalan": "secció",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "catalan": "vestit",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "catalan": "núvol",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "catalan": "sorpresa",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "catalan": "tranquil",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "catalan": "pedra",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "catalan": "petit",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "catalan": "ascens",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "catalan": "fresc",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "catalan": "disseny",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "catalan": "pobres",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "catalan": "molt",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "catalan": "experiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "catalan": "inferior",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "catalan": "clau",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "catalan": "ferro",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "catalan": "sola",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "catalan": "pal",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "catalan": "plana",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "catalan": "vint",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "catalan": "pell",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "catalan": "somriure",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "catalan": "plec",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "catalan": "forat",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "catalan": "saltar",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "catalan": "nadó",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "catalan": "tipus",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "catalan": "poble",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "catalan": "es reuneixen",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "catalan": "arrel",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "catalan": "comprar",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "catalan": "augmentar",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "catalan": "resoldre",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "catalan": "de metall",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "catalan": "si",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "catalan": "empènyer",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "catalan": "caràcter",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "catalan": "paràgraf",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "catalan": "tercer",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "catalan": "haurà",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "catalan": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "catalan": "pèl",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "catalan": "descriure",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "catalan": "cuiner",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "catalan": "pis",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "catalan": "ja sigui",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "catalan": "resultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "catalan": "cremar",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "catalan": "turó",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "catalan": "segur",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "catalan": "cat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "catalan": "segle",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "catalan": "considerar",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "catalan": "tipus",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "catalan": "llei",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "catalan": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "catalan": "costa",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "catalan": "còpia",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "catalan": "frase",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "catalan": "silenci",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "catalan": "d’altura",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "catalan": "sorra",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "catalan": "sòl",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "catalan": "rotllo",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "catalan": "temperatura",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "catalan": "dit",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "catalan": "indústria",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "catalan": "valor",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "catalan": "lluita",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "catalan": "mentida",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "catalan": "batre",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "catalan": "excitar",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "catalan": "naturals",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "catalan": "vista",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "catalan": "sentit",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "catalan": "de capital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "catalan": "no ho farà",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "catalan": "cadira",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "catalan": "perill",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "catalan": "fruita",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "catalan": "rica",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "catalan": "de gruix",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "catalan": "soldat",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "catalan": "procés",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "catalan": "operar",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "catalan": "pràctica",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "catalan": "separada",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "catalan": "difícil",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "catalan": "metge",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "catalan": "si us plau",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "catalan": "protegir",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "catalan": "migdia",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "catalan": "de cultius",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "catalan": "moderna",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "catalan": "element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "catalan": "colpejar",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "catalan": "estudiant",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "catalan": "cantonada",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "catalan": "partit",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "catalan": "subministrament",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "catalan": "el",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "catalan": "localitzar",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "catalan": "anell",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "catalan": "caràcter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "catalan": "insectes",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "catalan": "capturat",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "catalan": "període",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "catalan": "indicar",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "catalan": "ràdio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "catalan": "parlar",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "catalan": "àtom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "catalan": "humà",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "catalan": "història",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "catalan": "efecte",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "catalan": "elèctrica",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "catalan": "esperar",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "catalan": "os",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "catalan": "ferrocarril",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "catalan": "imaginar",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "catalan": "proporcionar",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "catalan": "acord",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "catalan": "per tant,",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "catalan": "suau",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "catalan": "dona",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "catalan": "capità",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "catalan": "endevinar",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "catalan": "necessari",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "catalan": "agut",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "catalan": "ala",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "catalan": "crear",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "catalan": "veí",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "catalan": "rentat",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "catalan": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "catalan": "lloc",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "catalan": "multitud",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "catalan": "blat de moro",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "catalan": "comparar",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "catalan": "poema",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "catalan": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "catalan": "campana",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "catalan": "dependrà",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "catalan": "carn",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "catalan": "rub",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "catalan": "tub",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "catalan": "famosa",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "catalan": "dòlar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "catalan": "corrent",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "catalan": "por",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "catalan": "vista",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "catalan": "prima",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "catalan": "triangle",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "catalan": "planeta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "catalan": "pressa",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "catalan": "cap",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "catalan": "colònia",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "catalan": "rellotge",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "catalan": "mina",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "catalan": "empat",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "catalan": "entrar",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "catalan": "important",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "catalan": "fresc",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "catalan": "cerca",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "catalan": "enviar",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "catalan": "groc",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "catalan": "arma",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "catalan": "permetre",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "catalan": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "catalan": "morts",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "catalan": "lloc",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "catalan": "desert",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "catalan": "vestit",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "catalan": "actual",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "catalan": "ascensor",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "catalan": "rosa",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "catalan": "arribar",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "catalan": "màster",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "catalan": "pista",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "catalan": "pare",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "catalan": "riba",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "catalan": "divisió",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "catalan": "full",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "catalan": "substància",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "catalan": "afavorir",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "catalan": "connectar",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "catalan": "missatge",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "catalan": "passar",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "catalan": "acord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "catalan": "greix",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "catalan": "content",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "catalan": "originals",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "catalan": "quota",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "catalan": "estació",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "catalan": "pare",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "catalan": "pa",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "catalan": "cobrar",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "catalan": "adequada",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "catalan": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "catalan": "oferta",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "catalan": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "catalan": "esclau",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "catalan": "ànec",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "catalan": "instantània",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "catalan": "mercat",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "catalan": "grau",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "catalan": "poblar",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "catalan": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "catalan": "estimada",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "catalan": "enemic",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "catalan": "respondre",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "catalan": "beguda",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "catalan": "produir",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "catalan": "suport",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "catalan": "discurs",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "catalan": "naturalesa",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "catalan": "gamma",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "catalan": "vapor",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "catalan": "moviment",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "catalan": "camí",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "catalan": "líquid",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "catalan": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "catalan": "significat",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "catalan": "quocient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "catalan": "dents",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "catalan": "intèrpret",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "catalan": "coll",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "catalan": "oxigen",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "catalan": "sucre",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "catalan": "mort",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "catalan": "bastant",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "catalan": "habilitat",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "catalan": "dones",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "catalan": "temporada",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "catalan": "solució",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "catalan": "imant",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "catalan": "plata",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "catalan": "gràcies",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "catalan": "branca",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "catalan": "partit",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "catalan": "sufix",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "catalan": "especialment",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "catalan": "figa",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "catalan": "por",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "catalan": "enorme",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "catalan": "germana",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "catalan": "acer",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "catalan": "discutir",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "catalan": "endavant",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "catalan": "similars",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "catalan": "guiar",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "catalan": "experiència",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "catalan": "puntuació",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "catalan": "poma",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "catalan": "comprat",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "catalan": "LED",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "catalan": "pitch",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "catalan": "abric",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "catalan": "massa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "catalan": "targeta",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "catalan": "banda",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "catalan": "corda",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "catalan": "lliscament",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "catalan": "victòria",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "catalan": "somiar",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "catalan": "nit",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "catalan": "condició",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "catalan": "feed",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "catalan": "eina",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "catalan": "total de",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "catalan": "bàsica",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "catalan": "olor",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "catalan": "vall",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "catalan": "ni",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "catalan": "doble",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "catalan": "seient",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "catalan": "continuar",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "catalan": "bloc",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "catalan": "taula",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "catalan": "barret",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "catalan": "vendre",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "catalan": "èxit",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "catalan": "empresa",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "catalan": "restar",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "catalan": "esdeveniment",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "catalan": "particular,",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "catalan": "acord",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "catalan": "nedar",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "catalan": "termini",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "catalan": "oposada",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "catalan": "dona",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "catalan": "sabata",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "catalan": "espatlla",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "catalan": "propagació",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "catalan": "organitzar",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "catalan": "campament",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "catalan": "inventar",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "catalan": "cotó",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "catalan": "born",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "catalan": "determinar",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "catalan": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "catalan": "còlera",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "catalan": "camió",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "catalan": "soroll",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "catalan": "nivell",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "catalan": "oportunitat",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "catalan": "reunir",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "catalan": "botiga",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "catalan": "estirament",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "catalan": "llançar",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "catalan": "brillantor",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "catalan": "propietat",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "catalan": "columna",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "catalan": "molècula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "catalan": "seleccioneu",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "catalan": "mal",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "catalan": "gris",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "catalan": "repeteixi",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "catalan": "requerir",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "catalan": "ampli",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "catalan": "preparar",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "catalan": "sal",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "catalan": "nas",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "catalan": "plural",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "catalan": "còlera",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "catalan": "reclamació",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "catalan": "continent",
+        "english": "continent"
+    }
+]

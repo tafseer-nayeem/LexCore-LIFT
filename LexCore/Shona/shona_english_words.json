@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "shona": "sezvo",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "shona": "ini",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "shona": "ake",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "shona": "kuti",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "shona": "iye",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "shona": "aiva",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "shona": "nokuti",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "shona": "pamusoro",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "shona": "ndivo",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "shona": "ne",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "shona": "ivo",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "shona": "kuva",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "shona": "pa",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "shona": "Poshi",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "shona": "vane",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "shona": "ichi",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "shona": "kubva",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "shona": "kubudikidza",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "shona": "Hot",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "shona": "izwi",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "shona": "asi",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "shona": "chii",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "shona": "vamwe",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "shona": "ndiko",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "shona": "naro",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "shona": "iwe",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "shona": "kana",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "shona": "aiva",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "shona": "ari",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "shona": "pamusoro",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "shona": "kuti",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "shona": "uye",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "shona": "munhu",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "shona": "mu",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "shona": "isu",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "shona": "anogona",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "shona": "panze",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "shona": "mwe",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "shona": "vakanga",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "shona": "izvo",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "shona": "ita",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "shona": "zvavo",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "shona": "nguva",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "shona": "kana",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "shona": "chido",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "shona": "sei",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "shona": "akati",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "shona": "chinhu",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "shona": "chimwe nechimwe",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "shona": "udza",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "shona": "anoita",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "shona": "seti",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "shona": "tatu",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "shona": "chido",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "shona": "mhepo",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "shona": "tsime",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "shona": "wo",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "shona": "tamba",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "shona": "diki",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "shona": "magumo",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "shona": "isa",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "shona": "musha",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "shona": "verenga",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "shona": "ruoko",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "shona": "poti",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "shona": "guru",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "shona": "mushinhiriro",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "shona": "wedzera",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "shona": "kunyange",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "shona": "munda",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "shona": "pano",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "shona": "fanira",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "shona": "guru",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "shona": "yakakwirira",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "shona": "vakadaro",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "shona": "tevera",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "shona": "chiito",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "shona": "sei",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "shona": "kumbira",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "shona": "varume",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "shona": "chinja",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "shona": "akaenda",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "shona": "chiedza",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "shona": "mhando",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "shona": "kure",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "shona": "vanoda",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "shona": "imba",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "shona": "mufananidzo",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "shona": "edza",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "shona": "isu",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "shona": "zvakare",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "shona": "mhuka",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "shona": "nguva",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "shona": "amai",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "shona": "nyika",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "shona": "pedo",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "shona": "kuvaka",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "shona": "pachake",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "shona": "pasi",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "shona": "baba",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "shona": "ani",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "shona": "itsva",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "shona": "basa",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "shona": "chidimbu",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "shona": "tora",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "shona": "tora",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "shona": "nzvimbo",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "shona": "akaita",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "shona": "kurarama",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "shona": "apo",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "shona": "pashure",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "shona": "shure",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "shona": "shoma",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "shona": "chete",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "shona": "denderedzwa",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "shona": "murume",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "shona": "gore",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "shona": "akauya",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "shona": "ratidza",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "shona": "ose",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "shona": "kugona",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "shona": "ini",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "shona": "ipai",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "shona": "yedu",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "shona": "pasi",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "shona": "zita",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "shona": "chaizvo",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "shona": "kuburikidza",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "shona": "chete",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "shona": "fomu",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "shona": "mutongo",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "shona": "hukuru",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "shona": "funga",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "shona": "vanoti",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "shona": "batsira",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "shona": "yakaderera",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "shona": "mutsetse",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "shona": "wakasiyana",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "shona": "chijana",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "shona": "chikonzero",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "shona": "zvikuru",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "shona": "zvinoreva",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "shona": "pamberi",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "shona": "famba",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "shona": "rudyi",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "shona": "mukomana",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "shona": "yekare",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "shona": "wo",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "shona": "chete",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "shona": "iye",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "shona": "zvose",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "shona": "ipapo",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "shona": "apo",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "shona": "vakakwira",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "shona": "shandisa",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "shona": "dzako",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "shona": "nzira",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "shona": "pamusoro",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "shona": "zhinji",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "shona": "ipapo",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "shona": "kwavari",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "shona": "nyora",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "shona": "wakaramba",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "shona": "se",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "shona": "saka",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "shona": "izvi",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "shona": "naye",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "shona": "refu",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "shona": "kuita",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "shona": "chinhu",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "shona": "ona",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "shona": "iye",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "shona": "piri",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "shona": "ane",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "shona": "tsvaka",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "shona": "zvimwe",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "shona": "zuva",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "shona": "wakakonewa",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "shona": "famba",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "shona": "uya",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "shona": "akaita",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "shona": "nhamba",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "shona": "rira",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "shona": "aihwa",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "shona": "vakawanda",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "shona": "vanhu",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "shona": "dzangu",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "shona": "pamusoro",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "shona": "ziva",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "shona": "mvura",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "shona": "pane",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "shona": "kufona",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "shona": "chekutanga",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "shona": "ani",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "shona": "Chivabvu",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "shona": "pasi",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "shona": "divi",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "shona": "anga",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "shona": "ikozvino",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "shona": "wana",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "shona": "musoro",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "shona": "mira",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "shona": "pachake",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "shona": "peji",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "shona": "fanira",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "shona": "nyika",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "shona": "akawanikwa",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "shona": "mhinduro",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "shona": "chikoro",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "shona": "kura",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "shona": "kudzidza",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "shona": "vachiri",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "shona": "dzidza",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "shona": "chirimwa",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "shona": "pabutiro",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "shona": "chikafu",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "shona": "zuva",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "shona": "china",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "shona": "pakati",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "shona": "mamiriro",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "shona": "chengeta",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "shona": "ziso",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "shona": "haana",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "shona": "ekupedzisira",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "shona": "regai",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "shona": "pfungwa",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "shona": "guta",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "shona": "muti",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "shona": "muchinjikwa",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "shona": "purazi",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "shona": "zvakaoma",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "shona": "kutanga",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "shona": "simba",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "shona": "nyaya",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "shona": "saha",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "shona": "kure",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "shona": "gungwa",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "shona": "kuzochera",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "shona": "ruboshwe",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "shona": "pakunopera",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "shona": "manya",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "shona": "regai",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "shona": "apo",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "shona": "dzvanya",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "shona": "pedyo",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "shona": "husiku",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "shona": "zvechokwadi",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "shona": "upenyu",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "shona": "shoma",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "shona": "mawodzanyemba",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "shona": "bhuku",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "shona": "takura",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "shona": "vakatora",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "shona": "sainzi",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "shona": "udye",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "shona": "mukana",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "shona": "shamwari",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "shona": "akatanga",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "shona": "zano",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "shona": "hove",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "shona": "gomo",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "shona": "mira",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "shona": "kamwe",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "shona": "hwaro",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "shona": "nzwa",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "shona": "bhiza",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "shona": "vendu",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "shona": "chokwadi",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "shona": "tarisa",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "shona": "ruvara",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "shona": "uso",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "shona": "danda",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "shona": "kuru",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "shona": "yakazaruka",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "shona": "sokuti",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "shona": "pamwe chete",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "shona": "chinotevera",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "shona": "chena",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "shona": "vana",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "shona": "kutanga",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "shona": "akamuka",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "shona": "famba",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "shona": "muenzaniso",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "shona": "unyore",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "shona": "bepa",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "shona": "boka",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "shona": "nguva dzose",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "shona": "mumhanzi",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "shona": "avo",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "shona": "zvose zviri zviviri",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "shona": "maka",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "shona": "kazhinji",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "shona": "tsamba",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "shona": "kusvikira",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "shona": "maira",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "shona": "rwizi",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "shona": "motokari",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "shona": "tsoka",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "shona": "kutarisira",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "shona": "chepiri",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "shona": "zvakakwana",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "shona": "bani",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "shona": "musikana",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "shona": "garoitika",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "shona": "diki",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "shona": "gadzirira",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "shona": "kumusoro",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "shona": "nokusingaperi",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "shona": "tsvuku",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "shona": "Pamazita",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "shona": "Zvisinei",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "shona": "nzwa",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "shona": "taura",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "shona": "shiri",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "shona": "nokukurumidza",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "shona": "muviri",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "shona": "imbwa",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "shona": "mhuri",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "shona": "chaipoipo",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "shona": "pozi",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "shona": "siya",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "shona": "rwiyo",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "shona": "chipimo",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "shona": "musuo",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "shona": "chigadzirwa",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "shona": "nhema",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "shona": "pfupi",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "shona": "nhamba",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "shona": "kirasi",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "shona": "mhepo",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "shona": "mubvunzo",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "shona": "itika",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "shona": "yose",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "shona": "chikepe",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "shona": "nharaunda",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "shona": "hafu",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "shona": "ibwe",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "shona": "hurongwa",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "shona": "moto",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "shona": "chamhembe",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "shona": "dambudziko",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "shona": "chidimbu",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "shona": "vakaudza",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "shona": "aiziva",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "shona": "zvakaitika",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "shona": "kubva",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "shona": "pamusoro",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "shona": "ose",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "shona": "mambo",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "shona": "mugwagwa",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "shona": "padiki",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "shona": "muwande",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "shona": "hapana",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "shona": "kosi",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "shona": "gara",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "shona": "vhiri",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "shona": "azere",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "shona": "simba",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "shona": "bhuruu",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "shona": "chinhu",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "shona": "kusarudza",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "shona": "pamusoro",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "shona": "zvakadzama",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "shona": "mwedzi",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "shona": "chitsuwa",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "shona": "rutsoka",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "shona": "maitiro",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "shona": "takabatikana",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "shona": "bvunzo",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "shona": "rekodhi",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "shona": "chikepe",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "shona": "zvakajairika",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "shona": "goridhe",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "shona": "zvinogoneka",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "shona": "ndege",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "shona": "panzvimbo",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "shona": "akaoma",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "shona": "shamisika",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "shona": "seka",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "shona": "churu",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "shona": "kare",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "shona": "akamhanya",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "shona": "cheki",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "shona": "mutambo",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "shona": "shepi",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "shona": "inofananidza",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "shona": "Hot",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "shona": "potsa",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "shona": "vakauya",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "shona": "kupisa",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "shona": "chando",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "shona": "maneto",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "shona": "kuunza",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "shona": "ehe",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "shona": "kure",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "shona": "zadza",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "shona": "mabvazuva",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "shona": "penda",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "shona": "mutauro",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "shona": "pakati",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "shona": "chikwata",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "shona": "simba",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "shona": "dhorobha",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "shona": "naka",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "shona": "vamwe",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "shona": "nhunzi",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "shona": "kuwa",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "shona": "tungamira",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "shona": "kuchema",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "shona": "rima",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "shona": "Machine",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "shona": "chitsamba",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "shona": "mira",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "shona": "urongwa",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "shona": "figiri",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "shona": "nyeredzi",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "shona": "bhokisi",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "shona": "pazita",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "shona": "munda",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "shona": "zororo",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "shona": "zvechokwadi",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "shona": "vanokwanisa",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "shona": "paundi",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "shona": "nokuita",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "shona": "runako",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "shona": "fambisa",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "shona": "akamira",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "shona": "takura",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "shona": "mberi",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "shona": "dzidzisa",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "shona": "vhiki",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "shona": "yokupedzisira",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "shona": "akapa",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "shona": "girinhi",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "shona": "o",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "shona": "nokukurumidza",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "shona": "kutanga",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "shona": "gungwa",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "shona": "kwoushamwari",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "shona": "vakasununguka",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "shona": "Mineti",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "shona": "simba",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "shona": "chaiwo",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "shona": "pfungwa",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "shona": "shure",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "shona": "pachena",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "shona": "muswe",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "shona": "kubereka",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "shona": "chokwadi",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "shona": "nzvimbo",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "shona": "akanzwa",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "shona": "yakanakisisa",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "shona": "awa",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "shona": "nane",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "shona": "zvechokwadi",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "shona": "munguva",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "shona": "zana",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "shona": "shanu",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "shona": "yeuka",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "shona": "danho",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "shona": "mangwanani",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "shona": "bata",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "shona": "madokero",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "shona": "ivhu",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "shona": "mubereko",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "shona": "kusvika",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "shona": "kutsanya",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "shona": "chiito",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "shona": "imba",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "shona": "teerera",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "shona": "nhanhatu",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "shona": "tafura",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "shona": "famba",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "shona": "zvishoma",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "shona": "mangwanani",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "shona": "gumi",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "shona": "nyore",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "shona": "akawanda",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "shona": "nzvanyira",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "shona": "akananga",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "shona": "hondo",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "shona": "akarara",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "shona": "pamusoro",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "shona": "muenzaniso",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "shona": "nonoka",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "shona": "pakati",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "shona": "rudo",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "shona": "munhu",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "shona": "mari",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "shona": "kushumira",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "shona": "oneka",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "shona": "mugwagwa",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "shona": "mepu",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "shona": "mvura",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "shona": "mutemo",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "shona": "tonga",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "shona": "kweva",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "shona": "chando",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "shona": "chiziviso",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "shona": "izwi",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "shona": "simba",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "shona": "kuvhima",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "shona": "fungidzira",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "shona": "mubhedha",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "shona": "hanzvadzi konama",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "shona": "zai",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "shona": "tasva",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "shona": "chitokisi",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "shona": "tenda",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "shona": "zvichida",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "shona": "nhonga",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "shona": "kasira",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "shona": "verenga",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "shona": "sikweya",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "shona": "chikonzero",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "shona": "urefu",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "shona": "miririra",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "shona": "unyanzvi",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "shona": "chidzidzo",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "shona": "nharaunda",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "shona": "zera",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "shona": "siyana",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "shona": "gadzikana",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "shona": "taura",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "shona": "uremu",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "shona": "Kazhinji",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "shona": "chando",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "shona": "nyaya",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "shona": "denderedzwa",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "shona": "peya",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "shona": "sanganisira",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "shona": "kamura",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "shona": "mabhii",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "shona": "akanzwa",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "shona": "chikuru",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "shona": "bhora",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "shona": "asi",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "shona": "chinozunguzirwa",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "shona": "Donhedza",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "shona": "mwoyo",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "shona": "ndiri",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "shona": "chipo",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "shona": "rinorema",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "shona": "matambiro",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "shona": "injini",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "shona": "nzvimbo",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "shona": "ruoko",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "shona": "rakafara",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "shona": "kwasva",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "shona": "zvinhu",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "shona": "hacho",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "shona": "dondo",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "shona": "gara",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "shona": "rudzi",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "shona": "hwindo",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "shona": "chitoro",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "shona": "chirimo",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "shona": "chitima",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "shona": "hope",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "shona": "ratidza",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "shona": "Lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "shona": "gumbo",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "shona": "kusimbisa muviri",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "shona": "rusvingo",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "shona": "bata",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "shona": "pagomo",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "shona": "chido",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "shona": "denga",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "shona": "bhodhi",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "shona": "rufaro",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "shona": "chando",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "shona": "Sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "shona": "zvakanyorwa",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "shona": "nyati",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "shona": "chombo",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "shona": "akaramba",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "shona": "girazi",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "shona": "uswa",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "shona": "mhou",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "shona": "basa",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "shona": "mucheto",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "shona": "chiratidzo",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "shona": "kushanya",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "shona": "zvekare",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "shona": "nyorovera",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "shona": "mafaro",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "shona": "jeka",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "shona": "mweya",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "shona": "mamiriro okunze",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "shona": "mwedzi",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "shona": "miriyoni",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "shona": "bereka",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "shona": "pedza",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "shona": "fara",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "shona": "tarisiro",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "shona": "ruva",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "shona": "pfeka",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "shona": "shamisa",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "shona": "akaendepiko",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "shona": "tengeserana",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "shona": "chuni",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "shona": "rwendo",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "shona": "hofisi",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "shona": "kugamuchira",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "shona": "mutsara",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "shona": "muromo",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "shona": "chaizvoizvo",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "shona": "chiratidzo",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "shona": "kufa",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "shona": "muduku",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "shona": "dambudziko",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "shona": "kwama",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "shona": "kusiya",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "shona": "akanyora",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "shona": "mhodzi",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "shona": "izwi",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "shona": "kubatana",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "shona": "anoratidza",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "shona": "chena",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "shona": "zororo",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "shona": "mudzimai",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "shona": "yadhi",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "shona": "simuka",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "shona": "zvakaipa",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "shona": "furidza",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "shona": "mafuta",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "shona": "ropa",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "shona": "kubata",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "shona": "akakura",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "shona": "muzana",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "shona": "sanganisa",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "shona": "chikwata",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "shona": "waya",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "shona": "mutengo",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "shona": "rasika",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "shona": "bhurawuni",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "shona": "pfeka",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "shona": "mubindu",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "shona": "enzana",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "shona": "akatuma",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "shona": "sarudza",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "shona": "vakawira",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "shona": "fita",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "shona": "yerera",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "shona": "zvakanaka",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "shona": "bhangi",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "shona": "unganidza",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "shona": "kunze",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "shona": "masimba",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "shona": "grade",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "shona": "nzeve",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "shona": "mumwe",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "shona": "zvikuru",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "shona": "akaputsa",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "shona": "mhosva",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "shona": "pakati",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "shona": "kuuraya",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "shona": "mwanakomana",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "shona": "nyanza",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "shona": "nguva",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "shona": "chikero",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "shona": "ruzha",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "shona": "chitubu",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "shona": "kutevedza",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "shona": "mwana",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "shona": "kururamiswa",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "shona": "nzvanyira",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "shona": "nyika",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "shona": "duramazwi",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "shona": "mukaka",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "shona": "havukavu",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "shona": "nzira",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "shona": "nhego",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "shona": "kubhadhara",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "shona": "zera",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "shona": "chidimbu",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "shona": "pfeka",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "shona": "gore",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "shona": "katyamadza",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "shona": "nyarara",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "shona": "ibwe",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "shona": "dikidiki",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "shona": "kwira",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "shona": "kutonhora",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "shona": "patani",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "shona": "murombo",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "shona": "mugove",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "shona": "ekisiperimendi",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "shona": "pasi",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "shona": "anokosha",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "shona": "simbi",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "shona": "kuroorwa",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "shona": "rutanda",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "shona": "pamhama",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "shona": "makumi maviri",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "shona": "ganda",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "shona": "nyemwerera",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "shona": "dzakakura",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "shona": "mwena",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "shona": "janhuka",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "shona": "mwana",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "shona": "sere",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "shona": "musha",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "shona": "sangana",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "shona": "mudzi",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "shona": "tenga",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "shona": "simudza",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "shona": "gadzira",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "shona": "simbi",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "shona": "kana",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "shona": "kusunda",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "shona": "nomwe",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "shona": "ndima",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "shona": "chetatu",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "shona": "ko",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "shona": "wakaitwa",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "shona": "bvudzi",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "shona": "tsanangura",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "shona": "kuka",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "shona": "uriri",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "shona": "kana",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "shona": "mugumisiro",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "shona": "pisa",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "shona": "chikomo",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "shona": "ngozi",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "shona": "katsi",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "shona": "zana remakore",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "shona": "funga",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "shona": "mhando",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "shona": "mutemo",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "shona": "chidimbu",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "shona": "mhenderekedzo",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "shona": "mufananidzo",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "shona": "chirevo",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "shona": "nyarara",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "shona": "reba",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "shona": "jecha",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "shona": "ivhu",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "shona": "rora",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "shona": "tembiricha",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "shona": "chigunwe",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "shona": "indasitiri",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "shona": "ukoshi",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "shona": "kurwisana",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "shona": "manyepo",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "shona": "rova",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "shona": "fadza",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "shona": "dzinongoitika",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "shona": "maonero",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "shona": "pfungwa",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "shona": "guta",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "shona": "havazodyari",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "shona": "cheya",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "shona": "ngozi",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "shona": "muchero",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "shona": "fuma",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "shona": "gobvu",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "shona": "musoja",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "shona": "urongwa",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "shona": "tekenya",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "shona": "tsika",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "shona": "paradzanisa",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "shona": "zvakaoma",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "shona": "chiremba",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "shona": "ndapota",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "shona": "chengetedza",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "shona": "masikati",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "shona": "chirimwa",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "shona": "ano",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "shona": "eremendi",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "shona": "rova",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "shona": "mudzidzi",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "shona": "pakona",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "shona": "pati",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "shona": "zvitengeswa",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "shona": "vane",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "shona": "tsvaka",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "shona": "mhete",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "shona": "mutambi",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "shona": "kambuyu",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "shona": "ukabatwa",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "shona": "nguva",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "shona": "dzinoratidza",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "shona": "redhiyo",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "shona": "akataura",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "shona": "atomu",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "shona": "munhu",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "shona": "nhoroondo",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "shona": "Chaizvoizvo",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "shona": "zvemagetsi",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "shona": "kutarisira",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "shona": "pfupa",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "shona": "njanji",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "shona": "fungidzira",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "shona": "zvinopa",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "shona": "kubvumirana",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "shona": "saka",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "shona": "munyoro",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "shona": "mukadzi",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "shona": "mukuru",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "shona": "kufembera",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "shona": "zvakakodzera",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "shona": "unopinza",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "shona": "bapiro",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "shona": "sika",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "shona": "muvakidzani",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "shona": "geza",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "shona": "chiremwaremwa",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "shona": "asi",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "shona": "mhomho",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "shona": "zviyo",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "shona": "enzanisa",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "shona": "detembo",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "shona": "tambo",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "shona": "bhero",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "shona": "yanzva",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "shona": "nyama",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "shona": "kwiza",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "shona": "chubhu",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "shona": "nembiri",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "shona": "dhora",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "shona": "chikova",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "shona": "kutya",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "shona": "kuona",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "shona": "onda",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "shona": "Triangle",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "shona": "nyika",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "shona": "kurumidza",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "shona": "ishe",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "shona": "nyika yakapambwa",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "shona": "chiringazuva",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "shona": "zvangu",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "shona": "kusingagumi",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "shona": "pinda",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "shona": "zvikuru",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "shona": "tawanda",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "shona": "kutsvaka",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "shona": "tuma",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "shona": "yero",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "shona": "pfuti",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "shona": "tendera",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "shona": "dhinda",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "shona": "akafa",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "shona": "nzvimbo",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "shona": "gwenga",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "shona": "svutu",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "shona": "zvemazuvano",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "shona": "burutso",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "shona": "akasimuka",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "shona": "svika",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "shona": "tenzi",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "shona": "njanji",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "shona": "mubereki",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "shona": "mahombekombe",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "shona": "kupesana",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "shona": "bepa",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "shona": "fuma",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "shona": "tsigiro",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "shona": "batanidza",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "shona": "pambiru",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "shona": "shandisa",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "shona": "kodhi",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "shona": "mafuta",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "shona": "fara",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "shona": "yepakutanga",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "shona": "mugove",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "shona": "chiteshi",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "shona": "baba",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "shona": "chingwa",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "shona": "murandu",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "shona": "fanira",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "shona": "rambidza",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "shona": "chipo",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "shona": "chidimbu",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "shona": "nhapwa",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "shona": "dhadha",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "shona": "nekukurumidza",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "shona": "musika",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "shona": "dhigirii",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "shona": "vazadze",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "shona": "chicks",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "shona": "mudiwa",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "shona": "muvengi",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "shona": "pindura",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "shona": "chinwiwa",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "shona": "itika",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "shona": "tsigira",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "shona": "nhaurwa",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "shona": "muzvarirwo",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "shona": "dungwerungwe",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "shona": "chiutsi",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "shona": "chitsungo",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "shona": "nzira",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "shona": "mvura-mvura",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "shona": "danda",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "shona": "zvaireva",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "shona": "quotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "shona": "mazino",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "shona": "deko",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "shona": "mutsipa",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "shona": "okisijeni",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "shona": "shuga",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "shona": "rufu",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "shona": "runako",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "shona": "unyanzvi",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "shona": "vakadzi",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "shona": "mwaka",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "shona": "mhinduro",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "shona": "magineti",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "shona": "sirivha",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "shona": "tenda",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "shona": "bazi",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "shona": "mutambo",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "shona": "suffix",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "shona": "kunyanya",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "shona": "onde",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "shona": "afraid",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "shona": "kura",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "shona": "hanzvadzi sikana",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "shona": "simbi",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "shona": "kurukura",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "shona": "mberi",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "shona": "zvakafanana",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "shona": "tungamirira",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "shona": "ruzivo",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "shona": "chibozwa",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "shona": "apuro",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "shona": "Akatenga",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "shona": "akatungamirira",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "shona": "nenamo",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "shona": "bhachi",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "shona": "uremu",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "shona": "kadhi",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "shona": "bhendi",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "shona": "tambo",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "shona": "pitikoti",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "shona": "hwina",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "shona": "rota",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "shona": "manheru",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "shona": "ezvinhu",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "shona": "chikafu",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "shona": "turusi",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "shona": "muunganidzwa",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "shona": "zvinokosha",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "shona": "munhuhwi",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "shona": "nhika",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "shona": "kana",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "shona": "kaviri",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "shona": "chigaro",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "shona": "rambai",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "shona": "misa",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "shona": "chati",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "shona": "heti",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "shona": "tengesa",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "shona": "budiriro",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "shona": "kambani",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "shona": "bvisa",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "shona": "chiitiko",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "shona": "kunyanya",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "shona": "dhiri",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "shona": "dhidha",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "shona": "izwi",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "shona": "pakatarisana",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "shona": "mukadzi",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "shona": "shangu",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "shona": "bipito",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "shona": "waridza",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "shona": "ronga",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "shona": "musasa",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "shona": "wekuvamba",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "shona": "donje",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "shona": "zvarwa",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "shona": "ona",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "shona": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "shona": "pfumbamwe",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "shona": "rori",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "shona": "ruzha",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "shona": "terama",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "shona": "mukana",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "shona": "kuunganidza",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "shona": "chitoro",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "shona": "tatamuka",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "shona": "kukanda",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "shona": "penya",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "shona": "pfuma",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "shona": "mbiru",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "shona": "morekuru",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "shona": "sarudza",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "shona": "zvakaipa",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "shona": "gireyi",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "shona": "dzokorora",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "shona": "zvinoda",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "shona": "rwakafara",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "shona": "gadzirira",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "shona": "munyu",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "shona": "mhino",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "shona": "uwandu",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "shona": "hasha",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "shona": "murandu",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "shona": "map",
+        "english": "continent"
+    }
+]

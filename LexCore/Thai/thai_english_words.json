@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "thai": "เป็น",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "thai": "ฉัน",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "thai": "ของเขา",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "thai": "ว่า",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "thai": "เขา",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "thai": "เป็น",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "thai": "สำหรับ",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "thai": "บน",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "thai": "มี",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "thai": "ด้วย",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "thai": "พวกเขา",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "thai": "จะเป็น",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "thai": "ที่",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "thai": "หนึ่ง",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "thai": "มี",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "thai": "นี้",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "thai": "จาก",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "thai": "โดย",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "thai": "ร้อน",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "thai": "คำ",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "thai": "แต่",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "thai": "สิ่งที่",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "thai": "บาง",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "thai": "เป็น",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "thai": "มัน",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "thai": "คุณ",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "thai": "หรือ",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "thai": "มี",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "thai": "ได้",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "thai": "ของ",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "thai": "ที่จะ",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "thai": "และ",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "thai": "กรอก",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "thai": "ใน",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "thai": "เรา",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "thai": "สามารถ",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "thai": "ออก",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "thai": "อื่น ๆ",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "thai": "เป็น",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "thai": "ซึ่ง",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "thai": "ทำ",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "thai": "ของพวกเขา",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "thai": "เวลา",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "thai": "ถ้า",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "thai": "จะ",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "thai": "วิธี",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "thai": "กล่าวว่า",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "thai": "บิน",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "thai": "แต่ละ",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "thai": "บอก",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "thai": "ไม่",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "thai": "ชุด",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "thai": "สาม",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "thai": "ต้องการ",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "thai": "อากาศ",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "thai": "ดี",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "thai": "ด้วย",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "thai": "เล่น",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "thai": "ขนาดเล็ก",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "thai": "ปลาย",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "thai": "ใส่",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "thai": "บ้าน",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "thai": "อ่าน",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "thai": "มือ",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "thai": "พอร์ต",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "thai": "ที่มีขนาดใหญ่",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "thai": "สะกด",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "thai": "เพิ่ม",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "thai": "แม้กระทั่ง",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "thai": "ที่ดิน",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "thai": "ที่นี่",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "thai": "ต้อง",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "thai": "ใหญ่",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "thai": "สูง",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "thai": "เช่น",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "thai": "ทำตาม",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "thai": "การกระทำ",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "thai": "เหตุผลที่",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "thai": "ขอให้",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "thai": "ผู้ชาย",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "thai": "การเปลี่ยนแปลง",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "thai": "ไป",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "thai": "แสง",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "thai": "ชนิด",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "thai": "ออก",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "thai": "ต้อง",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "thai": "บ้าน",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "thai": "ภาพ",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "thai": "พยายาม",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "thai": "เรา",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "thai": "อีกครั้ง",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "thai": "สัตว์",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "thai": "จุด",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "thai": "แม่",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "thai": "โลก",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "thai": "อยู่ใกล้",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "thai": "สร้าง",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "thai": "ตนเอง",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "thai": "โลก",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "thai": "พ่อของ",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "thai": "ใด ๆ",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "thai": "ใหม่",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "thai": "การทำงาน",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "thai": "ส่วนหนึ่ง",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "thai": "ใช้เวลา",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "thai": "ได้รับ",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "thai": "สถานที่ที่",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "thai": "ทำ",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "thai": "มีชีวิต",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "thai": "ที่",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "thai": "หลังจากที่",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "thai": "กลับ",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "thai": "เล็ก ๆ น้อย ๆ",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "thai": "เท่านั้น",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "thai": "รอบ",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "thai": "คน",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "thai": "ปี",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "thai": "มา",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "thai": "แสดง",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "thai": "ทุก",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "thai": "ดี",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "thai": "ฉัน",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "thai": "ให้",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "thai": "ของเรา",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "thai": "ภายใต้",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "thai": "ชื่อ",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "thai": "มาก",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "thai": "ตลอด",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "thai": "เพียงแค่",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "thai": "รูปแบบ",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "thai": "ประโยค",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "thai": "ที่ดี",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "thai": "คิดว่า",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "thai": "พูด",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "thai": "ช่วย",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "thai": "ต่ำ",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "thai": "สาย",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "thai": "แตกต่าง",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "thai": "เลี้ยว",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "thai": "สาเหตุ",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "thai": "มาก",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "thai": "หมายความ",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "thai": "ก่อนที่จะ",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "thai": "ย้าย",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "thai": "ขวา",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "thai": "เด็กชาย",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "thai": "เก่า",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "thai": "เกินไป",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "thai": "เดียวกัน",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "thai": "เธอ",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "thai": "ทั้งหมด",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "thai": "มี",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "thai": "เมื่อ",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "thai": "ขึ้น",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "thai": "การใช้งาน",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "thai": "ของคุณ",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "thai": "ทาง",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "thai": "เกี่ยวกับ",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "thai": "หลาย",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "thai": "แล้วก็",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "thai": "พวกเขา",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "thai": "เขียน",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "thai": "จะ",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "thai": "เช่น",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "thai": "ดังนั้น",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "thai": "เหล่านี้",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "thai": "เธอ",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "thai": "ยาว",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "thai": "ทำให้",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "thai": "สิ่งที่",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "thai": "เห็น",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "thai": "เขา",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "thai": "สอง",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "thai": "มี",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "thai": "ดู",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "thai": "ขึ้น",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "thai": "วัน",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "thai": "สามารถทำได้",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "thai": "ไป",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "thai": "มา",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "thai": "ได้",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "thai": "จำนวน",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "thai": "เสียง",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "thai": "ไม่มี",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "thai": "มากที่สุด",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "thai": "คน",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "thai": "ของฉัน",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "thai": "กว่า",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "thai": "ทราบ",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "thai": "น้ำ",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "thai": "กว่า",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "thai": "โทร",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "thai": "เป็นครั้งแรก",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "thai": "ที่",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "thai": "อาจ",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "thai": "ลง",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "thai": "ด้าน",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "thai": "รับ",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "thai": "ตอนนี้",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "thai": "หา",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "thai": "หัว",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "thai": "ยืน",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "thai": "ของตัวเอง",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "thai": "หน้า",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "thai": "ควร",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "thai": "ประเทศ",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "thai": "พบ",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "thai": "คำตอบ",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "thai": "โรงเรียน",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "thai": "เติบโต",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "thai": "การศึกษา",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "thai": "ยังคง",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "thai": "เรียน",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "thai": "พืช",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "thai": "ปก",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "thai": "อาหาร",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "thai": "ดวงอาทิตย์",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "thai": "สี่",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "thai": "ระหว่าง",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "thai": "รัฐ",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "thai": "เก็บ",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "thai": "ตา",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "thai": "ไม่เคย",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "thai": "สุดท้าย",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "thai": "ให้",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "thai": "คิดว่า",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "thai": "เมือง",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "thai": "ต้นไม้",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "thai": "ข้าม",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "thai": "ฟาร์ม",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "thai": "อย่างหนัก",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "thai": "เริ่มต้นที่",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "thai": "อาจ",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "thai": "เรื่องราว",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "thai": "เลื่อย",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "thai": "ห่างไกล",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "thai": "ทะเล",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "thai": "วาด",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "thai": "ด้านซ้าย",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "thai": "ช่วงปลายเดือน",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "thai": "การทำงาน",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "thai": "ทำไม่ได้",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "thai": "ในขณะที่",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "thai": "กด",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "thai": "ใกล้",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "thai": "คืน",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "thai": "จริง",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "thai": "ชีวิต",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "thai": "น้อย",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "thai": "เหนือ",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "thai": "หนังสือ",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "thai": "พกพา",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "thai": "เอา",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "thai": "วิทยาศาสตร์",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "thai": "กิน",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "thai": "ห้อง",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "thai": "เพื่อน",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "thai": "เริ่ม",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "thai": "ความคิดที่",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "thai": "ปลา",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "thai": "ภูเขา",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "thai": "หยุด",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "thai": "ครั้งเดียว",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "thai": "ฐาน",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "thai": "ได้ยิน",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "thai": "ม้า",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "thai": "ตัด",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "thai": "แน่ใจ",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "thai": "ชม",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "thai": "สี",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "thai": "ใบหน้า",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "thai": "เนื้อไม้",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "thai": "หลัก",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "thai": "เปิด",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "thai": "ดูเหมือน",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "thai": "เข้าด้วยกัน",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "thai": "ต่อไป",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "thai": "สีขาว",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "thai": "เด็ก",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "thai": "เริ่มต้น",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "thai": "ได้",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "thai": "เดิน",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "thai": "ตัวอย่างเช่น",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "thai": "บรรเทา",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "thai": "กระดาษ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "thai": "กลุ่ม",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "thai": "เสมอ",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "thai": "เพลง",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "thai": "ผู้ที่",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "thai": "ทั้งสอง",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "thai": "เครื่องหมาย",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "thai": "มักจะ",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "thai": "จดหมาย",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "thai": "จนกระทั่ง",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "thai": "ไมล์",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "thai": "แม่น้ำ",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "thai": "รถ",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "thai": "ฟุต",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "thai": "การดูแล",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "thai": "ที่สอง",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "thai": "พอ",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "thai": "ธรรมดา",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "thai": "สาว",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "thai": "ปกติ",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "thai": "หนุ่ม",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "thai": "พร้อมแล้ว",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "thai": "ข้างบน",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "thai": "เคย",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "thai": "สีแดง",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "thai": "รายการ",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "thai": "แม้ว่า",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "thai": "รู้สึก",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "thai": "พูดคุย",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "thai": "นก",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "thai": "เร็ว ๆ นี้",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "thai": "ร่างกาย",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "thai": "สุนัข",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "thai": "ครอบครัว",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "thai": "โดยตรง",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "thai": "ท่าทาง",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "thai": "ออกจาก",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "thai": "เพลง",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "thai": "วัด",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "thai": "ประตู",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "thai": "ผลิตภัณฑ์",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "thai": "สีดำ",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "thai": "สั้น",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "thai": "ตัวเลข",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "thai": "ชั้น",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "thai": "ลม",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "thai": "คำถาม",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "thai": "เกิดขึ้น",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "thai": "สมบูรณ์",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "thai": "เรือ",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "thai": "พื้นที่",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "thai": "ครึ่ง",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "thai": "หิน",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "thai": "เพื่อ",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "thai": "ไฟไหม้",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "thai": "ทางตอนใต้",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "thai": "ปัญหา",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "thai": "ชิ้นส่วน",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "thai": "บอก",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "thai": "รู้",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "thai": "ผ่าน",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "thai": "ตั้งแต่",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "thai": "ด้านบน",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "thai": "ทั้ง",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "thai": "กษัตริย์",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "thai": "ถนน",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "thai": "นิ้ว",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "thai": "คูณ",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "thai": "ไม่มีอะไร",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "thai": "แน่นอน",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "thai": "พักอยู่",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "thai": "ล้อ",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "thai": "เต็ม",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "thai": "แรง",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "thai": "สีฟ้า",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "thai": "วัตถุ",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "thai": "ตัดสินใจ",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "thai": "พื้นผิว",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "thai": "ลึก",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "thai": "ดวงจันทร์",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "thai": "เกาะ",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "thai": "เท้า",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "thai": "ระบบ",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "thai": "ยุ่ง",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "thai": "การทดสอบ",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "thai": "บันทึก",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "thai": "เรือ",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "thai": "ที่พบบ่อย",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "thai": "ทอง",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "thai": "เป็นไปได้",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "thai": "เครื่องบิน",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "thai": "แทน",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "thai": "แห้ง",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "thai": "ไม่น่าแปลกใจ",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "thai": "หัวเราะ",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "thai": "พัน",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "thai": "ที่ผ่านมา",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "thai": "วิ่ง",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "thai": "ตรวจสอบ",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "thai": "เกม",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "thai": "รูปร่าง",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "thai": "ถือเอา",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "thai": "ร้อน",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "thai": "พลาด",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "thai": "นำ",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "thai": "ความร้อน",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "thai": "หิมะ",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "thai": "ยาง",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "thai": "นำมาซึ่ง",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "thai": "ใช่",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "thai": "ที่ห่างไกล",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "thai": "กรอก",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "thai": "ทางทิศตะวันออก",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "thai": "ทาสี",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "thai": "ภาษา",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "thai": "ในหมู่",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "thai": "หน่วย",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "thai": "อำนาจ",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "thai": "เมือง",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "thai": "ปรับ",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "thai": "บางอย่าง",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "thai": "บิน",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "thai": "ตก",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "thai": "นำไปสู่",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "thai": "ร้องไห้",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "thai": "มืด",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "thai": "เครื่อง",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "thai": "บันทึก",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "thai": "รอสักครู่",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "thai": "แผน",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "thai": "รูปที่",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "thai": "ดาว",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "thai": "กล่อง",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "thai": "คำนาม",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "thai": "สนาม",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "thai": "ส่วนที่เหลือ",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "thai": "ถูกต้อง",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "thai": "สามารถ",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "thai": "ปอนด์",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "thai": "เสร็จแล้ว",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "thai": "ความงาม",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "thai": "ไดรฟ์",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "thai": "ยืนอยู่",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "thai": "มี",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "thai": "ด้านหน้า",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "thai": "สั่งสอน",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "thai": "สัปดาห์ที่",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "thai": "สุดท้าย",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "thai": "ให้",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "thai": "สีเขียว",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "thai": "โอ้",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "thai": "อย่างรวดเร็ว",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "thai": "การพัฒนา",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "thai": "มหาสมุทร",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "thai": "อบอุ่น",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "thai": "ฟรี",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "thai": "นาที",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "thai": "ที่แข็งแกร่ง",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "thai": "พิเศษ",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "thai": "จิตใจ",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "thai": "ที่อยู่เบื้องหลัง",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "thai": "ที่ชัดเจน",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "thai": "หาง",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "thai": "ผลิต",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "thai": "ความเป็นจริง",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "thai": "พื้นที่",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "thai": "ได้ยิน",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "thai": "ที่ดีที่สุด",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "thai": "ชั่วโมง",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "thai": "ที่ดีกว่า",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "thai": "ที่แท้จริง",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "thai": "ในช่วง",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "thai": "ร้อย",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "thai": "ห้า",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "thai": "จำได้ว่า",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "thai": "ขั้นตอนที่",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "thai": "ตอนต้น",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "thai": "ถือ",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "thai": "ทางทิศตะวันตก",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "thai": "พื้นดิน",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "thai": "ที่น่าสนใจ",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "thai": "เข้าถึง",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "thai": "อย่างรวดเร็ว",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "thai": "คำกริยา",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "thai": "ร้องเพลง",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "thai": "ฟัง",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "thai": "หก",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "thai": "ตาราง",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "thai": "การเดินทาง",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "thai": "น้อย",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "thai": "ตอนเช้า",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "thai": "สิบ",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "thai": "ง่าย",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "thai": "หลาย",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "thai": "สระ",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "thai": "ต่อ",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "thai": "สงคราม",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "thai": "วาง",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "thai": "กับ",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "thai": "ลวดลาย",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "thai": "ช้า",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "thai": "ศูนย์",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "thai": "ความรัก",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "thai": "คน",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "thai": "เงิน",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "thai": "ให้บริการ",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "thai": "ปรากฏ",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "thai": "ถนน",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "thai": "แผนที่",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "thai": "ฝน",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "thai": "กฎ",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "thai": "ควบคุม",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "thai": "ดึง",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "thai": "เย็น",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "thai": "แจ้งให้ทราบล่วงหน้า",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "thai": "เสียง",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "thai": "พลังงาน",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "thai": "ล่า",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "thai": "น่าจะเป็น",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "thai": "เตียง",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "thai": "พี่ชายของ",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "thai": "ไข่",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "thai": "นั่ง",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "thai": "เซลล์",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "thai": "เชื่อ",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "thai": "บางทีอาจจะเป็น",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "thai": "เลือก",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "thai": "ฉับพลัน",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "thai": "นับ",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "thai": "ตาราง",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "thai": "เหตุผลที่",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "thai": "ระยะเวลา",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "thai": "เป็นตัวแทนของ",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "thai": "ศิลปะ",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "thai": "เรื่อง",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "thai": "ภูมิภาค",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "thai": "ขนาด",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "thai": "แตกต่าง",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "thai": "ชำระ",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "thai": "พูด",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "thai": "น้ำหนัก",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "thai": "ทั่วไป",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "thai": "น้ำแข็ง",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "thai": "เรื่อง",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "thai": "วงกลม",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "thai": "คู่",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "thai": "ประกอบด้วย",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "thai": "แบ่ง",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "thai": "พยางค์",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "thai": "รู้สึกว่า",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "thai": "ยิ่งใหญ่",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "thai": "ลูก",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "thai": "ยัง",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "thai": "คลื่น",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "thai": "หล่น",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "thai": "การเต้นของหัวใจ",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "thai": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "thai": "ปัจจุบัน",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "thai": "หนัก",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "thai": "การเต้นรำ",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "thai": "เครื่องยนต์",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "thai": "ตำแหน่ง",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "thai": "แขน",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "thai": "กว้าง",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "thai": "แล่นเรือ",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "thai": "วัสดุ",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "thai": "ส่วน",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "thai": "ป่า",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "thai": "นั่ง",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "thai": "การแข่งขัน",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "thai": "หน้าต่าง",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "thai": "การจัดเก็บ",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "thai": "ฤดูร้อน",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "thai": "รถไฟ",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "thai": "การนอนหลับ",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "thai": "พิสูจน์",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "thai": "คนเดียว",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "thai": "ขา",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "thai": "การออกกำลังกาย",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "thai": "ผนัง",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "thai": "จับ",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "thai": "ภูเขา",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "thai": "หวังว่า",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "thai": "ท้องฟ้า",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "thai": "คณะกรรมการ",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "thai": "ความสุข",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "thai": "ฤดูหนาว",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "thai": "นั่ง",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "thai": "เขียน",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "thai": "ป่า",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "thai": "เครื่องมือ",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "thai": "เก็บไว้",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "thai": "แก้ว",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "thai": "หญ้า",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "thai": "วัว",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "thai": "งาน",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "thai": "ขอบ",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "thai": "เข้าสู่ระบบ",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "thai": "การเยี่ยมชม",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "thai": "ที่ผ่านมา",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "thai": "อ่อน",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "thai": "สนุก",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "thai": "สดใส",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "thai": "ก๊าซ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "thai": "สภาพอากาศ",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "thai": "เดือน",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "thai": "ล้าน",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "thai": "แบก",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "thai": "เสร็จ",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "thai": "มีความสุข",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "thai": "หวังว่า",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "thai": "ดอกไม้",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "thai": "ตกแต่ง",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "thai": "แปลก",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "thai": "หายไป",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "thai": "การค้า",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "thai": "เมโลดี้",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "thai": "การเดินทาง",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "thai": "สำนักงาน",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "thai": "ได้รับ",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "thai": "แถว",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "thai": "ปาก",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "thai": "ที่แน่นอน",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "thai": "สัญลักษณ์",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "thai": "ตาย",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "thai": "อย่างน้อย",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "thai": "ปัญหา",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "thai": "ตะโกน",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "thai": "ยกเว้น",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "thai": "เขียน",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "thai": "เมล็ดพันธุ์",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "thai": "โทน",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "thai": "ร่วม",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "thai": "ขอแนะนำให้",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "thai": "ทำความสะอาด",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "thai": "ทำลาย",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "thai": "สุภาพสตรี",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "thai": "ลาน",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "thai": "ลุกขึ้น",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "thai": "ไม่ดี",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "thai": "ระเบิด",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "thai": "น้ำมัน",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "thai": "เลือด",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "thai": "แตะ",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "thai": "เพิ่มขึ้น",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "thai": "ร้อยละ",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "thai": "ผสม",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "thai": "ทีมงาน",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "thai": "ลวด",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "thai": "ค่าใช้จ่าย",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "thai": "หายไป",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "thai": "สีน้ำตาล",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "thai": "สวมใส่",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "thai": "สวน",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "thai": "เท่ากัน",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "thai": "ส่ง",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "thai": "เลือก",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "thai": "ลดลง",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "thai": "พอดี",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "thai": "ไหล",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "thai": "ยุติธรรม",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "thai": "ธนาคาร",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "thai": "การเก็บรวบรวม",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "thai": "บันทึก",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "thai": "การควบคุม",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "thai": "ทศนิยม",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "thai": "หู",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "thai": "อื่น",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "thai": "ค่อนข้าง",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "thai": "ยากจน",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "thai": "กรณี",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "thai": "ตรงกลาง",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "thai": "ฆ่า",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "thai": "บุตรชาย",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "thai": "ทะเลสาบ",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "thai": "ขณะ",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "thai": "ขนาด",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "thai": "เสียงดัง",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "thai": "ฤดูใบไม้ผลิ",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "thai": "สังเกต",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "thai": "เด็ก",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "thai": "ตรง",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "thai": "พยัญชนะ",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "thai": "ประเทศชาติ",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "thai": "พจนานุกรม",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "thai": "นม",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "thai": "ความเร็ว",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "thai": "วิธีการ",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "thai": "อวัยวะ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "thai": "จ่าย",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "thai": "อายุ",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "thai": "ส่วน",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "thai": "การแต่งกาย",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "thai": "เมฆ",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "thai": "แปลกใจ",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "thai": "เงียบสงบ",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "thai": "หิน",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "thai": "จิ๋ว",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "thai": "ปีน",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "thai": "เย็น",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "thai": "ออกแบบ",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "thai": "ที่น่าสงสาร",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "thai": "สลาก",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "thai": "การทดลอง",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "thai": "ด้านล่าง",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "thai": "ที่สำคัญ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "thai": "เหล็ก",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "thai": "เดียว",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "thai": "ติด",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "thai": "แบน",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "thai": "ยี่สิบ",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "thai": "ผิว",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "thai": "รอยยิ้ม",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "thai": "รอยพับ",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "thai": "หลุม",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "thai": "กระโดด",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "thai": "ทารก",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "thai": "แปด",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "thai": "หมู่บ้าน",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "thai": "ตอบสนองความ",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "thai": "ราก",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "thai": "ซื้อ",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "thai": "ยก",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "thai": "แก้",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "thai": "โลหะ",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "thai": "ไม่ว่าจะเป็น",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "thai": "การผลักดัน",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "thai": "เจ็ด",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "thai": "วรรค",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "thai": "ที่สาม",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "thai": "จะต้อง",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "thai": "ชู",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "thai": "ผม",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "thai": "อธิบาย",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "thai": "ปรุงอาหาร",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "thai": "ชั้น",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "thai": "อย่างใดอย่างหนึ่ง",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "thai": "ผล",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "thai": "เผา",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "thai": "เนินเขา",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "thai": "ความปลอดภัย",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "thai": "แมว",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "thai": "ศตวรรษที่",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "thai": "พิจารณา",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "thai": "ชนิด",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "thai": "กฎหมาย",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "thai": "บิต",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "thai": "ชายฝั่ง",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "thai": "สำเนา",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "thai": "วลี",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "thai": "เงียบ",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "thai": "สูง",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "thai": "ทราย",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "thai": "ดิน",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "thai": "ม้วน",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "thai": "อุณหภูมิ",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "thai": "ลายนิ้วมือ",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "thai": "อุตสาหกรรม",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "thai": "มูลค่า",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "thai": "สู้",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "thai": "โกหก",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "thai": "เอาชนะ",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "thai": "ตื่นเต้น",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "thai": "ธรรมชาติ",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "thai": "มุมมอง",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "thai": "ความรู้สึก",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "thai": "ทุน",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "thai": "จะไม่",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "thai": "เก้าอี้",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "thai": "อันตราย",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "thai": "ผลไม้",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "thai": "อุดมไปด้วย",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "thai": "หนา",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "thai": "ทหาร",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "thai": "กระบวนการ",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "thai": "ดำเนินการ",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "thai": "การปฏิบัติ",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "thai": "แยกต่างหาก",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "thai": "ยาก",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "thai": "แพทย์",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "thai": "กรุณา",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "thai": "ป้องกัน",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "thai": "เที่ยง",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "thai": "การเพาะปลูก",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "thai": "ที่ทันสมัย",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "thai": "องค์ประกอบ",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "thai": "ตี",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "thai": "นักเรียน",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "thai": "มุม",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "thai": "บุคคลที่",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "thai": "อุปทาน",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "thai": "ใคร",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "thai": "ค้นหา",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "thai": "แหวน",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "thai": "ตัวอักษร",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "thai": "แมลง",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "thai": "จับ",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "thai": "ระยะเวลา",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "thai": "แสดง",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "thai": "วิทยุ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "thai": "พูด",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "thai": "อะตอม",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "thai": "มนุษย์",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "thai": "ประวัติศาสตร์",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "thai": "ผลกระทบ",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "thai": "ไฟฟ้า",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "thai": "คาดหวังว่า",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "thai": "กระดูก",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "thai": "ทางรถไฟ",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "thai": "จินตนาการ",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "thai": "ให้",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "thai": "ตกลง",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "thai": "ดังนั้น",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "thai": "อ่อนโยน",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "thai": "หญิง",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "thai": "กัปตัน",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "thai": "เดา",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "thai": "จำเป็น",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "thai": "คมชัด",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "thai": "ปีก",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "thai": "สร้าง",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "thai": "เพื่อนบ้าน",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "thai": "ล้าง",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "thai": "ค้างคาว",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "thai": "ค่อนข้าง",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "thai": "ฝูงชน",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "thai": "ข้าวโพด",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "thai": "เปรียบเทียบ",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "thai": "บทกวี",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "thai": "สตริง",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "thai": "ระฆัง",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "thai": "ขึ้นอยู่",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "thai": "เนื้อ",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "thai": "ถู",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "thai": "หลอด",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "thai": "ที่มีชื่อเสียง",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "thai": "ดอลล่า",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "thai": "กระแส",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "thai": "ความกลัว",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "thai": "สายตา",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "thai": "บาง",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "thai": "สามเหลี่ยม",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "thai": "ดาวเคราะห์",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "thai": "รีบ",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "thai": "หัวหน้า",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "thai": "อาณานิคม",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "thai": "นาฬิกา",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "thai": "เหมือง",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "thai": "ผูกเน็คไท",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "thai": "ใส่",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "thai": "สำคัญ",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "thai": "สด",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "thai": "ค้นหา",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "thai": "ส่ง",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "thai": "สีเหลือง",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "thai": "ปืน",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "thai": "อนุญาตให้",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "thai": "พิมพ์",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "thai": "ที่ตายแล้ว",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "thai": "จุด",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "thai": "ทะเลทราย",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "thai": "สูท",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "thai": "ปัจจุบัน",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "thai": "ลิฟท์",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "thai": "ดอกกุหลาบ",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "thai": "มาถึง",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "thai": "ปริญญาโท",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "thai": "ติดตาม",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "thai": "ผู้ปกครอง",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "thai": "ฝั่ง",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "thai": "ส่วน",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "thai": "แผ่น",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "thai": "สาร",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "thai": "ชอบ",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "thai": "เชื่อมต่อ",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "thai": "เสา",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "thai": "ใช้จ่าย",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "thai": "คอร์ด",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "thai": "ไขมัน",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "thai": "ดีใจ",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "thai": "เดิม",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "thai": "ส่วนแบ่ง",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "thai": "สถานี",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "thai": "พ่อ",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "thai": "ขนมปัง",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "thai": "คิดค่าใช้จ่าย",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "thai": "ที่เหมาะสม",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "thai": "บาร์",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "thai": "เสนอ",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "thai": "ส่วน",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "thai": "ทาส",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "thai": "เป็ด",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "thai": "ทันที",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "thai": "ตลาด",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "thai": "องศา",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "thai": "เติม",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "thai": "เจี๊ยบ",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "thai": "ที่รัก",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "thai": "ศัตรู",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "thai": "ตอบ",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "thai": "เครื่องดื่ม",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "thai": "เกิดขึ้น",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "thai": "สนับสนุน",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "thai": "คำพูด",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "thai": "ธรรมชาติ",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "thai": "ช่วง",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "thai": "ไอน้ำ",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "thai": "การเคลื่อนไหว",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "thai": "เส้นทาง",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "thai": "ของเหลว",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "thai": "เข้าสู่ระบบ",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "thai": "หมายความว่า",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "thai": "เชาวน์",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "thai": "ฟัน",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "thai": "เปลือก",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "thai": "คอ",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "thai": "ออกซิเจน",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "thai": "น้ำตาล",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "thai": "ความตาย",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "thai": "สวย",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "thai": "ทักษะ",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "thai": "ผู้หญิง",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "thai": "ฤดู",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "thai": "การแก้ปัญหา",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "thai": "แม่เหล็ก",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "thai": "สีเงิน",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "thai": "ขอขอบคุณ",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "thai": "สาขา",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "thai": "การแข่งขัน",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "thai": "ต่อท้าย",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "thai": "โดยเฉพาะอย่างยิ่ง",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "thai": "มะเดื่อ",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "thai": "กลัว",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "thai": "ใหญ่",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "thai": "น้องสาวของ",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "thai": "เหล็ก",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "thai": "หารือเกี่ยวกับ",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "thai": "ข้างหน้า",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "thai": "คล้ายคลึงกัน",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "thai": "แนะนำ",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "thai": "ประสบการณ์",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "thai": "คะแนน",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "thai": "แอปเปิล",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "thai": "ซื้อ",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "thai": "นำ",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "thai": "สนาม",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "thai": "เสื้อโค้ท",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "thai": "มวล",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "thai": "บัตร",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "thai": "วงดนตรี",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "thai": "เชือก",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "thai": "ลื่น",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "thai": "ชนะ",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "thai": "ฝัน",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "thai": "ตอนเย็น",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "thai": "สภาพ",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "thai": "อาหารสัตว์",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "thai": "เครื่องมือ",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "thai": "ทั้งหมด",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "thai": "ขั้นพื้นฐาน",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "thai": "กลิ่น",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "thai": "หุบเขา",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "thai": "หรือ",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "thai": "สอง",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "thai": "ที่นั่ง",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "thai": "ดำเนินการต่อไป",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "thai": "บล็อก",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "thai": "แผนภูมิ",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "thai": "หมวก",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "thai": "ขาย",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "thai": "ประสบความสำเร็จ",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "thai": "บริษัท",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "thai": "ลบ",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "thai": "เหตุการณ์",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "thai": "โดยเฉพาะอย่างยิ่ง",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "thai": "ข้อตกลง",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "thai": "การว่ายน้ำ",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "thai": "ระยะ",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "thai": "ตรงข้าม",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "thai": "ภรรยา",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "thai": "รองเท้า",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "thai": "ไหล่",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "thai": "การแพร่กระจาย",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "thai": "จัด",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "thai": "ค่าย",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "thai": "คิดค้น",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "thai": "ผ้าฝ้าย",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "thai": "เกิด",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "thai": "กำหนด",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "thai": "ควอร์",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "thai": "เก้า",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "thai": "รถบรรทุก",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "thai": "เสียงรบกวน",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "thai": "ระดับ",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "thai": "โอกาส",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "thai": "รวบรวม",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "thai": "ร้านขายของ",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "thai": "ยืด",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "thai": "โยน",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "thai": "เงางาม",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "thai": "สถานที่ให้บริการ",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "thai": "คอลัมน์",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "thai": "โมเลกุล",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "thai": "เลือก",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "thai": "ผิด",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "thai": "สีเทา",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "thai": "ทำซ้ำ",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "thai": "ต้องการ",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "thai": "กว้าง",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "thai": "การเตรียมความพร้อม",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "thai": "เกลือ",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "thai": "จมูก",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "thai": "พหูพจน์",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "thai": "ความโกรธ",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "thai": "อ้าง",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "thai": "ทวีป",
+        "english": "continent"
+    }
+]

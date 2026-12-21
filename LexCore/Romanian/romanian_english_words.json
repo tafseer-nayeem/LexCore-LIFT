@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "romanian": "ca",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "romanian": "eu",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "romanian": "lui",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "romanian": "că",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "romanian": "el",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "romanian": "a fost",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "romanian": "pentru",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "romanian": "pe",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "romanian": "sunt",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "romanian": "cu",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "romanian": "ei",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "romanian": "fie",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "romanian": "la",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "romanian": "una",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "romanian": "au",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "romanian": "acest",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "romanian": "de la",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "romanian": "de",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "romanian": "fierbinte",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "romanian": "cuvânt",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "romanian": "dar",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "romanian": "ce",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "romanian": "unele",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "romanian": "este",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "romanian": "ea",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "romanian": "tu",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "romanian": "sau",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "romanian": "a avut",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "romanian": "a făcut",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "romanian": "de",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "romanian": "la",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "romanian": "și",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "romanian": "o",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "romanian": "în",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "romanian": "noi",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "romanian": "poate",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "romanian": "afară",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "romanian": "alte",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "romanian": "au fost",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "romanian": "care",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "romanian": "face",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "romanian": "lor",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "romanian": "timp",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "romanian": "dacă",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "romanian": "va",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "romanian": "cum",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "romanian": "a declarat",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "romanian": "o",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "romanian": "fiecare",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "romanian": "spune",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "romanian": "nu",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "romanian": "set",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "romanian": "trei",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "romanian": "vrea",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "romanian": "aer",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "romanian": "bine",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "romanian": "De asemenea,",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "romanian": "juca",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "romanian": "mic",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "romanian": "capăt",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "romanian": "pune",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "romanian": "home",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "romanian": "citeste",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "romanian": "mână",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "romanian": "portul",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "romanian": "mare",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "romanian": "scrie",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "romanian": "adăuga",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "romanian": "chiar",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "romanian": "teren",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "romanian": "aici",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "romanian": "must",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "romanian": "mare",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "romanian": "mare",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "romanian": "astfel de",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "romanian": "urma",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "romanian": "act",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "romanian": "de ce",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "romanian": "cere",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "romanian": "bărbați",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "romanian": "schimbare",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "romanian": "a mers",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "romanian": "lumina",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "romanian": "fel",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "romanian": "de pe",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "romanian": "nevoie",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "romanian": "casă",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "romanian": "imagine",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "romanian": "încercați",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "romanian": "ne",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "romanian": "din nou",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "romanian": "animal",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "romanian": "punct",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "romanian": "mamă",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "romanian": "lume",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "romanian": "în apropiere",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "romanian": "construi",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "romanian": "auto",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "romanian": "pământ",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "romanian": "tatal",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "romanian": "orice",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "romanian": "nou",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "romanian": "locul de muncă",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "romanian": "parte",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "romanian": "ia",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "romanian": "obține",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "romanian": "loc",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "romanian": "a făcut",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "romanian": "trăi",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "romanian": "unde",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "romanian": "după",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "romanian": "înapoi",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "romanian": "mic",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "romanian": "numai",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "romanian": "rotund",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "romanian": "om",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "romanian": "an",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "romanian": "a venit",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "romanian": "spectacol",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "romanian": "fiecare",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "romanian": "bun",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "romanian": "mi-",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "romanian": "da",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "romanian": "nostru",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "romanian": "sub",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "romanian": "nume",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "romanian": "foarte",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "romanian": "prin",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "romanian": "doar",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "romanian": "formă",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "romanian": "propoziție",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "romanian": "mare",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "romanian": "cred",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "romanian": "spune",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "romanian": "ajuta",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "romanian": "scăzut",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "romanian": "linie",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "romanian": "diferă",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "romanian": "rândul său,",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "romanian": "cauza",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "romanian": "mult",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "romanian": "Adică",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "romanian": "înainte",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "romanian": "mișcare",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "romanian": "dreapta",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "romanian": "băiat",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "romanian": "vechi",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "romanian": "prea",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "romanian": "același",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "romanian": "ea",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "romanian": "toate",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "romanian": "acolo",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "romanian": "când",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "romanian": "în sus",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "romanian": "utilizare",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "romanian": "dumneavoastră",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "romanian": "cale",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "romanian": "despre",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "romanian": "multe",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "romanian": "apoi",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "romanian": "lor",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "romanian": "Trimite",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "romanian": "ar",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "romanian": "ca",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "romanian": "așa",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "romanian": "acestea",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "romanian": "ei",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "romanian": "lung",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "romanian": "face",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "romanian": "lucru",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "romanian": "vezi",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "romanian": "l",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "romanian": "două",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "romanian": "are",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "romanian": "uita-te",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "romanian": "mai mult",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "romanian": "zi",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "romanian": "ar putea",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "romanian": "merge",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "romanian": "vin",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "romanian": "a făcut",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "romanian": "număr",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "romanian": "sunet",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "romanian": "nu",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "romanian": "cel mai",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "romanian": "oameni",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "romanian": "meu",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "romanian": "peste",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "romanian": "cunoaște",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "romanian": "de apă",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "romanian": "decât",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "romanian": "apel",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "romanian": "primul",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "romanian": "care",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "romanian": "putea",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "romanian": "jos",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "romanian": "lateral",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "romanian": "fost",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "romanian": "acum",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "romanian": "găsi",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "romanian": "cap",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "romanian": "stand",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "romanian": "propriu",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "romanian": "pagina",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "romanian": "ar trebui",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "romanian": "țară",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "romanian": "găsite",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "romanian": "răspuns",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "romanian": "școală",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "romanian": "crește",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "romanian": "studiu",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "romanian": "încă",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "romanian": "învăța",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "romanian": "plantă",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "romanian": "capac",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "romanian": "alimente",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "romanian": "soare",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "romanian": "patru",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "romanian": "între",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "romanian": "de stat",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "romanian": "păstra",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "romanian": "ochi",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "romanian": "niciodată",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "romanian": "trecut",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "romanian": "lăsa",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "romanian": "gând",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "romanian": "oraș",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "romanian": "copac",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "romanian": "cruce",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "romanian": "fermă",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "romanian": "greu",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "romanian": "Start",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "romanian": "s-ar putea",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "romanian": "poveste",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "romanian": "ferăstrău",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "romanian": "mult",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "romanian": "mare",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "romanian": "trage",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "romanian": "stânga",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "romanian": "târziu",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "romanian": "a alerga",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "romanian": "nu face",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "romanian": "în timp ce",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "romanian": "presă",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "romanian": "aproape",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "romanian": "noapte",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "romanian": "reală",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "romanian": "viață",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "romanian": "puțini",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "romanian": "nord",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "romanian": "carte",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "romanian": "efectueze",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "romanian": "a luat",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "romanian": "știință",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "romanian": "mânca",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "romanian": "cameră",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "romanian": "prieten",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "romanian": "început",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "romanian": "idee",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "romanian": "pește",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "romanian": "munte",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "romanian": "opri",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "romanian": "dată",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "romanian": "de bază",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "romanian": "auzi",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "romanian": "cal",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "romanian": "cut",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "romanian": "sigur",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "romanian": "ceas",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "romanian": "culoare",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "romanian": "fata",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "romanian": "lemn",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "romanian": "principal",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "romanian": "deschis",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "romanian": "par",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "romanian": "împreună",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "romanian": "următor",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "romanian": "alb",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "romanian": "copii",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "romanian": "începe",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "romanian": "am",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "romanian": "de mers pe jos",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "romanian": "exemplu",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "romanian": "ușura",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "romanian": "hârtie",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "romanian": "grup",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "romanian": "întotdeauna",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "romanian": "muzica",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "romanian": "aceste",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "romanian": "atât",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "romanian": "marcă",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "romanian": "de multe ori",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "romanian": "scrisoare",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "romanian": "până la",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "romanian": "milă",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "romanian": "râu",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "romanian": "masina",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "romanian": "picioare",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "romanian": "îngrijire",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "romanian": "al doilea",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "romanian": "suficient",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "romanian": "simplu",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "romanian": "fată",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "romanian": "de obicei",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "romanian": "tineri",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "romanian": "gata",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "romanian": "de mai sus",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "romanian": "vreodată",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "romanian": "roșu",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "romanian": "lista",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "romanian": "deși",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "romanian": "simți",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "romanian": "Discuție",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "romanian": "pasăre",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "romanian": "curând",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "romanian": "corp",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "romanian": "câine",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "romanian": "familie",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "romanian": "directe",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "romanian": "pune",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "romanian": "lăsa",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "romanian": "cântec",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "romanian": "măsura",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "romanian": "ușă",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "romanian": "produs",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "romanian": "negru",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "romanian": "scurt",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "romanian": "numeral",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "romanian": "clasă",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "romanian": "vânt",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "romanian": "întrebare",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "romanian": "întâmpla",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "romanian": "complet",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "romanian": "navă",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "romanian": "zona",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "romanian": "jumătate",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "romanian": "rocă",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "romanian": "pentru",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "romanian": "foc",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "romanian": "sud",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "romanian": "problemă",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "romanian": "bucată",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "romanian": "a spus",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "romanian": "Știam",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "romanian": "trece",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "romanian": "întrucât",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "romanian": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "romanian": "întreg",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "romanian": "rege",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "romanian": "stradă",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "romanian": "inci",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "romanian": "multiplica",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "romanian": "nimic",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "romanian": "curs",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "romanian": "ședere",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "romanian": "roată",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "romanian": "complet",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "romanian": "vigoare",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "romanian": "albastru",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "romanian": "obiect",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "romanian": "decidă",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "romanian": "suprafață",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "romanian": "adânc",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "romanian": "luna",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "romanian": "insulă",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "romanian": "picior",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "romanian": "sistem",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "romanian": "ocupat",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "romanian": "testare",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "romanian": "înregistrare",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "romanian": "barcă",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "romanian": "comun",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "romanian": "aur",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "romanian": "posibil",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "romanian": "avion",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "romanian": "locul",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "romanian": "uscat",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "romanian": "întreb",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "romanian": "râs",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "romanian": "mie",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "romanian": "în urmă",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "romanian": "a fugit",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "romanian": "verifica",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "romanian": "joc",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "romanian": "forma",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "romanian": "echivala",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "romanian": "fierbinte",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "romanian": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "romanian": "adus",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "romanian": "căldură",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "romanian": "zăpadă",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "romanian": "anvelope",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "romanian": "aduce",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "romanian": "da",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "romanian": "îndepărtat",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "romanian": "umple",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "romanian": "est",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "romanian": "vopsea",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "romanian": "limbă",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "romanian": "printre",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "romanian": "unitate",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "romanian": "putere",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "romanian": "oraș",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "romanian": "fin",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "romanian": "sigur",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "romanian": "zbura",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "romanian": "cădea",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "romanian": "plumb",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "romanian": "strigăt",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "romanian": "întuneric",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "romanian": "mașină",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "romanian": "notă",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "romanian": "aștepta",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "romanian": "planul de",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "romanian": "figura",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "romanian": "stele",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "romanian": "cutie",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "romanian": "substantiv",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "romanian": "câmp",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "romanian": "odihnă",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "romanian": "corect",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "romanian": "capabil",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "romanian": "lire",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "romanian": "terminat",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "romanian": "frumusețe",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "romanian": "unitate",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "romanian": "stat",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "romanian": "conțin",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "romanian": "față",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "romanian": "învăța",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "romanian": "săptămână",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "romanian": "finală",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "romanian": "a dat",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "romanian": "verde",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "romanian": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "romanian": "rapid",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "romanian": "dezvolta",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "romanian": "oceanului",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "romanian": "cald",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "romanian": "liber",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "romanian": "minut",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "romanian": "puternic",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "romanian": "special",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "romanian": "minte",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "romanian": "în spatele",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "romanian": "clar",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "romanian": "coadă",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "romanian": "produc",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "romanian": "fapt",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "romanian": "spațiu",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "romanian": "a auzit",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "romanian": "cel mai bun",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "romanian": "oră",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "romanian": "mai bine",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "romanian": "adevărat",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "romanian": "în timpul",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "romanian": "sute de",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "romanian": "cinci",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "romanian": "amintiți-vă",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "romanian": "pas",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "romanian": "devreme",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "romanian": "țineți",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "romanian": "vest",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "romanian": "teren",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "romanian": "interes",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "romanian": "ajunge",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "romanian": "rapid",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "romanian": "verbul",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "romanian": "cânta",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "romanian": "asculta",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "romanian": "șase",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "romanian": "masă",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "romanian": "călătorie",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "romanian": "mai puțin",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "romanian": "dimineață",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "romanian": "zece",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "romanian": "simplu",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "romanian": "mai mulți",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "romanian": "vocală",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "romanian": "spre",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "romanian": "război",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "romanian": "pune",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "romanian": "împotriva",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "romanian": "model",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "romanian": "lent",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "romanian": "centru",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "romanian": "dragoste",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "romanian": "persoană",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "romanian": "bani",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "romanian": "servi",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "romanian": "apărea",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "romanian": "rutier",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "romanian": "harta",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "romanian": "ploaie",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "romanian": "regulă",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "romanian": "guverna",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "romanian": "trage",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "romanian": "rece",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "romanian": "Anunț",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "romanian": "voce",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "romanian": "energie",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "romanian": "vânătoare",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "romanian": "probabil",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "romanian": "pat",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "romanian": "fratele",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "romanian": "ou",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "romanian": "plimbare",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "romanian": "celulă",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "romanian": "cred",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "romanian": "poate",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "romanian": "alege",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "romanian": "brusc",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "romanian": "conta",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "romanian": "pătrat",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "romanian": "motiv",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "romanian": "lungime",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "romanian": "reprezintă",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "romanian": "artă",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "romanian": "subiect",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "romanian": "regiune",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "romanian": "dimensiunea",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "romanian": "varia",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "romanian": "rezolva",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "romanian": "vorbi",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "romanian": "greutate",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "romanian": "generală",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "romanian": "gheață",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "romanian": "indiferent",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "romanian": "cerc",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "romanian": "pereche",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "romanian": "includ",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "romanian": "divide",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "romanian": "silabă",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "romanian": "simțit",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "romanian": "mare",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "romanian": "bilă",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "romanian": "încă",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "romanian": "val",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "romanian": "picătură",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "romanian": "inimă",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "romanian": "sunt",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "romanian": "prezent",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "romanian": "grele",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "romanian": "dans",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "romanian": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "romanian": "poziție",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "romanian": "braț",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "romanian": "larg",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "romanian": "naviga",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "romanian": "materiale",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "romanian": "fracțiune",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "romanian": "pădure",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "romanian": "sta",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "romanian": "rasă",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "romanian": "fereastră",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "romanian": "magazin",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "romanian": "vară",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "romanian": "tren",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "romanian": "somn",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "romanian": "dovedi",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "romanian": "singuratic",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "romanian": "picior",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "romanian": "exercițiu",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "romanian": "perete",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "romanian": "captură",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "romanian": "montură",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "romanian": "doresc",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "romanian": "cer",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "romanian": "bord",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "romanian": "bucurie",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "romanian": "iarnă",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "romanian": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "romanian": "scris",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "romanian": "sălbatic",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "romanian": "instrumente",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "romanian": "păstrate",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "romanian": "sticlă",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "romanian": "iarbă",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "romanian": "vacă",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "romanian": "muncă",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "romanian": "margine",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "romanian": "semn",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "romanian": "vizita",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "romanian": "trecut",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "romanian": "moale",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "romanian": "distracție",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "romanian": "luminos",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "romanian": "gaz",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "romanian": "Vremea",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "romanian": "lună",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "romanian": "milioane",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "romanian": "poartă",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "romanian": "finisaj",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "romanian": "fericit",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "romanian": "speranță",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "romanian": "floare",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "romanian": "îmbrăca",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "romanian": "ciudat",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "romanian": "plecat",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "romanian": "comerț",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "romanian": "melodie",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "romanian": "excursie",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "romanian": "birou",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "romanian": "primi",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "romanian": "rând",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "romanian": "gura",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "romanian": "exactă",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "romanian": "simbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "romanian": "muri",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "romanian": "puțin",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "romanian": "probleme",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "romanian": "strigăt",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "romanian": "cu excepția",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "romanian": "scris",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "romanian": "semințe",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "romanian": "ton",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "romanian": "se alăture",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "romanian": "sugerează",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "romanian": "curat",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "romanian": "pauză",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "romanian": "doamnă",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "romanian": "curte",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "romanian": "crește",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "romanian": "rău",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "romanian": "lovitură",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "romanian": "ulei",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "romanian": "sânge",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "romanian": "atingeți",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "romanian": "a crescut",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "romanian": "sută",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "romanian": "amesteca",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "romanian": "echipa",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "romanian": "sârmă",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "romanian": "costul",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "romanian": "pierdut",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "romanian": "maro",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "romanian": "uzură",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "romanian": "grădină",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "romanian": "egal",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "romanian": "trimis",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "romanian": "alege",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "romanian": "căzut",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "romanian": "potrivi",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "romanian": "flux",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "romanian": "corect",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "romanian": "bancă",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "romanian": "colecta",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "romanian": "salva",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "romanian": "de control",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "romanian": "zecimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "romanian": "ureche",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "romanian": "altceva",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "romanian": "destul de",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "romanian": "rupt",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "romanian": "caz",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "romanian": "de mijloc",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "romanian": "ucide",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "romanian": "fiu",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "romanian": "lac",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "romanian": "clipă",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "romanian": "scară",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "romanian": "tare",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "romanian": "arc",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "romanian": "observa",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "romanian": "copil",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "romanian": "drept",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "romanian": "consoană",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "romanian": "națiune",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "romanian": "Dicționar",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "romanian": "lapte",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "romanian": "viteza",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "romanian": "metoda",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "romanian": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "romanian": "plăti",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "romanian": "vârstă",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "romanian": "secțiune",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "romanian": "rochie",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "romanian": "nor",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "romanian": "surpriză",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "romanian": "liniștit",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "romanian": "piatră",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "romanian": "minuscul",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "romanian": "urcare",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "romanian": "rece",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "romanian": "proiectare",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "romanian": "sărac",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "romanian": "lot",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "romanian": "experimentul",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "romanian": "de jos",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "romanian": "cheie",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "romanian": "fier",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "romanian": "singur",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "romanian": "băț",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "romanian": "plat",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "romanian": "douăzeci",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "romanian": "piele",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "romanian": "zâmbet",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "romanian": "cutelor",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "romanian": "gaură",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "romanian": "salt",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "romanian": "copil",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "romanian": "opt",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "romanian": "sat",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "romanian": "întâlni",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "romanian": "rădăcină",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "romanian": "cumpăra",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "romanian": "ridica",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "romanian": "rezolva",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "romanian": "de metal",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "romanian": "dacă",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "romanian": "apăsare",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "romanian": "șapte",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "romanian": "punctul",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "romanian": "a treia",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "romanian": "trebuie",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "romanian": "ținută",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "romanian": "păr",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "romanian": "descrie",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "romanian": "bucătar",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "romanian": "etaj",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "romanian": "fie",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "romanian": "rezultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "romanian": "arde",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "romanian": "deal",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "romanian": "în condiții de siguranță",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "romanian": "pisică",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "romanian": "secol",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "romanian": "ia în considerare",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "romanian": "tipul",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "romanian": "lege",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "romanian": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "romanian": "coasta",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "romanian": "copie",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "romanian": "frază",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "romanian": "tăcut",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "romanian": "înalt",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "romanian": "nisip",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "romanian": "sol",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "romanian": "rulou",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "romanian": "temperatură",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "romanian": "deget",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "romanian": "industrie",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "romanian": "valoare",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "romanian": "lupta",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "romanian": "minciună",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "romanian": "bate",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "romanian": "excita",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "romanian": "natural",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "romanian": "vedere",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "romanian": "sens",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "romanian": "de capital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "romanian": "nu va",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "romanian": "scaun",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "romanian": "pericol",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "romanian": "fructe",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "romanian": "bogat",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "romanian": "gros",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "romanian": "soldat",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "romanian": "proces",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "romanian": "opera",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "romanian": "practica",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "romanian": "separată",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "romanian": "dificil",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "romanian": "medicul",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "romanian": "vă rog",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "romanian": "proteja",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "romanian": "amiază",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "romanian": "cultură",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "romanian": "modernă",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "romanian": "element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "romanian": "lovit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "romanian": "elev",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "romanian": "colț",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "romanian": "partid",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "romanian": "aprovizionare",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "romanian": "a cărui",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "romanian": "localiza",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "romanian": "inel",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "romanian": "caracter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "romanian": "insectă",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "romanian": "prins",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "romanian": "perioada",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "romanian": "indica",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "romanian": "Radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "romanian": "a vorbit",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "romanian": "atomul",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "romanian": "uman",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "romanian": "istorie",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "romanian": "efect",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "romanian": "electric",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "romanian": "aștepta",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "romanian": "os",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "romanian": "feroviar",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "romanian": "imagina",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "romanian": "furniza",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "romanian": "acord",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "romanian": "astfel,",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "romanian": "blând",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "romanian": "femeie",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "romanian": "căpitan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "romanian": "ghici",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "romanian": "necesar",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "romanian": "ascuțit",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "romanian": "aripă",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "romanian": "crea",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "romanian": "vecin",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "romanian": "spălare",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "romanian": "liliac",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "romanian": "destul",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "romanian": "mulțime",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "romanian": "porumb",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "romanian": "compara",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "romanian": "poezie",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "romanian": "sir",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "romanian": "clopot",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "romanian": "depinde",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "romanian": "carne",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "romanian": "freca",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "romanian": "tub",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "romanian": "faimos",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "romanian": "dolarul",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "romanian": "flux",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "romanian": "frică",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "romanian": "vedere",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "romanian": "subțire",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "romanian": "triunghi",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "romanian": "planetă",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "romanian": "grabă",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "romanian": "șef",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "romanian": "colonie",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "romanian": "ceas",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "romanian": "a mea",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "romanian": "cravată",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "romanian": "intra",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "romanian": "majoră",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "romanian": "proaspăt",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "romanian": "Cautare",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "romanian": "trimite",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "romanian": "galben",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "romanian": "pistol",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "romanian": "permite",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "romanian": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "romanian": "mort",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "romanian": "loc",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "romanian": "deșert",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "romanian": "costum",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "romanian": "curent",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "romanian": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "romanian": "a crescut",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "romanian": "ajunge",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "romanian": "maestru",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "romanian": "cale",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "romanian": "părinte",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "romanian": "țărm",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "romanian": "divizare",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "romanian": "foaie",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "romanian": "substanță",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "romanian": "favoriza",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "romanian": "conecta",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "romanian": "Mesaj",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "romanian": "petrece",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "romanian": "coardă",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "romanian": "grăsime",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "romanian": "bucuros",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "romanian": "originală",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "romanian": "acțiune",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "romanian": "stație",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "romanian": "tata",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "romanian": "pâine",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "romanian": "încărca",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "romanian": "corespunzătoare",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "romanian": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "romanian": "oferta",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "romanian": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "romanian": "sclav",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "romanian": "rață",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "romanian": "instantaneu",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "romanian": "piață",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "romanian": "grad",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "romanian": "popula",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "romanian": "pui",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "romanian": "draga",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "romanian": "inamic",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "romanian": "raspunde",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "romanian": "băutură",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "romanian": "avea loc",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "romanian": "suport",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "romanian": "discurs",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "romanian": "natura",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "romanian": "gama",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "romanian": "abur",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "romanian": "mișcare",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "romanian": "cale",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "romanian": "lichid",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "romanian": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "romanian": "însemnat",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "romanian": "coeficient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "romanian": "dinți",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "romanian": "coajă",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "romanian": "gât",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "romanian": "oxigen",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "romanian": "zahăr",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "romanian": "moarte",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "romanian": "destul de",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "romanian": "calificare",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "romanian": "femei",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "romanian": "sezon",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "romanian": "soluție",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "romanian": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "romanian": "argint",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "romanian": "multumesc",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "romanian": "ramură",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "romanian": "meci",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "romanian": "sufix",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "romanian": "mai ales",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "romanian": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "romanian": "speriat",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "romanian": "uriaș",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "romanian": "sora",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "romanian": "oțel",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "romanian": "discuta",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "romanian": "înainte",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "romanian": "similare",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "romanian": "ghid",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "romanian": "experiență",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "romanian": "scor",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "romanian": "măr",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "romanian": "cumpărat",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "romanian": "a condus",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "romanian": "Pitch",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "romanian": "strat",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "romanian": "masa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "romanian": "carte",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "romanian": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "romanian": "frânghie",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "romanian": "alunecare",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "romanian": "victorie",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "romanian": "vis",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "romanian": "seară",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "romanian": "condiție",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "romanian": "hrana pentru animale",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "romanian": "instrument",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "romanian": "totală",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "romanian": "de bază",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "romanian": "miros",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "romanian": "vale",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "romanian": "nici",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "romanian": "dublu",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "romanian": "scaun",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "romanian": "continua",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "romanian": "bloc",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "romanian": "diagramă",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "romanian": "pălărie",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "romanian": "vinde",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "romanian": "succesul",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "romanian": "compania",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "romanian": "scădea",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "romanian": "eveniment",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "romanian": "special",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "romanian": "afacere",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "romanian": "înot",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "romanian": "termen",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "romanian": "opus",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "romanian": "soție",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "romanian": "pantof",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "romanian": "umăr",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "romanian": "răspândire",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "romanian": "aranja",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "romanian": "tabără",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "romanian": "inventa",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "romanian": "bumbac",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "romanian": "Născut",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "romanian": "determina",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "romanian": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "romanian": "nouă",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "romanian": "camion",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "romanian": "zgomot",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "romanian": "nivel",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "romanian": "șansă",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "romanian": "aduna",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "romanian": "magazin",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "romanian": "întindere",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "romanian": "arunca",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "romanian": "strălucire",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "romanian": "proprietate",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "romanian": "coloana",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "romanian": "moleculă",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "romanian": "selectați",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "romanian": "greșit",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "romanian": "gri",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "romanian": "repeta",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "romanian": "necesita",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "romanian": "larg",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "romanian": "pregăti",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "romanian": "sare",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "romanian": "nas",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "romanian": "plural",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "romanian": "furie",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "romanian": "revendicare",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "romanian": "continentului",
+        "english": "continent"
+    }
+]

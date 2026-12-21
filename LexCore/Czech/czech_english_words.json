@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "czech": "as",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "czech": "já",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "czech": "jeho",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "czech": "že",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "czech": "se",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "czech": "byl",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "czech": "pro",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "czech": "na",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "czech": "jsou",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "czech": "s",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "czech": "se",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "czech": "být",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "czech": "na",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "czech": "jeden",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "czech": "mají",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "czech": "tento",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "czech": "od",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "czech": "od",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "czech": "horké",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "czech": "slovo",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "czech": "ale",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "czech": "co",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "czech": "některé",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "czech": "je",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "czech": "to",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "czech": "jste",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "czech": "nebo",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "czech": "měl",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "czech": "výše",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "czech": "z",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "czech": "na",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "czech": "a",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "czech": "ostrov",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "czech": "v",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "czech": "my",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "czech": "moci",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "czech": "out",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "czech": "další",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "czech": "byly",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "czech": "které",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "czech": "dělat",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "czech": "jejich",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "czech": "čas",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "czech": "pokud",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "czech": "bude",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "czech": "jak",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "czech": "řekl",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "czech": "",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "czech": "každý",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "czech": "říct",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "czech": "dělá",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "czech": "set",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "czech": "tři",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "czech": "chtít",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "czech": "vzduchu",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "czech": "dobře",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "czech": "také",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "czech": "hrát",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "czech": "malé",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "czech": "konec",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "czech": "dát",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "czech": "domácí",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "czech": "číst",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "czech": "ruka",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "czech": "přístav",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "czech": "velký",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "czech": "kouzlo",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "czech": "přidat",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "czech": "dokonce",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "czech": "země",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "czech": "zde",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "czech": "musí",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "czech": "velký",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "czech": "vysoký",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "czech": "jako",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "czech": "následovat",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "czech": "akt",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "czech": "proč",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "czech": "zeptat se",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "czech": "muži",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "czech": "změna",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "czech": "šel",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "czech": "světlo",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "czech": "druh",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "czech": "vypnutí",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "czech": "potřebují",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "czech": "dům",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "czech": "obrázek",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "czech": "zkuste",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "czech": "nám",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "czech": "znovu",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "czech": "zvíře",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "czech": "bod",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "czech": "matka",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "czech": "svět",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "czech": "poblíž",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "czech": "stavět",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "czech": "já",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "czech": "Země",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "czech": "otec",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "czech": "jakýkoli",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "czech": "nový",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "czech": "práce",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "czech": "část",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "czech": "se",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "czech": "dostat",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "czech": "místo",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "czech": "z",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "czech": "žít",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "czech": "kde",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "czech": "po",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "czech": "zpět",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "czech": "málo",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "czech": "pouze",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "czech": "kolo",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "czech": "muž",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "czech": "rok",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "czech": "přišel",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "czech": "výstava",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "czech": "každý",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "czech": "dobrý",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "czech": "mě",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "czech": "dát",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "czech": "naše",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "czech": "pod",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "czech": "název",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "czech": "velmi",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "czech": "přes",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "czech": "jen",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "czech": "forma",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "czech": "věta",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "czech": "velký",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "czech": "myslíte",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "czech": "říkají",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "czech": "pomoci",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "czech": "nízká",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "czech": "linka",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "czech": "lišit se",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "czech": "turn",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "czech": "příčina",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "czech": "hodně",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "czech": "znamenat",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "czech": "před",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "czech": "krok",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "czech": "právo",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "czech": "chlapec",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "czech": "starý",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "czech": "příliš",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "czech": "stejný",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "czech": "ona",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "czech": "všechny",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "czech": "zde",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "czech": "kdy",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "czech": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "czech": "použití",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "czech": "vaše",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "czech": "cesta",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "czech": "o",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "czech": "mnoho",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "czech": "pak",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "czech": "je",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "czech": "napsat",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "czech": "by",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "czech": "jako",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "czech": "tak",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "czech": "tyto",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "czech": "ní",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "czech": "dlouhý",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "czech": "provést",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "czech": "věc",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "czech": "viz",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "czech": "ho",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "czech": "dva",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "czech": "má",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "czech": "hledat",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "czech": "více",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "czech": "den",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "czech": "mohl",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "czech": "jít",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "czech": "přijít",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "czech": "ano",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "czech": "číslo",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "czech": "zvuk",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "czech": "ne",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "czech": "nejvíce",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "czech": "lidé",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "czech": "my",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "czech": "přes",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "czech": "vědět",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "czech": "voda",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "czech": "než",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "czech": "volání",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "czech": "první",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "czech": "kdo",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "czech": "května",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "czech": "dolů",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "czech": "strana",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "czech": "byl",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "czech": "nyní",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "czech": "najít",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "czech": "hlava",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "czech": "stát",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "czech": "vlastní",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "czech": "strana",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "czech": "by",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "czech": "země",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "czech": "nalezeno",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "czech": "odpověď",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "czech": "škola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "czech": "růst",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "czech": "studie",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "czech": "stále",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "czech": "učit se",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "czech": "rostlina",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "czech": "kryt",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "czech": "jídlo",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "czech": "slunce",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "czech": "čtyři",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "czech": "mezi",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "czech": "stát",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "czech": "mít",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "czech": "oko",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "czech": "nikdy",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "czech": "poslední",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "czech": "nechat",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "czech": "myšlenka",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "czech": "město",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "czech": "strom",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "czech": "kříž",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "czech": "farma",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "czech": "těžké",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "czech": "začátek",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "czech": "síla",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "czech": "příběh",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "czech": "pila",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "czech": "daleko",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "czech": "moře",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "czech": "kreslit",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "czech": "vlevo",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "czech": "pozdě",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "czech": "běh",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "czech": "ne",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "czech": "zatímco",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "czech": "stiskněte tlačítko",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "czech": "close",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "czech": "noc",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "czech": "skutečný",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "czech": "život",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "czech": "málo",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "czech": "sever",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "czech": "kniha",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "czech": "nést",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "czech": "trvalo",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "czech": "věda",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "czech": "jíst",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "czech": "pokoj",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "czech": "přítel",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "czech": "začal",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "czech": "nápad",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "czech": "ryby",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "czech": "hora",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "czech": "stop",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "czech": "jednou",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "czech": "základna",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "czech": "slyšet",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "czech": "kůň",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "czech": "řez",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "czech": "jistý",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "czech": "hodinky",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "czech": "barva",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "czech": "tvář",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "czech": "dřevo",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "czech": "hlavní",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "czech": "otevřeno",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "czech": "připadat",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "czech": "spolu",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "czech": "další",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "czech": "bílá",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "czech": "děti",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "czech": "začít",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "czech": "dostal",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "czech": "chodit",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "czech": "příklad",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "czech": "snadnost",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "czech": "papír",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "czech": "skupina",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "czech": "vždy",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "czech": "music",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "czech": "ty,",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "czech": "jak",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "czech": "značka",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "czech": "často",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "czech": "dopis",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "czech": "do",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "czech": "míle",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "czech": "řeka",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "czech": "auto",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "czech": "nohy",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "czech": "péče",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "czech": "druhé",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "czech": "dost",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "czech": "prostý",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "czech": "dívka",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "czech": "obvykle",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "czech": "mladý",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "czech": "ready",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "czech": "výše",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "czech": "kdy",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "czech": "červená",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "czech": "seznam",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "czech": "ačkoli",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "czech": "cítit",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "czech": "diskuse",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "czech": "pták",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "czech": "brzy",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "czech": "tělo",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "czech": "pes",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "czech": "rodina",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "czech": "přímé",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "czech": "představovat",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "czech": "odejít",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "czech": "píseň",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "czech": "opatření",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "czech": "dveře",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "czech": "produkt",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "czech": "černá",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "czech": "krátký",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "czech": "číslice",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "czech": "třída",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "czech": "vítr",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "czech": "otázka",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "czech": "stát se",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "czech": "kompletní",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "czech": "loď",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "czech": "plocha",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "czech": "polovina",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "czech": "skála",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "czech": "objednávka",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "czech": "oheň",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "czech": "na jih",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "czech": "problém",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "czech": "kus",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "czech": "řekl",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "czech": "věděl,",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "czech": "pas",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "czech": "od",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "czech": "horní",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "czech": "celý",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "czech": "král",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "czech": "ulice",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "czech": "palec",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "czech": "násobit",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "czech": "nic",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "czech": "kurz",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "czech": "pobyt",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "czech": "kola",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "czech": "plné",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "czech": "síla",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "czech": "modrá",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "czech": "objekt",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "czech": "rozhodnout",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "czech": "povrch",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "czech": "hluboké",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "czech": "měsíc",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "czech": "ostrov",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "czech": "nohy",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "czech": "systém",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "czech": "obsazeno",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "czech": "zkouška",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "czech": "záznam",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "czech": "loď",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "czech": "společné",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "czech": "zlato",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "czech": "možné",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "czech": "letadlo",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "czech": "Místo toho",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "czech": "suché",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "czech": "Zajímalo by mě,",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "czech": "smích",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "czech": "tisíc",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "czech": "před",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "czech": "běžel",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "czech": "zkontrolujte",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "czech": "hra",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "czech": "tvar",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "czech": "rovnítko",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "czech": "horký",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "czech": "Slečna",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "czech": "přinesl",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "czech": "teplo",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "czech": "sníh",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "czech": "pneumatiky",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "czech": "přinést",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "czech": "ano",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "czech": "vzdálené",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "czech": "vyplnit",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "czech": "východ",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "czech": "malovat",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "czech": "jazyk",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "czech": "mezi",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "czech": "jednotka",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "czech": "síla",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "czech": "město",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "czech": "v pořádku",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "czech": "jisté",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "czech": "podívejte se",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "czech": "spadnout",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "czech": "vést",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "czech": "křik",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "czech": "tmavá",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "czech": "stroj",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "czech": "poznámka",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "czech": "počkejte",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "czech": "plán",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "czech": "obrázek",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "czech": "hvězda",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "czech": "box",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "czech": "podstatné jméno",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "czech": "pole",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "czech": "ostatní",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "czech": "správné",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "czech": "schopný",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "czech": "libra",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "czech": "done",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "czech": "krása",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "czech": "pohon",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "czech": "stál",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "czech": "obsahují",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "czech": "přední",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "czech": "učit",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "czech": "týden",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "czech": "finále",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "czech": "dal",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "czech": "zelená",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "czech": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "czech": "rychlý",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "czech": "rozvíjet",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "czech": "oceán",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "czech": "teplý",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "czech": "zdarma",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "czech": "minuta",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "czech": "silný",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "czech": "speciální",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "czech": "mysl",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "czech": "za",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "czech": "jasný",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "czech": "ocas",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "czech": "vyrábět",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "czech": "skutečnost",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "czech": "místo",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "czech": "slyšet",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "czech": "nejlepší",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "czech": "hodina",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "czech": "lepší",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "czech": "skutečný",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "czech": "během",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "czech": "sto",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "czech": "pět",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "czech": "pamatovat si",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "czech": "krok",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "czech": "brzy",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "czech": "držet",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "czech": "západ",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "czech": "země",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "czech": "zájem",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "czech": "dosáhnout",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "czech": "rychle",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "czech": "sloveso",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "czech": "zpívat",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "czech": "poslouchat",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "czech": "šest",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "czech": "tabulka",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "czech": "cestování",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "czech": "méně",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "czech": "ráno",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "czech": "deset",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "czech": "jednoduché",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "czech": "více",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "czech": "samohláska",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "czech": "k",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "czech": "válka",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "czech": "položit",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "czech": "proti",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "czech": "vzor",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "czech": "pomalý",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "czech": "centrum",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "czech": "láska",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "czech": "osoba",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "czech": "peníze",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "czech": "sloužit",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "czech": "se objeví",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "czech": "silnice",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "czech": "mapa",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "czech": "déšť",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "czech": "pravidlo",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "czech": "vládnout",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "czech": "vytáhněte",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "czech": "zima",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "czech": "oznámení",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "czech": "hlas",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "czech": "energie",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "czech": "lov",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "czech": "pravděpodobné,",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "czech": "postel",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "czech": "bratr",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "czech": "vejce",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "czech": "jízda",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "czech": "buňka",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "czech": "věřit",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "czech": "možná",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "czech": "vybrat",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "czech": "náhlé",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "czech": "počítat",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "czech": "náměstí",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "czech": "důvod",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "czech": "délka",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "czech": "představovat",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "czech": "umění",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "czech": "Předmět",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "czech": "region",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "czech": "velikost",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "czech": "se liší",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "czech": "usadit",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "czech": "mluvit",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "czech": "hmotnost",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "czech": "obecně",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "czech": "led",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "czech": "záležitost",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "czech": "kruh",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "czech": "pár",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "czech": "patří",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "czech": "rozdělit",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "czech": "slabika",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "czech": "cítil",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "czech": "velký",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "czech": "koule",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "czech": "ještě",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "czech": "vlna",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "czech": "pokles",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "czech": "srdce",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "czech": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "czech": "přítomen",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "czech": "těžký",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "czech": "tanec",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "czech": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "czech": "pozice",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "czech": "paže",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "czech": "široký",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "czech": "plachta",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "czech": "materiál",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "czech": "část",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "czech": "les",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "czech": "sedět",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "czech": "závod",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "czech": "okno",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "czech": "obchod",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "czech": "léto",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "czech": "vlak",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "czech": "spánek",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "czech": "ukázat",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "czech": "osamělý",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "czech": "noha",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "czech": "cvičení",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "czech": "zeď",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "czech": "úlovek",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "czech": "držák",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "czech": "přání",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "czech": "obloha",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "czech": "deska",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "czech": "radost",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "czech": "zimní",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "czech": "nasycený",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "czech": "písemná",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "czech": "divoký",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "czech": "nástroj",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "czech": "stále",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "czech": "sklo",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "czech": "tráva",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "czech": "kráva",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "czech": "práce",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "czech": "hrana",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "czech": "znamení",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "czech": "návštěva",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "czech": "kolem",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "czech": "měkké",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "czech": "zábava",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "czech": "světlý",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "czech": "plyn",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "czech": "počasí",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "czech": "měsíc",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "czech": "milionů",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "czech": "nést",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "czech": "úprava",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "czech": "šťastný",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "czech": "doufám, že",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "czech": "květina",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "czech": "oblékli",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "czech": "podivný",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "czech": "pryč",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "czech": "obchod",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "czech": "melodie",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "czech": "výlet",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "czech": "kancelář",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "czech": "přijmout",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "czech": "řádek",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "czech": "v ústech",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "czech": "přesný",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "czech": "symbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "czech": "zemřít",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "czech": "nejméně",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "czech": "problémy",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "czech": "křičet",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "czech": "mimo",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "czech": "napsal",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "czech": "semínko",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "czech": "tón",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "czech": "připojit se",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "czech": "naznačují,",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "czech": "čistý",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "czech": "přestávka",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "czech": "dáma",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "czech": "dvůr",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "czech": "stoupat",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "czech": "špatný",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "czech": "rána",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "czech": "olej",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "czech": "krev",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "czech": "touch",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "czech": "rostl",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "czech": "centy",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "czech": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "czech": "tým",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "czech": "drát",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "czech": "náklady",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "czech": "ztratil",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "czech": "hnědá",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "czech": "opotřebení",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "czech": "zahrada",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "czech": "rovná",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "czech": "poslal",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "czech": "vybrat",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "czech": "klesl",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "czech": "fit",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "czech": "průtok",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "czech": "veletrh",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "czech": "banka",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "czech": "sbírat",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "czech": "uložit",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "czech": "ovládání",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "czech": "desetinná",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "czech": "ucho",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "czech": "jiný",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "czech": "docela",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "czech": "zlomil",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "czech": "pouzdro",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "czech": "střední",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "czech": "zabít",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "czech": "syn",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "czech": "jezero",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "czech": "chvíle",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "czech": "stupnice",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "czech": "hlasitý",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "czech": "na jaře",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "czech": "pozorovat",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "czech": "dítě",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "czech": "rovný",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "czech": "souhláska",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "czech": "národ",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "czech": "slovník",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "czech": "mléko",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "czech": "rychlost",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "czech": "metoda",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "czech": "varhany",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "czech": "zaplatit",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "czech": "věk",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "czech": "část",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "czech": "šaty",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "czech": "cloud",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "czech": "překvapení",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "czech": "tichý",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "czech": "kámen",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "czech": "maličký",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "czech": "stoupání",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "czech": "v pohodě",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "czech": "Design",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "czech": "špatná",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "czech": "hodně",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "czech": "experimentu",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "czech": "spodní",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "czech": "klíč",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "czech": "železo",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "czech": "jeden",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "czech": "hůl",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "czech": "byt",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "czech": "dvacet",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "czech": "kůže",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "czech": "úsměv",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "czech": "zmačkání",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "czech": "hole",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "czech": "skok",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "czech": "dítě",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "czech": "osm",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "czech": "obec",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "czech": "Seznamte se",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "czech": "kořen",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "czech": "koupit",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "czech": "zvýšit",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "czech": "řešit",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "czech": "kov",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "czech": "zda",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "czech": "stisk",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "czech": "sedm",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "czech": "bod",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "czech": "třetí",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "czech": "musí",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "czech": "ruční",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "czech": "vlasy",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "czech": "popsat",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "czech": "kuchař",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "czech": "podlahy",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "czech": "buď",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "czech": "výsledek",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "czech": "hořet",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "czech": "kopec",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "czech": "bezpečné",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "czech": "kočka",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "czech": "století",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "czech": "zvážit",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "czech": "typ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "czech": "zákon",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "czech": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "czech": "pobřeží",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "czech": "kopie",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "czech": "fráze",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "czech": "tichý",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "czech": "vysoký",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "czech": "písek",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "czech": "půda",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "czech": "role",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "czech": "teplota",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "czech": "prst",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "czech": "průmysl",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "czech": "hodnota",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "czech": "boj",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "czech": "lež",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "czech": "porazit",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "czech": "vzrušovat",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "czech": "přírodní",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "czech": "pohled",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "czech": "smysl",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "czech": "kapitál",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "czech": "nebude",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "czech": "židle",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "czech": "nebezpečí",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "czech": "ovoce",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "czech": "bohatý",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "czech": "tlustý",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "czech": "voják",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "czech": "proces",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "czech": "provoz",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "czech": "praxe",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "czech": "samostatná",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "czech": "obtížný",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "czech": "lékař",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "czech": "prosím",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "czech": "chránit",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "czech": "poledne",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "czech": "plodina",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "czech": "moderní",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "czech": "prvkem",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "czech": "zasažen",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "czech": "studenta",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "czech": "rohová",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "czech": "strana",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "czech": "dodávka",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "czech": "jehož",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "czech": "lokalizovat",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "czech": "kroužek",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "czech": "charakter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "czech": "hmyz",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "czech": "chytil",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "czech": "období",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "czech": "označit",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "czech": "rádio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "czech": "mluvil",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "czech": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "czech": "člověk",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "czech": "historie",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "czech": "efekt",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "czech": "elektrické",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "czech": "očekávat",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "czech": "kost",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "czech": "zábradlí",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "czech": "představte si",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "czech": "poskytovat",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "czech": "souhlasí s tím,",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "czech": "tedy",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "czech": "jemný",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "czech": "žena",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "czech": "kapitán",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "czech": "hádat",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "czech": "potřeby",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "czech": "ostrý",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "czech": "křídlo",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "czech": "vytvořit",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "czech": "soused",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "czech": "mytí",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "czech": "netopýr",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "czech": "spíše",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "czech": "dav",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "czech": "kukuřice",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "czech": "porovnat",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "czech": "báseň",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "czech": "řetěz",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "czech": "zvonek",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "czech": "záviset",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "czech": "maso",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "czech": "rub",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "czech": "trubka",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "czech": "slavný",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "czech": "dolarových",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "czech": "potok",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "czech": "strach",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "czech": "pohled",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "czech": "tenký",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "czech": "trojúhelník",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "czech": "planeta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "czech": "spěchat",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "czech": "šéf",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "czech": "kolonie",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "czech": "hodiny",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "czech": "důl",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "czech": "kravata",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "czech": "vstoupit",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "czech": "hlavní",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "czech": "čerstvý",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "czech": "hledání",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "czech": "odeslat",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "czech": "žlutý",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "czech": "pistole",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "czech": "povolit",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "czech": "vytisknout",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "czech": "mrtvý",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "czech": "místo",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "czech": "poušť",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "czech": "oblek",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "czech": "proud",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "czech": "výtah",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "czech": "růže",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "czech": "příjezd",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "czech": "master",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "czech": "dráha",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "czech": "rodič",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "czech": "pobřeží",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "czech": "divize",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "czech": "list",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "czech": "látka",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "czech": "upřednostňují",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "czech": "připojit",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "czech": "příspěvek",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "czech": "strávit",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "czech": "akord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "czech": "tuk",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "czech": "rád",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "czech": "původní",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "czech": "podíl",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "czech": "stanice",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "czech": "táta",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "czech": "chléb",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "czech": "nabíjení",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "czech": "správné",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "czech": "baru",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "czech": "nabídka",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "czech": "úsek",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "czech": "otrok",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "czech": "kachna",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "czech": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "czech": "trh",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "czech": "stupeň",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "czech": "naplnit",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "czech": "kočka",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "czech": "drahá",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "czech": "nepřítel",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "czech": "odpovědět",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "czech": "nápoj",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "czech": "dojít",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "czech": "podpora",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "czech": "řeč",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "czech": "příroda",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "czech": "rozsah",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "czech": "páry",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "czech": "pohyb",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "czech": "cesta",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "czech": "kapalina",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "czech": "přihlásit",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "czech": "znamenalo",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "czech": "podíl",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "czech": "zuby",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "czech": "skořepina",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "czech": "krk",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "czech": "kyslík",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "czech": "cukr",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "czech": "smrt",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "czech": "docela",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "czech": "dovednost",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "czech": "ženy",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "czech": "sezóna",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "czech": "řešení",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "czech": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "czech": "stříbrná",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "czech": "děkuji",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "czech": "pobočka",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "czech": "zápas",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "czech": "přípona",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "czech": "zejména",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "czech": "obr",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "czech": "strach",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "czech": "obrovský",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "czech": "sestra",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "czech": "ocel",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "czech": "diskutovat",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "czech": "vpřed",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "czech": "podobné",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "czech": "průvodce",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "czech": "zkušenost",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "czech": "skóre",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "czech": "jablko",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "czech": "koupil",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "czech": "vedl",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "czech": "rozteč",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "czech": "kabát",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "czech": "hmotnost",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "czech": "karta",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "czech": "kapela",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "czech": "lano",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "czech": "skluzu",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "czech": "vítězství",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "czech": "sen",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "czech": "večer",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "czech": "stav",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "czech": "zdroj",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "czech": "nástroj",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "czech": "celkem",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "czech": "základní",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "czech": "vůně",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "czech": "údolí",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "czech": "ani",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "czech": "dvojitý",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "czech": "sídlo",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "czech": "pokračovat",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "czech": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "czech": "graf",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "czech": "klobouk",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "czech": "prodávat",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "czech": "úspěch",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "czech": "společnost",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "czech": "odčítání",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "czech": "událost",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "czech": "zejména",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "czech": "dohoda",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "czech": "plavání",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "czech": "pojem",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "czech": "proti",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "czech": "manželka",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "czech": "bota",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "czech": "rameno",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "czech": "rozšíření",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "czech": "zařídit",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "czech": "tábor",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "czech": "vymyslet",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "czech": "bavlna",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "czech": "narozený",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "czech": "určit",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "czech": "kvart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "czech": "devět",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "czech": "truck",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "czech": "hluk",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "czech": "úroveň",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "czech": "šance",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "czech": "shromáždit",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "czech": "Obchod",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "czech": "úsek",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "czech": "hodit",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "czech": "lesk",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "czech": "nemovitosti",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "czech": "sloupec",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "czech": "molekula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "czech": "vyberte",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "czech": "špatně",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "czech": "šedá",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "czech": "opakovat",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "czech": "vyžadují",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "czech": "široký",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "czech": "připravit",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "czech": "sůl",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "czech": "nos",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "czech": "množné",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "czech": "hněv",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "czech": "reklamace",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "czech": "kontinent",
+        "english": "continent"
+    }
+]

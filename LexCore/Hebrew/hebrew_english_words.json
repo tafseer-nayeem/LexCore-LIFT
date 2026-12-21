@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "hebrew": "כמו",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "hebrew": "אני",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "hebrew": "שלו",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "hebrew": "ש",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "hebrew": "הוא",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "hebrew": "היה",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "hebrew": "עבור",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "hebrew": "על",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "hebrew": "הם",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "hebrew": "עם",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "hebrew": "הם",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "hebrew": "להיות",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "hebrew": "ב",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "hebrew": "אחד",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "hebrew": "יש לי",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "hebrew": "זה",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "hebrew": "מ",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "hebrew": "על ידי",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "hebrew": "חם",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "hebrew": "מילה",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "hebrew": "אבל",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "hebrew": "מה",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "hebrew": "כמה",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "hebrew": "הוא",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "hebrew": "זה",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "hebrew": "אתה",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "hebrew": "או",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "hebrew": "היה לי",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "hebrew": "עבור",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "hebrew": "של",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "hebrew": "אל",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "hebrew": "ו",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "hebrew": "זמן",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "hebrew": "ב",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "hebrew": "אנחנו",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "hebrew": "יכול",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "hebrew": "את",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "hebrew": "אחר",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "hebrew": "היו",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "hebrew": "ש",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "hebrew": "לעשות",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "hebrew": "שלהם",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "hebrew": "זמן",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "hebrew": "אם",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "hebrew": "יהיה",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "hebrew": "איך",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "hebrew": "אמר",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "hebrew": "בית",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "hebrew": "כל",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "hebrew": "לספר",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "hebrew": "עושה",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "hebrew": "סט",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "hebrew": "שלוש",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "hebrew": "רוצה",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "hebrew": "אוויר",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "hebrew": "גם",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "hebrew": "גם",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "hebrew": "לשחק",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "hebrew": "קטן",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "hebrew": "סוף",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "hebrew": "לשים",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "hebrew": "בית",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "hebrew": "לקרוא",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "hebrew": "יד",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "hebrew": "נמל",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "hebrew": "גדול",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "hebrew": "לאיית",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "hebrew": "להוסיף",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "hebrew": "אפילו",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "hebrew": "ארץ",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "hebrew": "כאן",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "hebrew": "חייב",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "hebrew": "גדול",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "hebrew": "גבוה",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "hebrew": "כזה",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "hebrew": "מעקב",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "hebrew": "מעשה",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "hebrew": "מדוע",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "hebrew": "שואל",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "hebrew": "אנשים",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "hebrew": "לשנות",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "hebrew": "הלכתי",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "hebrew": "אור",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "hebrew": "סוג",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "hebrew": "את",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "hebrew": "צריך",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "hebrew": "בית",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "hebrew": "תמונה",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "hebrew": "לנסות",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "hebrew": "שלנו",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "hebrew": "שוב",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "hebrew": "חיה",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "hebrew": "נקודה",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "hebrew": "אמא",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "hebrew": "עולם",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "hebrew": "ליד",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "hebrew": "לבנות",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "hebrew": "עצמי",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "hebrew": "כדור הארץ",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "hebrew": "אב",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "hebrew": "כל",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "hebrew": "חדש",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "hebrew": "עבודה",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "hebrew": "חלק",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "hebrew": "לקחת",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "hebrew": "לקבל",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "hebrew": "מקום",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "hebrew": "עשיתי",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "hebrew": "לחיות",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "hebrew": "איפה",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "hebrew": "לאחר",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "hebrew": "בחזרה",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "hebrew": "קטן",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "hebrew": "רק",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "hebrew": "עגול",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "hebrew": "גבר",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "hebrew": "שנה",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "hebrew": "הגיע",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "hebrew": "מופע",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "hebrew": "כל",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "hebrew": "טוב",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "hebrew": "לי",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "hebrew": "לתת",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "hebrew": "שלנו",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "hebrew": "תחת",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "hebrew": "שם",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "hebrew": "מאוד",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "hebrew": "דרך",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "hebrew": "רק",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "hebrew": "טופס",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "hebrew": "משפט",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "hebrew": "גדול",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "hebrew": "חושב",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "hebrew": "אומר",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "hebrew": "לעזור",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "hebrew": "נמוך",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "hebrew": "שורה",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "hebrew": "שונה",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "hebrew": "תור",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "hebrew": "סיבה",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "hebrew": "הרבה",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "hebrew": "אומר",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "hebrew": "לפני",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "hebrew": "מהלך",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "hebrew": "נכון",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "hebrew": "ילד",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "hebrew": "ישן",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "hebrew": "גם",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "hebrew": "אותו",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "hebrew": "היא",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "hebrew": "כל",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "hebrew": "שם",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "hebrew": "כאשר",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "hebrew": "למעלה",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "hebrew": "שימוש",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "hebrew": "שלך",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "hebrew": "דרך",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "hebrew": "על",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "hebrew": "רבים",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "hebrew": "אז",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "hebrew": "שלהם",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "hebrew": "לכתוב",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "hebrew": "היית",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "hebrew": "כמו",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "hebrew": "כך",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "hebrew": "אלה",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "hebrew": "שלה",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "hebrew": "ארוך",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "hebrew": "לעשות",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "hebrew": "דבר",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "hebrew": "לראות",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "hebrew": "שלו",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "hebrew": "שנים",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "hebrew": "יש",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "hebrew": "להסתכל",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "hebrew": "יותר",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "hebrew": "יום",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "hebrew": "יכול",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "hebrew": "ללכת",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "hebrew": "תבואו",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "hebrew": "עשיתי",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "hebrew": "מספר",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "hebrew": "נשמע",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "hebrew": "לא",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "hebrew": "ביותר",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "hebrew": "אנשים",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "hebrew": "שלי",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "hebrew": "על",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "hebrew": "יודע",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "hebrew": "מים",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "hebrew": "מאשר",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "hebrew": "שיחה",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "hebrew": "ראשון",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "hebrew": "מי",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "hebrew": "רשאי",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "hebrew": "למטה",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "hebrew": "צד",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "hebrew": "היה",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "hebrew": "עכשיו",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "hebrew": "למצוא",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "hebrew": "ראש",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "hebrew": "לעמוד",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "hebrew": "של",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "hebrew": "דף",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "hebrew": "צריך",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "hebrew": "מדינה",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "hebrew": "מצאתי",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "hebrew": "תשובה",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "hebrew": "בית ספר",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "hebrew": "לגדול",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "hebrew": "מחקר",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "hebrew": "עוד",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "hebrew": "ללמוד",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "hebrew": "צמח",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "hebrew": "כיסוי",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "hebrew": "מזון",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "hebrew": "שמש",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "hebrew": "ארבעה",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "hebrew": "בין",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "hebrew": "מדינה",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "hebrew": "לשמור",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "hebrew": "עין",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "hebrew": "אף פעם לא",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "hebrew": "אחרון",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "hebrew": "בואו",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "hebrew": "חשבתי",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "hebrew": "עיר",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "hebrew": "עץ",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "hebrew": "לחצות",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "hebrew": "החווה",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "hebrew": "קשה",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "hebrew": "התחלה",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "hebrew": "אולי",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "hebrew": "סיפור",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "hebrew": "מסור",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "hebrew": "רחוק",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "hebrew": "ים",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "hebrew": "לצייר",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "hebrew": "עזב",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "hebrew": "מאוחר",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "hebrew": "לרוץ",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "hebrew": "לא",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "hebrew": "תוך",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "hebrew": "עיתונות",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "hebrew": "קרוב",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "hebrew": "לילה",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "hebrew": "אמיתי",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "hebrew": "חיים",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "hebrew": "כמה",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "hebrew": "צפון",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "hebrew": "ספר",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "hebrew": "לשאת",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "hebrew": "לקחתי",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "hebrew": "מדע",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "hebrew": "לסעוד",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "hebrew": "חדר",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "hebrew": "חבר",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "hebrew": "החל",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "hebrew": "רעיון",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "hebrew": "דגים",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "hebrew": "הר",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "hebrew": "להפסיק",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "hebrew": "פעם אחת",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "hebrew": "בסיס",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "hebrew": "לשמוע",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "hebrew": "סוס",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "hebrew": "לחתוך",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "hebrew": "בטוח",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "hebrew": "לצפות",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "hebrew": "צבע",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "hebrew": "פנים",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "hebrew": "עץ",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "hebrew": "עיקרי",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "hebrew": "פתוח",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "hebrew": "נראה",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "hebrew": "יחד",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "hebrew": "הבא",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "hebrew": "לבן",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "hebrew": "ילדים",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "hebrew": "להתחיל",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "hebrew": "לי",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "hebrew": "ללכת",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "hebrew": "דוגמא",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "hebrew": "להקל",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "hebrew": "נייר",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "hebrew": "קבוצה",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "hebrew": "תמיד",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "hebrew": "מוסיקה",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "hebrew": "אלה",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "hebrew": "שני",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "hebrew": "סימן",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "hebrew": "לעתים קרובות",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "hebrew": "מכתב",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "hebrew": "עד",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "hebrew": "מייל",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "hebrew": "נהר",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "hebrew": "מכונית",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "hebrew": "רגליים",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "hebrew": "טיפול",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "hebrew": "שני",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "hebrew": "מספיק",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "hebrew": "מישור",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "hebrew": "ילדה",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "hebrew": "כרגיל",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "hebrew": "צעיר",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "hebrew": "מוכן",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "hebrew": "מעל",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "hebrew": "אי פעם",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "hebrew": "אדום",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "hebrew": "רשימה",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "hebrew": "למרות ש",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "hebrew": "להרגיש",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "hebrew": "דיבורים",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "hebrew": "ציפור",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "hebrew": "בקרוב",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "hebrew": "גוף",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "hebrew": "כלב",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "hebrew": "משפחה",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "hebrew": "ישיר",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "hebrew": "פוזה",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "hebrew": "לעזוב",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "hebrew": "שיר",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "hebrew": "למדוד",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "hebrew": "דלת",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "hebrew": "מוצר",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "hebrew": "שחור",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "hebrew": "קצר",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "hebrew": "ספרה",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "hebrew": "כיתה",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "hebrew": "רוח",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "hebrew": "שאלה",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "hebrew": "לקרות",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "hebrew": "מלא",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "hebrew": "ספינה",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "hebrew": "אזור",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "hebrew": "מחצית",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "hebrew": "רוק",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "hebrew": "כדי",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "hebrew": "אש",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "hebrew": "דרום",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "hebrew": "בעיה",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "hebrew": "חתיכה",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "hebrew": "אמר לי",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "hebrew": "ידעתי",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "hebrew": "עובר",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "hebrew": "מאז",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "hebrew": "עליון",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "hebrew": "כל",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "hebrew": "מלך",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "hebrew": "רחוב",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "hebrew": "אינץ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "hebrew": "להכפיל",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "hebrew": "שום דבר",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "hebrew": "כמובן",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "hebrew": "להישאר",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "hebrew": "גלגל",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "hebrew": "מלא",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "hebrew": "כוח",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "hebrew": "כחול",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "hebrew": "אובייקט",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "hebrew": "להחליט",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "hebrew": "פני השטח",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "hebrew": "עמוק",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "hebrew": "ירח",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "hebrew": "אי",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "hebrew": "רגל",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "hebrew": "מערכת",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "hebrew": "עסוק",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "hebrew": "מבחן",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "hebrew": "שיא",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "hebrew": "סירה",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "hebrew": "משותף",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "hebrew": "זהב",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "hebrew": "אפשרי",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "hebrew": "מטוס",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "hebrew": "במקום",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "hebrew": "יבש",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "hebrew": "פלא",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "hebrew": "צחוק",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "hebrew": "אלף",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "hebrew": "לפני",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "hebrew": "רצתי",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "hebrew": "לבדוק",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "hebrew": "משחק",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "hebrew": "צורה",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "hebrew": "להשוות",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "hebrew": "חם",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "hebrew": "מתגעגע",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "hebrew": "הביא",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "hebrew": "חום",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "hebrew": "שלג",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "hebrew": "צמיג",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "hebrew": "להביא",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "hebrew": "כן",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "hebrew": "רחוק",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "hebrew": "למלא",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "hebrew": "מזרח",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "hebrew": "לצייר",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "hebrew": "שפה",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "hebrew": "בין",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "hebrew": "יחידה",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "hebrew": "כוח",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "hebrew": "העיר",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "hebrew": "קנס",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "hebrew": "מסוים",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "hebrew": "לעוף",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "hebrew": "ליפול",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "hebrew": "להוביל",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "hebrew": "זעקה",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "hebrew": "אפל",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "hebrew": "מכונה",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "hebrew": "הערה",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "hebrew": "לחכות",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "hebrew": "תכנית",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "hebrew": "דמות",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "hebrew": "כוכב",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "hebrew": "תיבה",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "hebrew": "שם עצם",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "hebrew": "שדה",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "hebrew": "שאר",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "hebrew": "נכון",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "hebrew": "תוכל",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "hebrew": "קילו",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "hebrew": "עשיתי",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "hebrew": "יופי",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "hebrew": "כונן",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "hebrew": "עמד",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "hebrew": "להכיל",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "hebrew": "מול",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "hebrew": "ללמד",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "hebrew": "שבוע",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "hebrew": "סופי",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "hebrew": "נתתי",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "hebrew": "ירוק",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "hebrew": "הו",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "hebrew": "מהיר",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "hebrew": "לפתח",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "hebrew": "אוקיינוס",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "hebrew": "חם",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "hebrew": "חופשי",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "hebrew": "דקות",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "hebrew": "חזק",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "hebrew": "מיוחד",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "hebrew": "דעה",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "hebrew": "מאחור",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "hebrew": "ברור",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "hebrew": "זנב",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "hebrew": "לייצר",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "hebrew": "עובדה",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "hebrew": "חלל",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "hebrew": "שמע",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "hebrew": "הטוב ביותר",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "hebrew": "שעה",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "hebrew": "טוב יותר",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "hebrew": "נכון",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "hebrew": "במהלך",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "hebrew": "מאה",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "hebrew": "חמש",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "hebrew": "לזכור",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "hebrew": "צעד",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "hebrew": "מוקדם",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "hebrew": "להחזיק",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "hebrew": "מערב",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "hebrew": "קרקע",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "hebrew": "עניין",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "hebrew": "להגיע",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "hebrew": "מהר",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "hebrew": "פועל",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "hebrew": "לשיר",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "hebrew": "להקשיב",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "hebrew": "שש",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "hebrew": "שולחן",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "hebrew": "נסיעה",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "hebrew": "פחות",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "hebrew": "בוקר",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "hebrew": "עשר",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "hebrew": "פשוט",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "hebrew": "כמה",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "hebrew": "תנועה",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "hebrew": "לקראת",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "hebrew": "מלחמה",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "hebrew": "שכבתי",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "hebrew": "נגד",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "hebrew": "דפוס",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "hebrew": "איטי",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "hebrew": "מרכז",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "hebrew": "אהבה",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "hebrew": "אדם",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "hebrew": "כסף",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "hebrew": "לשרת",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "hebrew": "להופיע",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "hebrew": "כביש",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "hebrew": "המפה",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "hebrew": "גשם",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "hebrew": "שלטון",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "hebrew": "למשול",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "hebrew": "למשוך",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "hebrew": "קר",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "hebrew": "הודעה",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "hebrew": "קול",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "hebrew": "אנרגיה",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "hebrew": "ציד",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "hebrew": "סביר",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "hebrew": "מיטה",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "hebrew": "אח",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "hebrew": "ביצה",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "hebrew": "נסיעה",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "hebrew": "תא",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "hebrew": "מאמין",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "hebrew": "אולי",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "hebrew": "לבחור",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "hebrew": "פתאומי",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "hebrew": "לספור",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "hebrew": "רבוע",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "hebrew": "סיבה",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "hebrew": "משך",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "hebrew": "מייצג",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "hebrew": "אמנות",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "hebrew": "נושא",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "hebrew": "אזור",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "hebrew": "גודל",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "hebrew": "להשתנות",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "hebrew": "להתיישב",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "hebrew": "לדבר",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "hebrew": "משקל",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "hebrew": "כללי",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "hebrew": "קרח",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "hebrew": "עניין",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "hebrew": "המעגל",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "hebrew": "זוג",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "hebrew": "כולל",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "hebrew": "פער",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "hebrew": "הברה",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "hebrew": "הרגיש",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "hebrew": "גדול",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "hebrew": "כדור",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "hebrew": "בכל זאת",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "hebrew": "גל",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "hebrew": "טיפה",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "hebrew": "לב",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "hebrew": "בבוקר",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "hebrew": "נוכחי",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "hebrew": "כבד",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "hebrew": "ריקוד",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "hebrew": "מנוע",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "hebrew": "עמדה",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "hebrew": "זרוע",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "hebrew": "רחב",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "hebrew": "מפרש",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "hebrew": "חומר",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "hebrew": "חלק",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "hebrew": "יער",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "hebrew": "לשבת",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "hebrew": "מירוץ",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "hebrew": "חלון",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "hebrew": "חנות",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "hebrew": "הקיץ",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "hebrew": "רכבת",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "hebrew": "לישון",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "hebrew": "להוכיח",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "hebrew": "בודד",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "hebrew": "רגל",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "hebrew": "תרגיל",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "hebrew": "קיר",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "hebrew": "מלכוד",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "hebrew": "הר",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "hebrew": "מאחל לי",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "hebrew": "שמים",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "hebrew": "לוח",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "hebrew": "שמחה",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "hebrew": "חורף",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "hebrew": "ישבתי",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "hebrew": "נכתב",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "hebrew": "פראי",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "hebrew": "מכשיר",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "hebrew": "שמר",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "hebrew": "זכוכית",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "hebrew": "דשא",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "hebrew": "פרה",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "hebrew": "עבודה",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "hebrew": "קצה",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "hebrew": "סימן",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "hebrew": "ביקור",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "hebrew": "האחרון",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "hebrew": "רך",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "hebrew": "כיף",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "hebrew": "בהיר",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "hebrew": "גז",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "hebrew": "מזג אוויר",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "hebrew": "חודש",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "hebrew": "מיליון",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "hebrew": "לשאת",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "hebrew": "גימור",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "hebrew": "שמח",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "hebrew": "מקווה",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "hebrew": "פרח",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "hebrew": "להלביש",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "hebrew": "מוזר",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "hebrew": "נעלם",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "hebrew": "מסחר",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "hebrew": "מנגינה",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "hebrew": "טיול",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "hebrew": "משרד",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "hebrew": "לקבל",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "hebrew": "שורה",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "hebrew": "פה",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "hebrew": "מדויק",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "hebrew": "סמל",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "hebrew": "למות",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "hebrew": "לפחות",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "hebrew": "צרות",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "hebrew": "צעקה",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "hebrew": "אלא",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "hebrew": "כתבתי",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "hebrew": "זרע",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "hebrew": "טון",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "hebrew": "להצטרף",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "hebrew": "מציע",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "hebrew": "נקי",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "hebrew": "הפסקה",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "hebrew": "גברת",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "hebrew": "חצר",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "hebrew": "לעלות",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "hebrew": "רע",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "hebrew": "מכה",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "hebrew": "שמן",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "hebrew": "דם",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "hebrew": "לגעת",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "hebrew": "גדלתי",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "hebrew": "סנט",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "hebrew": "לערבב",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "hebrew": "צוות",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "hebrew": "חוט",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "hebrew": "עלות",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "hebrew": "איבדתי",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "hebrew": "חום",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "hebrew": "ללבוש",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "hebrew": "גן",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "hebrew": "שווה",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "hebrew": "שלחתי",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "hebrew": "לבחור",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "hebrew": "נפלתי",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "hebrew": "להתאים",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "hebrew": "לזרום",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "hebrew": "הוגן",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "hebrew": "בנק",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "hebrew": "לאסוף",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "hebrew": "להציל",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "hebrew": "שליטה",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "hebrew": "עשרוני",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "hebrew": "אוזן",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "hebrew": "אחר",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "hebrew": "די",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "hebrew": "פרץ",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "hebrew": "מקרה",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "hebrew": "אמצע",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "hebrew": "להרוג",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "hebrew": "בן",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "hebrew": "אגם",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "hebrew": "רגע",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "hebrew": "בקנה מידה",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "hebrew": "רם",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "hebrew": "האביב",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "hebrew": "להתבונן",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "hebrew": "ילד",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "hebrew": "ישר",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "hebrew": "עיצור",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "hebrew": "אומה",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "hebrew": "מילון",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "hebrew": "חלב",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "hebrew": "מהירות",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "hebrew": "שיטה",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "hebrew": "איבר",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "hebrew": "לשלם",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "hebrew": "גיל",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "hebrew": "סעיף",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "hebrew": "שמלה",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "hebrew": "ענן",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "hebrew": "הפתעה",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "hebrew": "שקט",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "hebrew": "אבן",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "hebrew": "זעיר",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "hebrew": "טיפוס",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "hebrew": "מגניב",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "hebrew": "לעצב",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "hebrew": "עני",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "hebrew": "מגרש",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "hebrew": "ניסיון",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "hebrew": "תחתון",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "hebrew": "מפתח",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "hebrew": "ברזל",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "hebrew": "אחת",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "hebrew": "מקל",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "hebrew": "דירה",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "hebrew": "עשרים",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "hebrew": "עור",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "hebrew": "חיוך",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "hebrew": "קמט",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "hebrew": "חור",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "hebrew": "לקפוץ",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "hebrew": "תינוק",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "hebrew": "שמונה",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "hebrew": "כפר",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "hebrew": "נפגש",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "hebrew": "שורש",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "hebrew": "לקנות",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "hebrew": "להעלות",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "hebrew": "לפתור",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "hebrew": "מתכת",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "hebrew": "אם",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "hebrew": "דחיפה",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "hebrew": "שבע",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "hebrew": "סעיף",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "hebrew": "שלישי",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "hebrew": "תהא",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "hebrew": "מוחזק",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "hebrew": "שיער",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "hebrew": "לתאר",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "hebrew": "טבח",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "hebrew": "רצפה",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "hebrew": "או",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "hebrew": "תוצאה",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "hebrew": "לשרוף",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "hebrew": "גבעה",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "hebrew": "בטוח",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "hebrew": "חתול",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "hebrew": "המאה",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "hebrew": "לשקול",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "hebrew": "סוג",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "hebrew": "החוק",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "hebrew": "קצת",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "hebrew": "החוף",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "hebrew": "עותק",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "hebrew": "ביטוי",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "hebrew": "שקט",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "hebrew": "גבוה",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "hebrew": "חול",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "hebrew": "אדמה",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "hebrew": "גליל",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "hebrew": "טמפרטורה",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "hebrew": "אצבע",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "hebrew": "תעשייה",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "hebrew": "ערך",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "hebrew": "מאבק",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "hebrew": "שקר",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "hebrew": "הכה",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "hebrew": "לרגש",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "hebrew": "טבעי",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "hebrew": "תצוגה",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "hebrew": "תחושה",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "hebrew": "הון",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "hebrew": "לא יהיה",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "hebrew": "כיסא",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "hebrew": "סכנה",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "hebrew": "פירות",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "hebrew": "עשיר",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "hebrew": "עבה",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "hebrew": "חיל",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "hebrew": "תהליך",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "hebrew": "פועל",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "hebrew": "בפועל",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "hebrew": "נפרד",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "hebrew": "קשה",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "hebrew": "רופא",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "hebrew": "בבקשה",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "hebrew": "להגן על",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "hebrew": "הצהריים",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "hebrew": "יבול",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "hebrew": "מודרני",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "hebrew": "אלמנט",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "hebrew": "פגע",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "hebrew": "סטודנט",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "hebrew": "פינה",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "hebrew": "מפלגה",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "hebrew": "אספקה",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "hebrew": "של מי",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "hebrew": "אתר",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "hebrew": "טבעת",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "hebrew": "אופי",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "hebrew": "חרקים",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "hebrew": "נתפס",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "hebrew": "התקופה",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "hebrew": "מצביע על",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "hebrew": "רדיו",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "hebrew": "דיברתי",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "hebrew": "אטום",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "hebrew": "אדם",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "hebrew": "היסטוריה",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "hebrew": "השפעה",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "hebrew": "חשמלי",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "hebrew": "מצפה",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "hebrew": "עצם",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "hebrew": "רכבת",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "hebrew": "להניח",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "hebrew": "לספק",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "hebrew": "מסכים",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "hebrew": "כך",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "hebrew": "עדין",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "hebrew": "אישה",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "hebrew": "קפטן",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "hebrew": "מניח",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "hebrew": "הכרחי",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "hebrew": "חד",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "hebrew": "כנף",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "hebrew": "ליצור",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "hebrew": "השכן",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "hebrew": "לשטוף",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "hebrew": "עטלף",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "hebrew": "ולא",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "hebrew": "קהל",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "hebrew": "תירס",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "hebrew": "להשוות",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "hebrew": "שיר",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "hebrew": "מחרוזת",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "hebrew": "פעמון",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "hebrew": "תלויים",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "hebrew": "בשר",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "hebrew": "לשפשף",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "hebrew": "צינור",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "hebrew": "מפורסם",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "hebrew": "דולר",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "hebrew": "זרם",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "hebrew": "פחד",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "hebrew": "מראה",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "hebrew": "דק",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "hebrew": "משולש",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "hebrew": "כדור הארץ",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "hebrew": "למהר",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "hebrew": "ראשי",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "hebrew": "מושבה",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "hebrew": "שעון",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "hebrew": "שלי",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "hebrew": "עניבה",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "hebrew": "להיכנס",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "hebrew": "גדול",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "hebrew": "טרי",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "hebrew": "חיפוש",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "hebrew": "לשלוח",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "hebrew": "צהוב",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "hebrew": "אקדח",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "hebrew": "לאפשר",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "hebrew": "הדפסה",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "hebrew": "מת",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "hebrew": "מקום",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "hebrew": "מדבר",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "hebrew": "חליפה",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "hebrew": "נוכחי",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "hebrew": "מעלית",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "hebrew": "עלה",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "hebrew": "להגיע",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "hebrew": "אדון",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "hebrew": "מסלול",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "hebrew": "הורה",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "hebrew": "החוף",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "hebrew": "החלוקה",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "hebrew": "גיליון",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "hebrew": "חומר",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "hebrew": "להעדיף",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "hebrew": "להתחבר",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "hebrew": "שלאחר",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "hebrew": "לבלות",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "hebrew": "אקורד",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "hebrew": "שומן",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "hebrew": "שמח",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "hebrew": "מקורי",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "hebrew": "מניה",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "hebrew": "תחנה",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "hebrew": "אבא",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "hebrew": "לחם",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "hebrew": "לחייב את",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "hebrew": "ראוי",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "hebrew": "בר",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "hebrew": "הצעה",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "hebrew": "קטע",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "hebrew": "עבדים",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "hebrew": "ברווז",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "hebrew": "מיידי",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "hebrew": "שוק",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "hebrew": "תואר",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "hebrew": "לאכלס",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "hebrew": "חומוס",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "hebrew": "יקר",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "hebrew": "אויב",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "hebrew": "להגיב",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "hebrew": "משקה",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "hebrew": "להתרחש",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "hebrew": "תמיכה",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "hebrew": "נאום",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "hebrew": "טבע",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "hebrew": "טווח",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "hebrew": "קיטור",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "hebrew": "תנועה",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "hebrew": "נתיב",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "hebrew": "נוזל",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "hebrew": "להיכנס",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "hebrew": "התכוון",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "hebrew": "מנה",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "hebrew": "שיניים",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "hebrew": "פגז",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "hebrew": "צוואר",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "hebrew": "חמצן",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "hebrew": "סוכר",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "hebrew": "מוות",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "hebrew": "די",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "hebrew": "מיומנות",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "hebrew": "נשים",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "hebrew": "עונה",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "hebrew": "פתרון",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "hebrew": "מגנט",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "hebrew": "כסף",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "hebrew": "תודה",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "hebrew": "סניף",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "hebrew": "משחק",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "hebrew": "סיומת",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "hebrew": "במיוחד",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "hebrew": "תאנה",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "hebrew": "חושש",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "hebrew": "ענק",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "hebrew": "אחות",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "hebrew": "פלדה",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "hebrew": "לדון",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "hebrew": "קדימה",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "hebrew": "דומה",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "hebrew": "להנחות את",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "hebrew": "ניסיון",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "hebrew": "ציון",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "hebrew": "תפוח",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "hebrew": "קניתי",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "hebrew": "הוביל",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "hebrew": "המגרש",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "hebrew": "מעיל",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "hebrew": "מסה",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "hebrew": "כרטיס",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "hebrew": "להקה",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "hebrew": "חבל",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "hebrew": "תלוש",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "hebrew": "לנצח",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "hebrew": "לחלום",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "hebrew": "ערב",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "hebrew": "מצב",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "hebrew": "הזנה",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "hebrew": "כלי",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "hebrew": "סך הכל",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "hebrew": "בסיסי",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "hebrew": "ריח",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "hebrew": "עמק",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "hebrew": "ולא",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "hebrew": "כפול",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "hebrew": "מושב",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "hebrew": "להמשיך",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "hebrew": "בלוק",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "hebrew": "תרשים",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "hebrew": "כובע",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "hebrew": "למכור",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "hebrew": "הצלחה",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "hebrew": "חברה",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "hebrew": "להחסיר",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "hebrew": "אירוע",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "hebrew": "בפרט",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "hebrew": "עסקה",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "hebrew": "לשחות",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "hebrew": "טווח",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "hebrew": "ההפך",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "hebrew": "אישה",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "hebrew": "נעל",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "hebrew": "כתף",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "hebrew": "התפשטות",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "hebrew": "לסדר",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "hebrew": "מחנה",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "hebrew": "להמציא",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "hebrew": "כותנה",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "hebrew": "נולד",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "hebrew": "לקבוע",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "hebrew": "ליטר",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "hebrew": "תשע",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "hebrew": "משאית",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "hebrew": "רעש",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "hebrew": "רמה",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "hebrew": "סיכוי",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "hebrew": "לאסוף",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "hebrew": "חנות",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "hebrew": "מתיחה",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "hebrew": "לזרוק",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "hebrew": "ברק",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "hebrew": "רכוש",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "hebrew": "טור",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "hebrew": "מולקולה",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "hebrew": "בחר",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "hebrew": "לא נכון",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "hebrew": "אפור",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "hebrew": "חוזר",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "hebrew": "דורש",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "hebrew": "רחב",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "hebrew": "להכין",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "hebrew": "מלח",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "hebrew": "האף",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "hebrew": "לשון רבים",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "hebrew": "כעס",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "hebrew": "טענה",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "hebrew": "יבשת",
+        "english": "continent"
+    }
+]

@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "croatian": "kao",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "croatian": "ja",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "croatian": "njegov",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "croatian": "da",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "croatian": "on",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "croatian": "bio",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "croatian": "za",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "croatian": "na",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "croatian": "su",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "croatian": "s",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "croatian": "oni",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "croatian": "biti",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "croatian": "na",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "croatian": "jedan",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "croatian": "imati",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "croatian": "ovo",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "croatian": "iz",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "croatian": "od strane",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "croatian": "vruće",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "croatian": "riječ",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "croatian": "ali",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "croatian": "što",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "croatian": "Neki",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "croatian": "je",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "croatian": "to",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "croatian": "što",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "croatian": "ili",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "croatian": "imala",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "croatian": "biti",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "croatian": "od",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "croatian": "kako bi",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "croatian": "i",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "croatian": "kraj",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "croatian": "u",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "croatian": "smo",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "croatian": "može",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "croatian": "iz",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "croatian": "drugi",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "croatian": "bili su",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "croatian": "koji",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "croatian": "raditi",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "croatian": "svoje",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "croatian": "vrijeme",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "croatian": "ako",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "croatian": "hoće",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "croatian": "kako",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "croatian": "rekao je",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "croatian": "pitaj",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "croatian": "svaki",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "croatian": "reći",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "croatian": "radi",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "croatian": "skup",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "croatian": "tri",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "croatian": "željeti",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "croatian": "zrak",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "croatian": "dobro",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "croatian": "također",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "croatian": "igrati",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "croatian": "mali",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "croatian": "kraj",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "croatian": "staviti",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "croatian": "Početna",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "croatian": "pročitati",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "croatian": "ruka",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "croatian": "luka",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "croatian": "veliki",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "croatian": "čarolija",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "croatian": "dodajte",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "croatian": "još",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "croatian": "zemljište",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "croatian": "ovdje",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "croatian": "mora",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "croatian": "veliki",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "croatian": "visoka",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "croatian": "kao što",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "croatian": "slijediti",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "croatian": "čin",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "croatian": "zašto",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "croatian": "pitaj",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "croatian": "muškarci",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "croatian": "promjena",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "croatian": "otišao",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "croatian": "svjetlo",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "croatian": "vrsta",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "croatian": "isključen",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "croatian": "potrebno",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "croatian": "kuća",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "croatian": "slika",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "croatian": "probati",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "croatian": "nas",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "croatian": "opet",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "croatian": "životinja",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "croatian": "točka",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "croatian": "majka",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "croatian": "svijet",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "croatian": "blizu",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "croatian": "graditi",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "croatian": "samouprave",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "croatian": "zemlja",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "croatian": "otac",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "croatian": "bilo koji",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "croatian": "nova",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "croatian": "rad",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "croatian": "dio",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "croatian": "potrajati",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "croatian": "dobiti",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "croatian": "mjesto",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "croatian": "napravljen",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "croatian": "živjeti",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "croatian": "gdje",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "croatian": "nakon",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "croatian": "natrag",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "croatian": "malo",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "croatian": "samo",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "croatian": "okrugli",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "croatian": "čovjek",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "croatian": "godine",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "croatian": "došao",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "croatian": "Show",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "croatian": "svaka",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "croatian": "dobro",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "croatian": "ja",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "croatian": "daju",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "croatian": "Naša",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "croatian": "pod",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "croatian": "Naziv",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "croatian": "vrlo",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "croatian": "kroz",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "croatian": "upravo",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "croatian": "obrazac",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "croatian": "rečenica",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "croatian": "super",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "croatian": "mislim",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "croatian": "kažu",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "croatian": "pomoći",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "croatian": "niska",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "croatian": "linija",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "croatian": "razlikuju",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "croatian": "red",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "croatian": "uzrok",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "croatian": "mnogo",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "croatian": "znači",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "croatian": "prije",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "croatian": "potez",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "croatian": "pravo",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "croatian": "dječak",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "croatian": "stari",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "croatian": "previše",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "croatian": "isti",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "croatian": "ona",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "croatian": "svi",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "croatian": "postoji",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "croatian": "kada",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "croatian": "do",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "croatian": "koristiti",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "croatian": "vaš",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "croatian": "način",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "croatian": "oko",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "croatian": "mnogi",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "croatian": "zatim",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "croatian": "ih",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "croatian": "pisati",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "croatian": "bi",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "croatian": "kao što",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "croatian": "tako",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "croatian": "to",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "croatian": "ju",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "croatian": "dug",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "croatian": "napraviti",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "croatian": "stvar",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "croatian": "vidjeti",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "croatian": "ga",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "croatian": "dva",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "croatian": "ima",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "croatian": "izgleda",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "croatian": "više",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "croatian": "dan",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "croatian": "mogla",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "croatian": "ići",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "croatian": "dolaze",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "croatian": "učinio",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "croatian": "broj",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "croatian": "zvuk",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "croatian": "ne",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "croatian": "većina",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "croatian": "ljudi",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "croatian": "Moj",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "croatian": "više",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "croatian": "znam",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "croatian": "voda",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "croatian": "od",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "croatian": "poziv",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "croatian": "prvi",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "croatian": "koji",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "croatian": "svibanj",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "croatian": "prema dolje",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "croatian": "strana",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "croatian": "bio",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "croatian": "sada",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "croatian": "naći",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "croatian": "glava",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "croatian": "stajati",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "croatian": "vlastita",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "croatian": "stranica",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "croatian": "trebale",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "croatian": "zemlja",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "croatian": "nađen",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "croatian": "odgovor",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "croatian": "škola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "croatian": "rasti",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "croatian": "studija",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "croatian": "još uvijek",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "croatian": "učiti",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "croatian": "biljka",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "croatian": "poklopac",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "croatian": "hrana",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "croatian": "sunce",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "croatian": "četiri",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "croatian": "između",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "croatian": "stanje",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "croatian": "zadržati",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "croatian": "očiju",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "croatian": "nikad",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "croatian": "posljednji",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "croatian": "pustiti",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "croatian": "mislio",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "croatian": "grad",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "croatian": "stablo",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "croatian": "križ",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "croatian": "farma",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "croatian": "teško",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "croatian": "početak",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "croatian": "možda",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "croatian": "priča",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "croatian": "pila",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "croatian": "daleko",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "croatian": "more",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "croatian": "crtanje",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "croatian": "napustio",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "croatian": "kasno",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "croatian": "Run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "croatian": "nemoj",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "croatian": "a",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "croatian": "pritisnite",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "croatian": "u blizini",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "croatian": "noć",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "croatian": "real",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "croatian": "život",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "croatian": "nekoliko",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "croatian": "sjeverno",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "croatian": "knjiga",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "croatian": "nose",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "croatian": "uzeo",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "croatian": "znanost",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "croatian": "jesti",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "croatian": "soba",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "croatian": "prijatelj",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "croatian": "počelo",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "croatian": "ideja",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "croatian": "riba",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "croatian": "planina",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "croatian": "zaustaviti",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "croatian": "jednom",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "croatian": "baza",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "croatian": "čuju",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "croatian": "konj",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "croatian": "rez",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "croatian": "sigurni",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "croatian": "gledati",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "croatian": "boja",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "croatian": "lice",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "croatian": "drva",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "croatian": "glavni",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "croatian": "otvoren",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "croatian": "čini se",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "croatian": "zajedno",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "croatian": "sljedeći",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "croatian": "bijela",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "croatian": "Djeca",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "croatian": "početak",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "croatian": "dobio",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "croatian": "hodati",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "croatian": "primjer",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "croatian": "ublažavanje",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "croatian": "papir",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "croatian": "skupina",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "croatian": "uvijek",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "croatian": "Glazba",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "croatian": "onima",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "croatian": "oboje",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "croatian": "Mark",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "croatian": "često",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "croatian": "pismo",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "croatian": "do",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "croatian": "milja",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "croatian": "rijeka",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "croatian": "automobil",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "croatian": "noge",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "croatian": "briga",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "croatian": "drugi",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "croatian": "dovoljno",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "croatian": "obični",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "croatian": "djevojka",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "croatian": "uobičajena",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "croatian": "mladi",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "croatian": "spremni",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "croatian": "iznad",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "croatian": "ikad",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "croatian": "crvena",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "croatian": "popis",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "croatian": "iako",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "croatian": "osjećati",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "croatian": "Razgovor",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "croatian": "ptica",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "croatian": "uskoro",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "croatian": "tijelo",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "croatian": "pas",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "croatian": "obitelj",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "croatian": "neposredan",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "croatian": "poza",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "croatian": "ostavite",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "croatian": "pjesma",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "croatian": "mjeri",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "croatian": "vrata",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "croatian": "proizvod",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "croatian": "crn",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "croatian": "Ukratko",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "croatian": "cifra",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "croatian": "klasa",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "croatian": "vjetar",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "croatian": "pitanje",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "croatian": "dogoditi se",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "croatian": "potpun",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "croatian": "brod",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "croatian": "područje",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "croatian": "pola",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "croatian": "stijena",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "croatian": "poredak",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "croatian": "vatra",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "croatian": "jug",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "croatian": "problem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "croatian": "komad",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "croatian": "Rekao",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "croatian": "znao",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "croatian": "proći",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "croatian": "budući",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "croatian": "Vrh",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "croatian": "cijeli",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "croatian": "kralj",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "croatian": "ulica",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "croatian": "palac",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "croatian": "množite",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "croatian": "ništa",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "croatian": "tečaj",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "croatian": "ostati",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "croatian": "kotača",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "croatian": "puna",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "croatian": "sila",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "croatian": "plava",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "croatian": "objekt",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "croatian": "odlučite",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "croatian": "površina",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "croatian": "duboko",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "croatian": "mjesec",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "croatian": "otok",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "croatian": "stopala",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "croatian": "sistem",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "croatian": "zauzet",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "croatian": "Test",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "croatian": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "croatian": "brod",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "croatian": "zajednički",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "croatian": "zlato",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "croatian": "moguće",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "croatian": "avion",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "croatian": "Stead",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "croatian": "suhi",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "croatian": "Pitam",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "croatian": "smijati",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "croatian": "tisuća",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "croatian": "prije",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "croatian": "ran",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "croatian": "provjeriti",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "croatian": "igra",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "croatian": "oblik",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "croatian": "izjednačiti",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "croatian": "vruće",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "croatian": "propustiti",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "croatian": "donio",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "croatian": "topline",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "croatian": "snijeg",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "croatian": "gume",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "croatian": "donijeti",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "croatian": "Da",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "croatian": "daleka",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "croatian": "popuniti",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "croatian": "istočno",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "croatian": "slikati",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "croatian": "jezik",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "croatian": "među",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "croatian": "jedinica",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "croatian": "snaga",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "croatian": "grad",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "croatian": "fino",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "croatian": "siguran",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "croatian": "letjeti",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "croatian": "pasti",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "croatian": "dovesti",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "croatian": "krik",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "croatian": "mrak",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "croatian": "uređaj",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "croatian": "bilješka",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "croatian": "čekati",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "croatian": "plan",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "croatian": "Slika",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "croatian": "zvijezda",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "croatian": "kutija",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "croatian": "imenica",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "croatian": "polje",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "croatian": "ostatak",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "croatian": "točne",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "croatian": "u mogućnosti",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "croatian": "funta",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "croatian": "učinjeno",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "croatian": "ljepota",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "croatian": "pogon",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "croatian": "stajao",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "croatian": "sadrže",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "croatian": "prednji",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "croatian": "poučavati",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "croatian": "tjedan",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "croatian": "konačni",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "croatian": "dao",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "croatian": "zelena",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "croatian": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "croatian": "Quick",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "croatian": "razviti",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "croatian": "Ocean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "croatian": "toplo",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "croatian": "besplatno",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "croatian": "minuta",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "croatian": "jak",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "croatian": "poseban",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "croatian": "um",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "croatian": "iza",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "croatian": "jasno",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "croatian": "rep",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "croatian": "proizvesti",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "croatian": "činjenica",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "croatian": "prostor",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "croatian": "čula",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "croatian": "najbolje",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "croatian": "sat",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "croatian": "bolje",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "croatian": "pravi",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "croatian": "vrijeme",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "croatian": "sto",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "croatian": "pet",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "croatian": "zapamtite",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "croatian": "korak",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "croatian": "rano",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "croatian": "držati",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "croatian": "zapadno",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "croatian": "tlo",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "croatian": "interes",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "croatian": "dostići",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "croatian": "brzo",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "croatian": "glagol",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "croatian": "pjevati",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "croatian": "slušaj",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "croatian": "šest",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "croatian": "stol",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "croatian": "putovanje",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "croatian": "manje",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "croatian": "jutro",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "croatian": "deset",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "croatian": "jednostavan",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "croatian": "nekoliko",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "croatian": "samoglasnik",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "croatian": "prema",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "croatian": "rat",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "croatian": "ležao",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "croatian": "protiv",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "croatian": "uzorak",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "croatian": "spor",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "croatian": "centar",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "croatian": "volim",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "croatian": "osoba",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "croatian": "novac",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "croatian": "služe",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "croatian": "pojaviti",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "croatian": "cesta",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "croatian": "karta",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "croatian": "kiša",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "croatian": "pravilo",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "croatian": "vladati",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "croatian": "povući",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "croatian": "hladnoće",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "croatian": "obavijest",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "croatian": "glas",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "croatian": "energije",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "croatian": "Hunt",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "croatian": "vjerojatno",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "croatian": "krevet",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "croatian": "brat",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "croatian": "jaje",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "croatian": "vožnja",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "croatian": "stanica",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "croatian": "vjerujem",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "croatian": "možda",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "croatian": "brati",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "croatian": "nagli",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "croatian": "računati",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "croatian": "trg",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "croatian": "razlog",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "croatian": "dužina",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "croatian": "predstavljaju",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "croatian": "umjetnost",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "croatian": "subjekt",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "croatian": "regija",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "croatian": "veličina",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "croatian": "razlikuju",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "croatian": "nastaniti",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "croatian": "govoriti",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "croatian": "težina",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "croatian": "opći",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "croatian": "led",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "croatian": "stvar",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "croatian": "krug",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "croatian": "par",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "croatian": "uključuju",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "croatian": "podijeli",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "croatian": "slog",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "croatian": "osjećao",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "croatian": "veličanstven",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "croatian": "lopta",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "croatian": "još",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "croatian": "val",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "croatian": "ispustiti",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "croatian": "srce",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "croatian": "ja",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "croatian": "prisutna",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "croatian": "teško",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "croatian": "ples",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "croatian": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "croatian": "položaj",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "croatian": "ruka",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "croatian": "širok",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "croatian": "jedro",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "croatian": "materijal",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "croatian": "razlomak",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "croatian": "šuma",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "croatian": "sjediti",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "croatian": "utrka",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "croatian": "prozor",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "croatian": "trgovina",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "croatian": "ljeto",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "croatian": "vlak",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "croatian": "spavanje",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "croatian": "dokazati",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "croatian": "usamljeni",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "croatian": "noga",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "croatian": "vježba",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "croatian": "zid",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "croatian": "ulov",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "croatian": "Planina",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "croatian": "želite",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "croatian": "nebo",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "croatian": "peglanje",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "croatian": "radost",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "croatian": "zima",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "croatian": "SAT",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "croatian": "napisano",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "croatian": "divlja",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "croatian": "instrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "croatian": "zadržao",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "croatian": "staklo",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "croatian": "trava",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "croatian": "krava",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "croatian": "posao",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "croatian": "rub",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "croatian": "znak",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "croatian": "posjet",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "croatian": "prošlost",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "croatian": "mekan",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "croatian": "zabava",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "croatian": "svijetle",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "croatian": "plin",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "croatian": "vremenska prognoza",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "croatian": "mjesec",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "croatian": "milijuna",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "croatian": "snositi",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "croatian": "finiš",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "croatian": "sretna",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "croatian": "nadam",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "croatian": "cvijet",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "croatian": "odijevate",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "croatian": "čudno",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "croatian": "Otišli",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "croatian": "trgovina",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "croatian": "melodija",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "croatian": "putovanje",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "croatian": "ured",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "croatian": "dobiti",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "croatian": "red",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "croatian": "usta",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "croatian": "točno",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "croatian": "simbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "croatian": "umrijeti",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "croatian": "najmanji",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "croatian": "nevolja",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "croatian": "povik",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "croatian": "osim",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "croatian": "pisao",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "croatian": "sjeme",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "croatian": "ton",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "croatian": "pridruže",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "croatian": "predložiti",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "croatian": "čist",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "croatian": "pauza",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "croatian": "dama",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "croatian": "dvorište",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "croatian": "rasti",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "croatian": "loše",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "croatian": "udarac",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "croatian": "ulje",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "croatian": "krv",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "croatian": "touch",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "croatian": "rastao",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "croatian": "posto",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "croatian": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "croatian": "tim",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "croatian": "žica",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "croatian": "trošak",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "croatian": "izgubljen",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "croatian": "smeđa",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "croatian": "nosite",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "croatian": "vrt",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "croatian": "jednaka",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "croatian": "poslao",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "croatian": "odaberite",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "croatian": "pao",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "croatian": "pristajati",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "croatian": "protok",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "croatian": "fer",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "croatian": "banka",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "croatian": "prikupiti",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "croatian": "spasiti",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "croatian": "kontrola",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "croatian": "decimale",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "croatian": "uho",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "croatian": "drugo",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "croatian": "sasvim",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "croatian": "razbio",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "croatian": "slučaj",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "croatian": "srednji",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "croatian": "ubiti",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "croatian": "sin",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "croatian": "jezero",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "croatian": "trenutak",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "croatian": "razmjera",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "croatian": "glasno",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "croatian": "proljeće",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "croatian": "promatrati",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "croatian": "dijete",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "croatian": "ravno",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "croatian": "suglasnika",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "croatian": "nacija",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "croatian": "rječnik",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "croatian": "mlijeko",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "croatian": "brzina",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "croatian": "način",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "croatian": "orgulje",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "croatian": "platiti",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "croatian": "starost",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "croatian": "dio",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "croatian": "haljina",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "croatian": "oblak",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "croatian": "iznenađenje",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "croatian": "tiho",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "croatian": "kamena",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "croatian": "maleni",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "croatian": "uspon",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "croatian": "svjež",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "croatian": "dizajn",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "croatian": "siromašnih",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "croatian": "puno",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "croatian": "eksperiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "croatian": "dno",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "croatian": "ključ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "croatian": "željezo",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "croatian": "pojedinačni",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "croatian": "štap",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "croatian": "stan",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "croatian": "dvadesetak",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "croatian": "koža",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "croatian": "osmijeh",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "croatian": "gužvanja",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "croatian": "rupa",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "croatian": "skočiti",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "croatian": "beba",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "croatian": "osam",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "croatian": "selo",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "croatian": "Upoznajte",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "croatian": "korijen",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "croatian": "kupi",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "croatian": "podizanje",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "croatian": "riješiti",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "croatian": "metala",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "croatian": "da li",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "croatian": "guranje",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "croatian": "sedam",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "croatian": "stavak",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "croatian": "treći",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "croatian": "mora",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "croatian": "održana",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "croatian": "kosa",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "croatian": "opisati",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "croatian": "kuharica",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "croatian": "kat",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "croatian": "ili",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "croatian": "rezultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "croatian": "spali",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "croatian": "Hill",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "croatian": "sigurno",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "croatian": "mačka",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "croatian": "stoljeća",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "croatian": "razmotriti",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "croatian": "Tip",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "croatian": "zakon",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "croatian": "malo",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "croatian": "obala",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "croatian": "kopija",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "croatian": "fraza",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "croatian": "tihi",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "croatian": "visok",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "croatian": "pijesak",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "croatian": "tlo",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "croatian": "svitak",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "croatian": "temperatura",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "croatian": "prst",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "croatian": "industriju",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "croatian": "vrijednost",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "croatian": "borba",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "croatian": "laž",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "croatian": "pobijediti",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "croatian": "uzbuditi",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "croatian": "prirodni",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "croatian": "pogled",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "croatian": "osjećaj",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "croatian": "kapitala",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "croatian": "neće",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "croatian": "stolica",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "croatian": "opasnost",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "croatian": "voće",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "croatian": "bogata",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "croatian": "debela",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "croatian": "vojnik",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "croatian": "proces",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "croatian": "raditi",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "croatian": "praksa",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "croatian": "zaseban",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "croatian": "teško",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "croatian": "liječnik",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "croatian": "molim",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "croatian": "zaštititi",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "croatian": "podne",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "croatian": "usjev",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "croatian": "moderni",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "croatian": "Element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "croatian": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "croatian": "student",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "croatian": "kutak",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "croatian": "stranka",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "croatian": "opskrba",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "croatian": "čije",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "croatian": "locirati",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "croatian": "prsten",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "croatian": "karakter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "croatian": "insekata",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "croatian": "uhvaćen",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "croatian": "razdoblje",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "croatian": "naznačiti",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "croatian": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "croatian": "govorio",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "croatian": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "croatian": "ljudsko",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "croatian": "Povijest",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "croatian": "posljedica",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "croatian": "električna",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "croatian": "očekujemo",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "croatian": "kosti",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "croatian": "željeznicom",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "croatian": "zamislite",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "croatian": "predvidjeti",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "croatian": "Slažete",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "croatian": "tako",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "croatian": "nježan",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "croatian": "žena",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "croatian": "kapetan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "croatian": "pogađati",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "croatian": "neophodan",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "croatian": "oštar",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "croatian": "krilo",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "croatian": "stvoriti",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "croatian": "susjed",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "croatian": "pranje",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "croatian": "šišmiš",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "croatian": "radije",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "croatian": "gomila",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "croatian": "kukuruz",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "croatian": "usporedbu",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "croatian": "pjesma",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "croatian": "niz",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "croatian": "zvono",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "croatian": "ovise",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "croatian": "meso",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "croatian": "trljati",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "croatian": "cijev",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "croatian": "poznati",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "croatian": "dolar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "croatian": "potok",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "croatian": "strah",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "croatian": "prizor",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "croatian": "tanak",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "croatian": "trokut",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "croatian": "planet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "croatian": "požuriti",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "croatian": "glavni",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "croatian": "kolonija",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "croatian": "sat",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "croatian": "rudnik",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "croatian": "vezati",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "croatian": "ući",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "croatian": "glavni",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "croatian": "svježi",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "croatian": "pretraživanje",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "croatian": "poslati",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "croatian": "žuta",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "croatian": "puška",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "croatian": "dopustiti",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "croatian": "Ispis",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "croatian": "mrtvih",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "croatian": "mjesto",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "croatian": "pustinja",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "croatian": "odijelo",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "croatian": "tekući",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "croatian": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "croatian": "ruža",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "croatian": "stići",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "croatian": "majstor",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "croatian": "staza",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "croatian": "roditelj",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "croatian": "prikljucak",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "croatian": "podjela",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "croatian": "list",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "croatian": "tvar",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "croatian": "naklonost",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "croatian": "povezivanje",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "croatian": "poslije",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "croatian": "potrošiti",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "croatian": "akord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "croatian": "masti",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "croatian": "drago",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "croatian": "izvorna",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "croatian": "udio",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "croatian": "kolodvor",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "croatian": "tata",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "croatian": "kruh",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "croatian": "naplatiti",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "croatian": "pravi",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "croatian": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "croatian": "ponuda",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "croatian": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "croatian": "rob",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "croatian": "patka",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "croatian": "Instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "croatian": "tržište",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "croatian": "stepen",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "croatian": "naseliti",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "croatian": "pilić",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "croatian": "draga",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "croatian": "neprijatelj",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "croatian": "odgovori",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "croatian": "piće",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "croatian": "pojaviti",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "croatian": "podrška",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "croatian": "govor",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "croatian": "priroda",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "croatian": "domet",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "croatian": "para",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "croatian": "prijedlog",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "croatian": "put",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "croatian": "tekućina",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "croatian": "klada",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "croatian": "značio",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "croatian": "kvocijent",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "croatian": "zubi",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "croatian": "Shell",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "croatian": "vrat",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "croatian": "kisika",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "croatian": "šećer",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "croatian": "smrt",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "croatian": "prilično",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "croatian": "vještina",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "croatian": "žene",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "croatian": "sezona",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "croatian": "otopina",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "croatian": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "croatian": "srebro",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "croatian": "zahvaljujem",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "croatian": "grana",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "croatian": "Susret",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "croatian": "sufiks",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "croatian": "pogotovo",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "croatian": "Slika",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "croatian": "bojati",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "croatian": "ogroman",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "croatian": "sestra",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "croatian": "čelik",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "croatian": "raspravljati",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "croatian": "naprijed",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "croatian": "sličan",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "croatian": "voditi",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "croatian": "iskustvo",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "croatian": "postići",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "croatian": "jabuka",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "croatian": "kupio",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "croatian": "dovelo",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "croatian": "Pitch",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "croatian": "kaput",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "croatian": "masa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "croatian": "kartice",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "croatian": "bend",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "croatian": "konop",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "croatian": "slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "croatian": "pobjeda",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "croatian": "sanjati",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "croatian": "večer",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "croatian": "stanje",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "croatian": "hrane",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "croatian": "alat",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "croatian": "ukupan",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "croatian": "osnovna",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "croatian": "miris",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "croatian": "dolina",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "croatian": "niti",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "croatian": "dvostruka",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "croatian": "sjedište",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "croatian": "nastaviti",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "croatian": "blokirati",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "croatian": "grafikon",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "croatian": "šešir",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "croatian": "prodajemo",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "croatian": "uspjeh",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "croatian": "tvrtka",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "croatian": "oduzmite",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "croatian": "događaj",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "croatian": "Konkretno",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "croatian": "dio",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "croatian": "kupanje",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "croatian": "pojam",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "croatian": "nasuprot",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "croatian": "žena",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "croatian": "cipela",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "croatian": "ramena",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "croatian": "širenje",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "croatian": "urediti",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "croatian": "kamp",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "croatian": "izmišljati",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "croatian": "pamuk",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "croatian": "Born",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "croatian": "utvrdilo",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "croatian": "pošteda",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "croatian": "devet",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "croatian": "kamion",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "croatian": "buka",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "croatian": "razina",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "croatian": "šanse",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "croatian": "okupljaju",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "croatian": "dućan",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "croatian": "stretch",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "croatian": "bacati",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "croatian": "sjaj",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "croatian": "svojstvo",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "croatian": "stupac",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "croatian": "molekula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "croatian": "odaberite",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "croatian": "pogrešno",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "croatian": "siv",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "croatian": "ponoviti",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "croatian": "zahtijevati",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "croatian": "široka",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "croatian": "pripremi",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "croatian": "sol",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "croatian": "nos",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "croatian": "množini",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "croatian": "ljutnja",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "croatian": "tvrdnja",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "croatian": "kontinent",
+        "english": "continent"
+    }
+]

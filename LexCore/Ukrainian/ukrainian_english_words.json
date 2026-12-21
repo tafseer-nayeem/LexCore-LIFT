@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "ukrainian": "як",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "ukrainian": "Я",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "ukrainian": "його",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "ukrainian": "що",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "ukrainian": "він",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "ukrainian": "було",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "ukrainian": "для",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "ukrainian": "на",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "ukrainian": "є",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "ukrainian": "еякі",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "ukrainian": "вони",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "ukrainian": "бути",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "ukrainian": "у",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "ukrainian": "один",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "ukrainian": "мати",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "ukrainian": "це",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "ukrainian": "від",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "ukrainian": "по",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "ukrainian": "гаряча",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "ukrainian": "слово",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "ukrainian": "але",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "ukrainian": "що",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "ukrainian": "деякі",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "ukrainian": "вогонь",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "ukrainian": "це",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "ukrainian": "ви",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "ukrainian": "або",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "ukrainian": "було",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "ukrainian": "план",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "ukrainian": "и",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "ukrainian": "до",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "ukrainian": "і",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "ukrainian": "кішка",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "ukrainian": "в",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "ukrainian": "ми",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "ukrainian": "може",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "ukrainian": "чере",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "ukrainian": "другий",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "ukrainian": "були",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "ukrainian": "які",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "ukrainian": "зробити",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "ukrainian": "їх",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "ukrainian": "час",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "ukrainian": "якщо",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "ukrainian": "буде",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "ukrainian": "як",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "ukrainian": "аначений",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "ukrainian": "вона",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "ukrainian": "кожен",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "ukrainian": "скаати",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "ukrainian": "робить",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "ukrainian": "набір",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "ukrainian": "три",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "ukrainian": "хотіти",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "ukrainian": "повітря",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "ukrainian": "добре",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "ukrainian": "також",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "ukrainian": "грати",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "ukrainian": "невеликої",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "ukrainian": "кінець",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "ukrainian": "ставити",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "ukrainian": "додому",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "ukrainian": "читати",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "ukrainian": "рука",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "ukrainian": "порт",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "ukrainian": "великий",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "ukrainian": "аклинань",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "ukrainian": "додавати",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "ukrainian": "навіть",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "ukrainian": "емля",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "ukrainian": "тут",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "ukrainian": "повинні",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "ukrainian": "великий",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "ukrainian": "високий",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "ukrainian": "таких",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "ukrainian": "слідувати",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "ukrainian": "акт",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "ukrainian": "чому",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "ukrainian": "спитаєте",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "ukrainian": "чоловіки",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "ukrainian": "мінення",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "ukrainian": "пішов",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "ukrainian": "світло",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "ukrainian": "вид",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "ukrainian": "від",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "ukrainian": "потрібно",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "ukrainian": "будинок",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "ukrainian": "картинка",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "ukrainian": "спробуйте",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "ukrainian": "нам",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "ukrainian": "ову",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "ukrainian": "тварин",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "ukrainian": "точка",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "ukrainian": "мать",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "ukrainian": "світ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "ukrainian": "рядом",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "ukrainian": "будувати",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "ukrainian": "самостійно",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "ukrainian": "емля",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "ukrainian": "батько",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "ukrainian": "будь",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "ukrainian": "новий",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "ukrainian": "робота",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "ukrainian": "частина",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "ukrainian": "приймати",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "ukrainian": "отримувати",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "ukrainian": "місце",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "ukrainian": "зробив",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "ukrainian": "жити",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "ukrainian": "де",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "ukrainian": "після",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "ukrainian": "назад",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "ukrainian": "трохи",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "ukrainian": "тільки",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "ukrainian": "круглий",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "ukrainian": "людина",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "ukrainian": "рік",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "ukrainian": "прийшли",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "ukrainian": "шоу",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "ukrainian": "кожен",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "ukrainian": "добре",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "ukrainian": "мене",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "ukrainian": "давати",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "ukrainian": "наш",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "ukrainian": "під",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "ukrainian": "ім’я",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "ukrainian": "дуже",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "ukrainian": "через",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "ukrainian": "просто",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "ukrainian": "форма",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "ukrainian": "вирок",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "ukrainian": "великий",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "ukrainian": "думаю",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "ukrainian": "сказати",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "ukrainian": "допомогти",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "ukrainian": "низький",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "ukrainian": "лінія",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "ukrainian": "відрізняються",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "ukrainian": "поворот",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "ukrainian": "причиною",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "ukrainian": "багато",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "ukrainian": "значить",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "ukrainian": "до",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "ukrainian": "хід",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "ukrainian": "право",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "ukrainian": "хлопчик",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "ukrainian": "старий",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "ukrainian": "занадто",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "ukrainian": "те ж саме",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "ukrainian": "вона",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "ukrainian": "всі",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "ukrainian": "є",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "ukrainian": "коли",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "ukrainian": "до",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "ukrainian": "використання",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "ukrainian": "ваш",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "ukrainian": "спосіб",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "ukrainian": "про це",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "ukrainian": "багато",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "ukrainian": "потім",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "ukrainian": "їх",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "ukrainian": "написати",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "ukrainian": "б",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "ukrainian": "подібно",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "ukrainian": "так",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "ukrainian": "це",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "ukrainian": "її",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "ukrainian": "довго",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "ukrainian": "робити",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "ukrainian": "річ",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "ukrainian": "подивитися",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "ukrainian": "його",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "ukrainian": "два",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "ukrainian": "має",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "ukrainian": "дивитися",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "ukrainian": "ще",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "ukrainian": "день",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "ukrainian": "міг",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "ukrainian": "йти",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "ukrainian": "приходять",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "ukrainian": "зробив",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "ukrainian": "число",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "ukrainian": "звук",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "ukrainian": "немає",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "ukrainian": "найбільш",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "ukrainian": "люди",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "ukrainian": "мій",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "ukrainian": "над",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "ukrainian": "знаю",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "ukrainian": "води",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "ukrainian": "ніж",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "ukrainian": "Телефонуйте",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "ukrainian": "перший",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "ukrainian": "хто",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "ukrainian": "може",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "ukrainian": "вниз",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "ukrainian": "сторона",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "ukrainian": "був",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "ukrainian": "зараз",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "ukrainian": "знайти",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "ukrainian": "керівник",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "ukrainian": "стояти",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "ukrainian": "власний",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "ukrainian": "сторінка",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "ukrainian": "повинен",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "ukrainian": "країна",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "ukrainian": "знайдено",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "ukrainian": "відповідь",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "ukrainian": "школа",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "ukrainian": "зростати",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "ukrainian": "дослідження",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "ukrainian": "ще",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "ukrainian": "дізнатися",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "ukrainian": "завод",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "ukrainian": "кришка",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "ukrainian": "їжа",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "ukrainian": "НД",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "ukrainian": "чотири",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "ukrainian": "між",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "ukrainian": "стан",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "ukrainian": "тримати",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "ukrainian": "очей",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "ukrainian": "ніколи",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "ukrainian": "останній",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "ukrainian": "нехай",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "ukrainian": "думка",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "ukrainian": "місто",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "ukrainian": "дерево",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "ukrainian": "перетинають",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "ukrainian": "ферма",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "ukrainian": "важко",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "ukrainian": "початок",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "ukrainian": "міць",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "ukrainian": "історія",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "ukrainian": "пила",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "ukrainian": "далеко",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "ukrainian": "морі",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "ukrainian": "залучити",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "ukrainian": "зліва",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "ukrainian": "пізно",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "ukrainian": "пробіг",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "ukrainian": "",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "ukrainian": "в той час як",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "ukrainian": "натисніть",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "ukrainian": "близько",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "ukrainian": "ніч",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "ukrainian": "реальний",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "ukrainian": "життя",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "ukrainian": "кілька",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "ukrainian": "на північ",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "ukrainian": "книга",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "ukrainian": "нести",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "ukrainian": "взяв",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "ukrainian": "наука",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "ukrainian": "з’їсти",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "ukrainian": "номер",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "ukrainian": "друг",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "ukrainian": "почав",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "ukrainian": "ідея",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "ukrainian": "риба",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "ukrainian": "гора",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "ukrainian": "зупинити",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "ukrainian": "раз",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "ukrainian": "база",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "ukrainian": "чути",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "ukrainian": "кінь",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "ukrainian": "вирізати",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "ukrainian": "звичайно",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "ukrainian": "дивитися",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "ukrainian": "колір",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "ukrainian": "особа",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "ukrainian": "дерево",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "ukrainian": "головна",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "ukrainian": "відкритий",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "ukrainian": "здається",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "ukrainian": "разом",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "ukrainian": "наступний",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "ukrainian": "білий",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "ukrainian": "діти",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "ukrainian": "починати",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "ukrainian": "отримав",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "ukrainian": "ходити",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "ukrainian": "приклад",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "ukrainian": "полегшити",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "ukrainian": "папір",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "ukrainian": "група",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "ukrainian": "завжди",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "ukrainian": "музика",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "ukrainian": "ті",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "ukrainian": "як",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "ukrainian": "знак",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "ukrainian": "часто",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "ukrainian": "лист",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "ukrainian": "до",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "ukrainian": "км",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "ukrainian": "річка",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "ukrainian": "автомобіль",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "ukrainian": "ноги",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "ukrainian": "догляд",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "ukrainian": "другий",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "ukrainian": "достатньо",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "ukrainian": "рівнина",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "ukrainian": "дівчина",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "ukrainian": "зазвичай",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "ukrainian": "молодий",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "ukrainian": "готовий",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "ukrainian": "вище",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "ukrainian": "коли-небудь",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "ukrainian": "червоний",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "ukrainian": "список",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "ukrainian": "хоча",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "ukrainian": "відчувати",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "ukrainian": "Обговорення",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "ukrainian": "птах",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "ukrainian": "скоро",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "ukrainian": "тіло",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "ukrainian": "собака",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "ukrainian": "сім’я",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "ukrainian": "прямій",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "ukrainian": "поза",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "ukrainian": "залишити",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "ukrainian": "пісня",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "ukrainian": "виміру",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "ukrainian": "двері",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "ukrainian": "продукт",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "ukrainian": "чорний",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "ukrainian": "короткий",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "ukrainian": "цифра",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "ukrainian": "клас",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "ukrainian": "вітер",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "ukrainian": "питання",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "ukrainian": "станеться",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "ukrainian": "повний",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "ukrainian": "корабель",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "ukrainian": "площа",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "ukrainian": "половина",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "ukrainian": "рок",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "ukrainian": "порядок",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "ukrainian": "вогонь",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "ukrainian": "південно",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "ukrainian": "проблема",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "ukrainian": "шт",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "ukrainian": "сказав",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "ukrainian": "знав",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "ukrainian": "пройти",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "ukrainian": "до",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "ukrainian": "кращих",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "ukrainian": "вся",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "ukrainian": "король",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "ukrainian": "вулиця",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "ukrainian": "дюйм",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "ukrainian": "помножити",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "ukrainian": "нічого",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "ukrainian": "звичайно",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "ukrainian": "залишатися",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "ukrainian": "колеса",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "ukrainian": "повний",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "ukrainian": "сила",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "ukrainian": "синій",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "ukrainian": "об’єкт",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "ukrainian": "вирішити,",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "ukrainian": "поверхню",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "ukrainian": "глибоко",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "ukrainian": "місяць",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "ukrainian": "острів",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "ukrainian": "фут",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "ukrainian": "система",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "ukrainian": "зайнятий",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "ukrainian": "тест",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "ukrainian": "запис",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "ukrainian": "човен",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "ukrainian": "загальна",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "ukrainian": "золото",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "ukrainian": "можливо",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "ukrainian": "літак",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "ukrainian": "замість нього",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "ukrainian": "сухий",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "ukrainian": "цікаво",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "ukrainian": "сміх",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "ukrainian": "тис",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "ukrainian": "назад",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "ukrainian": "побіг",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "ukrainian": "перевірити",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "ukrainian": "гра",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "ukrainian": "форма",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "ukrainian": "прирівнювати",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "ukrainian": "гаряча",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "ukrainian": "міс",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "ukrainian": "приніс",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "ukrainian": "тепло",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "ukrainian": "сніг",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "ukrainian": "шини",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "ukrainian": "принести",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "ukrainian": "да",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "ukrainian": "віддалена",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "ukrainian": "заповнювати",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "ukrainian": "схід",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "ukrainian": "фарба",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "ukrainian": "мову",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "ukrainian": "серед",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "ukrainian": "блок",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "ukrainian": "потужність",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "ukrainian": "місто",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "ukrainian": "відмінно",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "ukrainian": "певний",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "ukrainian": "літати",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "ukrainian": "падати",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "ukrainian": "привести",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "ukrainian": "крик",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "ukrainian": "темно-",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "ukrainian": "машина",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "ukrainian": "примітка",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "ukrainian": "чекати",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "ukrainian": "план",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "ukrainian": "фігура",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "ukrainian": "зірка",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "ukrainian": "коробка",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "ukrainian": "іменник",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "ukrainian": "поле",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "ukrainian": "інші",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "ukrainian": "правильно",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "ukrainian": "стані",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "ukrainian": "фунт",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "ukrainian": "зроблено",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "ukrainian": "краса",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "ukrainian": "привод",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "ukrainian": "стояв",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "ukrainian": "містити",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "ukrainian": "передні",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "ukrainian": "вчити",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "ukrainian": "тиждень",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "ukrainian": "остаточний",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "ukrainian": "дав",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "ukrainian": "зелений",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "ukrainian": "ой",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "ukrainian": "швидко",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "ukrainian": "розвивати",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "ukrainian": "океан",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "ukrainian": "теплий",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "ukrainian": "безкоштовно",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "ukrainian": "хвилин",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "ukrainian": "сильний",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "ukrainian": "спеціальна",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "ukrainian": "розум",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "ukrainian": "за",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "ukrainian": "ясно",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "ukrainian": "хвіст",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "ukrainian": "виробляти",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "ukrainian": "факт",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "ukrainian": "простір",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "ukrainian": "чув",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "ukrainian": "краще",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "ukrainian": "годину",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "ukrainian": "краще",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "ukrainian": "правда",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "ukrainian": "під",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "ukrainian": "сто",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "ukrainian": "п’ять",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "ukrainian": "пам’ятаю",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "ukrainian": "крок",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "ukrainian": "рано",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "ukrainian": "утримуйте",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "ukrainian": "запад",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "ukrainian": "земля",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "ukrainian": "інтерес",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "ukrainian": "досягати",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "ukrainian": "швидко",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "ukrainian": "дієслово",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "ukrainian": "співати",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "ukrainian": "слухати",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "ukrainian": "шість",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "ukrainian": "стіл",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "ukrainian": "поїздки",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "ukrainian": "менше",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "ukrainian": "ранок",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "ukrainian": "десять",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "ukrainian": "простий",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "ukrainian": "кілька",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "ukrainian": "гласний",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "ukrainian": "до",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "ukrainian": "війна",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "ukrainian": "закласти",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "ukrainian": "проти",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "ukrainian": "шаблон",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "ukrainian": "повільно",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "ukrainian": "центр",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "ukrainian": "люблю",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "ukrainian": "людина",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "ukrainian": "гроші",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "ukrainian": "служити",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "ukrainian": "з’являються",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "ukrainian": "дорога",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "ukrainian": "карта",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "ukrainian": "дощ",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "ukrainian": "правило",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "ukrainian": "управляти",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "ukrainian": "тягнути",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "ukrainian": "холодно",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "ukrainian": "сповіщення",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "ukrainian": "голос",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "ukrainian": "енергія",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "ukrainian": "охота",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "ukrainian": "ймовірно,",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "ukrainian": "ліжко",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "ukrainian": "брат",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "ukrainian": "яйце",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "ukrainian": "поїздка",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "ukrainian": "клітин",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "ukrainian": "вважають,",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "ukrainian": "можливо,",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "ukrainian": "вибирати",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "ukrainian": "раптове",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "ukrainian": "вважати",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "ukrainian": "квадратний",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "ukrainian": "Причина",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "ukrainian": "довжина",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "ukrainian": "представляють",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "ukrainian": "мистецтво",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "ukrainian": "Тема",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "ukrainian": "область",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "ukrainian": "розмір",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "ukrainian": "варіюватися",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "ukrainian": "врегулювати",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "ukrainian": "говорити",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "ukrainian": "вага",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "ukrainian": "загальний",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "ukrainian": "лід",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "ukrainian": "справа",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "ukrainian": "круг",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "ukrainian": "пара",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "ukrainian": "включати",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "ukrainian": "ділити",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "ukrainian": "склад",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "ukrainian": "почував",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "ukrainian": "Гранд",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "ukrainian": "м’яч",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "ukrainian": "ще",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "ukrainian": "хвиля",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "ukrainian": "падіння",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "ukrainian": "серце",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "ukrainian": "ранку",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "ukrainian": "присутній",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "ukrainian": "важкий",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "ukrainian": "танець",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "ukrainian": "двигун",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "ukrainian": "положення",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "ukrainian": "рука",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "ukrainian": "широкий",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "ukrainian": "вітрило",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "ukrainian": "матеріал",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "ukrainian": "частка",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "ukrainian": "ліс",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "ukrainian": "сидіти",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "ukrainian": "гонка",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "ukrainian": "вікно",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "ukrainian": "магазин",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "ukrainian": "літо",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "ukrainian": "поїзд",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "ukrainian": "сон",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "ukrainian": "довести",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "ukrainian": "самотній",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "ukrainian": "нога",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "ukrainian": "вправа",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "ukrainian": "стіна",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "ukrainian": "улов",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "ukrainian": "кріплення",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "ukrainian": "хочете",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "ukrainian": "небо",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "ukrainian": "дошка",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "ukrainian": "радість",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "ukrainian": "зима",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "ukrainian": "Субота",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "ukrainian": "написано",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "ukrainian": "дикий",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "ukrainian": "інструмент",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "ukrainian": "зберігається",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "ukrainian": "скло",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "ukrainian": "трава",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "ukrainian": "корова",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "ukrainian": "робота",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "ukrainian": "край",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "ukrainian": "знак",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "ukrainian": "візит",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "ukrainian": "мимо",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "ukrainian": "м’який",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "ukrainian": "весело",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "ukrainian": "яскравий",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "ukrainian": "ається",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "ukrainian": "погода",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "ukrainian": "місяць",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "ukrainian": "млн",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "ukrainian": "нести",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "ukrainian": "оздоблення",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "ukrainian": "щасливі",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "ukrainian": "сподіватися",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "ukrainian": "квітка",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "ukrainian": "одягнути",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "ukrainian": "дивно",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "ukrainian": "пішов",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "ukrainian": "торгівля",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "ukrainian": "мелодія",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "ukrainian": "поїздка",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "ukrainian": "офіс",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "ukrainian": "отримувати",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "ukrainian": "рядок",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "ukrainian": "рот",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "ukrainian": "точна",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "ukrainian": "символ",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "ukrainian": "померти",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "ukrainian": "мірою",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "ukrainian": "біда",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "ukrainian": "крик",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "ukrainian": "крім",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "ukrainian": "написав",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "ukrainian": "насіння",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "ukrainian": "тон",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "ukrainian": "приєднатися",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "ukrainian": "запропонувати",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "ukrainian": "чистий",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "ukrainian": "перерву",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "ukrainian": "леді",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "ukrainian": "двір",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "ukrainian": "підніматися",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "ukrainian": "погано",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "ukrainian": "удар",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "ukrainian": "масло",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "ukrainian": "кров",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "ukrainian": "торкайтеся",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "ukrainian": "виросла",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "ukrainian": "цент",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "ukrainian": "плутати",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "ukrainian": "команда",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "ukrainian": "провід",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "ukrainian": "вартість",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "ukrainian": "втрачений",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "ukrainian": "коричневий",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "ukrainian": "носити",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "ukrainian": "сад",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "ukrainian": "дорівнюють",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "ukrainian": "відправлено",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "ukrainian": "вибрати",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "ukrainian": "впав",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "ukrainian": "відповідати",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "ukrainian": "текти",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "ukrainian": "ярмарок",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "ukrainian": "банк",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "ukrainian": "збирати",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "ukrainian": "економити",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "ukrainian": "контроль",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "ukrainian": "десяткової",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "ukrainian": "вухо",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "ukrainian": "ще",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "ukrainian": "цілком",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "ukrainian": "зламав",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "ukrainian": "справа",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "ukrainian": "середній",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "ukrainian": "вбити",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "ukrainian": "син",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "ukrainian": "озеро",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "ukrainian": "момент",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "ukrainian": "шкала",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "ukrainian": "голосно",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "ukrainian": "весна",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "ukrainian": "спостерігати",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "ukrainian": "дитина",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "ukrainian": "прямо",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "ukrainian": "приголосний",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "ukrainian": "нація",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "ukrainian": "словник",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "ukrainian": "молоко",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "ukrainian": "швидкість",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "ukrainian": "метод",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "ukrainian": "орган",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "ukrainian": "платити",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "ukrainian": "вік",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "ukrainian": "розділ",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "ukrainian": "плаття",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "ukrainian": "хмара",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "ukrainian": "сюрприз",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "ukrainian": "тихо",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "ukrainian": "камінь",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "ukrainian": "крихітний",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "ukrainian": "підйом",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "ukrainian": "прохолодно",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "ukrainian": "дизайн",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "ukrainian": "бідних",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "ukrainian": "багато",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "ukrainian": "експеримент",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "ukrainian": "від низу до",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "ukrainian": "ключ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "ukrainian": "аліза",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "ukrainian": "один",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "ukrainian": "палиця",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "ukrainian": "плоским",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "ukrainian": "двадцять",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "ukrainian": "шкіра",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "ukrainian": "усмішка",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "ukrainian": "складка",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "ukrainian": "отвір",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "ukrainian": "стрибати",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "ukrainian": "дитина",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "ukrainian": "вісім",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "ukrainian": "деревня",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "ukrainian": "задоволення",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "ukrainian": "корінь",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "ukrainian": "купити",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "ukrainian": "підняти",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "ukrainian": "вирішити",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "ukrainian": "металу",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "ukrainian": "чи",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "ukrainian": "поштовх",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "ukrainian": "сім",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "ukrainian": "пункт",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "ukrainian": "третя",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "ukrainian": "повинен",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "ukrainian": "ручні",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "ukrainian": "волосся",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "ukrainian": "описати",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "ukrainian": "повар",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "ukrainian": "поверх",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "ukrainian": "небудь",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "ukrainian": "результат",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "ukrainian": "спалити",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "ukrainian": "пагорб",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "ukrainian": "сейф",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "ukrainian": "кішка",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "ukrainian": "століття",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "ukrainian": "розглядати",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "ukrainian": "Тип",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "ukrainian": "акон",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "ukrainian": "трохи",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "ukrainian": "узбережжі",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "ukrainian": "копія",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "ukrainian": "фраза",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "ukrainian": "мовчання",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "ukrainian": "високий",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "ukrainian": "пісок",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "ukrainian": "грунту",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "ukrainian": "рулон",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "ukrainian": "температура",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "ukrainian": "палець",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "ukrainian": "промисловість",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "ukrainian": "начення",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "ukrainian": "боротьба",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "ukrainian": "брехня",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "ukrainian": "бити",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "ukrainian": "порушувати",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "ukrainian": "природний",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "ukrainian": "вид",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "ukrainian": "сенс",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "ukrainian": "капітал",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "ukrainian": "буде",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "ukrainian": "стілець",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "ukrainian": "небезпека",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "ukrainian": "фрукти",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "ukrainian": "багаті",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "ukrainian": "товщиною",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "ukrainian": "солдат",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "ukrainian": "процес",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "ukrainian": "працювати",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "ukrainian": "практика",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "ukrainian": "окремий",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "ukrainian": "важкий",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "ukrainian": "лікар",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "ukrainian": "будь ласка",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "ukrainian": "захисту",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "ukrainian": "опівдні",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "ukrainian": "урожай",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "ukrainian": "сучасний",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "ukrainian": "елемент",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "ukrainian": "хіт",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "ukrainian": "студент",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "ukrainian": "кут",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "ukrainian": "партія",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "ukrainian": "харчування",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "ukrainian": "якого",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "ukrainian": "знайти",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "ukrainian": "кільце",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "ukrainian": "характер",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "ukrainian": "комаха",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "ukrainian": "спійманий",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "ukrainian": "період",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "ukrainian": "вказують",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "ukrainian": "радіо",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "ukrainian": "спицями",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "ukrainian": "атом",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "ukrainian": "людина",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "ukrainian": "Історія",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "ukrainian": "ефект",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "ukrainian": "електрична",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "ukrainian": "очікувати",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "ukrainian": "кістка",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "ukrainian": "залізничні",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "ukrainian": "уявіть",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "ukrainian": "забезпечити",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "ukrainian": "погоджуватися",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "ukrainian": "таким чином",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "ukrainian": "ніжний",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "ukrainian": "жінка",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "ukrainian": "капітан",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "ukrainian": "думаю",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "ukrainian": "необхідно",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "ukrainian": "різке",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "ukrainian": "крило",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "ukrainian": "створити",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "ukrainian": "сусід",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "ukrainian": "прання",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "ukrainian": "летюча миша",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "ukrainian": "жуватися",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "ukrainian": "натовп",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "ukrainian": "кукурудза",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "ukrainian": "порівняти",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "ukrainian": "вірш",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "ukrainian": "рядок",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "ukrainian": "дзвін",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "ukrainian": "залежить",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "ukrainian": "м’ясо",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "ukrainian": "руб",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "ukrainian": "трубка",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "ukrainian": "відомий",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "ukrainian": "долар",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "ukrainian": "потік",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "ukrainian": "страх",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "ukrainian": "ору",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "ukrainian": "тонкий",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "ukrainian": "трикутник",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "ukrainian": "планета",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "ukrainian": "поспішати",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "ukrainian": "головний",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "ukrainian": "колонія",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "ukrainian": "годинник",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "ukrainian": "шахта",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "ukrainian": "галстук",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "ukrainian": "вводити",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "ukrainian": "основним",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "ukrainian": "свіжий",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "ukrainian": "пошук",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "ukrainian": "послати",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "ukrainian": "жовтий",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "ukrainian": "пістолет",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "ukrainian": "дозволяти",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "ukrainian": "друк",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "ukrainian": "мертвих",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "ukrainian": "пляма",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "ukrainian": "пустеля",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "ukrainian": "костюм",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "ukrainian": "ток",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "ukrainian": "ліфт",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "ukrainian": "виросла",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "ukrainian": "приїхати",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "ukrainian": "майстер",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "ukrainian": "трек",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "ukrainian": "батько",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "ukrainian": "берег",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "ukrainian": "поділ",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "ukrainian": "лист",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "ukrainian": "речовина",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "ukrainian": "користь",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "ukrainian": "підключення",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "ukrainian": "повідомлення",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "ukrainian": "провести",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "ukrainian": "акорд",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "ukrainian": "жиру",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "ukrainian": "радий",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "ukrainian": "оригінальний",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "ukrainian": "частка",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "ukrainian": "станція",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "ukrainian": "папа",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "ukrainian": "хліб",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "ukrainian": "зарядки",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "ukrainian": "власне",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "ukrainian": "бар",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "ukrainian": "пропозиція",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "ukrainian": "сегмент",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "ukrainian": "раб",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "ukrainian": "качка",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "ukrainian": "миттєве",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "ukrainian": "ринок",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "ukrainian": "ступінь",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "ukrainian": "аповнення",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "ukrainian": "курча",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "ukrainian": "дорогий",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "ukrainian": "ворог",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "ukrainian": "відповісти",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "ukrainian": "напій",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "ukrainian": "відбуваються",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "ukrainian": "підтримка",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "ukrainian": "промову",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "ukrainian": "природа",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "ukrainian": "діапазон",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "ukrainian": "пар",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "ukrainian": "рух",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "ukrainian": "шлях",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "ukrainian": "рідини",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "ukrainian": "увійти",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "ukrainian": "означало",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "ukrainian": "фактор",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "ukrainian": "зуби",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "ukrainian": "оболонка",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "ukrainian": "шия",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "ukrainian": "кисень",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "ukrainian": "цукор",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "ukrainian": "смерть",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "ukrainian": "досить",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "ukrainian": "вміння",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "ukrainian": "жінки",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "ukrainian": "сезон",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "ukrainian": "рішення",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "ukrainian": "Магнит",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "ukrainian": "срібло",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "ukrainian": "спасибі",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "ukrainian": "філія",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "ukrainian": "матч",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "ukrainian": "суфікс",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "ukrainian": "особливо",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "ukrainian": "рис",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "ukrainian": "боюся",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "ukrainian": "величезний",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "ukrainian": "сестра",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "ukrainian": "сталь",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "ukrainian": "обговорювати",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "ukrainian": "вперед",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "ukrainian": "аналогічний",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "ukrainian": "направляти",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "ukrainian": "досвід",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "ukrainian": "рахунок",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "ukrainian": "яблуко",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "ukrainian": "куплений",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "ukrainian": "призвело",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "ukrainian": "крок",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "ukrainian": "пальто",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "ukrainian": "маса",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "ukrainian": "карта",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "ukrainian": "смуга",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "ukrainian": "мотузка",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "ukrainian": "ковзання",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "ukrainian": "виграти",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "ukrainian": "мріяти",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "ukrainian": "вечір",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "ukrainian": "стан",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "ukrainian": "подача",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "ukrainian": "інструмент",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "ukrainian": "спільну",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "ukrainian": "основний",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "ukrainian": "нюх",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "ukrainian": "Долина",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "ukrainian": "ні",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "ukrainian": "двічі",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "ukrainian": "сидіння",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "ukrainian": "продовжити",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "ukrainian": "блок",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "ukrainian": "діаграма",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "ukrainian": "капелюх",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "ukrainian": "продати",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "ukrainian": "успіх",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "ukrainian": "компанія",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "ukrainian": "відняти",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "ukrainian": "захід",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "ukrainian": "конкретний",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "ukrainian": "угода",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "ukrainian": "плавати",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "ukrainian": "термін",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "ukrainian": "навпроти",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "ukrainian": "дружина",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "ukrainian": "взуття",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "ukrainian": "плече",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "ukrainian": "поширення",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "ukrainian": "організувати",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "ukrainian": "табір",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "ukrainian": "винайти",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "ukrainian": "бавовна",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "ukrainian": "Дата народження:",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "ukrainian": "визначити",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "ukrainian": "кварта",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "ukrainian": "дев’ять",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "ukrainian": "вантажівка",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "ukrainian": "шум",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "ukrainian": "рівень",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "ukrainian": "шанс",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "ukrainian": "збирати",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "ukrainian": "магазин",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "ukrainian": "протяг",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "ukrainian": "кидати",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "ukrainian": "блиск",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "ukrainian": "нерухомість",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "ukrainian": "колонка",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "ukrainian": "молекула",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "ukrainian": "вибирати",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "ukrainian": "неправильно",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "ukrainian": "сірий",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "ukrainian": "повторення",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "ukrainian": "вимагати",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "ukrainian": "широкий",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "ukrainian": "готувати",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "ukrainian": "сіль",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "ukrainian": "ніс",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "ukrainian": "множинне",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "ukrainian": "гнів",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "ukrainian": "претензії",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "ukrainian": "континент",
+        "english": "continent"
+    }
+]

@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "georgian": "როგორც",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "georgian": "თოვლი",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "georgian": "მისი",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "georgian": "რომ",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "georgian": "ის",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "georgian": "იყო",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "georgian": "განთავსების",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "georgian": "წელი",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "georgian": "არის",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "georgian": "ერთად",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "georgian": "ისინი",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "georgian": "იყოს",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "georgian": "ზე",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "georgian": "ერთი",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "georgian": "აქვს",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "georgian": "ამ",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "georgian": "საწყისი",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "georgian": "მიერ",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "georgian": "ცხელი",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "georgian": "სიტყვა",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "georgian": "მაგრამ",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "georgian": "რა",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "georgian": "ზოგიერთი",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "georgian": "არის",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "georgian": "ის",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "georgian": "თქვენ",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "georgian": "ან",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "georgian": "ჰქონდა",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "georgian": "ზე",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "georgian": "საქართველოს",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "georgian": "მიზეზი",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "georgian": "და",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "georgian": "საკვები",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "georgian": "წლის",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "georgian": "ჩვენ",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "georgian": "სისტემაში",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "georgian": "აქტის",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "georgian": "სხვა",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "georgian": "იყო",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "georgian": "რომელიც",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "georgian": "გაკეთება",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "georgian": "მათი",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "georgian": "დრო",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "georgian": "თუ",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "georgian": "იქნება",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "georgian": "როგორ",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "georgian": "განაცხადა",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "georgian": "ითამაშეთ",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "georgian": "თითოეული",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "georgian": "ვუთხრა",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "georgian": "ჯერ",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "georgian": "კომპლექტი",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "georgian": "სამ",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "georgian": "მინდა",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "georgian": "საჰაერო",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "georgian": "კარგად",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "georgian": "ასევე",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "georgian": "ითამაშეთ",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "georgian": "პატარა",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "georgian": "ბოლოს",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "georgian": "მა",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "georgian": "მთავარი",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "georgian": "წაკითხული",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "georgian": "ხელი",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "georgian": "პორტი",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "georgian": "დიდი",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "georgian": "სიტყვიერად",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "georgian": "რჩეულებში",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "georgian": "კი",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "georgian": "მიწის",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "georgian": "აქ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "georgian": "უნდა",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "georgian": "დიდი",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "georgian": "მაღალი",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "georgian": "ასეთი",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "georgian": "დაიცვას",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "georgian": "აქტის",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "georgian": "რატომ",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "georgian": "ითხოვენ",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "georgian": "მამაკაცის",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "georgian": "ცვლილება",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "georgian": "წავიდა",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "georgian": "მსუბუქი",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "georgian": "სახის",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "georgian": "გამორთვის",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "georgian": "უნდა",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "georgian": "სახლი",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "georgian": "სურათი",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "georgian": "ცდილობენ",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "georgian": "ჩვენთვის",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "georgian": "ერთხელ",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "georgian": "ცხოველთა",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "georgian": "წერტილი",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "georgian": "დედა",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "georgian": "მსოფლიო",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "georgian": "ახლოს",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "georgian": "ავაშენოთ",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "georgian": "თვითმმართველობის",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "georgian": "დედამიწაზე",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "georgian": "მამა",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "georgian": "ნებისმიერი",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "georgian": "ახალი",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "georgian": "მუშაობა",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "georgian": "ნაწილი",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "georgian": "მიიღოს",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "georgian": "მიიღეთ",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "georgian": "ადგილი",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "georgian": "გააკეთა",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "georgian": "ცხოვრება",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "georgian": "სადაც",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "georgian": "შემდეგ",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "georgian": "უკან",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "georgian": "პატარა",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "georgian": "მხოლოდ",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "georgian": "რაუნდი",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "georgian": "კაცი",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "georgian": "წელი",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "georgian": "მოვიდა",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "georgian": "შოუ",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "georgian": "ყველა",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "georgian": "კარგი",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "georgian": "მე",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "georgian": "მისცეს",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "georgian": "ჩვენი",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "georgian": "ფარგლებში",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "georgian": "სახელი",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "georgian": "ძალიან",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "georgian": "მეშვეობით",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "georgian": "უბრალოდ",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "georgian": "ფორმა",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "georgian": "სასჯელი",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "georgian": "დიდი",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "georgian": "ვფიქრობ,",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "georgian": "ამბობენ,",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "georgian": "დაეხმაროს",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "georgian": "დაბალი",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "georgian": "ონლაინ",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "georgian": "განსხვავდება",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "georgian": "თავის მხრივ,",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "georgian": "მიზეზი",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "georgian": "ბევრი",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "georgian": "ნიშნავს",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "georgian": "ადრე",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "georgian": "ნაბიჯი",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "georgian": "უფლება",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "georgian": "ბიჭი",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "georgian": "ძველი",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "georgian": "ძალიან",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "georgian": "იგივე",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "georgian": "იგი",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "georgian": "ყველა",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "georgian": "არსებობს",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "georgian": "როდესაც",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "georgian": "გოლი",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "georgian": "გამოყენება",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "georgian": "თქვენი",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "georgian": "გზა",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "georgian": "შესახებ",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "georgian": "ბევრი",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "georgian": "შემდეგ",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "georgian": "მათ",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "georgian": "დაწერა",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "georgian": "რომ",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "georgian": "როგორიცაა",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "georgian": "ასე რომ,",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "georgian": "ამ",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "georgian": "მისი",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "georgian": "ხანგრძლივი",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "georgian": "რათა",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "georgian": "რამ",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "georgian": "იხილეთ",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "georgian": "მას",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "georgian": "ორ",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "georgian": "აქვს",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "georgian": "გამოიყურება",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "georgian": "მეტი",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "georgian": "დღეს",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "georgian": "იქნებოდა",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "georgian": "გადასვლა",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "georgian": "მოდის",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "georgian": "გააკეთა",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "georgian": "ნომერი",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "georgian": "ხმის",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "georgian": "არა",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "georgian": "ყველაზე",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "georgian": "ხალხი",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "georgian": "ჩემი",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "georgian": "მეტი",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "georgian": "ვიცი",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "georgian": "წყლის",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "georgian": "მეტი",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "georgian": "დარეკეთ",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "georgian": "პირველი",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "georgian": "ვინც",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "georgian": "შეიძლება",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "georgian": "ქვემოთ",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "georgian": "მხარე",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "georgian": "უკვე",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "georgian": "ახლა",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "georgian": "მოვძებნოთ",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "georgian": "უფროსი",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "georgian": "დავდგეთ",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "georgian": "საკუთარი",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "georgian": "გვერდი",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "georgian": "უნდა",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "georgian": "ქვეყანაში",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "georgian": "ი",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "georgian": "პასუხი",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "georgian": "სკოლა",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "georgian": "იზრდება",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "georgian": "სასწავლო",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "georgian": "ჯერ კიდევ",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "georgian": "ვისწავლოთ",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "georgian": "ქარხანა",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "georgian": "საფარი",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "georgian": "საკვები",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "georgian": "მზე",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "georgian": "ოთხ",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "georgian": "შორის",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "georgian": "სახელმწიფო",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "georgian": "შენარჩუნება",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "georgian": "თვალის",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "georgian": "არასოდეს",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "georgian": "ბოლო",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "georgian": "მიადევნე",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "georgian": "ეგონა",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "georgian": "ქალაქი",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "georgian": "ხე",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "georgian": "გადაკვეთა",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "georgian": "ფერმა",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "georgian": "მძიმე",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "georgian": "დაწყება",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "georgian": "შესაძლოა",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "georgian": "ისტორია",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "georgian": "ხერხი",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "georgian": "შორს",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "georgian": "ზღვის",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "georgian": "მიაპყროს",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "georgian": "მარცხენა",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "georgian": "ბოლოს",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "georgian": "აწარმოებს",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "georgian": "არა",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "georgian": "ხოლო",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "georgian": "პრეს",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "georgian": "ახლოს",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "georgian": "ღამის",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "georgian": "რეალური",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "georgian": "ცხოვრება",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "georgian": "რამდენიმე",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "georgian": "ჩრდილოეთ",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "georgian": "წიგნაკი",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "georgian": "განახორციელოს",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "georgian": "აიღო",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "georgian": "მეცნიერება",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "georgian": "ჭამა",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "georgian": "ოთახი",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "georgian": "მეგობარს",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "georgian": "დაიწყო",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "georgian": "იდეა",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "georgian": "თევზი",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "georgian": "მთის",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "georgian": "შეჩერება",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "georgian": "ერთხელ",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "georgian": "ბაზა",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "georgian": "მოვისმინოთ",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "georgian": "ცხენი",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "georgian": "დაჭრილი",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "georgian": "დარწმუნებული ვარ,",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "georgian": "დაათვალიერეს",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "georgian": "ფერი",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "georgian": "სახე",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "georgian": "ხის",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "georgian": "მთავარი",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "georgian": "ღია",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "georgian": "როგორც ჩანს,",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "georgian": "ერთად",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "georgian": "შემდეგი",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "georgian": "თეთრი",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "georgian": "ბავშვები",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "georgian": "დაიწყოს",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "georgian": "მივიღე",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "georgian": "ფეხით",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "georgian": "მაგალითად",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "georgian": "განმუხტვის",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "georgian": "ქაღალდის",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "georgian": "ჯგუფი",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "georgian": "ყოველთვის",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "georgian": "მუსიკა",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "georgian": "იმ",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "georgian": "ორივე",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "georgian": "mark",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "georgian": "ხშირად",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "georgian": "წერილი",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "georgian": "სანამ",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "georgian": "მილი",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "georgian": "მდინარე",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "georgian": "მანქანის",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "georgian": "ფეხები",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "georgian": "ჰიგიენის",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "georgian": "მეორე",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "georgian": "საკმარისი",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "georgian": "ბარის",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "georgian": "გოგონა",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "georgian": "ჩვეულებრივი",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "georgian": "ახალგაზრდა",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "georgian": "მზად",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "georgian": "ზემოთ",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "georgian": "ოდესმე",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "georgian": "წითელი",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "georgian": "სია",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "georgian": "თუმცა",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "georgian": "ვგრძნობ",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "georgian": "განხილვა",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "georgian": "ფრინველი",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "georgian": "მალე",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "georgian": "სხეულის",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "georgian": "ძაღლი",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "georgian": "ოჯახის",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "georgian": "პირდაპირი",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "georgian": "უქმნის",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "georgian": "დატოვეთ",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "georgian": "სიმღერას",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "georgian": "გავზომოთ",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "georgian": "კარი",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "georgian": "პროდუქტი",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "georgian": "შავი",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "georgian": "მოკლე",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "georgian": "ციფრების",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "georgian": "კლასი",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "georgian": "ქარი",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "georgian": "კითხვა",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "georgian": "მოხდება",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "georgian": "სრული",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "georgian": "გემი",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "georgian": "ფართი",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "georgian": "ნახევარი",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "georgian": "როკი",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "georgian": "იმისათვის,",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "georgian": "ცეცხლის",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "georgian": "სამხრეთ",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "georgian": "პრობლემა",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "georgian": "ცალი",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "georgian": "განუცხადა",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "georgian": "იცოდა",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "georgian": "გაივლის",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "georgian": "მას შემდეგ, რაც",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "georgian": "დაბრუნება",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "georgian": "მთელი",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "georgian": "მეფე",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "georgian": "ქუჩის",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "georgian": "დუიმიანი",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "georgian": "გამრავლების",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "georgian": "არაფერი",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "georgian": "რა თქმა უნდა,",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "georgian": "დარჩება",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "georgian": "წინა",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "georgian": "სრული",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "georgian": "ძალა",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "georgian": "ლურჯი",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "georgian": "ობიექტი",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "georgian": "გადაწყვიტოს",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "georgian": "ზედაპირზე",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "georgian": "deep",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "georgian": "მთვარის",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "georgian": "კუნძული",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "georgian": "ფეხით",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "georgian": "სისტემა",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "georgian": "დაკავებული",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "georgian": "ტესტი",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "georgian": "ჩანაწერი",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "georgian": "ნავი",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "georgian": "საერთო",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "georgian": "ოქროს",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "georgian": "შესაძლებელია",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "georgian": "თვითმფრინავი",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "georgian": "ნაცვლად",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "georgian": "მშრალი",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "georgian": "გასაკვირი არ არის",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "georgian": "სიცილი",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "georgian": "ათასი",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "georgian": "ჯერ",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "georgian": "ran",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "georgian": "შეამოწმეთ",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "georgian": "თამაში",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "georgian": "ფორმა",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "georgian": "აიგივებს",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "georgian": "ცხელი",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "georgian": "მენატრება",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "georgian": "მოუტანა",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "georgian": "სითბოს",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "georgian": "თოვლი",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "georgian": "საბურავი",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "georgian": "მოუტანს",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "georgian": "დიახ",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "georgian": "შორეული",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "georgian": "შევსება",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "georgian": "აღმოსავლეთით",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "georgian": "ხატავს",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "georgian": "ენის",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "georgian": "შორის",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "georgian": "ერთეული",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "georgian": "ძალა",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "georgian": "ქალაქი",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "georgian": "ჯარიმა",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "georgian": "გარკვეული",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "georgian": "ფრენა",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "georgian": "დაეცემა",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "georgian": "გამოიწვევს",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "georgian": "ტირილი",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "georgian": "მუქი",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "georgian": "მანქანა",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "georgian": "შენიშვნა",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "georgian": "დაველოდოთ",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "georgian": "გეგმა",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "georgian": "ფიგურა",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "georgian": "ვარსკვლავი",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "georgian": "ყუთი",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "georgian": "არსებითი სახელი",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "georgian": "სფეროში",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "georgian": "დანარჩენი",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "georgian": "სწორი",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "georgian": "შეუძლია",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "georgian": "ფუნტი",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "georgian": "გაკეთდა",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "georgian": "სილამაზის",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "georgian": "თვლები",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "georgian": "იდგა",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "georgian": "შეიცავს",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "georgian": "წინა",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "georgian": "ასწავლოს",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "georgian": "კვირის",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "georgian": "საბოლოო",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "georgian": "მისცა",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "georgian": "მწვანე",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "georgian": "მე",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "georgian": "სწრაფი",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "georgian": "განვითარება",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "georgian": "ოკეანეში",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "georgian": "თბილი",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "georgian": "უფასო",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "georgian": "წუთი",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "georgian": "ძლიერი",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "georgian": "სპეციალური",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "georgian": "გონება",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "georgian": "უკან",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "georgian": "ნათელი",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "georgian": "კუდი",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "georgian": "წარმოების",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "georgian": "ის ფაქტი,",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "georgian": "ფართი",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "georgian": "ისმის",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "georgian": "საუკეთესო",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "georgian": "საათი",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "georgian": "უკეთესი",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "georgian": "დიახ",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "georgian": "დროს",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "georgian": "ასი",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "georgian": "ხუთ",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "georgian": "მახსოვს",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "georgian": "ნაბიჯი",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "georgian": "დასაწყისში",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "georgian": "გამართავს",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "georgian": "დასავლეთ",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "georgian": "ადგილზე",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "georgian": "ინტერესი",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "georgian": "მიღწევა",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "georgian": "სწრაფი",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "georgian": "ზმნის",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "georgian": "მღერიან",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "georgian": "მოუსმინოს",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "georgian": "ექვს",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "georgian": "მაგიდა",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "georgian": "მოგზაურობა",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "georgian": "ნაკლებია,",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "georgian": "დილით",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "georgian": "ათი",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "georgian": "მარტივი",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "georgian": "რამდენიმე",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "georgian": "ხმოვანთა",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "georgian": "მიმართ",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "georgian": "ომი",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "georgian": "ქმნის",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "georgian": "წინააღმდეგ",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "georgian": "ნიმუში",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "georgian": "ნელი",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "georgian": "ცენტრი",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "georgian": "მიყვარს",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "georgian": "პირი",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "georgian": "ფული",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "georgian": "ემსახურება",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "georgian": "როგორც ჩანს,",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "georgian": "გზის",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "georgian": "რუკა",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "georgian": "წვიმა",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "georgian": "წესი",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "georgian": "არეგულირებს",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "georgian": "გაიყვანოს",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "georgian": "ცივი",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "georgian": "ცნობა",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "georgian": "ხმა",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "georgian": "ენერგიის",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "georgian": "hunt",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "georgian": "სავარაუდოა,",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "georgian": "საწოლის",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "georgian": "ძმა",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "georgian": "კვერცხი",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "georgian": "ride",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "georgian": "საკანში",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "georgian": "მჯერა,",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "georgian": "ალბათ,",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "georgian": "აირჩიოთ",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "georgian": "მოულოდნელი",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "georgian": "იმედი",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "georgian": "კვ",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "georgian": "მიზეზი",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "georgian": "ხანგრძლივობა",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "georgian": "წარმოადგენს",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "georgian": "არტ",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "georgian": "სათაური",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "georgian": "რეგიონში",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "georgian": "ზომა",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "georgian": "იცვლება",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "georgian": "დასახლდნენ",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "georgian": "საუბარი",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "georgian": "წონა",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "georgian": "ზოგადი",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "georgian": "ყინულზე",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "georgian": "მიუხედავად იმისა,",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "georgian": "წრე",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "georgian": "წყვილი",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "georgian": "მოიცავს",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "georgian": "გათიშე",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "georgian": "syllable",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "georgian": "ვიგრძენი",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "georgian": "გრანდიოზული",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "georgian": "ბურთი",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "georgian": "ამჟამად",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "georgian": "ტალღა",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "georgian": "ვარდნა",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "georgian": "გულის",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "georgian": "საათიდან",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "georgian": "წინამდებარე",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "georgian": "მძიმე",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "georgian": "ცეკვა",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "georgian": "ძრავა",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "georgian": "პოზიცია",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "georgian": "ხელის",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "georgian": "ფართო",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "georgian": "მოტორიანი",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "georgian": "მასალა",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "georgian": "ფრაქცია",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "georgian": "ტყის",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "georgian": "იჯდეს",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "georgian": "რასის",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "georgian": "ფანჯარა",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "georgian": "მაღაზია",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "georgian": "ზაფხულში",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "georgian": "მატარებელი",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "georgian": "ძილის",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "georgian": "დაამტკიცოს",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "georgian": "მარტოხელა",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "georgian": "ფეხი",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "georgian": "სწავლება",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "georgian": "კედლის",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "georgian": "დაჭერა",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "georgian": "მთა",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "georgian": "სურვილი",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "georgian": "ცის",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "georgian": "ფორუმში",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "georgian": "სიხარული",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "georgian": "ზამთრის",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "georgian": "იჯდა",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "georgian": "წერილობითი",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "georgian": "ველური",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "georgian": "ინსტრუმენტი",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "georgian": "ინახება",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "georgian": "მინა",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "georgian": "ბალახის",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "georgian": "ძროხის",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "georgian": "სამუშაო",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "georgian": "ზღვარზე",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "georgian": "ნიშანი",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "georgian": "შესვლა",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "georgian": "ბოლო",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "georgian": "რბილი",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "georgian": "გართობა",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "georgian": "ნათელი",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "georgian": "გაზის",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "georgian": "ამინდი",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "georgian": "თვის",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "georgian": "მილიონი",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "georgian": "დათვი",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "georgian": "ფერი",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "georgian": "ბედნიერი",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "georgian": "იმედი მაქვს,",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "georgian": "ყვავილი",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "georgian": "შეკერილ",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "georgian": "უცნაური",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "georgian": "წასული",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "georgian": "სავაჭრო",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "georgian": "მელოდიას",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "georgian": "მოგზაურობა",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "georgian": "ოფისი",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "georgian": "მიიღეთ",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "georgian": "რიგის",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "georgian": "პირში",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "georgian": "ზუსტი",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "georgian": "სიმბოლო",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "georgian": "იღუპება",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "georgian": "მინიმუმ",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "georgian": "პრობლემები",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "georgian": "შეძახილი",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "georgian": "გარდა",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "georgian": "წერდა",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "georgian": "თესლი",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "georgian": "ტონი",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "georgian": "შეუერთდება",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "georgian": "ვარაუდობენ,",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "georgian": "სუფთა",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "georgian": "შესვენების",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "georgian": "ქალბატონს",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "georgian": "ეზოში",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "georgian": "მოიმატებს",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "georgian": "ცუდი",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "georgian": "დარტყმა",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "georgian": "ზეთი",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "georgian": "სისხლის",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "georgian": "შეეხოთ",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "georgian": "გაიზარდა",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "georgian": "შეადგინა",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "georgian": "აურიეთ",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "georgian": "გუნდი",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "georgian": "მავთულის",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "georgian": "ღირებულება",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "georgian": "დაკარგა",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "georgian": "ყავისფერი",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "georgian": "აცვიათ",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "georgian": "ბაღში",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "georgian": "თანაბარი",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "georgian": "გაიგზავნა",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "georgian": "აირჩიეთ",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "georgian": "დაეცა",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "georgian": "ჯდება",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "georgian": "შემოვა",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "georgian": "სამართლიანი",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "georgian": "ბანკი",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "georgian": "შეაგროვოს",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "georgian": "გადარჩენა",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "georgian": "კონტროლის",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "georgian": "ათობითი",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "georgian": "ყურის",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "georgian": "სხვა",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "georgian": "საკმაოდ",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "georgian": "მა",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "georgian": "საქმე",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "georgian": "შუა",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "georgian": "მოკვლა",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "georgian": "შვილი",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "georgian": "ტბა",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "georgian": "მომენტი",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "georgian": "მასშტაბის",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "georgian": "ხმამაღალი",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "georgian": "გაზაფხულზე",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "georgian": "დაიცვან",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "georgian": "ბავშვი",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "georgian": "სწორი",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "georgian": "კონსონანტური",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "georgian": "ერის",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "georgian": "ლექსიკონი",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "georgian": "რძე",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "georgian": "სიჩქარე",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "georgian": "მეთოდი",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "georgian": "ორგანოს",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "georgian": "გადახდა",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "georgian": "ასაკი",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "georgian": "განყოფილების",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "georgian": "კაბა",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "georgian": "ღრუბელი",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "georgian": "სიურპრიზი",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "georgian": "მშვიდი",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "georgian": "ქვის",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "georgian": "პატარა",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "georgian": "ასვლა",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "georgian": "ზემოთ",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "georgian": "დიზაინი",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "georgian": "ცუდი",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "georgian": "ბევრი",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "georgian": "ექსპერიმენტი",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "georgian": "ბოლოში",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "georgian": "მთავარი",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "georgian": "რკინის",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "georgian": "ერთი",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "georgian": "ჯოხი",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "georgian": "ბინა",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "georgian": "ოცი",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "georgian": "კანის",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "georgian": "ღიმილი",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "georgian": "ცხიმ",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "georgian": "ხვრელი",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "georgian": "გადასვლა",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "georgian": "ბავშვი",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "georgian": "რვა",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "georgian": "სოფელ",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "georgian": "შეხვდება",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "georgian": "ძირეული",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "georgian": "ყიდვა",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "georgian": "ამაღლება",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "georgian": "გადაჭრით",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "georgian": "რკინის",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "georgian": "არა",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "georgian": "დააყენებს",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "georgian": "შვიდი",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "georgian": "პირველი პუნქტის",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "georgian": "მესამე",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "georgian": "უნდა",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "georgian": "წირვა",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "georgian": "თმის",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "georgian": "აღწერს",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "georgian": "მზარეული",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "georgian": "სართული",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "georgian": "ან",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "georgian": "შედეგი",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "georgian": "დამწვრობა",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "georgian": "გორაკზე",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "georgian": "უსაფრთხო",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "georgian": "ცატ",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "georgian": "საუკუნის",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "georgian": "განიხილოს",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "georgian": "ტიპი",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "georgian": "კანონი",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "georgian": "ბიტიანი",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "georgian": "სანაპიროზე",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "georgian": "ასლი",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "georgian": "ფრაზა",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "georgian": "ჩუმად",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "georgian": "მაღალი",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "georgian": "ქვიშის",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "georgian": "ნიადაგის",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "georgian": "გააფართოვოს",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "georgian": "ტემპერატურა",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "georgian": "თითი",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "georgian": "მრეწველობა",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "georgian": "არც",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "georgian": "ბრძოლა",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "georgian": "ტყუილი",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "georgian": "სცემეს",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "georgian": "აღუძრავენ",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "georgian": "ბუნებრივი",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "georgian": "კალენდარი",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "georgian": "აზრი",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "georgian": "კაპიტალი",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "georgian": "არ",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "georgian": "თავმჯდომარე",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "georgian": "საფრთხე",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "georgian": "ხილი",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "georgian": "მდიდარი",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "georgian": "სქელი",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "georgian": "ჯარისკაცი",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "georgian": "პროცესი",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "georgian": "მოქმედებენ",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "georgian": "პრაქტიკა",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "georgian": "ცალკე",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "georgian": "რთული",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "georgian": "ექიმი",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "georgian": "გთხოვთ,",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "georgian": "დაცვა",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "georgian": "შუადღისას",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "georgian": "მოსავლის",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "georgian": "თანამედროვე",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "georgian": "ელემენტი",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "georgian": "მოხვდა",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "georgian": "სტუდენტი",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "georgian": "კუთხეში",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "georgian": "პარტია",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "georgian": "ახალი",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "georgian": "რომლის",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "georgian": "განთავსდება",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "georgian": "ბეჭედი",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "georgian": "ხასიათი",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "georgian": "მწერის",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "georgian": "დაიჭირეს",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "georgian": "პერიოდი",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "georgian": "მიუთითოს",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "georgian": "რადიო",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "georgian": "ისაუბრა",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "georgian": "ატომის",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "georgian": "ადამიანის",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "georgian": "ისტორია",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "georgian": "ეფექტი",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "georgian": "ელექტრო",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "georgian": "ველით",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "georgian": "ძვლის",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "georgian": "სარკინიგზო",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "georgian": "წარმოიდგინეთ",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "georgian": "გთავაზობთ",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "georgian": "ვეთანხმები",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "georgian": "ამგვარად,",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "georgian": "ნაზი",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "georgian": "ქალი",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "georgian": "კაპიტანი",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "georgian": "ვხვდები",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "georgian": "აუცილებელია",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "georgian": "მკვეთრი",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "georgian": "ფრთა",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "georgian": "შექმნა",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "georgian": "მეზობელი",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "georgian": "სარეცხი",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "georgian": "აღება",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "georgian": "საკმაოდ",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "georgian": "გულშემატკივარი",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "georgian": "სიმინდის",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "georgian": "შედარება",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "georgian": "პოემა",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "georgian": "სტრიქონი",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "georgian": "ბელი",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "georgian": "დამოკიდებული",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "georgian": "ხორცის",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "georgian": "რუბლს შეადგენს",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "georgian": "მილით",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "georgian": "ცნობილი",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "georgian": "დოლარი",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "georgian": "ნაკადი",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "georgian": "შიში",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "georgian": "მხედველობა",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "georgian": "თხელი",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "georgian": "სამკუთხედის",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "georgian": "პლანეტის",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "georgian": "იჩქარეთ",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "georgian": "მთავარი",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "georgian": "კოლონია",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "georgian": "საათი",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "georgian": "ნაღმი",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "georgian": "ჰალსტუხი",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "georgian": "შევა",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "georgian": "მთავარი",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "georgian": "ახალი",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "georgian": "ძიების",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "georgian": "გაუგზავნე",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "georgian": "ყვითელი",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "georgian": "იარაღი",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "georgian": "საშუალებას",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "georgian": "ბეჭდვა",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "georgian": "მკვდარი",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "georgian": "ადგილზე",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "georgian": "უდაბნოში",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "georgian": "სარჩელი",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "georgian": "მიმდინარე",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "georgian": "ლიფტით",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "georgian": "გაიზარდა",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "georgian": "ჩამოვა",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "georgian": "საძიებო",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "georgian": "სიმღერა",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "georgian": "მშობელს",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "georgian": "ნაპირზე",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "georgian": "განყოფილება",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "georgian": "ფურცელი",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "georgian": "ნივთიერება",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "georgian": "ემხრობა",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "georgian": "დაკავშირება",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "georgian": "ჩანაწერი",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "georgian": "დახარჯავს",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "georgian": "აკორდი",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "georgian": "ცხიმის",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "georgian": "მოხარული ვარ,",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "georgian": "ორიგინალური",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "georgian": "წილი",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "georgian": "სადგური",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "georgian": "მამა",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "georgian": "პური",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "georgian": "დააკისროს",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "georgian": "შესაბამისი",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "georgian": "ბარი",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "georgian": "შეთავაზება",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "georgian": "სეგმენტი",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "georgian": "მონა",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "georgian": "იხვი",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "georgian": "მყისიერი",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "georgian": "ბაზარზე",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "georgian": "ხარისხი",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "georgian": "მოეყვანა",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "georgian": "ქათმის",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "georgian": "ძვირფასო",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "georgian": "მტრის",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "georgian": "პასუხი",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "georgian": "სასმელი",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "georgian": "მოხდეს",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "georgian": "მხარდაჭერა",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "georgian": "სიტყვის",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "georgian": "ბუნება",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "georgian": "სპექტრი",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "georgian": "ორთქლი",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "georgian": "მოძრაობის",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "georgian": "გზა",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "georgian": "თხევადი",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "georgian": "შედით",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "georgian": "ნიშნავდა",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "georgian": "მაჩვენებელი",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "georgian": "კბილები",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "georgian": "გარსი",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "georgian": "კისრის",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "georgian": "ჟანგბადის",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "georgian": "შაქარი",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "georgian": "სიკვდილი",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "georgian": "საკმაოდ",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "georgian": "უნარი",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "georgian": "ქალები",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "georgian": "სეზონი",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "georgian": "გამოსავალი",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "georgian": "მაგნიტივით",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "georgian": "ვერცხლის",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "georgian": "მადლობა",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "georgian": "ფილიალი",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "georgian": "მატჩი",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "georgian": "სუფიქსი",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "georgian": "განსაკუთრებით",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "georgian": "ლეღვის",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "georgian": "ეშინია",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "georgian": "დიდი",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "georgian": "დის",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "georgian": "ფოლადის",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "georgian": "განხილვა",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "georgian": "წინ",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "georgian": "მსგავსი",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "georgian": "უხელმძღვანელებს",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "georgian": "გამოცდილება",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "georgian": "ანგარიში",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "georgian": "ვაშლის",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "georgian": "შეიძინა",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "georgian": "გამოიწვია",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "georgian": "მოედანზე",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "georgian": "ქურთუკი",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "georgian": "მასობრივი",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "georgian": "ანკეტა",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "georgian": "ბენდი",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "georgian": "საბაგირო",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "georgian": "მუშავდება",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "georgian": "გაიმარჯვებს",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "georgian": "ოცნება",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "georgian": "საღამოს",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "georgian": "მდგომარეობა",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "georgian": "არხი",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "georgian": "ინსტრუმენტი",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "georgian": "სულ",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "georgian": "ძირითადი",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "georgian": "სუნი",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "georgian": "ხეობაში",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "georgian": "არც",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "georgian": "ორმაგი",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "georgian": "ადგილს",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "georgian": "გაგრძელდება",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "georgian": "ბლოკი",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "georgian": "გრაფიკი",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "georgian": "ქუდი",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "georgian": "გაყიდვა",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "georgian": "წარმატება",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "georgian": "კომპანია",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "georgian": "სხვაობა",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "georgian": "ღონისძიება",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "georgian": "კერძოდ",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "georgian": "გარიგება",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "georgian": "ბანაობენ",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "georgian": "ვადა",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "georgian": "პირიქით",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "georgian": "ცოლი",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "georgian": "ფეხსაცმლის",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "georgian": "მხრის",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "georgian": "გავრცელება",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "georgian": "მოაწყოს",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "georgian": "ბანაკი",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "georgian": "გამოგონება",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "georgian": "ბამბა",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "georgian": "დაიბადა",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "georgian": "განსაზღვრავს",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "georgian": "და",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "georgian": "ცხრა",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "georgian": "სატვირთო",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "georgian": "ხმაური",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "georgian": "დონე",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "georgian": "შანსი",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "georgian": "შევიკრიბოთ",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "georgian": "მაღაზია",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "georgian": "მონაკვეთი",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "georgian": "იმისათვის, რომ",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "georgian": "შაინი",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "georgian": "ქონების",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "georgian": "სვეტი",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "georgian": "მოლეკულის",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "georgian": "აირჩიეთ",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "georgian": "არასწორი",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "georgian": "ნაცრისფერი",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "georgian": "განმეორებითი",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "georgian": "მოითხოვს",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "georgian": "ფართო",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "georgian": "მომზადება",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "georgian": "მარილი",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "georgian": "ცხვირი",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "georgian": "მრავლობითი",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "georgian": "რისხვა",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "georgian": "სარჩელი",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "georgian": "კონტინენტზე",
+        "english": "continent"
+    }
+]

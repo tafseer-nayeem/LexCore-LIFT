@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "tajik": "мисли",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "tajik": "ман",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "tajik": "вай",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "tajik": "он",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "tajik": "вай",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "tajik": "буд",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "tajik": "барои",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "tajik": "ба",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "tajik": "доранд",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "tajik": "аз",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "tajik": "онҳо",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "tajik": "будан",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "tajik": "дар",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "tajik": "як",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "tajik": "доранд",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "tajik": "ин",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "tajik": "аз",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "tajik": "бо",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "tajik": "гарм",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "tajik": "сухан",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "tajik": "аммо",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "tajik": "чӣ",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "tajik": "баъзе",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "tajik": "аст,",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "tajik": "ин",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "tajik": "шумо",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "tajik": "ё",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "tajik": "буд,",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "tajik": "дар",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "tajik": "аз",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "tajik": "ба",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "tajik": "ва",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "tajik": "як",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "tajik": "дар",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "tajik": "мо",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "tajik": "метавонад",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "tajik": "берун аз",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "tajik": "дигар",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "tajik": "буданд",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "tajik": "кадом",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "tajik": "кор",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "tajik": "онҳо",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "tajik": "вақт",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "tajik": "агар",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "tajik": "хоҳад,",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "tajik": "чӣ хел",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "tajik": "гуфт:",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "tajik": "як",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "tajik": "ҳар як",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "tajik": "мегӯям,",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "tajik": "кунад",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "tajik": "маҷмӯи",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "tajik": "се",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "tajik": "мехоҳанд",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "tajik": "ҳаво",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "tajik": "хуб",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "tajik": "ҳамчунин",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "tajik": "бозӣ",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "tajik": "майда",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "tajik": "поён",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "tajik": "гузошта",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "tajik": "хона",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "tajik": "хондан",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "tajik": "даст",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "tajik": "бандаргоҳ",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "tajik": "калон",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "tajik": "насабатонро",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "tajik": "илова кардан",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "tajik": "ҳатто",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "tajik": "замин",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "tajik": "ин ҷо",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "tajik": "бояд",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "tajik": "калон",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "tajik": "баланд",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "tajik": "монанди",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "tajik": "пайравӣ",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "tajik": "амал",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "tajik": "чаро",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "tajik": "пурсидан",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "tajik": "мардум",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "tajik": "иваз",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "tajik": "рафт",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "tajik": "сабук",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "tajik": "навъ",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "tajik": "хомӯш кардан",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "tajik": "бояд",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "tajik": "хона",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "tajik": "расм",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "tajik": "кӯшиш",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "tajik": "мо",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "tajik": "аз нав",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "tajik": "ҳайвон",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "tajik": "нуқтаи",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "tajik": "модар",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "tajik": "Ҷаҳон",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "tajik": "наздики",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "tajik": "сохтан",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "tajik": "худ-",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "tajik": "замин",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "tajik": "падар",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "tajik": "ҳар як",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "tajik": "нав",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "tajik": "кор",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "tajik": "қисми",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "tajik": "мегирад",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "tajik": "гирифтан",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "tajik": "ҷои",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "tajik": "дод",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "tajik": "зинда",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "tajik": "ки дар он",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "tajik": "баъд аз",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "tajik": "бозгашт",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "tajik": "хурд",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "tajik": "танҳо",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "tajik": "гирд",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "tajik": "одам",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "tajik": "сол",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "tajik": "омад",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "tajik": "Шоу",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "tajik": "ҳар",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "tajik": "хуб",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "tajik": "ба ман",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "tajik": "додан",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "tajik": "мо",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "tajik": "зери",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "tajik": "ном",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "tajik": "бисёр",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "tajik": "ба воситаи",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "tajik": "танҳо",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "tajik": "шакл",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "tajik": "ҳукми суд",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "tajik": "калон",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "tajik": "фикр",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "tajik": "гуфтан",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "tajik": "кӯмак",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "tajik": "паст",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "tajik": "хати",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "tajik": "фарқ",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "tajik": "навбати",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "tajik": "сабаб",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "tajik": "хеле",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "tajik": "маъно",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "tajik": "пеш аз",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "tajik": "ҳаракат",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "tajik": "дуруст",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "tajik": "писарбача",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "tajik": "кӯҳна",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "tajik": "аз ҳад зиёд",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "tajik": "якхела",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "tajik": "вай",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "tajik": "ҳама",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "tajik": "он ҷо",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "tajik": "кай",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "tajik": "то",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "tajik": "истифода бурдан",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "tajik": "шумо",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "tajik": "роҳ",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "tajik": "дар бораи",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "tajik": "бисёр",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "tajik": "баъд",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "tajik": "онҳо",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "tajik": "навиштан",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "tajik": "розй",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "tajik": "мисли",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "tajik": "ҳамин тавр",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "tajik": "онҳо",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "tajik": "вай",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "tajik": "тӯлонӣ",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "tajik": "кунад",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "tajik": "чиз",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "tajik": "дидан",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "tajik": "вай",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "tajik": "ду",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "tajik": "дорад",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "tajik": "нигоҳ",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "tajik": "бештар",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "tajik": "рӯз",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "tajik": "метавонад",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "tajik": "рафтан",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "tajik": "омад",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "tajik": "кард",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "tajik": "шумора",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "tajik": "садо",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "tajik": "нест",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "tajik": "аксари",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "tajik": "мардум",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "tajik": "аз ман",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "tajik": "дар болои",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "tajik": "донистан",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "tajik": "об",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "tajik": "нисбат ба",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "tajik": "занг задан",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "tajik": "аввал",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "tajik": "кӣ",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "tajik": "май",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "tajik": "поён",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "tajik": "тараф",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "tajik": "шуд",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "tajik": "ҳозир",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "tajik": "ёфт",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "tajik": "сар",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "tajik": "истодан",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "tajik": "худ",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "tajik": "саҳифа",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "tajik": "бояд",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "tajik": "кишвар",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "tajik": "пайдо",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "tajik": "ҷавоби",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "tajik": "мактаб",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "tajik": "рӯёнидем",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "tajik": "омӯзиши",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "tajik": "то ҳол",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "tajik": "омӯхтан",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "tajik": "растанӣ",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "tajik": "Сарпӯши",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "tajik": "таъом",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "tajik": "офтоб",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "tajik": "чаҳор",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "tajik": "миёни",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "tajik": "давлат",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "tajik": "доштан",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "tajik": "чашм",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "tajik": "ҳаргиз",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "tajik": "охирин",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "tajik": "бигзор",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "tajik": "фикр",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "tajik": "шаҳр",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "tajik": "дарахт",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "tajik": "убур",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "tajik": "ферма",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "tajik": "мушкил",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "tajik": "оѓоз",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "tajik": "мабодо",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "tajik": "ошёна",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "tajik": "р",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "tajik": "дур",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "tajik": "баҳр",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "tajik": "кашидан",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "tajik": "чап",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "tajik": "дер",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "tajik": "давидан",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "tajik": "накунед",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "tajik": "ҳол он",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "tajik": "матбуот",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "tajik": "наздик",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "tajik": "шаб",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "tajik": "воқеии",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "tajik": "зиндагӣ",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "tajik": "якчанд",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "tajik": "шимол",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "tajik": "китоб",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "tajik": "анҷом",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "tajik": "гирифта,",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "tajik": "илм",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "tajik": "хӯрдан",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "tajik": "хона",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "tajik": "дугона",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "tajik": "сар",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "tajik": "идеяи",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "tajik": "моҳӣ",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "tajik": "кӯҳ",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "tajik": "ист",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "tajik": "бор",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "tajik": "база",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "tajik": "мешунавед,",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "tajik": "асп",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "tajik": "набуред,",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "tajik": "ҳосил",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "tajik": "тамошо кардан",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "tajik": "ранг",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "tajik": "рӯй",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "tajik": "дарахт",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "tajik": "асосӣ",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "tajik": "кушодан",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "tajik": "назар",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "tajik": "ҳамроҳ",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "tajik": "баъдӣ",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "tajik": "сафед",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "tajik": "кӯдакон",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "tajik": "оғоз",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "tajik": "гирифта",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "tajik": "рафтан",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "tajik": "мисол",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "tajik": "осон",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "tajik": "коғаз",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "tajik": "гурӯҳ",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "tajik": "ҳамеша",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "tajik": "мусиқӣ",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "tajik": "онҳо",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "tajik": "ҳарду",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "tajik": "марк",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "tajik": "зуд-зуд",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "tajik": "ҳарф",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "tajik": "то",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "tajik": "мил",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "tajik": "дарё",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "tajik": "мошини",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "tajik": "пойҳои",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "tajik": "нигоњубини",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "tajik": "дуюм",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "tajik": "кофӣ",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "tajik": "ҳамвор",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "tajik": "духтар",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "tajik": "муқаррарии",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "tajik": "ҷавонон",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "tajik": "тайёр",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "tajik": "дар боло",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "tajik": "бор",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "tajik": "сурх",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "tajik": "рӯйхат",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "tajik": "ҳатто",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "tajik": "фикр",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "tajik": "Баҳси",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "tajik": "парранда",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "tajik": "ба зудӣ",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "tajik": "бадан",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "tajik": "саг",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "tajik": "оила",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "tajik": "бевосита",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "tajik": "тањдид",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "tajik": "тарк",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "tajik": "суруд",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "tajik": "чен",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "tajik": "дари",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "tajik": "маҳсулот",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "tajik": "сиёҳ",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "tajik": "кӯтоҳ",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "tajik": "ададӣ",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "tajik": "синфи",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "tajik": "шамол",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "tajik": "савол",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "tajik": "рӯй",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "tajik": "пурра",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "tajik": "киштӣ",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "tajik": "майдон",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "tajik": "нисф",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "tajik": "шах",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "tajik": "тартибот",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "tajik": "оташ",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "tajik": "ҷануб",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "tajik": "проблема",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "tajik": "порчаи",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "tajik": "гуфт",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "tajik": "медонист,",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "tajik": "гузаштан",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "tajik": "зеро",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "tajik": "боло",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "tajik": "тамоми",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "tajik": "шоҳ",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "tajik": "кӯча",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "tajik": "инч",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "tajik": "дучандонаш",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "tajik": "чизе",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "tajik": "курс",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "tajik": "мондан",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "tajik": "чарх",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "tajik": "пур",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "tajik": "қувваи",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "tajik": "кабуд",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "tajik": "объекти",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "tajik": "қарор",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "tajik": "рўизаминї",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "tajik": "чуқур",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "tajik": "моҳ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "tajik": "ҷазира",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "tajik": "по",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "tajik": "система",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "tajik": "банд",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "tajik": "озмоиш",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "tajik": "рекорд",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "tajik": "қаиқ",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "tajik": "умумӣ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "tajik": "тилло",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "tajik": "имконпазир",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "tajik": "ҳавопаймо",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "tajik": "бартобед,",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "tajik": "хушк",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "tajik": "ҳайрат",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "tajik": "механданд",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "tajik": "ҳазор",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "tajik": "пеш",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "tajik": "шитофтанд",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "tajik": "тафтиш",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "tajik": "бозӣ",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "tajik": "шакл",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "tajik": "баробар",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "tajik": "гарм",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "tajik": "хайрхоҳи",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "tajik": "оварданд",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "tajik": "гармӣ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "tajik": "барф",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "tajik": "хаста",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "tajik": "меоварад",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "tajik": "ҳа",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "tajik": "дур",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "tajik": "пур кардан",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "tajik": "шарқ",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "tajik": "ранг",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "tajik": "забон",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "tajik": "дар байни",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "tajik": "воҳиди",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "tajik": "ҳокимият",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "tajik": "шаҳр",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "tajik": "хуб",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "tajik": "муайян",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "tajik": "паридан",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "tajik": "афтод",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "tajik": "роҳбарӣ",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "tajik": "дуъояшон",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "tajik": "торик",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "tajik": "мошина",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "tajik": "шарҳ",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "tajik": "интизор шудан",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "tajik": "нақшаи",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "tajik": "рақам",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "tajik": "ситора",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "tajik": "қуттии",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "tajik": "исм",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "tajik": "соҳа",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "tajik": "истироҳат",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "tajik": "дуруст",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "tajik": "тавонист",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "tajik": "фунт",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "tajik": "иҷро",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "tajik": "зебоӣ",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "tajik": "рондан",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "tajik": "истода,",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "tajik": "дар бар гирад",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "tajik": "пеш",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "tajik": "таълим",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "tajik": "ҳафта",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "tajik": "нињої",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "tajik": "дод",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "tajik": "сабз",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "tajik": "Оҳ",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "tajik": "тез",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "tajik": "инкишоф",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "tajik": "уқёнус",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "tajik": "гарм",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "tajik": "озод",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "tajik": "лаҳза",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "tajik": "мустаҳкам",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "tajik": "махсус",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "tajik": "хотир",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "tajik": "қафо",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "tajik": "равшан",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "tajik": "дум",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "tajik": "офаридан",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "tajik": "далели",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "tajik": "фазо",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "tajik": "шунидам,",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "tajik": "беҳтарин",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "tajik": "соат",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "tajik": "хубтар",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "tajik": "ҳақиқӣ",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "tajik": "дар муддати",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "tajik": "сад",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "tajik": "панҷ",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "tajik": "ёд",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "tajik": "қадами",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "tajik": "барвақт",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "tajik": "доред",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "tajik": "ғарб",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "tajik": "замин",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "tajik": "манфиат",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "tajik": "расидан ба",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "tajik": "зуд",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "tajik": "феъл",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "tajik": "сароидан",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "tajik": "гӯш кардан",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "tajik": "шаш",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "tajik": "мизи",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "tajik": "сафари",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "tajik": "камтар",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "tajik": "пагоҳирӯзӣ",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "tajik": "даҳ",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "tajik": "содда",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "tajik": "якчанд",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "tajik": "vowel",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "tajik": "ба",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "tajik": "ҷанг",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "tajik": "фидо",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "tajik": "бар зидди",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "tajik": "намуна",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "tajik": "оҳиста",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "tajik": "марказ",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "tajik": "дӯст доштан",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "tajik": "одам",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "tajik": "пул",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "tajik": "хизмат",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "tajik": "пайдо",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "tajik": "роҳ",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "tajik": "харита",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "tajik": "борон",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "tajik": "волоияти",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "tajik": "танзим",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "tajik": "кашидан",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "tajik": "хунук",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "tajik": "огоҳинома",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "tajik": "овоз",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "tajik": "энергетика",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "tajik": "шикор",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "tajik": "имконпазир",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "tajik": "кат",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "tajik": "бародари",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "tajik": "тухм",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "tajik": "рафтан",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "tajik": "ҳуҷайра",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "tajik": "имон",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "tajik": "мумкин",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "tajik": "чинанд",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "tajik": "нобаҳангом",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "tajik": "шумурдан",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "tajik": "мураббаъ",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "tajik": "сабаб",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "tajik": "дарозӣ",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "tajik": "намояндагӣ",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "tajik": "санъат",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "tajik": "фан",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "tajik": "вилоят",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "tajik": "андоза",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "tajik": "фарқ",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "tajik": "ҳал",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "tajik": "сухан",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "tajik": "тарозу",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "tajik": "генерал",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "tajik": "ях",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "tajik": "масъала",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "tajik": "давра",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "tajik": "ҷуфти",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "tajik": "дохил",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "tajik": "нобаробарии",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "tajik": "syllable",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "tajik": "ҳис",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "tajik": "Гранд",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "tajik": "тӯб",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "tajik": "ҳоло",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "tajik": "мавҷи",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "tajik": "тарки",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "tajik": "дил",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "tajik": "ҳастам",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "tajik": "ҳузур",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "tajik": "вазнин",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "tajik": "ращс",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "tajik": "муҳаррик",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "tajik": "мавқеи",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "tajik": "даст",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "tajik": "васеъ",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "tajik": "шара",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "tajik": "моддї",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "tajik": "њиссаи",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "tajik": "ҷангал",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "tajik": "нишастан",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "tajik": "нажод",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "tajik": "тиреза",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "tajik": "мағозаи",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "tajik": "тобистон",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "tajik": "поезд",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "tajik": "хоб",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "tajik": "исбот кардан",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "tajik": "LoNe",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "tajik": "пои",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "tajik": "варзиш",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "tajik": "девор",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "tajik": "сайд",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "tajik": "Маунт",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "tajik": "хоҳиш",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "tajik": "осмон",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "tajik": "Шӯрои",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "tajik": "хурсандӣ",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "tajik": "зимистон",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "tajik": "Шб",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "tajik": "навишта",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "tajik": "ваҳшӣ",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "tajik": "асбоби",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "tajik": "нигоњ",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "tajik": "шиша",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "tajik": "алаф",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "tajik": "гов",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "tajik": "кор",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "tajik": "гӯша",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "tajik": "имзо",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "tajik": "боздид",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "tajik": "гузашта",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "tajik": "нарм",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "tajik": "шавковар",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "tajik": "равшан",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "tajik": "газ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "tajik": "обу ҳаво",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "tajik": "моҳ",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "tajik": "миллион",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "tajik": "зимма",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "tajik": "марра",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "tajik": "хушбахтӣ",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "tajik": "умед",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "tajik": "гул",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "tajik": "либосашон",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "tajik": "аҷиб",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "tajik": "Гон",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "tajik": "савдо",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "tajik": "оҳанг",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "tajik": "сафар",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "tajik": "офис",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "tajik": "гирифтан",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "tajik": "сатр",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "tajik": "даҳон",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "tajik": "Тамғаи",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "tajik": "рамз",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "tajik": "мурдан",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "tajik": "камтарин",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "tajik": "душворӣ",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "tajik": "бонги",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "tajik": "ба истиснои",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "tajik": "навишт",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "tajik": "тухмӣ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "tajik": "оҳанги",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "tajik": "ҳамроҳ",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "tajik": "пешниҳод",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "tajik": "тоза",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "tajik": "танаффус",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "tajik": "муждарасон",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "tajik": "ҳавлӣ",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "tajik": "қиём",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "tajik": "бад",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "tajik": "зарбаи",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "tajik": "нефт",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "tajik": "хун",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "tajik": "ламс",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "tajik": "калон",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "tajik": "фоиз",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "tajik": "омехта",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "tajik": "гурӯҳ",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "tajik": "сим",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "tajik": "арзиш",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "tajik": "гумшуда",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "tajik": "қаҳваранг",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "tajik": "пӯшидан",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "tajik": "боғ",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "tajik": "баробар",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "tajik": "фиристода",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "tajik": "интихоб кардан",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "tajik": "афтод",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "tajik": "муносиб",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "tajik": "ҷорист",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "tajik": "намоишгоҳ",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "tajik": "бонк",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "tajik": "ҷамъ",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "tajik": "наҷот",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "tajik": "идора",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "tajik": "даҳӣ",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "tajik": "гӯш",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "tajik": "боз",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "tajik": "тамоман",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "tajik": "вайрон",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "tajik": "мавриди",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "tajik": "миёна",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "tajik": "куштан",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "tajik": "писар",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "tajik": "кул",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "tajik": "лаҳзаи",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "tajik": "миқёси",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "tajik": "баланд",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "tajik": "баҳор",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "tajik": "риоя",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "tajik": "кӯдак",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "tajik": "рост",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "tajik": "мутаассифона",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "tajik": "миллат",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "tajik": "луғат",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "tajik": "шир",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "tajik": "суръат",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "tajik": "метод",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "tajik": "маќомоти",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "tajik": "пардохт",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "tajik": "синну сол",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "tajik": "ҷудокунӣ",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "tajik": "либос",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "tajik": "абр",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "tajik": "ҳайратовар",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "tajik": "оҳиста",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "tajik": "санг",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "tajik": "майдаяк",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "tajik": "баромадан",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "tajik": "хунук",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "tajik": "лоиҳа",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "tajik": "камбизоат",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "tajik": "Лут",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "tajik": "озмоиш",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "tajik": "дар қаъри",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "tajik": "калид",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "tajik": "оҳан",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "tajik": "ягона",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "tajik": "чӯб",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "tajik": "ҳамвор",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "tajik": "бист",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "tajik": "пӯст",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "tajik": "табассум",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "tajik": "њад",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "tajik": "сӯрох",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "tajik": "паридан",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "tajik": "кўдаки",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "tajik": "ҳашт",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "tajik": "дењаи",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "tajik": "ҷавобгӯ",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "tajik": "реша",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "tajik": "харидан",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "tajik": "баланд бардоштани",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "tajik": "ҳал",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "tajik": "металл",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "tajik": "новобаста аз он",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "tajik": "тела",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "tajik": "ҳафт",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "tajik": "банди",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "tajik": "сеюм",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "tajik": "гузарон",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "tajik": "барпогардида",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "tajik": "мӯй",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "tajik": "тасвир кардан",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "tajik": "Кук",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "tajik": "фарш",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "tajik": "ё",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "tajik": "Дар натиҷа",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "tajik": "сӯзондан",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "tajik": "теппа",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "tajik": "бехатар",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "tajik": "гурба",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "tajik": "асри",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "tajik": "баррасӣ",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "tajik": "намуди",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "tajik": "қонуни",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "tajik": "бита",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "tajik": "соҳили",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "tajik": "нусха",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "tajik": "ибора",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "tajik": "ором",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "tajik": "баланд",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "tajik": "рег",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "tajik": "хок",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "tajik": "лӯлапеч",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "tajik": "ҳарорат",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "tajik": "ангушт",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "tajik": "саноат",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "tajik": "арзиши",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "tajik": "мубориза",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "tajik": "дурӯғ",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "tajik": "задан",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "tajik": "excite",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "tajik": "табиӣ",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "tajik": "Бознигарии",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "tajik": "маъно",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "tajik": "пойтахт",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "tajik": "не хоҳад",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "tajik": "кафедра",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "tajik": "хатар",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "tajik": "мева",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "tajik": "сарватманд",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "tajik": "пурдарахт",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "tajik": "сарбоз",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "tajik": "раванди",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "tajik": "фаъолият",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "tajik": "амал",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "tajik": "алоҳида",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "tajik": "мураккаб",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "tajik": "духтур",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "tajik": "лутфан",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "tajik": "муҳофизат",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "tajik": "нимрӯз",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "tajik": "кишт",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "tajik": "муосир",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "tajik": "элемент",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "tajik": "задан",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "tajik": "донишҷӯи",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "tajik": "гӯшаи",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "tajik": "ҳизб",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "tajik": "таъминоти",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "tajik": "ки",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "tajik": "кўда-",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "tajik": "ангуштарин",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "tajik": "характер",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "tajik": "ҳашароти",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "tajik": "сайд",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "tajik": "муддат",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "tajik": "ишора",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "tajik": "радио",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "tajik": "гуфт",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "tajik": "атом",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "tajik": "инсон",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "tajik": "таърих",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "tajik": "таъсир",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "tajik": "барқӣ",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "tajik": "интизор",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "tajik": "устухон",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "tajik": "роҳи оҳан",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "tajik": "тасаввур кардан",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "tajik": "таъмин",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "tajik": "розӣ шудан",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "tajik": "ҳамин тавр",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "tajik": "мулоим",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "tajik": "зан",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "tajik": "капитан",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "tajik": "тахмин",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "tajik": "ҳатмӣ",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "tajik": "якбора",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "tajik": "ҷиноҳи",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "tajik": "сохтан",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "tajik": "ҳамсоя",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "tajik": "шустан",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "tajik": "Бат",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "tajik": "на",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "tajik": "издиҳом",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "tajik": "ҷуворӣ",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "tajik": "нисбат ба",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "tajik": "шеър",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "tajik": "сатр",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "tajik": "занги",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "tajik": "вобаста аст",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "tajik": "гӯшт",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "tajik": "рубл",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "tajik": "Tube",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "tajik": "машҳур",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "tajik": "доллари",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "tajik": "наҳр",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "tajik": "тарс",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "tajik": "биноӣ",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "tajik": "тунук",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "tajik": "секунҷа",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "tajik": "сайёра",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "tajik": "шитоб",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "tajik": "сардори",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "tajik": "колония",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "tajik": "соат",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "tajik": "мина",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "tajik": "ақди",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "tajik": "даромадан",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "tajik": "асосии",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "tajik": "тару тоза",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "tajik": "кофтуков",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "tajik": "фиристодан",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "tajik": "зард",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "tajik": "таппончаи",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "tajik": "имконият",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "tajik": "чоп",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "tajik": "мурда",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "tajik": "ҷойи",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "tajik": "биёбон",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "tajik": "костюм",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "tajik": "ҷорӣ",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "tajik": "бардоред",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "tajik": "бархост",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "tajik": "Ташрифи",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "tajik": "усто",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "tajik": "суруд",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "tajik": "волидайн",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "tajik": "соҳил",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "tajik": "Воҳиди",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "tajik": "лавҳаи",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "tajik": "моддањои",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "tajik": "хаққи",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "tajik": "пайваст кардан",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "tajik": "баъди",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "tajik": "сарф",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "tajik": "аккорд",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "tajik": "фарбеҳ",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "tajik": "хурсандиовар",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "tajik": "аслии",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "tajik": "саҳм",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "tajik": "истгоҳ",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "tajik": "падар",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "tajik": "нон",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "tajik": "пардохтро",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "tajik": "дуруст",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "tajik": "Бар",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "tajik": "пешниҳод",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "tajik": "сегмент",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "tajik": "ғуломи",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "tajik": "мурғобӣ",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "tajik": "фаврӣ",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "tajik": "бозор",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "tajik": "дараҷаи",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "tajik": "populate",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "tajik": "љуворимакка",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "tajik": "азиз",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "tajik": "душман",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "tajik": "ҷавоб",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "tajik": "нӯшидан",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "tajik": "рух",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "tajik": "дастгирии",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "tajik": "суханронӣ",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "tajik": "табиат",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "tajik": "диапазон",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "tajik": "буѓї",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "tajik": "ҳаракат",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "tajik": "роҳ",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "tajik": "моеъ",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "tajik": "қайдгири",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "tajik": "маънои",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "tajik": "quotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "tajik": "дандон",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "tajik": "ниҳонӣ",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "tajik": "гардан",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "tajik": "кислород",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "tajik": "шакар",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "tajik": "марг",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "tajik": "қашанг",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "tajik": "маҳорат",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "tajik": "занон",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "tajik": "мавсим",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "tajik": "ҳал",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "tajik": "оҳанрабо",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "tajik": "нуқра",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "tajik": "ташаккур",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "tajik": "бахш",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "tajik": "бозии",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "tajik": "пасванд",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "tajik": "махсусан",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "tajik": "анҷир",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "tajik": "ҳаросон",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "tajik": "калон",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "tajik": "хоҳар",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "tajik": "пӯлоди",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "tajik": "баррасии",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "tajik": "пеш",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "tajik": "монанд",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "tajik": "ҳидоят",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "tajik": "таљрибаи",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "tajik": "ҳисоб",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "tajik": "себ",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "tajik": "харида",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "tajik": "нн – нурнишон",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "tajik": "қатрон",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "tajik": "палто",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "tajik": "омма",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "tajik": "корт",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "tajik": "Банд",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "tajik": "ресмоне",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "tajik": "зиддилағзиш",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "tajik": "бурди",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "tajik": "орзу",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "tajik": "шом",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "tajik": "шароит",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "tajik": "хўроки",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "tajik": "воситаи",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "tajik": "умумии",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "tajik": "асосӣ",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "tajik": "бӯй",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "tajik": "водии",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "tajik": "на",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "tajik": "дучандон",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "tajik": "курсии",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "tajik": "давом додан",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "tajik": "блок",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "tajik": "Диаграммаи",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "tajik": "кулоҳ",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "tajik": "фурӯхтан",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "tajik": "муваффақият",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "tajik": "ширкат",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "tajik": "subtract",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "tajik": "ҳодиса",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "tajik": "махсус",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "tajik": "созишномаи",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "tajik": "шино",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "tajik": "мӯҳлат",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "tajik": "муқобил",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "tajik": "зани",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "tajik": "кафш",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "tajik": "китфи",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "tajik": "паҳншавии",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "tajik": "тартиб",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "tajik": "ӯрдугоҳ",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "tajik": "мебофтаанд,",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "tajik": "пахта",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "tajik": "Бон",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "tajik": "муайян кардан",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "tajik": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "tajik": "нӯҳ",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "tajik": "мошини боркаш",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "tajik": "садои",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "tajik": "сатњи",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "tajik": "имконият",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "tajik": "гирд",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "tajik": "салон",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "tajik": "андарун",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "tajik": "партофтан",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "tajik": "_лумо",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "tajik": "молу мулк",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "tajik": "сутун",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "tajik": "молекулаи",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "tajik": "интихоб кунед",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "tajik": "нодуруст",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "tajik": "хокистаранг",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "tajik": "Такрор",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "tajik": "талаб",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "tajik": "васеъ",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "tajik": "тайёр",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "tajik": "намак",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "tajik": "бинӣ",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "tajik": "ҷамъ",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "tajik": "хашми",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "tajik": "даъво",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "tajik": "Қитъа",
+        "english": "continent"
+    }
+]

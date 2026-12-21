@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "frisian": "ik",
+        "english": "I"
+    },
+    {
+        "number": 2,
+        "frisian": "syn",
+        "english": "his"
+    },
+    {
+        "number": 3,
+        "frisian": "dat",
+        "english": "that"
+    },
+    {
+        "number": 4,
+        "frisian": "hy",
+        "english": "he"
+    },
+    {
+        "number": 5,
+        "frisian": "wie",
+        "english": "was"
+    },
+    {
+        "number": 6,
+        "frisian": "foar",
+        "english": "for"
+    },
+    {
+        "number": 7,
+        "frisian": "op",
+        "english": "on"
+    },
+    {
+        "number": 8,
+        "frisian": "binne",
+        "english": "are"
+    },
+    {
+        "number": 9,
+        "frisian": "mei",
+        "english": "with"
+    },
+    {
+        "number": 10,
+        "frisian": "sy",
+        "english": "they"
+    },
+    {
+        "number": 11,
+        "frisian": "wêze",
+        "english": "be"
+    },
+    {
+        "number": 12,
+        "frisian": "by",
+        "english": "at"
+    },
+    {
+        "number": 13,
+        "frisian": "ien",
+        "english": "one"
+    },
+    {
+        "number": 14,
+        "frisian": "hawwe",
+        "english": "have"
+    },
+    {
+        "number": 15,
+        "frisian": "dit",
+        "english": "this"
+    },
+    {
+        "number": 16,
+        "frisian": "fan",
+        "english": "from"
+    },
+    {
+        "number": 17,
+        "frisian": "troch",
+        "english": "by"
+    },
+    {
+        "number": 18,
+        "frisian": "hyt",
+        "english": "hot"
+    },
+    {
+        "number": 19,
+        "frisian": "wurd",
+        "english": "word"
+    },
+    {
+        "number": 20,
+        "frisian": "mar",
+        "english": "but"
+    },
+    {
+        "number": 21,
+        "frisian": "wat",
+        "english": "what"
+    },
+    {
+        "number": 22,
+        "frisian": "guon",
+        "english": "some"
+    },
+    {
+        "number": 23,
+        "frisian": "is",
+        "english": "is"
+    },
+    {
+        "number": 24,
+        "frisian": "it",
+        "english": "it"
+    },
+    {
+        "number": 25,
+        "frisian": "jo",
+        "english": "you"
+    },
+    {
+        "number": 26,
+        "frisian": "of",
+        "english": "or"
+    },
+    {
+        "number": 27,
+        "frisian": "hie",
+        "english": "had"
+    },
+    {
+        "number": 28,
+        "frisian": "de",
+        "english": "the"
+    },
+    {
+        "number": 29,
+        "frisian": "fan",
+        "english": "of"
+    },
+    {
+        "number": 30,
+        "frisian": "nei",
+        "english": "to"
+    },
+    {
+        "number": 31,
+        "frisian": "en",
+        "english": "and"
+    },
+    {
+        "number": 32,
+        "frisian": "in",
+        "english": "a"
+    },
+    {
+        "number": 33,
+        "frisian": "yn",
+        "english": "in"
+    },
+    {
+        "number": 34,
+        "frisian": "wy",
+        "english": "we"
+    },
+    {
+        "number": 35,
+        "frisian": "kinne",
+        "english": "can"
+    },
+    {
+        "number": 36,
+        "frisian": "út",
+        "english": "out"
+    },
+    {
+        "number": 37,
+        "frisian": "oar",
+        "english": "other"
+    },
+    {
+        "number": 38,
+        "frisian": "wiene",
+        "english": "were"
+    },
+    {
+        "number": 39,
+        "frisian": "dy’t",
+        "english": "which"
+    },
+    {
+        "number": 40,
+        "frisian": "dwaan",
+        "english": "do"
+    },
+    {
+        "number": 41,
+        "frisian": "harren",
+        "english": "their"
+    },
+    {
+        "number": 42,
+        "frisian": "tiid",
+        "english": "time"
+    },
+    {
+        "number": 43,
+        "frisian": "as",
+        "english": "if"
+    },
+    {
+        "number": 44,
+        "frisian": "wil",
+        "english": "will"
+    },
+    {
+        "number": 45,
+        "frisian": "hoe",
+        "english": "how"
+    },
+    {
+        "number": 46,
+        "frisian": "sei",
+        "english": "said"
+    },
+    {
+        "number": 47,
+        "frisian": "an",
+        "english": "an"
+    },
+    {
+        "number": 48,
+        "frisian": "elk",
+        "english": "each"
+    },
+    {
+        "number": 49,
+        "frisian": "fertelle",
+        "english": "tell"
+    },
+    {
+        "number": 50,
+        "frisian": "docht",
+        "english": "does"
+    },
+    {
+        "number": 51,
+        "frisian": "set",
+        "english": "set"
+    },
+    {
+        "number": 52,
+        "frisian": "trije",
+        "english": "three"
+    },
+    {
+        "number": 53,
+        "frisian": "wolle",
+        "english": "want"
+    },
+    {
+        "number": 54,
+        "frisian": "as",
+        "english": "as"
+    },
+    {
+        "number": 55,
+        "frisian": "loft",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "frisian": "goed",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "frisian": "ek",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "frisian": "toanielstik",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "frisian": "lyts",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "frisian": "ein",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "frisian": "sette",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "frisian": "thús",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "frisian": "lêze",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "frisian": "hân",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "frisian": "haven",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "frisian": "grut",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "frisian": "tsjoen",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "frisian": "add",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "frisian": "sels",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "frisian": "lân",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "frisian": "hjir",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "frisian": "moatte",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "frisian": "grut",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "frisian": "heech",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "frisian": "sok",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "frisian": "folgje",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "frisian": "handeling",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "frisian": "wêrom",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "frisian": "freegje",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "frisian": "minsken",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "frisian": "feroaring",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "frisian": "gie",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "frisian": "ljocht",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "frisian": "soart",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "frisian": "út",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "frisian": "need",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "frisian": "hûs",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "frisian": "foto",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "frisian": "Besykje",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "frisian": "ús",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "frisian": "wer",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "frisian": "bist",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "frisian": "punt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "frisian": "mem",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "frisian": "wrâld",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "frisian": "tichtby",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "frisian": "bouwe",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "frisian": "sels",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "frisian": "ierde",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "frisian": "heit",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "frisian": "elk",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "frisian": "nij",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "frisian": "wurk",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "frisian": "diel",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "frisian": "nimme",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "frisian": "krije",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "frisian": "plak",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "frisian": "makke",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "frisian": "libje",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "frisian": "wêr",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "frisian": "efter",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "frisian": "efter",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "frisian": "lyts",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "frisian": "allinnich",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "frisian": "rûn",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "frisian": "man",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "frisian": "jier",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "frisian": "kaam",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "frisian": "show",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "frisian": "elk",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "frisian": "goed",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "frisian": "my",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "frisian": "jaan",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "frisian": "ús",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "frisian": "ûnder",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "frisian": "namme",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "frisian": "hiel",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "frisian": "troch",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "frisian": "krekt",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "frisian": "foarm",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "frisian": "sin",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "frisian": "grut",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "frisian": "tinke",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "frisian": "sizze",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "frisian": "help",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "frisian": "leech",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "frisian": "rigel",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "frisian": "ferskille",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "frisian": "draaie",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "frisian": "oarsaak",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "frisian": "folle",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "frisian": "betsjutte",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "frisian": "foar",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "frisian": "bewege",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "frisian": "rjochts",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "frisian": "jonge",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "frisian": "âld",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "frisian": "te",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "frisian": "selde",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "frisian": "sy",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "frisian": "alle",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "frisian": "dêr",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "frisian": "Wannear",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "frisian": "op",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "frisian": "brûke",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "frisian": "dyn",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "frisian": "wei",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "frisian": "oer",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "frisian": "folle",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "frisian": "dan",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "frisian": "harren",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "frisian": "skriuwe",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "frisian": "soe",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "frisian": "lykas",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "frisian": "sa",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "frisian": "dizze",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "frisian": "har",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "frisian": "lang",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "frisian": "meitsje",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "frisian": "ding",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "frisian": "sjen",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "frisian": "him",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "frisian": "twa",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "frisian": "hat",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "frisian": "sjen",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "frisian": "mear",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "frisian": "dei",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "frisian": "koe",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "frisian": "gean",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "frisian": "komme",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "frisian": "die",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "frisian": "nûmer",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "frisian": "sound",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "frisian": "nee",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "frisian": "measte",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "frisian": "folk",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "frisian": "myn",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "frisian": "oer",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "frisian": "witte",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "frisian": "wetter",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "frisian": "as",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "frisian": "belje",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "frisian": "earste",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "frisian": "wa",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "frisian": "meie",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "frisian": "omleech",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "frisian": "side",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "frisian": "west",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "frisian": "no",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "frisian": "fine",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "frisian": "holle",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "frisian": "stean",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "frisian": "eigen",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "frisian": "side",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "frisian": "soene",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "frisian": "lân",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "frisian": "fûn",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "frisian": "antwurd",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "frisian": "skoalle",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "frisian": "groeie",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "frisian": "studearje",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "frisian": "noch",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "frisian": "leare",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "frisian": "fabryk",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "frisian": "cover",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "frisian": "iten",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "frisian": "sinne",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "frisian": "fjouwer",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "frisian": "tusken",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "frisian": "steat",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "frisian": "hâlde",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "frisian": "each",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "frisian": "nea",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "frisian": "lêst",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "frisian": "litte",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "frisian": "tins",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "frisian": "stêd",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "frisian": "beam",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "frisian": "krús",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "frisian": "pleats",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "frisian": "hurd",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "frisian": "start",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "frisian": "macht",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "frisian": "ferhaal",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "frisian": "saw",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "frisian": "fier",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "frisian": "see",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "frisian": "draw",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "frisian": "links",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "frisian": "let",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "frisian": "run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "frisian": "do net",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "frisian": "wylst",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "frisian": "parse",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "frisian": "slute",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "frisian": "nacht",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "frisian": "real",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "frisian": "libben",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "frisian": "stikmannich",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "frisian": "noard",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "frisian": "boek",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "frisian": "drage",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "frisian": "naam",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "frisian": "wittenskip",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "frisian": "ite",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "frisian": "Keamer",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "frisian": "freon",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "frisian": "begûn",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "frisian": "idee",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "frisian": "fisk",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "frisian": "berch",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "frisian": "ophâlde",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "frisian": "ienris",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "frisian": "basis",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "frisian": "hearre",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "frisian": "hynder",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "frisian": "snije",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "frisian": "wis",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "frisian": "horloazje",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "frisian": "kleur",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "frisian": "gesicht",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "frisian": "bosk",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "frisian": "foarnaamste",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "frisian": "iepen",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "frisian": "lykje",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "frisian": "mei-inoar",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "frisian": "folgjende",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "frisian": "wyt",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "frisian": "bern",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "frisian": "begjinne",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "frisian": "got",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "frisian": "kuier",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "frisian": "foarbyld",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "frisian": "gemak",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "frisian": "papier",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "frisian": "groep",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "frisian": "altyd",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "frisian": "muzyk",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "frisian": "dy",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "frisian": "beide",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "frisian": "merk",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "frisian": "faak",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "frisian": "letter",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "frisian": "oant",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "frisian": "myl",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "frisian": "rivier",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "frisian": "auto",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "frisian": "fuotten",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "frisian": "soarch",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "frisian": "twadde",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "frisian": "genôch",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "frisian": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "frisian": "meisje",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "frisian": "wenstich",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "frisian": "jong",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "frisian": "klear",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "frisian": "boppe",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "frisian": "ea",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "frisian": "read",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "frisian": "list",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "frisian": "lykwols",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "frisian": "fiele",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "frisian": "prate",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "frisian": "fûgel",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "frisian": "gau",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "frisian": "lichem",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "frisian": "hûn",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "frisian": "famylje",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "frisian": "direkt",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "frisian": "pose",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "frisian": "ferlitte",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "frisian": "liet",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "frisian": "mjitte",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "frisian": "doar",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "frisian": "produkt",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "frisian": "swart",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "frisian": "koart",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "frisian": "numeral",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "frisian": "klasse",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "frisian": "wyn",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "frisian": "fraach",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "frisian": "barre",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "frisian": "kompleet",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "frisian": "skip",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "frisian": "krite",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "frisian": "heal",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "frisian": "rots",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "frisian": "oarder",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "frisian": "fjoer",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "frisian": "Súd",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "frisian": "probleem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "frisian": "stik",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "frisian": "ferteld",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "frisian": "witte",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "frisian": "pas",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "frisian": "sûnt",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "frisian": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "frisian": "hiel",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "frisian": "kening",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "frisian": "strjitte",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "frisian": "inch",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "frisian": "fermannichfâldigje",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "frisian": "neat",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "frisian": "ferrin",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "frisian": "bliuwe",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "frisian": "tsjil",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "frisian": "fol",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "frisian": "krêft",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "frisian": "blau",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "frisian": "objekt",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "frisian": "beslute",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "frisian": "oerflak",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "frisian": "djip",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "frisian": "moanne",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "frisian": "eilân",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "frisian": "foet",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "frisian": "systeem",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "frisian": "drok",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "frisian": "toets",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "frisian": "opnimme",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "frisian": "boat",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "frisian": "gewoan",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "frisian": "goud",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "frisian": "mooglik",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "frisian": "plane",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "frisian": "plak",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "frisian": "droech",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "frisian": "wûnder",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "frisian": "laitsje",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "frisian": "tûzen",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "frisian": "lyn",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "frisian": "draafde",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "frisian": "kontrôle",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "frisian": "wedstriid",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "frisian": "foarm",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "frisian": "definiearje",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "frisian": "hyt",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "frisian": "misse",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "frisian": "brocht",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "frisian": "hjitte",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "frisian": "snie",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "frisian": "bân",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "frisian": "bringe",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "frisian": "ja",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "frisian": "fier",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "frisian": "folje",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "frisian": "east",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "frisian": "fervje",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "frisian": "taal",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "frisian": "ûnder",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "frisian": "ienheid",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "frisian": "krêft",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "frisian": "stêd",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "frisian": "moai",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "frisian": "beskaat",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "frisian": "fleane",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "frisian": "falle",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "frisian": "foarsprong",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "frisian": "gûle",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "frisian": "tsjuster",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "frisian": "masine",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "frisian": "noat",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "frisian": "wachtsje",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "frisian": "plan",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "frisian": "stal",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "frisian": "stjer",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "frisian": "doaze",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "frisian": "haadwurd",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "frisian": "fjild",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "frisian": "rêst",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "frisian": "korrekt",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "frisian": "steat",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "frisian": "pûn",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "frisian": "klear",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "frisian": "skientme",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "frisian": "ride",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "frisian": "stie",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "frisian": "befetsje",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "frisian": "front",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "frisian": "ûnderwize",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "frisian": "wike",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "frisian": "lêste",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "frisian": "joech",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "frisian": "grien",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "frisian": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "frisian": "gau",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "frisian": "ûntwikkelje",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "frisian": "oseaan",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "frisian": "waarm",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "frisian": "frij",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "frisian": "minút",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "frisian": "sterk",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "frisian": "spesjaal",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "frisian": "geast",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "frisian": "efter",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "frisian": "opklearje",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "frisian": "sturt",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "frisian": "produsearje",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "frisian": "feit",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "frisian": "rûmte",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "frisian": "heard",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "frisian": "bêst",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "frisian": "oere",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "frisian": "better",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "frisian": "wier",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "frisian": "tidens",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "frisian": "hûndert",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "frisian": "fiif",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "frisian": "remember",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "frisian": "stap",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "frisian": "betiid",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "frisian": "hâlde",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "frisian": "west",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "frisian": "grûn",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "frisian": "rinte",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "frisian": "berikke",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "frisian": "fluch",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "frisian": "tiidwurd",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "frisian": "sjonge",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "frisian": "Harkje",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "frisian": "seis",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "frisian": "tafel",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "frisian": "reizgje",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "frisian": "minder",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "frisian": "moarntiid",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "frisian": "tsien",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "frisian": "ienfâldich",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "frisian": "ferskate",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "frisian": "lûd",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "frisian": "nei",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "frisian": "oarloch",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "frisian": "lizze",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "frisian": "tsjin",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "frisian": "patroan",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "frisian": "stadich",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "frisian": "sintrum",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "frisian": "leafde",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "frisian": "persoan",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "frisian": "jild",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "frisian": "tsjinje",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "frisian": "skine",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "frisian": "wei",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "frisian": "map",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "frisian": "rein",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "frisian": "regel",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "frisian": "bestjoere",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "frisian": "lûke",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "frisian": "kâld",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "frisian": "notice",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "frisian": "lûd",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "frisian": "enerzjy",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "frisian": "jacht",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "frisian": "wierskynlik",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "frisian": "bêd",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "frisian": "broer",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "frisian": "aai",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "frisian": "rit",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "frisian": "sel",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "frisian": "leauwe",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "frisian": "faaks",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "frisian": "pick",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "frisian": "hommels",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "frisian": "telle",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "frisian": "fjouwerkant",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "frisian": "reden",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "frisian": "lingte",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "frisian": "fertsjintwurdigje",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "frisian": "keunst",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "frisian": "ûnderwerp",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "frisian": "regio",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "frisian": "grutte",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "frisian": "ôfwikselje",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "frisian": "settle",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "frisian": "sprekke",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "frisian": "gewicht",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "frisian": "algemien",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "frisian": "iis",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "frisian": "matearje",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "frisian": "sirkel",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "frisian": "pear",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "frisian": "include",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "frisian": "ferdiele",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "frisian": "wurdlid",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "frisian": "fiele",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "frisian": "grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "frisian": "bal",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "frisian": "noch",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "frisian": "weach",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "frisian": "falle",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "frisian": "hert",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "frisian": "bin",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "frisian": "oanwêzich",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "frisian": "swier",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "frisian": "dûnsje",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "frisian": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "frisian": "posysje",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "frisian": "earm",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "frisian": "wiid",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "frisian": "sile",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "frisian": "materiaal",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "frisian": "fraksje",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "frisian": "wâld",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "frisian": "sitte",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "frisian": "ras",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "frisian": "finster",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "frisian": "winkel",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "frisian": "simmer",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "frisian": "trein",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "frisian": "sliep",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "frisian": "bewize",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "frisian": "lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "frisian": "skonk",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "frisian": "oefenje",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "frisian": "muorre",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "frisian": "fange",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "frisian": "mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "frisian": "winsk",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "frisian": "himel",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "frisian": "board",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "frisian": "freugde",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "frisian": "winter",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "frisian": "Sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "frisian": "skreaun",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "frisian": "wyld",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "frisian": "ynstrumint",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "frisian": "hâlden",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "frisian": "glês",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "frisian": "gers",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "frisian": "ko",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "frisian": "taak",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "frisian": "edge",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "frisian": "teken",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "frisian": "besite",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "frisian": "ferline",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "frisian": "sêft",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "frisian": "wille",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "frisian": "helder",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "frisian": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "frisian": "Wetter",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "frisian": "moanne",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "frisian": "miljoen",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "frisian": "bear",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "frisian": "ein",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "frisian": "lokkich",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "frisian": "hope",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "frisian": "blom",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "frisian": "bekleden",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "frisian": "frjemd",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "frisian": "gone",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "frisian": "handel",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "frisian": "melody",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "frisian": "reis",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "frisian": "kantoar",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "frisian": "ûntfange",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "frisian": "rigel",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "frisian": "mûle",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "frisian": "eksakt",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "frisian": "symboal",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "frisian": "stjerre",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "frisian": "minst",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "frisian": "lijen",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "frisian": "roppe",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "frisian": "útsein",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "frisian": "skreau",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "frisian": "sied",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "frisian": "toan",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "frisian": "join",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "frisian": "suggest",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "frisian": "skjin",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "frisian": "brekke",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "frisian": "dame",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "frisian": "hiem",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "frisian": "opstean",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "frisian": "min",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "frisian": "blaze",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "frisian": "oalje",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "frisian": "bloed",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "frisian": "oanreitsje",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "frisian": "groeide",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "frisian": "sint",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "frisian": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "frisian": "ploech",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "frisian": "wire",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "frisian": "kosten",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "frisian": "ferlern",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "frisian": "brún",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "frisian": "drage",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "frisian": "tún",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "frisian": "lyk",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "frisian": "ferstjoerd",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "frisian": "kieze",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "frisian": "foel",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "frisian": "passe",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "frisian": "streame",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "frisian": "earlik",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "frisian": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "frisian": "sammelje",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "frisian": "rêde",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "frisian": "Kontrolearje",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "frisian": "desimaal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "frisian": "ear",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "frisian": "oars",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "frisian": "frij",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "frisian": "bruts",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "frisian": "rjochtsaak",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "frisian": "midden",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "frisian": "fermoardzje",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "frisian": "soan",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "frisian": "mar",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "frisian": "momint",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "frisian": "skaal",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "frisian": "lûd",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "frisian": "maitiid",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "frisian": "observearjen",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "frisian": "bern",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "frisian": "rjocht",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "frisian": "consonant",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "frisian": "naasje",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "frisian": "wurdboek",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "frisian": "molke",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "frisian": "faasje",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "frisian": "metoade",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "frisian": "orgaan",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "frisian": "betelje",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "frisian": "leeftyd",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "frisian": "ôfdieling",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "frisian": "jurk",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "frisian": "wolk",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "frisian": "ferrassing",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "frisian": "stil",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "frisian": "stien",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "frisian": "tiny",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "frisian": "klim",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "frisian": "koel",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "frisian": "ûntwerp",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "frisian": "earm",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "frisian": "protte",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "frisian": "eksperimint",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "frisian": "boaiem",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "frisian": "kaai",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "frisian": "izer",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "frisian": "inkel",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "frisian": "stôk",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "frisian": "flet",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "frisian": "tweintich",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "frisian": "fel",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "frisian": "laitsje",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "frisian": "crease",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "frisian": "gat",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "frisian": "springe",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "frisian": "poppe",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "frisian": "acht",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "frisian": "doarp",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "frisian": "moetsje",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "frisian": "woartel",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "frisian": "keapje",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "frisian": "opslach",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "frisian": "oplosse",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "frisian": "metaal",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "frisian": "of",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "frisian": "triuwe",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "frisian": "sân",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "frisian": "paragraaf",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "frisian": "tredde",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "frisian": "sille",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "frisian": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "frisian": "hier",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "frisian": "beskriuwe",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "frisian": "kok",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "frisian": "flier",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "frisian": "itsij",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "frisian": "resultaat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "frisian": "burn",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "frisian": "heuvel",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "frisian": "feilich",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "frisian": "kat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "frisian": "ieu",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "frisian": "beskôgje",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "frisian": "type",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "frisian": "wet",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "frisian": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "frisian": "kust",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "frisian": "kopy",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "frisian": "phrase",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "frisian": "stil",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "frisian": "grut",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "frisian": "sân",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "frisian": "ierde",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "frisian": "roll",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "frisian": "temperatuer",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "frisian": "finger",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "frisian": "yndustry",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "frisian": "wearde",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "frisian": "fjochtsje",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "frisian": "lizze",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "frisian": "slaan",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "frisian": "excite",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "frisian": "natuerlik",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "frisian": "fisy",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "frisian": "sin",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "frisian": "haadstêd",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "frisian": "sil net",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "frisian": "stoel",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "frisian": "gefaar",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "frisian": "fruit",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "frisian": "ryk",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "frisian": "dik",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "frisian": "soldaat",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "frisian": "proses",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "frisian": "operearje",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "frisian": "praktyk",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "frisian": "skiede",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "frisian": "dreech",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "frisian": "dokter",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "frisian": "asjebleaft",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "frisian": "beskermje",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "frisian": "middei",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "frisian": "crop",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "frisian": "modern",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "frisian": "elemint",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "frisian": "slaan",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "frisian": "studint",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "frisian": "hoeke",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "frisian": "feest",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "frisian": "leverje",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "frisian": "waans",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "frisian": "locate",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "frisian": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "frisian": "personaazje",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "frisian": "ynsekt",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "frisian": "fongen",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "frisian": "perioade",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "frisian": "oanjaan",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "frisian": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "frisian": "spriek",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "frisian": "atoom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "frisian": "minske",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "frisian": "skiednis",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "frisian": "effekt",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "frisian": "elektrysk",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "frisian": "ferwachtsje",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "frisian": "bonke",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "frisian": "rail",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "frisian": "yntinke",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "frisian": "foarsjen",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "frisian": "oerienkomme",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "frisian": "dus",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "frisian": "sêfte",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "frisian": "frou",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "frisian": "kaptein",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "frisian": "riede",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "frisian": "needsaaklik",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "frisian": "skerp",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "frisian": "wjuk",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "frisian": "meitsje",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "frisian": "buorman",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "frisian": "waskje",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "frisian": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "frisian": "leaver",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "frisian": "kliber",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "frisian": "nôt",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "frisian": "ferlykje",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "frisian": "gedicht",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "frisian": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "frisian": "Bel",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "frisian": "ôfhinklik",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "frisian": "fleis",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "frisian": "rub",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "frisian": "tube",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "frisian": "ferneamd",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "frisian": "dollar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "frisian": "stream",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "frisian": "bangens",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "frisian": "eagen",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "frisian": "tin",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "frisian": "trijehoek",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "frisian": "planeet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "frisian": "hurry",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "frisian": "haad",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "frisian": "koloanje",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "frisian": "klok",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "frisian": "myn",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "frisian": "bine",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "frisian": "yngean",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "frisian": "majoar",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "frisian": "farsk",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "frisian": "sykje",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "frisian": "stjoere",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "frisian": "giel",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "frisian": "gun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "frisian": "talitte",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "frisian": "ôfdrukke",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "frisian": "dea",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "frisian": "plak",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "frisian": "woastyn",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "frisian": "kostúm",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "frisian": "aktueel",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "frisian": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "frisian": "roas",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "frisian": "oankomme",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "frisian": "master",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "frisian": "spoar",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "frisian": "âlder",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "frisian": "wâl",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "frisian": "ferdieling",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "frisian": "fel",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "frisian": "stof",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "frisian": "geunst",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "frisian": "ferbine",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "frisian": "peal",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "frisian": "trochbringe",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "frisian": "akkoard",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "frisian": "fet",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "frisian": "bliid",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "frisian": "oarspronklik",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "frisian": "diele",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "frisian": "stasjon",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "frisian": "heit",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "frisian": "bôle",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "frisian": "kosten",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "frisian": "proper",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "frisian": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "frisian": "oanbod",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "frisian": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "frisian": "slaaf",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "frisian": "duck",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "frisian": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "frisian": "merk",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "frisian": "graad",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "frisian": "populate",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "frisian": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "frisian": "dear",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "frisian": "fijân",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "frisian": "antwurdzje",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "frisian": "drinke",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "frisian": "foarkomme",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "frisian": "stypje",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "frisian": "spraak",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "frisian": "natuer",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "frisian": "berik",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "frisian": "steam",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "frisian": "moasje",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "frisian": "paad",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "frisian": "floeistof",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "frisian": "lochboek",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "frisian": "betsjutte",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "frisian": "quotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "frisian": "tosken",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "frisian": "shell",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "frisian": "nekke",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "frisian": "soerstof",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "frisian": "sûker",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "frisian": "dea",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "frisian": "skoander",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "frisian": "feardigens",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "frisian": "froulju",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "frisian": "seizoen",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "frisian": "oplossing",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "frisian": "magneet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "frisian": "sulver",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "frisian": "tankje",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "frisian": "tûke",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "frisian": "wedstriid",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "frisian": "efterheaksel",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "frisian": "foaral",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "frisian": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "frisian": "bang",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "frisian": "grutte",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "frisian": "suster",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "frisian": "stiel",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "frisian": "diskusjearje",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "frisian": "foarút",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "frisian": "similar",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "frisian": "guide",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "frisian": "ûnderfining",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "frisian": "skoare",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "frisian": "appel",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "frisian": "kocht",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "frisian": "led",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "frisian": "fjild",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "frisian": "jas",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "frisian": "mis",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "frisian": "Kaart",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "frisian": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "frisian": "tou",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "frisian": "slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "frisian": "winne",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "frisian": "dream",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "frisian": "jûn",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "frisian": "betingst",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "frisian": "feed",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "frisian": "helpmiddel",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "frisian": "totaal",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "frisian": "basic",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "frisian": "rûke",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "frisian": "delte",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "frisian": "noch",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "frisian": "dûbel",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "frisian": "sit",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "frisian": "trochgean",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "frisian": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "frisian": "chart",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "frisian": "hoed",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "frisian": "ferkeapje",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "frisian": "sukses",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "frisian": "bedriuw",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "frisian": "subtract",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "frisian": "barren",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "frisian": "beskaat",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "frisian": "oerienkomst",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "frisian": "swimme",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "frisian": "term",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "frisian": "tsjinoer",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "frisian": "frou",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "frisian": "shoe",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "frisian": "skouder",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "frisian": "spread",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "frisian": "arrange",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "frisian": "kamp",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "frisian": "útfine",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "frisian": "katoen",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "frisian": "berne",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "frisian": "bepale",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "frisian": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "frisian": "njoggen",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "frisian": "frachtauto",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "frisian": "lûd",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "frisian": "peil",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "frisian": "kâns",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "frisian": "gather",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "frisian": "winkel",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "frisian": "stretch",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "frisian": "goaie",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "frisian": "glans",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "frisian": "besit",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "frisian": "pylder",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "frisian": "molecule",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "frisian": "útkieze",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "frisian": "ferkeard",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "frisian": "griis",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "frisian": "repeat",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "frisian": "fereaskje",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "frisian": "breed",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "frisian": "tariede",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "frisian": "sâlt",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "frisian": "noas",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "frisian": "meartal",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "frisian": "lilkens",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "frisian": "eask",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "frisian": "kontinint",
+        "english": "continent"
+    }
+]

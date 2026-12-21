@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "armenian": "ինչպես",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "armenian": "ես",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "armenian": "նրա",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "armenian": "որ",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "armenian": "նա",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "armenian": "էր",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "armenian": "համար",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "armenian": "– ին",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "armenian": "են",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "armenian": "հետ",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "armenian": "նրանք",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "armenian": "լինել",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "armenian": "ի",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "armenian": "մեկ",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "armenian": "ունենալ",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "armenian": "այս",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "armenian": "– ից",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "armenian": "ի",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "armenian": "տաք",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "armenian": "բառ",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "armenian": "բայց",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "armenian": "ինչ",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "armenian": "մի քանի",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "armenian": "է",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "armenian": "այն",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "armenian": "դուք",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "armenian": "կամ",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "armenian": "էր",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "armenian": "The",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "armenian": "եւ",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "armenian": "մինչեւ",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "armenian": "իսկ",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "armenian": "ա",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "armenian": "– ին",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "armenian": "մենք",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "armenian": "կարող",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "armenian": "դուրս",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "armenian": "այլ",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "armenian": "են",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "armenian": "որը",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "armenian": "անել",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "armenian": "իրենց",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "armenian": "ժամանակ",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "armenian": "եթե",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "armenian": "կամք",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "armenian": "ինչպես",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "armenian": "ասել",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "armenian": "է",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "armenian": "յուրաքանչյուր",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "armenian": "ասել",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "armenian": "մենք",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "armenian": "շարք",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "armenian": "երեք",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "armenian": "ուզում",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "armenian": "օդի",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "armenian": "լավ",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "armenian": "նույնպես",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "armenian": "խաղալ",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "armenian": "փոքր",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "armenian": "վերջ",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "armenian": "ի",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "armenian": "տուն",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "armenian": "կարդալ",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "armenian": "ձեռք",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "armenian": "նավահանգիստ",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "armenian": "մեծ",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "armenian": "տառ առ տառ ասել",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "armenian": "ավելացնել",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "armenian": "նույնիսկ",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "armenian": "երկիր",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "armenian": "այստեղ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "armenian": "պետք է",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "armenian": "մեծ",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "armenian": "բարձր",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "armenian": "այդպիսի",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "armenian": "հետեւել",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "armenian": "գործ",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "armenian": "ինչու",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "armenian": "խնդրել",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "armenian": "տղամարդիկ",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "armenian": "փոփոխություն",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "armenian": "գնաց",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "armenian": "լույս",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "armenian": "բարի",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "armenian": "դուրս",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "armenian": "անհրաժեշտ",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "armenian": "տուն",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "armenian": "նկար",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "armenian": "փորձել",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "armenian": "մեզ",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "armenian": "կրկին",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "armenian": "կենդանի",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "armenian": "կետ",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "armenian": "մայր",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "armenian": "աշխարհ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "armenian": "մոտ",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "armenian": "կառուցել",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "armenian": "ինքնուրույն",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "armenian": "երկիր",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "armenian": "հայր",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "armenian": "ցանկացած",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "armenian": "նոր",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "armenian": "աշխատանք",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "armenian": "մաս",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "armenian": "վերցնել",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "armenian": "ստանալ",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "armenian": "տեղ",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "armenian": "է",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "armenian": "ապրել",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "armenian": "որտեղ",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "armenian": "երբ",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "armenian": "Վերադառնալ",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "armenian": "քիչ բան",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "armenian": "միայն",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "armenian": "կլոր",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "armenian": "մարդ",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "armenian": "տարի",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "armenian": "եկել",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "armenian": "շոու",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "armenian": "ամեն",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "armenian": "լավ",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "armenian": "ինձ",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "armenian": "տալ",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "armenian": "մեր",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "armenian": "տակ",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "armenian": "անունը",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "armenian": "շատ",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "armenian": "միջոցով",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "armenian": "պարզապես",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "armenian": "ձեւը",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "armenian": "նախադասություն",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "armenian": "մեծ",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "armenian": "մտածել",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "armenian": "ասել",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "armenian": "օգնություն",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "armenian": "ցածր",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "armenian": "գիծ",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "armenian": "տարբերվել",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "armenian": "հերթը",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "armenian": "պատճառը",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "armenian": "շատ",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "armenian": "նշանակում",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "armenian": "մինչեւ",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "armenian": "քայլ",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "armenian": "իրավունք",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "armenian": "տղա",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "armenian": "հին",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "armenian": "էլ",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "armenian": "նույն",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "armenian": "նա",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "armenian": "ամբողջ",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "armenian": "կան",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "armenian": "երբ",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "armenian": "մինչեւ",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "armenian": "օգտագործումը",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "armenian": "ձեր",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "armenian": "ճանապարհ",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "armenian": "մոտ",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "armenian": "շատ",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "armenian": "ապա",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "armenian": "նրանց",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "armenian": "գրել",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "armenian": "որ",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "armenian": "նման",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "armenian": "այնքան",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "armenian": "այդ",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "armenian": "նրան",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "armenian": "դեռ",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "armenian": "անել",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "armenian": "բան",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "armenian": "տեսնել",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "armenian": "նրան",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "armenian": "երկու",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "armenian": "ունի",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "armenian": "նայել",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "armenian": "ավելի շատ",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "armenian": "օր",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "armenian": "կարող",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "armenian": "գնալ",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "armenian": "գալ",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "armenian": "արել",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "armenian": "թիվը",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "armenian": "հնչել",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "armenian": "ոչ",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "armenian": "մեծ մասը",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "armenian": "մարդ",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "armenian": "իմ",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "armenian": "է",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "armenian": "իմանալ",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "armenian": "ջուր",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "armenian": "քան",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "armenian": "կոչ",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "armenian": "առաջին",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "armenian": "ով",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "armenian": "կարող",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "armenian": "ներքեւ",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "armenian": "կողմը",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "armenian": "եղել",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "armenian": "այժմ",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "armenian": "գտնել",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "armenian": "ղեկավար",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "armenian": "կանգնել",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "armenian": "սեփական",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "armenian": "էջ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "armenian": "պետք",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "armenian": "երկիր",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "armenian": "հայտնաբերել",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "armenian": "պատասխան",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "armenian": "դպրոց",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "armenian": "աճել",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "armenian": "սովորել",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "armenian": "դեռ",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "armenian": "սովորել",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "armenian": "գործարան",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "armenian": "կազմ",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "armenian": "սնունդ",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "armenian": "արեւ",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "armenian": "չորս",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "armenian": "միջեւ",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "armenian": "պետական",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "armenian": "պահել",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "armenian": "աչքի",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "armenian": "երբեք",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "armenian": "անցյալ",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "armenian": "թող",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "armenian": "միտք",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "armenian": "քաղաք",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "armenian": "ծառ",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "armenian": "անցնել",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "armenian": "ֆերմա",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "armenian": "դժվար",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "armenian": "սկիզբ",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "armenian": "զորություն",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "armenian": "պատմություն",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "armenian": "սղոց",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "armenian": "հեռու",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "armenian": "ծով",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "armenian": "նկարել",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "armenian": "Ձախ",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "armenian": "ուշ",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "armenian": "վազում",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "armenian": "չեն",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "armenian": "իսկ",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "armenian": "մամուլ",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "armenian": "մոտիկ",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "armenian": "գիշեր",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "armenian": "իրական",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "armenian": "կյանք",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "armenian": "քիչ",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "armenian": "հյուսիս",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "armenian": "Հյուրատետր",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "armenian": "կրել",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "armenian": "էր",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "armenian": "գիտություն",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "armenian": "ուտել",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "armenian": "սենյակ",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "armenian": "ընկեր",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "armenian": "սկսվեց",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "armenian": "գաղափար",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "armenian": "ձուկ",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "armenian": "լեռնային",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "armenian": "կանգ առնել",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "armenian": "անգամ",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "armenian": "բազա",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "armenian": "լսել",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "armenian": "ձի",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "armenian": "կտրել",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "armenian": "վստահ",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "armenian": "դիտել",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "armenian": "գույն",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "armenian": "դեմքը",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "armenian": "փայտ",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "armenian": "հիմնական",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "armenian": "բաց",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "armenian": "կարծես",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "armenian": "միասին",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "armenian": "հաջորդ",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "armenian": "ճերմակ",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "armenian": "երեխաներ",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "armenian": "սկսել",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "armenian": "ստացել",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "armenian": "քայլել",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "armenian": "օրինակ",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "armenian": "հանգիստ",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "armenian": "թուղթ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "armenian": "խումբ",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "armenian": "միշտ",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "armenian": "երաժշտություն",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "armenian": "այն",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "armenian": "երկուսն էլ",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "armenian": "նշան",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "armenian": "հաճախ",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "armenian": "նամակ",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "armenian": "մինչեւ",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "armenian": "մղոն",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "armenian": "գետ",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "armenian": "ավտոմեքենա",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "armenian": "ոտքերը",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "armenian": "խնամք",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "armenian": "երկրորդ",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "armenian": "բավական",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "armenian": "պարզ",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "armenian": "աղջիկ",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "armenian": "սովորական",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "armenian": "երիտասարդ",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "armenian": "պատրաստ",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "armenian": "վեր",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "armenian": "որ",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "armenian": "կարմիր",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "armenian": "ցուցակ",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "armenian": "սակայն",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "armenian": "զգալ",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "armenian": "խոսել",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "armenian": "թռչուն",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "armenian": "շուտով",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "armenian": "մարմին",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "armenian": "շուն",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "armenian": "ընտանիք",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "armenian": "ուղղակի",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "armenian": "ստեղծում",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "armenian": "լքել",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "armenian": "երգ",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "armenian": "չափել",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "armenian": "դուռը",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "armenian": "արդյունք",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "armenian": "Սեւ",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "armenian": "կարճ",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "armenian": "թվական",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "armenian": "դաս",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "armenian": "քամի",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "armenian": "հարց",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "armenian": "պատահել",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "armenian": "ամբողջական",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "armenian": "նավ",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "armenian": "շրջան",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "armenian": "կես",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "armenian": "ժայռ",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "armenian": "կարգը",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "armenian": "կրակ",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "armenian": "հարավ",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "armenian": "խնդիր",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "armenian": "կտոր",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "armenian": "ասել",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "armenian": "գիտեր,",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "armenian": "անցնել",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "armenian": "հետո",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "armenian": "Վերեւ",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "armenian": "ամբողջություն",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "armenian": "թագավորը",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "armenian": "փողոց",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "armenian": "դյույմ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "armenian": "բազմապատկել",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "armenian": "ոչինչ",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "armenian": "դասընթաց",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "armenian": "մնալ",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "armenian": "անիվ",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "armenian": "լրիվ",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "armenian": "ուժ",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "armenian": "կապույտ",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "armenian": "օբյեկտ",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "armenian": "որոշել",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "armenian": "մակերեւույթ",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "armenian": "խոր",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "armenian": "լուսին",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "armenian": "կղզի",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "armenian": "ոտքով",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "armenian": "համակարգ",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "armenian": "զբաղված",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "armenian": "փորձարկում",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "armenian": "գրառումը",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "armenian": "նավակ",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "armenian": "ընդհանուր",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "armenian": "ոսկի",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "armenian": "հնարավոր",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "armenian": "ինքնաթիռ",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "armenian": "նույնիսկ",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "armenian": "չոր",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "armenian": "զարմանում",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "armenian": "ծիծաղել",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "armenian": "հազար",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "armenian": "առաջ",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "armenian": "վազում",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "armenian": "ստուգում",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "armenian": "խաղ",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "armenian": "ձեւը",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "armenian": "հավասարեցնել",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "armenian": "տաք",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "armenian": "վրիպել",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "armenian": "բերեց",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "armenian": "շոգ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "armenian": "ձյուն",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "armenian": "անվադող",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "armenian": "բերել",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "armenian": "այո",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "armenian": "հեռավոր",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "armenian": "լրացնել",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "armenian": "արեւելք",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "armenian": "նկարել",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "armenian": "լեզու",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "armenian": "մեջ",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "armenian": "միավոր",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "armenian": "իշխանություն",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "armenian": "քաղաքի",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "armenian": "տուգանք",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "armenian": "որոշակի",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "armenian": "թռչել",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "armenian": "անկում",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "armenian": "հանգեցնել",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "armenian": "լաց",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "armenian": "մութ",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "armenian": "մեքենա",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "armenian": "նշում",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "armenian": "սպասել",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "armenian": "պլան",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "armenian": "գործիչ",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "armenian": "աստղ",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "armenian": "տուփ",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "armenian": "noun",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "armenian": "դաշտ",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "armenian": "մնացածը",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "armenian": "ճիշտ",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "armenian": "կարող",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "armenian": "ֆունտ",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "armenian": "կատարած",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "armenian": "գեղեցկություն",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "armenian": "Տեղերի",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "armenian": "կանգնած",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "armenian": "պարունակել",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "armenian": "ճակատ",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "armenian": "սովորեցնել",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "armenian": "շաբաթ",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "armenian": "եզրափակիչ",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "armenian": "տվեց",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "armenian": "կանաչ",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "armenian": "ախ",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "armenian": "արագ",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "armenian": "զարգանալ",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "armenian": "օվկիանոս",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "armenian": "ջերմ",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "armenian": "ազատ",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "armenian": "րոպե",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "armenian": "ուժեղ",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "armenian": "հատուկ",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "armenian": "միտքը",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "armenian": "ետեւում",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "armenian": "պարզ",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "armenian": "պոչ",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "armenian": "արտադրել",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "armenian": "փաստ",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "armenian": "տարածք",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "armenian": "լսել",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "armenian": "լավագույն",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "armenian": "ժամ",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "armenian": "ավելի լավ",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "armenian": "ճիշտ",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "armenian": "ընթացքում",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "armenian": "հարյուր",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "armenian": "հինգ",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "armenian": "հիշում",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "armenian": "քայլ",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "armenian": "վաղ",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "armenian": "պահել",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "armenian": "արեւմուտք",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "armenian": "հիմք",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "armenian": "հետաքրքրություն",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "armenian": "հասնել",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "armenian": "արագ",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "armenian": "բայ",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "armenian": "երգեցողություն",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "armenian": "լսել",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "armenian": "վեց",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "armenian": "սեղան",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "armenian": "ճանապարհորդություն",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "armenian": "ավելի քիչ",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "armenian": "առավոտ",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "armenian": "տասը",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "armenian": "պարզ",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "armenian": "մի քանի",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "armenian": "ձայնավոր",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "armenian": "դեպի",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "armenian": "պատերազմ",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "armenian": "դնել",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "armenian": "դեմ",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "armenian": "օրինակ",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "armenian": "դանդաղ",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "armenian": "կենտրոն",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "armenian": "ոչ",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "armenian": "մարդ",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "armenian": "գումար",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "armenian": "ծառայել",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "armenian": "հայտնվել",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "armenian": "ճանապարհային",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "armenian": "քարտեզ",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "armenian": "անձրեւ",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "armenian": "կանոն",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "armenian": "կառավարել",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "armenian": "քաշեք",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "armenian": "ցուրտ",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "armenian": "ծանուցում",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "armenian": "ձայն",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "armenian": "էներգիա",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "armenian": "որս",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "armenian": "հավանական",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "armenian": "մահճակալ",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "armenian": "եղբայր",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "armenian": "ձու",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "armenian": "զբոսանք",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "armenian": "բջջային",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "armenian": "հավատալ",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "armenian": "գուցե",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "armenian": "ընտրել",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "armenian": "հանկարծակի",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "armenian": "հաշվել",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "armenian": "հրապարակ",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "armenian": "պատճառ",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "armenian": "երկարություն",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "armenian": "ներկայացնել",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "armenian": "արվեստ",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "armenian": "ենթակա",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "armenian": "մարզ",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "armenian": "չափը",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "armenian": "տարբերվել",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "armenian": "լուծել",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "armenian": "խոսել",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "armenian": "քաշը",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "armenian": "գլխավոր",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "armenian": "սառույց",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "armenian": "անկախ նրանից, թե",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "armenian": "շրջան",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "armenian": "զույգ",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "armenian": "ներառում են",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "armenian": "բաժանել",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "armenian": "վանկ",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "armenian": "զգացի,",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "armenian": "մեծ",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "armenian": "գնդակ",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "armenian": "դեռ",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "armenian": "ալիք",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "armenian": "թողնել",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "armenian": "սիրտ",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "armenian": "Թեմա.",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "armenian": "ներկա",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "armenian": "ծանր",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "armenian": "պարի",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "armenian": "շարժիչ",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "armenian": "դիրքորոշումը",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "armenian": "arm",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "armenian": "լայն",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "armenian": "վարել",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "armenian": "նյութական",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "armenian": "կոտորակ",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "armenian": "անտառ",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "armenian": "նստել",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "armenian": "մրցավազք",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "armenian": "պատուհան",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "armenian": "խանութ",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "armenian": "ամառ",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "armenian": "գնացք",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "armenian": "Երազ",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "armenian": "ապացուցել",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "armenian": "մենակ",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "armenian": "ոտք",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "armenian": "վարժություն",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "armenian": "պատ",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "armenian": "բռնել",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "armenian": "լեռ",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "armenian": "մաղթում",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "armenian": "երկինք",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "armenian": "խորհուրդ",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "armenian": "ուրախություն",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "armenian": "ձմեռ",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "armenian": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "armenian": "գրավոր",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "armenian": "վայրի",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "armenian": "գործիք",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "armenian": "պահել",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "armenian": "ապակի",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "armenian": "խոտ",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "armenian": "կով",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "armenian": "աշխատանք",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "armenian": "եզրին",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "armenian": "նշանը",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "armenian": "մուտքը",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "armenian": "անցյալը",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "armenian": "փափուկ",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "armenian": "զվարճանք",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "armenian": "պայծառ",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "armenian": "գազ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "armenian": "եղանակ",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "armenian": "ամիս",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "armenian": "միլիոն",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "armenian": "կրել",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "armenian": "Սալոնի",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "armenian": "ուրախ",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "armenian": "հուսով",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "armenian": "ծաղիկ",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "armenian": "հագցնել",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "armenian": "տարօրինակ",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "armenian": "գնացել",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "armenian": "առեւտրի",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "armenian": "մեղեդին",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "armenian": "ուղեւորություն",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "armenian": "գրասենյակ",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "armenian": "ստանալ",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "armenian": "կարգ",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "armenian": "բերան",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "armenian": "ճիշտ",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "armenian": "խորհրդանիշ",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "armenian": "մեռնել",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "armenian": "նվազագույնը",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "armenian": "trouble",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "armenian": "բղավել",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "armenian": "բացառությամբ",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "armenian": "գրել",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "armenian": "սերմ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "armenian": "տոնուս",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "armenian": "միանալ",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "armenian": "առաջարկում",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "armenian": "մաքուր",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "armenian": "կոտրել",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "armenian": "տիկին",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "armenian": "բակ",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "armenian": "բարձրացում",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "armenian": "վատ",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "armenian": "հարված",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "armenian": "ձեթ",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "armenian": "արյուն",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "armenian": "դիպչել",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "armenian": "աճել",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "armenian": "ցենտ",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "armenian": "խառնել",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "armenian": "թիմ",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "armenian": "մետաղալար",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "armenian": "ծախսերը",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "armenian": "կորցրել",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "armenian": "դարչնագույն",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "armenian": "հագնել",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "armenian": "այգի",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "armenian": "հավասար",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "armenian": "ուղարկել",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "armenian": "ընտրել",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "armenian": "ընկել",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "armenian": "տեղավորել",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "armenian": "հոսքը",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "armenian": "արդար",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "armenian": "բանկ",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "armenian": "հավաքել",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "armenian": "պահել",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "armenian": "Վերահսկիչ",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "armenian": "տասնորդական",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "armenian": "ականջ",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "armenian": "ուրիշ",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "armenian": "բավականին",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "armenian": "խախտել",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "armenian": "գործ",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "armenian": "միջին",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "armenian": "սպանել",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "armenian": "որդի",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "armenian": "լիճ",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "armenian": "պահ",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "armenian": "մասշտաբ",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "armenian": "բարձրաձայն",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "armenian": "գարուն",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "armenian": "պահպանել",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "armenian": "երեխա",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "armenian": "ուղիղ",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "armenian": "համահունչ",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "armenian": "ազգ",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "armenian": "բառարան",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "armenian": "կաթ",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "armenian": "արագություն",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "armenian": "մեթոդ",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "armenian": "մարմին",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "armenian": "վճարել",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "armenian": "դարաշրջան",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "armenian": "բաժին",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "armenian": "զգեստ",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "armenian": "ամպ",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "armenian": "զարմանք",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "armenian": "հանգիստ",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "armenian": "քար",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "armenian": "փոքրիկ",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "armenian": "բարձրանալ",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "armenian": "զով",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "armenian": "դիզայն",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "armenian": "աղքատ",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "armenian": "շատ",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "armenian": "փորձ",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "armenian": "հատակ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "armenian": "հիմնական",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "armenian": "երկաթ",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "armenian": "միայնակ",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "armenian": "քարտ",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "armenian": "բնակարան",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "armenian": "քսան",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "armenian": "մաշկի",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "armenian": "ժպիտը",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "armenian": "ծալել",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "armenian": "փոս",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "armenian": "Անցնել,",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "armenian": "երեխա",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "armenian": "ութ",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "armenian": "գյուղ",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "armenian": "հանդիպում",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "armenian": "արմատ",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "armenian": "գնել",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "armenian": "բարձրացնել",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "armenian": "լուծել",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "armenian": "մետաղ",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "armenian": "արդյոք",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "armenian": "հրում",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "armenian": "յոթ",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "armenian": "պարբերություն",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "armenian": "երրորդ",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "armenian": "պետք",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "armenian": "հերոս",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "armenian": "մազերը",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "armenian": "նկարագրել",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "armenian": "խոհարար",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "armenian": "հարկ",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "armenian": "կամ",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "armenian": "արդյունք",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "armenian": "այրել",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "armenian": "բլուր",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "armenian": "ապահով",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "armenian": "կատու",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "armenian": "դար",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "armenian": "համարում",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "armenian": "տիպ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "armenian": "օրենք",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "armenian": "բիտ",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "armenian": "ափ",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "armenian": "օրինակ",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "armenian": "արտահայտություն",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "armenian": "լռակյաց",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "armenian": "բարձրահասակ",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "armenian": "ավազ",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "armenian": "հող",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "armenian": "գլորում",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "armenian": "ջերմաստիճան",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "armenian": "մատ",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "armenian": "արդյունաբերություն",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "armenian": "արժեք",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "armenian": "կռիվ",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "armenian": "սուտ",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "armenian": "ծեծել",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "armenian": "հարուցել",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "armenian": "բնական",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "armenian": "դիտել",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "armenian": "իմաստ",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "armenian": "կապիտալ",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "armenian": "չի",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "armenian": "աթոռ",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "armenian": "վտանգ",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "armenian": "միրգ",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "armenian": "հարուստ",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "armenian": "հաստ",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "armenian": "զինվոր",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "armenian": "ընթացք",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "armenian": "գործել",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "armenian": "պրակտիկա",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "armenian": "առանձին",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "armenian": "դժվար",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "armenian": "բժիշկ",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "armenian": "խնդրում",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "armenian": "պաշտպանել",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "armenian": "կեսօր",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "armenian": "Բուսաբուծություն",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "armenian": "ժամանակակից",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "armenian": "տարր",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "armenian": "հարվածել",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "armenian": "ուսանող",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "armenian": "անկյուն",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "armenian": "կուսակցություն",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "armenian": "մատակարարում",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "armenian": "ում",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "armenian": "տեղադրել",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "armenian": "մատանի",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "armenian": "բնավորությունը",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "armenian": "միջատ",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "armenian": "բռնել",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "armenian": "ժամկետը",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "armenian": "ցույց տալ",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "armenian": "ռադիո",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "armenian": "խոսեց",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "armenian": "ատոմ",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "armenian": "մարդկային",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "armenian": "պատմություն",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "armenian": "ազդեցություն",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "armenian": "էլեկտրական",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "armenian": "ակնկալում",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "armenian": "Ոսկրածուծի",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "armenian": "երկաթուղի",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "armenian": "պատկերացնել",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "armenian": "ապահովել",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "armenian": "համաձայն",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "armenian": "այսպիսով",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "armenian": "մեղմ",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "armenian": "կին",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "armenian": "կապիտան",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "armenian": "ենթադրություն",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "armenian": "անհրաժեշտ",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "armenian": "սուր",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "armenian": "թեւը",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "armenian": "ստեղծել",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "armenian": "հարեւանը",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "armenian": "լվանալը",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "armenian": "խփել",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "armenian": "այլ",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "armenian": "ամբոխ",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "armenian": "եգիպտացորեն",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "armenian": "համեմատել",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "armenian": "բանաստեղծություն",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "armenian": "լարային",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "armenian": "զանգ",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "armenian": "կախված",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "armenian": "միս",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "armenian": "շփում",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "armenian": "խողովակ",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "armenian": "հայտնի",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "armenian": "դոլար",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "armenian": "հոսք",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "armenian": "վախ",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "armenian": "տեսարան",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "armenian": "բարակ",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "armenian": "եռանկյունի",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "armenian": "մոլորակ",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "armenian": "շտապել",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "armenian": "գլխավոր",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "armenian": "գաղութ",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "armenian": "ժամացույց",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "armenian": "իմ",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "armenian": "ոքի",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "armenian": "մտնել",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "armenian": "հիմնական",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "armenian": "թարմ",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "armenian": "որոնում",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "armenian": "ուղարկել",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "armenian": "դեղին",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "armenian": "ատրճանակ",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "armenian": "թույլ տալ",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "armenian": "տպել",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "armenian": "մեռած",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "armenian": "տեղում",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "armenian": "անապատ",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "armenian": "կոստյում",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "armenian": "ընթացիկ",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "armenian": "Վերելակների",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "armenian": "վարդ",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "armenian": "ժամանել",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "armenian": "վարպետ",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "armenian": "շավիղ",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "armenian": "ծնող",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "armenian": "ափը",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "armenian": "բաժին",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "armenian": "թերթ",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "armenian": "նյութ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "armenian": "կողմ",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "armenian": "միացնել",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "armenian": "հաղորդագրություն",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "armenian": "ծախսել",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "armenian": "կապան",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "armenian": "ճարպ",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "armenian": "ուրախ",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "armenian": "օրիգինալ",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "armenian": "բաժնետոմս",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "armenian": "կայան",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "armenian": "հայրիկ",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "armenian": "հաց",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "armenian": "անվճար",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "armenian": "ճիշտ",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "armenian": "բար",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "armenian": "առաջարկ",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "armenian": "հատված",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "armenian": "ստրուկ",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "armenian": "բադ",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "armenian": "ակնթարթ",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "armenian": "շուկա",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "armenian": "աստիճան",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "armenian": "բնակեցնել",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "armenian": "Չիկ",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "armenian": "սիրելի",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "armenian": "թշնամի",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "armenian": "պատասխանել",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "armenian": "խմել",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "armenian": "տեղի ունենալ",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "armenian": "աջակցություն",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "armenian": "խոսք",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "armenian": "բնություն",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "armenian": "շարք",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "armenian": "գոլորշի",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "armenian": "միջնորդությունը",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "armenian": "ճանապարհը",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "armenian": "հեղուկ",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "armenian": "մուտք",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "armenian": "նշանակում",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "armenian": "քանորդ",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "armenian": "ատամիկ",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "armenian": "վահանակ",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "armenian": "պարանոց",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "armenian": "թթվածին",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "armenian": "շաքար",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "armenian": "մահվան",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "armenian": "բավականին",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "armenian": "հմտություն",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "armenian": "կանայք",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "armenian": "սեզոն",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "armenian": "լուծում",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "armenian": "մագնիս",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "armenian": "արծաթ",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "armenian": "thank",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "armenian": "մասնաճյուղ",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "armenian": "զույգ",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "armenian": "վերջածանց",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "armenian": "հատկապես",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "armenian": "թուզ",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "armenian": "վախենում",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "armenian": "հսկայական",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "armenian": "քույր",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "armenian": "պողպատ",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "armenian": "քննարկել",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "armenian": "առաջ",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "armenian": "նման",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "armenian": "ուղեցույց",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "armenian": "փորձառություն",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "armenian": "հաշիվը",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "armenian": "խնձոր",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "armenian": "գնել",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "armenian": "առաջնորդվում",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "armenian": "սկիպիդար",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "armenian": "վերարկու",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "armenian": "զանգված",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "armenian": "Հարցաթերթիկ",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "armenian": "խումբ",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "armenian": "պարան",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "armenian": "բլանկ",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "armenian": "հաղթանակ",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "armenian": "երազ",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "armenian": "երեկո",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "armenian": "վիճակ",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "armenian": "Վարդեր",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "armenian": "գործիք",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "armenian": "ընդհանուր",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "armenian": "հիմնական",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "armenian": "հոտ",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "armenian": "հովիտ",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "armenian": "ոչ",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "armenian": "կրկնակի",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "armenian": "օջախ",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "armenian": "շարունակել",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "armenian": "թաղամաս",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "armenian": "աղյուսակը",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "armenian": "գլխարկը",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "armenian": "վաճառել",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "armenian": "հաջողություն",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "armenian": "ընկերությունը",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "armenian": "հանել",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "armenian": "իրադարձություն",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "armenian": "մասնավորապես",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "armenian": "զբաղվել",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "armenian": "լողալը",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "armenian": "ժամկետ",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "armenian": "հակադիր",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "armenian": "կին",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "armenian": "պայտ",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "armenian": "բոթել",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "armenian": "տարածումը",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "armenian": "դասավորել",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "armenian": "ճամբար",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "armenian": "հնարել",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "armenian": "բամբակ",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "armenian": "ծնված",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "armenian": "որոշել",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "armenian": "կվարտա",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "armenian": "ինը",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "armenian": "բեռնատար մեքենա",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "armenian": "աղմուկ",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "armenian": "մակարդակ",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "armenian": "շանս",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "armenian": "հավաքել",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "armenian": "խանութ",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "armenian": "ձգվել",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "armenian": "նետել",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "armenian": "փայլ",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "armenian": "սեփականություն",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "armenian": "սյունակ",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "armenian": "մոլեկուլ",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "armenian": "ընտրել",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "armenian": "սխալ",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "armenian": "գորշ",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "armenian": "կրկնել",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "armenian": "պահանջում",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "armenian": "լայն",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "armenian": "պատրաստել",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "armenian": "աղ",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "armenian": "քիթը",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "armenian": "հոգնակի",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "armenian": "զայրույթը",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "armenian": "պահանջը",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "armenian": "անարատ",
+        "english": "continent"
+    }
+]

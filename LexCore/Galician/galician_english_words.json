@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "galician": "como",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "galician": "I",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "galician": "súa",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "galician": "que",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "galician": "el",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "galician": "foi",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "galician": "para",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "galician": "en",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "galician": "son",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "galician": "con",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "galician": "eles",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "galician": "ser",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "galician": "en",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "galician": "un",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "galician": "ten",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "galician": "este",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "galician": "desde",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "galician": "por",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "galician": "quente",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "galician": "palabra",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "galician": "pero",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "galician": "o que",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "galician": "algúns",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "galician": "é",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "galician": "el",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "galician": "ti",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "galician": "ou",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "galician": "tivo",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "galician": "o",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "galician": "de",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "galician": "a",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "galician": "e",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "galician": "unha",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "galician": "en",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "galician": "nós",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "galician": "pode",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "galician": "fóra",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "galician": "outro",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "galician": "foron",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "galician": "que",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "galician": "facer",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "galician": "súa",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "galician": "tempo",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "galician": "se",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "galician": "vontade",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "galician": "como",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "galician": "dixo",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "galician": "unha",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "galician": "cada",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "galician": "dicir",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "galician": "fai",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "galician": "conxunto",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "galician": "tres",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "galician": "quere",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "galician": "aire",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "galician": "ben",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "galician": "tamén",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "galician": "xogar",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "galician": "pequeno",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "galician": "fin",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "galician": "poñer",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "galician": "casa",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "galician": "ler",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "galician": "man",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "galician": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "galician": "gran",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "galician": "deletrear",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "galician": "engadir",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "galician": "mesmo",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "galician": "terra",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "galician": "aquí",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "galician": "debe",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "galician": "gran",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "galician": "alta",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "galician": "tales",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "galician": "siga",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "galician": "acto",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "galician": "por que",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "galician": "preguntar",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "galician": "homes",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "galician": "cambio",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "galician": "fun",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "galician": "luz",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "galician": "tipo",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "galician": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "galician": "ten",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "galician": "casa",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "galician": "imaxe",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "galician": "tentar",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "galician": "nós",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "galician": "novo",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "galician": "animal",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "galician": "punto",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "galician": "nai",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "galician": "mundo",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "galician": "preto",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "galician": "construír",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "galician": "auto",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "galician": "Terra",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "galician": "pai",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "galician": "calquera",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "galician": "novo",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "galician": "traballo",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "galician": "parte",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "galician": "tomar",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "galician": "obter",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "galician": "lugar",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "galician": "feito",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "galician": "vivir",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "galician": "onde",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "galician": "despois",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "galician": "de volta",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "galician": "pouco",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "galician": "só",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "galician": "rolda",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "galician": "home",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "galician": "ano",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "galician": "veu",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "galician": "amosar",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "galician": "cada",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "galician": "bo",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "galician": "me",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "galician": "dar",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "galician": "nosa",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "galician": "baixo",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "galician": "nome",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "galician": "moi",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "galician": "mediante",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "galician": "só",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "galician": "forma",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "galician": "sentenza",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "galician": "gran",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "galician": "creo que",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "galician": "dicir",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "galician": "axuda",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "galician": "baixo",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "galician": "liña",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "galician": "diferir",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "galician": "á súa vez,",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "galician": "causa",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "galician": "moi",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "galician": "significa",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "galician": "antes",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "galician": "movemento",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "galician": "dereito",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "galician": "neno",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "galician": "vello",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "galician": "tamén",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "galician": "mesmo",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "galician": "ela",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "galician": "todo",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "galician": "non",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "galician": "cando",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "galician": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "galician": "uso",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "galician": "seu",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "galician": "forma",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "galician": "sobre",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "galician": "moitos",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "galician": "logo",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "galician": "eles",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "galician": "escribir",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "galician": "faría",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "galician": "como",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "galician": "así",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "galician": "estes",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "galician": "ela",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "galician": "longo",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "galician": "facer",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "galician": "cousa",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "galician": "vexa",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "galician": "el",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "galician": "dous",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "galician": "ten",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "galician": "ollar",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "galician": "máis",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "galician": "día",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "galician": "podería",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "galician": "ir",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "galician": "vir",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "galician": "fixo",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "galician": "número",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "galician": "son",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "galician": "non",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "galician": "máis",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "galician": "persoas",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "galician": "meu",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "galician": "sobre",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "galician": "saber",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "galician": "auga",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "galician": "que",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "galician": "chamada",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "galician": "primeiro",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "galician": "que",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "galician": "pode",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "galician": "abaixo",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "galician": "banda",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "galician": "foi",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "galician": "agora",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "galician": "atopar",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "galician": "cabeza",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "galician": "estar",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "galician": "propio",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "galician": "Páxina",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "galician": "debería",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "galician": "país",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "galician": "atopou",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "galician": "resposta",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "galician": "escola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "galician": "crecer",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "galician": "estudo",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "galician": "aínda",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "galician": "aprender",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "galician": "planta",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "galician": "cuberta",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "galician": "alimentos",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "galician": "sol",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "galician": "catro",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "galician": "entre",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "galician": "estado",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "galician": "manter",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "galician": "ollo",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "galician": "nunca",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "galician": "última",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "galician": "deixe",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "galician": "pensaba",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "galician": "cidade",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "galician": "árbore",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "galician": "atravesar",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "galician": "Facenda",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "galician": "difícil",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "galician": "inicio",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "galician": "pode",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "galician": "historia",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "galician": "serra",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "galician": "lonxe",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "galician": "mar",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "galician": "deseñar",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "galician": "esquerda",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "galician": "tarde",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "galician": "run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "galician": "non",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "galician": "mentres",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "galician": "prensa",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "galician": "preto",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "galician": "noite",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "galician": "reais",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "galician": "vida",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "galician": "poucos",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "galician": "norte",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "galician": "libro",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "galician": "cargar",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "galician": "tomou",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "galician": "ciencia",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "galician": "comer",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "galician": "cuarto",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "galician": "amigo",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "galician": "comezou",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "galician": "idea",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "galician": "peixe",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "galician": "montaña",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "galician": "Pare",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "galician": "xa",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "galician": "Base",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "galician": "escoitar",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "galician": "cabalo",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "galician": "corte",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "galician": "comprobe se",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "galician": "asista",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "galician": "cor",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "galician": "cara",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "galician": "madeira",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "galician": "principal",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "galician": "aberto",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "galician": "parecen",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "galician": "xuntos",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "galician": "preto",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "galician": "branco",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "galician": "nenos",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "galician": "inicio",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "galician": "ten",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "galician": "andar",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "galician": "exemplo",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "galician": "facilidade",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "galician": "papel",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "galician": "grupo",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "galician": "sempre",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "galician": "música",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "galician": "aqueles",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "galician": "tanto",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "galician": "marca",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "galician": "miúdo",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "galician": "carta",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "galician": "ata",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "galician": "milla",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "galician": "río",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "galician": "coche",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "galician": "pés",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "galician": "coidados",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "galician": "segunda",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "galician": "suficiente",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "galician": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "galician": "nena",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "galician": "habitual",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "galician": "nova",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "galician": "preparado",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "galician": "arriba",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "galician": "sempre",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "galician": "vermello",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "galician": "lista",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "galician": "aínda",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "galician": "sentir",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "galician": "discusión",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "galician": "paxaro",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "galician": "pronto",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "galician": "corpo",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "galician": "can",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "galician": "familia",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "galician": "directo",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "galician": "representar",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "galician": "deixar",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "galician": "canción",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "galician": "medir",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "galician": "porta",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "galician": "produto",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "galician": "negro",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "galician": "curta",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "galician": "numeral",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "galician": "clase",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "galician": "vento",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "galician": "pregunta",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "galician": "pasar",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "galician": "completo",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "galician": "barco",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "galician": "área",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "galician": "metade",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "galician": "rocha",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "galician": "orde",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "galician": "lume",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "galician": "sur",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "galician": "problema",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "galician": "peza",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "galician": "dixo",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "galician": "sabía",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "galician": "pasar",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "galician": "desde",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "galician": "arriba",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "galician": "todo",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "galician": "rei",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "galician": "rúa",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "galician": "polgada",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "galician": "multiplicar",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "galician": "nada",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "galician": "curso",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "galician": "estar",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "galician": "roda",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "galician": "completo",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "galician": "forza",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "galician": "azul",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "galician": "obxecto",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "galician": "decidir",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "galician": "superficie",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "galician": "profunda",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "galician": "Lúa",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "galician": "illa",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "galician": "pé",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "galician": "sistema",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "galician": "ocupado",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "galician": "proba",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "galician": "rexistro",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "galician": "barco",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "galician": "común",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "galician": "ouro",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "galician": "posible",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "galician": "avión",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "galician": "lugar",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "galician": "seca",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "galician": "pregunto",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "galician": "risada",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "galician": "mil",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "galician": "atrás",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "galician": "correu",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "galician": "comprobe",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "galician": "xogo",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "galician": "forma",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "galician": "equiparar",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "galician": "quente",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "galician": "señorita",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "galician": "trouxo",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "galician": "calor",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "galician": "neve",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "galician": "pneumático",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "galician": "traer",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "galician": "si",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "galician": "distante",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "galician": "cubrir",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "galician": "leste",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "galician": "pintar",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "galician": "linguaxe",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "galician": "entre",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "galician": "unidade",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "galician": "poder",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "galician": "cidade",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "galician": "multa",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "galician": "seguro",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "galician": "voar",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "galician": "caer",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "galician": "conducir",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "galician": "berro",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "galician": "escuro",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "galician": "máquina",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "galician": "nota",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "galician": "esperar",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "galician": "plan",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "galician": "figura",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "galician": "estrela",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "galician": "caixa",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "galician": "substantivo",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "galician": "campo",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "galician": "resto",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "galician": "correcto",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "galician": "capaz",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "galician": "libra",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "galician": "done",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "galician": "beleza",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "galician": "unidade",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "galician": "se",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "galician": "conteñen",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "galician": "fronte",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "galician": "ensinar",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "galician": "semana",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "galician": "finais",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "galician": "deu",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "galician": "verde",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "galician": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "galician": "rápida",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "galician": "desenvolver",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "galician": "océano",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "galician": "quente",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "galician": "libre",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "galician": "minuto",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "galician": "forte",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "galician": "especial",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "galician": "mente",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "galician": "atrás",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "galician": "claro",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "galician": "cola",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "galician": "producir",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "galician": "feito",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "galician": "espazo",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "galician": "oído",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "galician": "mellor",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "galician": "horas",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "galician": "mellor",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "galician": "verdade",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "galician": "durante",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "galician": "cen",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "galician": "cinco",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "galician": "Teña en conta que",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "galician": "paso",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "galician": "cedo",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "galician": "soster",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "galician": "oeste",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "galician": "solo",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "galician": "interese",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "galician": "alcanzar",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "galician": "rápido",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "galician": "verbo",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "galician": "cantar",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "galician": "escoite",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "galician": "seis",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "galician": "mesa",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "galician": "viaxes",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "galician": "menos",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "galician": "mañá",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "galician": "dez",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "galician": "simple",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "galician": "varios",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "galician": "vocal",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "galician": "dirección",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "galician": "guerra",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "galician": "lay",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "galician": "contra",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "galician": "estándar",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "galician": "lento",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "galician": "centro",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "galician": "amo",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "galician": "persoa",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "galician": "diñeiro",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "galician": "servir",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "galician": "aparecer",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "galician": "estrada",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "galician": "mapa",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "galician": "choiva",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "galician": "regra",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "galician": "gobernar",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "galician": "puxe",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "galician": "frío",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "galician": "aviso",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "galician": "voz",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "galician": "enerxía",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "galician": "caza",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "galician": "probable",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "galician": "cama",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "galician": "irmán",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "galician": "ovo",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "galician": "paseo",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "galician": "móbil",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "galician": "crer",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "galician": "quizais",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "galician": "escoller",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "galician": "súbita",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "galician": "contar",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "galician": "cadrado",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "galician": "razón",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "galician": "lonxitude",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "galician": "representar",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "galician": "arte",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "galician": "Asunto",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "galician": "rexión",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "galician": "Tamaño",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "galician": "variar",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "galician": "resolver",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "galician": "falar",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "galician": "peso",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "galician": "xeral",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "galician": "xeo",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "galician": "asunto",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "galician": "círculo",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "galician": "par",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "galician": "incluír",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "galician": "división",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "galician": "sílaba",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "galician": "sentiu",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "galician": "gran",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "galician": "bola",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "galician": "aínda",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "galician": "onda",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "galician": "caer",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "galician": "corazón",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "galician": "son",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "galician": "presente",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "galician": "pesado",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "galician": "danza",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "galician": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "galician": "posición",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "galician": "brazo",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "galician": "ampla",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "galician": "vela",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "galician": "material de",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "galician": "fracción",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "galician": "bosque",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "galician": "sentir-se",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "galician": "carreira",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "galician": "fiestra",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "galician": "tenda",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "galician": "verán",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "galician": "tren",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "galician": "soño",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "galician": "probar",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "galician": "solitario",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "galician": "perna",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "galician": "exercicio",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "galician": "parede",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "galician": "captura",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "galician": "mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "galician": "desexo",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "galician": "ceo",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "galician": "consello",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "galician": "alegría",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "galician": "inverno",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "galician": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "galician": "escrito",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "galician": "salvaxe",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "galician": "instrumento",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "galician": "mantido",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "galician": "vidro",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "galician": "herba",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "galician": "vaca",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "galician": "traballo",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "galician": "borde",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "galician": "sinal",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "galician": "visita",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "galician": "pasado",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "galician": "suave",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "galician": "diversión",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "galician": "brillante",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "galician": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "galician": "tempo",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "galician": "mes",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "galician": "millóns",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "galician": "soportar",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "galician": "acabado",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "galician": "feliz",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "galician": "esperanza",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "galician": "flor",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "galician": "levar",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "galician": "estraño",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "galician": "gone",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "galician": "comercio",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "galician": "melodía",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "galician": "viaxe",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "galician": "oficina",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "galician": "recibir",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "galician": "liña",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "galician": "boca",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "galician": "exacta",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "galician": "símbolo",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "galician": "morrer",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "galician": "menos",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "galician": "problemas",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "galician": "berro",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "galician": "excepto",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "galician": "escribiu",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "galician": "semente",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "galician": "ton",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "galician": "xuntar-se",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "galician": "suxiren",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "galician": "limpo",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "galician": "pausa",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "galician": "señora",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "galician": "curro",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "galician": "subir",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "galician": "malo",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "galician": "golpe",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "galician": "aceite",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "galician": "sangue",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "galician": "tocar",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "galician": "creceu",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "galician": "cento",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "galician": "mesturar",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "galician": "equipo",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "galician": "fíos",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "galician": "custo",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "galician": "perdido",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "galician": "marrón",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "galician": "desgaste",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "galician": "xardín",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "galician": "igual",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "galician": "enviado",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "galician": "escoller",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "galician": "caeu",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "galician": "caber",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "galician": "fluír",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "galician": "feira",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "galician": "base",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "galician": "recoller",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "galician": "gardar",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "galician": "control",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "galician": "decimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "galician": "oído",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "galician": "máis",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "galician": "moi",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "galician": "rompe",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "galician": "caso",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "galician": "medio",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "galician": "matar",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "galician": "fillo",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "galician": "lago",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "galician": "momento",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "galician": "escala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "galician": "alto",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "galician": "primavera",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "galician": "observar",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "galician": "neno",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "galician": "recta",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "galician": "consoante",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "galician": "nación",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "galician": "dicionario",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "galician": "leite",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "galician": "Velocidade",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "galician": "método",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "galician": "órgano",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "galician": "pagar",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "galician": "idade",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "galician": "sección",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "galician": "vestido",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "galician": "nube",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "galician": "sorpresa",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "galician": "calma",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "galician": "pedra",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "galician": "minúsculo",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "galician": "subida",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "galician": "legal",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "galician": "proxecto",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "galician": "pobre",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "galician": "moi",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "galician": "experiencia",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "galician": "bottom",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "galician": "clave",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "galician": "ferro",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "galician": "único",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "galician": "vara",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "galician": "plana",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "galician": "vinte",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "galician": "pel",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "galician": "sorriso",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "galician": "Vinci",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "galician": "burato",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "galician": "ir",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "galician": "bebé",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "galician": "oito",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "galician": "aldea",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "galician": "meet",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "galician": "raíz",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "galician": "mercar",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "galician": "levantar",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "galician": "resolver",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "galician": "metálicos",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "galician": "se",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "galician": "empuxe",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "galician": "sete",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "galician": "parágrafo",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "galician": "terceiro",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "galician": "debe",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "galician": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "galician": "pelo",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "galician": "describir",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "galician": "cociñeiro",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "galician": "chan",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "galician": "ou",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "galician": "resultado",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "galician": "queimar",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "galician": "hill",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "galician": "seguro",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "galician": "gato",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "galician": "século",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "galician": "considerar",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "galician": "tipo",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "galician": "dereito",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "galician": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "galician": "costa",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "galician": "copia",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "galician": "frase",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "galician": "silenciosa",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "galician": "de altura",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "galician": "area",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "galician": "solo",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "galician": "rolo",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "galician": "temperatura",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "galician": "dedo",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "galician": "industria",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "galician": "valor",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "galician": "loita",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "galician": "mentira",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "galician": "vencer",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "galician": "excitar",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "galician": "naturais",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "galician": "vista",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "galician": "sentido",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "galician": "Capital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "galician": "non vai",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "galician": "materia",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "galician": "perigo",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "galician": "froitas",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "galician": "rico",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "galician": "groso",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "galician": "soldado",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "galician": "proceso",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "galician": "operar",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "galician": "práctica",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "galician": "separado",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "galician": "difícil",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "galician": "médico",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "galician": "por favor",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "galician": "protexer",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "galician": "mediodía",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "galician": "colleita",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "galician": "moderno",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "galician": "elemento",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "galician": "bater",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "galician": "estudante",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "galician": "canto",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "galician": "festa",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "galician": "subministración",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "galician": "cuxa",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "galician": "atopar",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "galician": "anel",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "galician": "carácter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "galician": "insectos",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "galician": "capturados",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "galician": "período",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "galician": "indican",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "galician": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "galician": "falou",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "galician": "átomo",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "galician": "humano",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "galician": "historia",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "galician": "efecto",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "galician": "eléctrica",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "galician": "esperar",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "galician": "ósea",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "galician": "ferroviaria",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "galician": "imaxinar",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "galician": "proporcionar",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "galician": "Concordo",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "galician": "así",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "galician": "suave",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "galician": "muller",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "galician": "capitán",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "galician": "creo que",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "galician": "necesario",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "galician": "sharp",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "galician": "asa",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "galician": "crear",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "galician": "veciño",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "galician": "lavado",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "galician": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "galician": "vez",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "galician": "multitude",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "galician": "millo",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "galician": "comparar",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "galician": "poema",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "galician": "cadea",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "galician": "campá",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "galician": "dependen",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "galician": "carne",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "galician": "fregar",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "galician": "tubo",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "galician": "famoso",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "galician": "dólar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "galician": "córrego",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "galician": "medo",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "galician": "vista",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "galician": "fina",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "galician": "triángulo",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "galician": "planeta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "galician": "acelerar",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "galician": "xefe",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "galician": "colonia",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "galician": "reloxo",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "galician": "mina",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "galician": "gravata",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "galician": "introducir",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "galician": "major",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "galician": "fresco",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "galician": "busca",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "galician": "enviar",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "galician": "amarelo",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "galician": "arma",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "galician": "permitir",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "galician": "impresión",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "galician": "morto",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "galician": "local",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "galician": "deserto",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "galician": "traxe",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "galician": "actual",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "galician": "ascensor",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "galician": "aumentou",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "galician": "chegar",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "galician": "mestre",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "galician": "mapa",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "galician": "pai",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "galician": "costa",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "galician": "división",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "galician": "folla",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "galician": "substancia",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "galician": "favorecer",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "galician": "conectar",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "galician": "pos",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "galician": "pasar",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "galician": "acorde",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "galician": "graxa",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "galician": "feliz",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "galician": "orixinais",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "galician": "share",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "galician": "Estación",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "galician": "pai",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "galician": "pan",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "galician": "cobrar",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "galician": "axeitada",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "galician": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "galician": "oferta",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "galician": "segmento",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "galician": "escravo",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "galician": "pato",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "galician": "instantánea",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "galician": "mercado",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "galician": "grao",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "galician": "cubrir",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "galician": "Pinto",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "galician": "caro",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "galician": "inimigo",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "galician": "responder",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "galician": "bebida",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "galician": "ocorrer",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "galician": "apoio",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "galician": "discurso",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "galician": "natureza",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "galician": "gama",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "galician": "vapor",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "galician": "movemento",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "galician": "camiño",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "galician": "líquido",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "galician": "rexistro",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "galician": "significaba",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "galician": "cociente",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "galician": "dentes",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "galician": "shell",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "galician": "pescozo",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "galician": "osíxeno",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "galician": "azucre",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "galician": "morte",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "galician": "pretty",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "galician": "habilidade",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "galician": "mulleres",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "galician": "tempada",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "galician": "solución",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "galician": "imán",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "galician": "prata",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "galician": "grazas",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "galician": "sector",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "galician": "xogo",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "galician": "sufixo",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "galician": "especialmente",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "galician": "figo",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "galician": "medo",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "galician": "enorme",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "galician": "irmá",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "galician": "aceiro",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "galician": "discutir",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "galician": "para adiante",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "galician": "semellante",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "galician": "orientar",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "galician": "experiencia",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "galician": "puntuación",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "galician": "mazá",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "galician": "comprou",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "galician": "LED",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "galician": "campo",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "galician": "abrigo",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "galician": "masa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "galician": "tarxeta",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "galician": "banda",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "galician": "corda",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "galician": "deslizamento",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "galician": "vitoria",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "galician": "soñar",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "galician": "noite",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "galician": "condición",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "galician": "alimentación",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "galician": "ferramenta",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "galician": "total de",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "galician": "básico",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "galician": "cheiro",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "galician": "vale",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "galician": "nin",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "galician": "dobre",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "galician": "asento",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "galician": "seguir",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "galician": "bloque",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "galician": "gráfico",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "galician": "sombreiro",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "galician": "vender",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "galician": "éxito",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "galician": "empresa",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "galician": "restar",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "galician": "evento",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "galician": "especial",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "galician": "negocio",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "galician": "mergullo",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "galician": "prazo",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "galician": "contrario",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "galician": "esposa",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "galician": "zapatos",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "galician": "ombreiro",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "galician": "propagación",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "galician": "organizar",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "galician": "campamento",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "galician": "inventar",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "galician": "algodón",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "galician": "nacido",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "galician": "determinar",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "galician": "cuarto",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "galician": "nove",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "galician": "camión",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "galician": "ruído",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "galician": "nivel",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "galician": "oportunidade",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "galician": "recoller",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "galician": "tenda",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "galician": "Stretch",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "galician": "xogar",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "galician": "brillo",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "galician": "propiedade",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "galician": "columna",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "galician": "molécula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "galician": "seleccione",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "galician": "mal",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "galician": "gris",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "galician": "repeat",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "galician": "requiren",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "galician": "ampla",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "galician": "preparar",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "galician": "sal",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "galician": "nariz",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "galician": "plural",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "galician": "rabia",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "galician": "reivindicación",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "galician": "continente",
+        "english": "continent"
+    }
+]

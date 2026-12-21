@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "malayalam": "പോലെ",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "malayalam": "ഞാന്",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "malayalam": "അവന്റെ",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "malayalam": "ആ",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "malayalam": "അവന്",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "malayalam": "ആയിരുന്നു",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "malayalam": "വേണ്ടി",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "malayalam": "മേല്",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "malayalam": "ഉണ്ട്",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "malayalam": "കൂടെ",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "malayalam": "അവര്",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "malayalam": "എന്നു",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "malayalam": "ഭൂതകാല",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "malayalam": "ഒന്ന്",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "malayalam": "ഞങ്ങൾക്കുണ്ട്",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "malayalam": "ഈ",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "malayalam": "നിന്ന്",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "malayalam": "കൊണ്ട്",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "malayalam": "ചൂടുള്ള",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "malayalam": "വാക്ക്",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "malayalam": "പക്ഷേ",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "malayalam": "എന്ത്",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "malayalam": "കുറെ",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "malayalam": "ആകുന്നു",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "malayalam": "അത്",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "malayalam": "നിങ്ങളെ",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "malayalam": "അഥവാ",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "malayalam": "ഉണ്ടായിരുന്നു",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "malayalam": "നബി",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "malayalam": "ഒരു",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "malayalam": "ലേക്ക്",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "malayalam": "ഒപ്പം",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "malayalam": "ഒരു",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "malayalam": "ലെ",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "malayalam": "ഞങ്ങള്",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "malayalam": "കഴിയും",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "malayalam": "പുറത്ത്",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "malayalam": "മറ്റ്",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "malayalam": "ആയിരുന്നു",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "malayalam": "ഏത്",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "malayalam": "ചെയ്യുക",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "malayalam": "അവരുടെ",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "malayalam": "കാലം",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "malayalam": "എങ്കില്",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "malayalam": "will",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "malayalam": "എങ്ങനെ",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "malayalam": "പറഞ്ഞു",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "malayalam": "ഒരു",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "malayalam": "ഓരോ",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "malayalam": "പറയുന്നു",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "malayalam": "does",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "malayalam": "ഗണം",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "malayalam": "മൂന്ന്",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "malayalam": "ആഗ്രഹിക്കുന്നു",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "malayalam": "എയർ",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "malayalam": "കിണറ്",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "malayalam": "പുറമേ",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "malayalam": "കളി",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "malayalam": "ചെറിയ",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "malayalam": "അവസാനിക്കുന്നു",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "malayalam": "ഇടുക",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "malayalam": "വീട്",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "malayalam": "വായിക്കുക",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "malayalam": "കൈ",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "malayalam": "തുറമുഖം",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "malayalam": "വലിയ",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "malayalam": "അക്ഷരപ്പിശക്",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "malayalam": "ചേർക്കുക",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "malayalam": "പോലും",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "malayalam": "നിലം",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "malayalam": "ഇവിടെ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "malayalam": "ആവശമാകുന്നു",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "malayalam": "വലിയ",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "malayalam": "ഉയര്ന്ന",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "malayalam": "അത്തരം",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "malayalam": "പിന്തുടരുക",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "malayalam": "പ്രവർത്തി",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "malayalam": "എന്തുകൊണ്ട്",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "malayalam": "ചോദിക്കുക",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "malayalam": "പുരുഷന്മാർ",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "malayalam": "മാറ്റം",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "malayalam": "പോയി",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "malayalam": "വെളിച്ചം",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "malayalam": "തരം",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "malayalam": "ഓഫ്",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "malayalam": "ആവശ്യം",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "malayalam": "വീട്",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "malayalam": "ചിതം",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "malayalam": "ശ്രമിക്കുക",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "malayalam": "ഞങ്ങളെ",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "malayalam": "വീണ്ടും",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "malayalam": "ജന്തു",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "malayalam": "ബിന്ദു",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "malayalam": "അമ്മ",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "malayalam": "ലോകം",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "malayalam": "അടുത്തു",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "malayalam": "പണിയുക",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "malayalam": "സ്വയം",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "malayalam": "ഭൂമി",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "malayalam": "പിതാവ്",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "malayalam": "എന്തെങ്കിലും",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "malayalam": "പുതിയ",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "malayalam": "വേല",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "malayalam": "ഭാഗം",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "malayalam": "എടുക്കുക",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "malayalam": "തെരഞ്ഞെടുക്കപ്പെട്ടതാണ്",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "malayalam": "സ്ഥലം",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "malayalam": "ഉണ്ടാക്കി",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "malayalam": "ജീവിക്കുക",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "malayalam": "എവിടെ",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "malayalam": "ശേഷം",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "malayalam": "തിരികെ",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "malayalam": "ചെറിയ",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "malayalam": "മാത്രം",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "malayalam": "ചുറ്റും",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "malayalam": "മനുഷ്യൻ",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "malayalam": "വര്ഷം",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "malayalam": "വന്നു",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "malayalam": "കാണിക്കുക",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "malayalam": "ഓരോ",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "malayalam": "നല്ല",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "malayalam": "എന്നോട്",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "malayalam": "കൊടുക്കുക",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "malayalam": "നമ്മുടെ",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "malayalam": "കീഴെ",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "malayalam": "പേര്",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "malayalam": "വളരെ",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "malayalam": "മുഖാന്തിരം",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "malayalam": "വെറും",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "malayalam": "രൂപം",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "malayalam": "വിധി",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "malayalam": "മഹത്തായ",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "malayalam": "ചിന്തിക്കുക",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "malayalam": "പറയുക",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "malayalam": "സഹായം",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "malayalam": "കുറഞ്ഞ",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "malayalam": "വര",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "malayalam": "ഭിന്നത",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "malayalam": "വളവ്",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "malayalam": "കാരണം",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "malayalam": "വളരെ",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "malayalam": "അർത്ഥമാക്കുന്നത്",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "malayalam": "മുമ്പ്",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "malayalam": "നീക്കുക",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "malayalam": "വലത്",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "malayalam": "കുട്ടി",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "malayalam": "പഴയ",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "malayalam": "കൂടി",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "malayalam": "ഒരേ",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "malayalam": "അവള്",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "malayalam": "എല്ലാം",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "malayalam": "അവിടെ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "malayalam": "എപ്പോൾ",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "malayalam": "അപ്",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "malayalam": "ഉപയോഗം",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "malayalam": "നിങ്ങളുടെ",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "malayalam": "വഴി",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "malayalam": "കുറിച്ച്",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "malayalam": "വളരെ",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "malayalam": "അപ്പോള്",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "malayalam": "അവരെ",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "malayalam": "എഴുതുക",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "malayalam": "would",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "malayalam": "പോലെ",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "malayalam": "അതുപോലെ",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "malayalam": "ഇവ",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "malayalam": "അവള്",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "malayalam": "നീളമുള്ള",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "malayalam": "ഉണ്ടാക്കുക",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "malayalam": "വസ്തു",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "malayalam": "കാണുക",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "malayalam": "അവനെ",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "malayalam": "രണ്ട്",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "malayalam": "ഉണ്ട്",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "malayalam": "നോക്കുക",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "malayalam": "കൂടുതൽ",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "malayalam": "ദിവസം",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "malayalam": "കഴിഞ്ഞില്ല",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "malayalam": "പോയി",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "malayalam": "വരിക",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "malayalam": "ചെയ്തു",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "malayalam": "അക്കം",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "malayalam": "ശബ്ദം",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "malayalam": "ഇല്ല",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "malayalam": "ഏറ്റവും",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "malayalam": "ജനം",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "malayalam": "എന്റെ",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "malayalam": "ഓരോ",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "malayalam": "അറിയുക",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "malayalam": "വെള്ളം",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "malayalam": "അധികം",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "malayalam": "വിളി",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "malayalam": "ആദ്യം",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "malayalam": "ആര്",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "malayalam": "മേയ്",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "malayalam": "ഇറങ്ങി",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "malayalam": "വശം",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "malayalam": "ഉണ്ടായിരുന്നതു",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "malayalam": "ഇപ്പോള്",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "malayalam": "കണ്ടെത്തുക",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "malayalam": "തല",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "malayalam": "സ്റ്റാൻഡ്",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "malayalam": "സ്വന്തം",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "malayalam": "പേജ്",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "malayalam": "വേണം",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "malayalam": "രാജ്യം",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "malayalam": "കണ്ടെത്തി",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "malayalam": "ഉത്തരം",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "malayalam": "സ്കൂൾ",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "malayalam": "വളരും",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "malayalam": "പഠിക്കുക",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "malayalam": "ഇപ്പോഴും",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "malayalam": "പഠിക്കാൻ",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "malayalam": "ചെടി",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "malayalam": "മൂടി",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "malayalam": "ഭക്ഷണം",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "malayalam": "സൂര്യൻ",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "malayalam": "നാല്",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "malayalam": "ഇടയില്",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "malayalam": "അവസ്ഥ",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "malayalam": "സൂക്ഷിക്കുക",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "malayalam": "കണ്ണ്",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "malayalam": "ഒരിക്കലും",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "malayalam": "കഴിഞ്ഞ",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "malayalam": "എന്നു",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "malayalam": "ചിന്ത",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "malayalam": "നഗരം",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "malayalam": "മരം",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "malayalam": "കുരിശ്",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "malayalam": "ഫാം",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "malayalam": "ഹാർഡ്",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "malayalam": "തുടക്കം",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "malayalam": "ശക്തി",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "malayalam": "കഥ",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "malayalam": "കണ്ടു",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "malayalam": "ഇതുവരെ",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "malayalam": "കടല്",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "malayalam": "വര്ണിക്കുക",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "malayalam": "ഇടത്തെ",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "malayalam": "വൈകി",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "malayalam": "ഓട്ടം",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "malayalam": "ചെയ്യരുത്",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "malayalam": "സമയത്ത്",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "malayalam": "അമർത്തുക",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "malayalam": "അടയ്ക്കുക",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "malayalam": "രാത്രി",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "malayalam": "യഥാർത്ഥ",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "malayalam": "ജീവന്",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "malayalam": "കുറെ",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "malayalam": "വടക്ക്",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "malayalam": "പുസ്തകം",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "malayalam": "കൊണ്ടുപോകും",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "malayalam": "എടുത്തു",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "malayalam": "ശാസ്ത്രം",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "malayalam": "ഭക്ഷണം",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "malayalam": "ഇടം",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "malayalam": "സ്നേഹിതന്",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "malayalam": "തുടങ്ങി",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "malayalam": "ആശയം",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "malayalam": "മത്സ്യം",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "malayalam": "പര്വ്വതം",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "malayalam": "നിർത്തുക",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "malayalam": "ഒരിക്കല്",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "malayalam": "അടിത്തറ",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "malayalam": "കേള്ക്കുക",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "malayalam": "കുതിര",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "malayalam": "മുറിക്കുക",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "malayalam": "ഉറപ്പാണോ",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "malayalam": "കാവൽ",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "malayalam": "നിറം",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "malayalam": "മുഖം",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "malayalam": "മരം",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "malayalam": "പ്രധാന",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "malayalam": "തുറക്കുക",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "malayalam": "തോന്നുക",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "malayalam": "ഒന്നിച്ച്",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "malayalam": "അടുത്തത്",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "malayalam": "വെളുത്ത",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "malayalam": "മക്കൾ",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "malayalam": "ആരംഭിക്കുന്നു",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "malayalam": "കിട്ടി",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "malayalam": "നടക്കുക",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "malayalam": "ഉദാഹരണം",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "malayalam": "എളുപ്പമുണ്ടായിരിക്കും",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "malayalam": "കടലാസ്",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "malayalam": "ഗ്രൂപ്പ്",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "malayalam": "എല്ലായിപ്പോഴും",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "malayalam": "സംഗീതം",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "malayalam": "ആ",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "malayalam": "രണ്ടും",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "malayalam": "അടയാളം",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "malayalam": "അടിക്കടി",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "malayalam": "അക്ഷരം",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "malayalam": "വരെ",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "malayalam": "നാഴിക",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "malayalam": "നദി",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "malayalam": "കാര്",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "malayalam": "കാൽ",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "malayalam": "സംരക്ഷണം",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "malayalam": "സെക്കന്റ്",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "malayalam": "മതി",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "malayalam": "പ്ലെയിൻ",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "malayalam": "പെണ്കുട്ടി",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "malayalam": "സാധാരണമായ",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "malayalam": "ഇളം",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "malayalam": "തയ്യാറായ",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "malayalam": "മുകളിൽ",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "malayalam": "എപ്പോഴും",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "malayalam": "ചുവപ്പ്",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "malayalam": "പട്ടിക",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "malayalam": "ആയാലും",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "malayalam": "സ്പര്ശിക്കുക",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "malayalam": "സംവാദം",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "malayalam": "പക്ഷി",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "malayalam": "പെട്ടെന്ന്",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "malayalam": "ശരീരം",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "malayalam": "നായ്",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "malayalam": "കുടുംബം",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "malayalam": "നേരായ",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "malayalam": "ഭാവം",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "malayalam": "വിട്ടേക്കുക",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "malayalam": "പാട്ട്",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "malayalam": "അളവ്",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "malayalam": "വാതില്",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "malayalam": "ഉത്പന്നം",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "malayalam": "കറുത്ത",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "malayalam": "കുറിയ",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "malayalam": "സംഖ",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "malayalam": "ക്ലാസ്",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "malayalam": "കാറ്റ്",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "malayalam": "ചോദ്യം",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "malayalam": "സംഭവിക്കുക",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "malayalam": "പൂർണ്ണമായ",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "malayalam": "കപ്പല്",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "malayalam": "പ്രദേശം",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "malayalam": "പകുതി",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "malayalam": "പാറ",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "malayalam": "ഓർഡർ",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "malayalam": "തീ",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "malayalam": "തെക്ക്",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "malayalam": "പ്രശ്നം",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "malayalam": "കഷണം",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "malayalam": "പറഞ്ഞു",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "malayalam": "അറിഞ്ഞു",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "malayalam": "ചുരം",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "malayalam": "പിന്നീട്",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "malayalam": "മുകളിൽ",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "malayalam": "മുഴുവൻ",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "malayalam": "രാജാവ്",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "malayalam": "തെരുവ്",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "malayalam": "ഇഞ്ച്",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "malayalam": "പെരുക്കുക",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "malayalam": "ഒന്നും",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "malayalam": "ഗതി",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "malayalam": "താമസിക്കാൻ",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "malayalam": "ചക്രം",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "malayalam": "നിറഞ്ഞ",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "malayalam": "ശക്തി",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "malayalam": "നീല",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "malayalam": "വസ്തു",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "malayalam": "തീരുമാനിക്കുക",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "malayalam": "ഉപരിതലം",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "malayalam": "ആഴമുള്ള",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "malayalam": "ചന്ദ്രൻ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "malayalam": "ദ്വീപ്",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "malayalam": "പാദം",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "malayalam": "സിസ്റ്റം",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "malayalam": "തിരക്ക്",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "malayalam": "പരിശോധന",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "malayalam": "രേഖ",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "malayalam": "വള്ളം",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "malayalam": "പൊതുവായ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "malayalam": "സ്വർണം",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "malayalam": "സാധ്യത",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "malayalam": "വിമാനം",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "malayalam": "പകരം",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "malayalam": "ഉണങ്ങിയ",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "malayalam": "വിസ്മയം",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "malayalam": "ചിരിക്കുക",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "malayalam": "ആയിരം",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "malayalam": "മുന്പ്",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "malayalam": "ത്ത്",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "malayalam": "പരിശോധന",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "malayalam": "കളി",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "malayalam": "ആകൃതി",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "malayalam": "ആക്കുമോ",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "malayalam": "ചൂടുള്ള",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "malayalam": "നഷ്ടപ്പെടുക",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "malayalam": "കൊണ്ടുവന്നു",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "malayalam": "ചൂട്",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "malayalam": "മഞ്ഞ്",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "malayalam": "ക്ഷീണം",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "malayalam": "കൊണ്ടുവരിക",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "malayalam": "അതെ",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "malayalam": "ദൂരെയുള്ള",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "malayalam": "നിറയ്ക്കുക",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "malayalam": "കിഴക്ക്",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "malayalam": "ചായം",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "malayalam": "ഭാഷ",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "malayalam": "കൂട്ടത്തില്",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "malayalam": "ഘടകം",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "malayalam": "ശക്തി",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "malayalam": "പട്ടണം",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "malayalam": "പിഴ",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "malayalam": "ചില",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "malayalam": "ഈച്ച",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "malayalam": "വീഴ്ച",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "malayalam": "ഈയം",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "malayalam": "നിലവിളി",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "malayalam": "ഇരുണ്ട",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "malayalam": "യന്ത്രം",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "malayalam": "കുറിപ്പ്",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "malayalam": "കാക്കുക",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "malayalam": "പദ്ധതി",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "malayalam": "ചിത്രം",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "malayalam": "നക്ഷത്ര",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "malayalam": "പെട്ടി",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "malayalam": "നാമം",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "malayalam": "മണ്ഡലം",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "malayalam": "ബാക്കി",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "malayalam": "ശരിയായ",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "malayalam": "കഴിവുള്ള",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "malayalam": "റാത്തല്",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "malayalam": "പൂർത്തിയായി",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "malayalam": "സൗന്ദര്യം",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "malayalam": "ഡ്രൈവ്",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "malayalam": "നിന്നു",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "malayalam": "അടങ്ങിയിട്ടുണ്ട്",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "malayalam": "ഫ്രണ്ട്",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "malayalam": "പഠിപ്പിക്കുക",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "malayalam": "ആഴ്ച",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "malayalam": "ഫൈനലിൽ",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "malayalam": "കൊടുത്തു",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "malayalam": "പച്ചയായ",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "malayalam": "ഓ",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "malayalam": "പെട്ടെന്നുള്ള",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "malayalam": "വികസിപ്പിക്കുക",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "malayalam": "സമുദ്രം",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "malayalam": "ഊഷ്മള",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "malayalam": "സ്വതന്ത്ര",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "malayalam": "മിനിറ്റ്",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "malayalam": "ശക്തമായ",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "malayalam": "പ്രത്യേക",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "malayalam": "മനസ്സ്",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "malayalam": "പിന്നാലെ",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "malayalam": "തെളിഞ്ഞ",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "malayalam": "വാല്",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "malayalam": "ഉൽപ്പാദിപ്പിക്കുക",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "malayalam": "വസ്തുത",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "malayalam": "ഇടം",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "malayalam": "കേട്ടു",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "malayalam": "മികച്ച",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "malayalam": "മണിക്കൂര്",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "malayalam": "മെച്ചപ്പെട്ട",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "malayalam": "സത്യം",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "malayalam": "കാലത്ത്",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "malayalam": "നൂറ്",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "malayalam": "അഞ്ച്",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "malayalam": "സ്മരിക്കുക",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "malayalam": "ചുവട്",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "malayalam": "നേരത്തെയുള്ള",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "malayalam": "പിടിക്കുക",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "malayalam": "പടിഞ്ഞാറ്",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "malayalam": "നിലത്തു",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "malayalam": "പലിശ",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "malayalam": "എത്താൻ",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "malayalam": "ഉപവാസം",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "malayalam": "ക്രിയ",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "malayalam": "പാടുക",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "malayalam": "കേൾക്കാൻ",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "malayalam": "ആറ്",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "malayalam": "പട്ടിക",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "malayalam": "യാത്രാ",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "malayalam": "കുറവ്",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "malayalam": "രാവിലെ",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "malayalam": "പത്ത്",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "malayalam": "ലഘുവായ",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "malayalam": "നിരവധി",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "malayalam": "സരം",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "malayalam": "നേരെ",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "malayalam": "യുദ്ധം",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "malayalam": "കിടന്നു",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "malayalam": "എതിരായി",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "malayalam": "മാതൃക",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "malayalam": "സ്ലോ",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "malayalam": "കേന്ദ്രം",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "malayalam": "സ്നേഹം",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "malayalam": "വ്യക്തി",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "malayalam": "പണം",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "malayalam": "സേവിക്കുക",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "malayalam": "ദൃശ്യമാകും",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "malayalam": "റോഡ്",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "malayalam": "ഭൂപടം",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "malayalam": "മഴ",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "malayalam": "ചട്ടം",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "malayalam": "ഭരിക്കുക",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "malayalam": "വലിക്കുക",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "malayalam": "തണുത്ത",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "malayalam": "അറിയിപ്പ്",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "malayalam": "ശബ്ദം",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "malayalam": "ഊര്ജം",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "malayalam": "നായാട്ട്",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "malayalam": "സംഭാവമായ",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "malayalam": "കിടക്ക",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "malayalam": "സഹോദരൻ",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "malayalam": "മുട്ട",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "malayalam": "കുതിരസവാരി",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "malayalam": "കോശം",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "malayalam": "വിശ്വസിക്കുകയും",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "malayalam": "ഒരുപക്ഷേ",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "malayalam": "തിരഞ്ഞെടുക്കാവുന്നതാണ്",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "malayalam": "പെട്ടെന്നുള്ള",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "malayalam": "എണ്ണം",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "malayalam": "സമചതുരം",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "malayalam": "കാരണം",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "malayalam": "ദൈർഘ്യം",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "malayalam": "പ്രതിനിധാനം",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "malayalam": "കല",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "malayalam": "വിഷയം",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "malayalam": "പ്രദേശം",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "malayalam": "വലുപ്പം",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "malayalam": "വ്യത്യാസപ്പെടാം",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "malayalam": "settle",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "malayalam": "സംസാരിക്കുക",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "malayalam": "ഭാരം",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "malayalam": "പൊതുവായ",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "malayalam": "മഞ്ഞ്",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "malayalam": "കാര്യം",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "malayalam": "വലയം",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "malayalam": "ഇണ",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "malayalam": "ഉൾപ്പെടുന്നു",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "malayalam": "വീതിക്കുക",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "malayalam": "അക്ഷരങ്ങൾ",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "malayalam": "തോന്നി",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "malayalam": "Grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "malayalam": "പന്ത്",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "malayalam": "ഇതുവരെ",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "malayalam": "തിരമാല",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "malayalam": "ഡ്രോപ്പ്",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "malayalam": "ഹൃദയം",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "malayalam": "ആകുന്നു",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "malayalam": "സമ്മാനം",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "malayalam": "ഭാരമുള്ള",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "malayalam": "നൃത്തം",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "malayalam": "എഞ്ചിൻ",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "malayalam": "സ്ഥാനം",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "malayalam": "ഭുജം",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "malayalam": "വീതിയുള്ള",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "malayalam": "കപ്പല്യാതചെയ്യുക",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "malayalam": "വസ്തു",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "malayalam": "അംശം",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "malayalam": "കാട്",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "malayalam": "ഇരുന്നു",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "malayalam": "ഓട്ടം",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "malayalam": "ജാലകം",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "malayalam": "സ്റ്റോർ",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "malayalam": "വേനല്ക്കാലം",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "malayalam": "തീവണ്ടി",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "malayalam": "ഉറക്കം",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "malayalam": "തെളിയിക്കുക",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "malayalam": "ഏക",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "malayalam": "കാല്",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "malayalam": "വ്യായാമം",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "malayalam": "ചുവര്",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "malayalam": "പിടിക്കുക",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "malayalam": "മൌണ്ട്",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "malayalam": "അഭിലാഷം",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "malayalam": "ആകാശം",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "malayalam": "പലക",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "malayalam": "സന്തോഷം",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "malayalam": "ശീതകാലം",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "malayalam": "ശ",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "malayalam": "എഴുതിയ",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "malayalam": "കാട്ടുപന്നി",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "malayalam": "ഉപകരണം",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "malayalam": "ആചരിച്ചു",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "malayalam": "ഗ്ലാസ്",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "malayalam": "പുല്ല്",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "malayalam": "പശു",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "malayalam": "ജോലി",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "malayalam": "അറ്റം",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "malayalam": "അടയാളം",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "malayalam": "സന്ദര്ശനം",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "malayalam": "കഴിഞ്ഞ",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "malayalam": "മൃദുവായ",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "malayalam": "തമാശ",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "malayalam": "തിളങ്ങുന്ന",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "malayalam": "വാതകം",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "malayalam": "കാലാവസ്ഥ",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "malayalam": "മാസം",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "malayalam": "ദശലക്ഷം",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "malayalam": "കരടി",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "malayalam": "തീര്ക്കുക",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "malayalam": "സന്തുഷ്ടമായ",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "malayalam": "പ്രത്യാശ",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "malayalam": "പൂവ്",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "malayalam": "ധരിപ്പിക്കും",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "malayalam": "അസാധാരണമായ",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "malayalam": "മാറിപ്പോയല്ലോ",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "malayalam": "വ്യാപാരം",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "malayalam": "മാധുരമായ",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "malayalam": "ട്രിപ്പ്",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "malayalam": "ഓഫീസ്",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "malayalam": "ലഭിക്കും",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "malayalam": "നിര",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "malayalam": "വായ",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "malayalam": "സൂക്ഷ്മമായ",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "malayalam": "ചിഹ്നം",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "malayalam": "മരിക്കുക",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "malayalam": "കുറഞ്ഞത്",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "malayalam": "കഷ്ടത",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "malayalam": "അലറുക",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "malayalam": "ഒഴികെ",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "malayalam": "എഴുതി",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "malayalam": "വിത്ത്",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "malayalam": "ഛായ",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "malayalam": "ചേരാൻ",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "malayalam": "suggest",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "malayalam": "വെടിപ്പുള്ള",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "malayalam": "ബ്രേക്ക്",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "malayalam": "യുവതിയുടെ",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "malayalam": "ഗജം",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "malayalam": "വർധന",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "malayalam": "ചീത്ത",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "malayalam": "അടിക്കുക",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "malayalam": "എണ്ണ",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "malayalam": "രക്തം",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "malayalam": "ടച്ച്",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "malayalam": "വളർന്നു",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "malayalam": "ശതമാനം",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "malayalam": "കൂട്ടിക്കലര്ത്തുക",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "malayalam": "ടീം",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "malayalam": "കന്വി",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "malayalam": "വില",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "malayalam": "നഷ്ടപ്പെട്ട",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "malayalam": "തവിട്ട്",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "malayalam": "ധരിക്കാൻ",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "malayalam": "തോട്ടം",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "malayalam": "ചിഹ്നം",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "malayalam": "അയച്ചു",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "malayalam": "തിരഞ്ഞെടുക്കുക",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "malayalam": "അസ്വസ്ഥനായിരുന്നു",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "malayalam": "യോജമാക്കുക",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "malayalam": "ഒഴുക്ക്",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "malayalam": "മേള",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "malayalam": "ബാങ്ക്",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "malayalam": "ശേഖരിക്കുക",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "malayalam": "അല്ലാതെ",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "malayalam": "നിയന്ത്രണം",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "malayalam": "ദശാംശ",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "malayalam": "ചെവി",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "malayalam": "മറ്റാരെങ്കിലും",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "malayalam": "തികച്ചും",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "malayalam": "തകർത്തുകളഞ്ഞു",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "malayalam": "കേസ്",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "malayalam": "മദ്ധ്യ",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "malayalam": "കൊല്ലുക",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "malayalam": "മകൻ",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "malayalam": "തടാകം",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "malayalam": "നിമിഷം",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "malayalam": "സ്കെയിൽ",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "malayalam": "ഉച്ചത്തിലുള്ള",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "malayalam": "അരുവി",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "malayalam": "നിരീക്ഷിക്കുക",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "malayalam": "കുട്ടി",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "malayalam": "ഋജുവായത്",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "malayalam": "വഞ്ജനാക്ഷരം",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "malayalam": "ജാതി",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "malayalam": "നിഘണ്ടു",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "malayalam": "പാൽ",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "malayalam": "വേഗം",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "malayalam": "രീതി",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "malayalam": "ശരീരാവയവം",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "malayalam": "കൂലി",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "malayalam": "പ്രായം",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "malayalam": "വിഭാഗം",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "malayalam": "ഉടുക്കുക",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "malayalam": "മേഘം",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "malayalam": "സർപ്രൈസ്",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "malayalam": "മിണ്ടാതിരിപ്പാൻ",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "malayalam": "കല്ല്",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "malayalam": "തീരെച്ചെറിയ",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "malayalam": "കയറുക",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "malayalam": "അടിപൊളി",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "malayalam": "ഡിസൈന്",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "malayalam": "പാവപ്പെട്ട",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "malayalam": "ചീട്ടു",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "malayalam": "പരീക്ഷണം",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "malayalam": "അടിത്തട്ട്",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "malayalam": "കീ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "malayalam": "ഇരുമ്പ്",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "malayalam": "ഒറ്റ",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "malayalam": "വടി",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "malayalam": "പരന്ന",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "malayalam": "ഇരുപത്",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "malayalam": "തൊലി",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "malayalam": "പുഞ്ചിരി",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "malayalam": "ക്രീസിൽ",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "malayalam": "തുള",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "malayalam": "കുതിക്കുക",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "malayalam": "ശിശു",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "malayalam": "എട്ട്",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "malayalam": "ഗ്രാമം",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "malayalam": "സംഗമം",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "malayalam": "വേര്",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "malayalam": "വാങ്ങുക",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "malayalam": "ഉളവാക്കുവാൻ",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "malayalam": "പരിഹരിക്കാൻ",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "malayalam": "ലോഹം",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "malayalam": "എന്ന്",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "malayalam": "തള്ളുക",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "malayalam": "ഏഴ്",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "malayalam": "ഖണ്ഡിക",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "malayalam": "മൂന്നാമത്തെ",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "malayalam": "എന്നു",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "malayalam": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "malayalam": "തലമുടി",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "malayalam": "വിവരിക്കുക",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "malayalam": "പാചകക്കാരന്",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "malayalam": "തറ",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "malayalam": "ഒന്നുകിൽ",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "malayalam": "ഫലം",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "malayalam": "കത്തിക്കുക",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "malayalam": "കുന്ന്",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "malayalam": "സുരക്ഷിതമായ",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "malayalam": "പൂച്ച",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "malayalam": "നൂറ്റാണ്ട്",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "malayalam": "പരിഗണിക്കുക",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "malayalam": "ടൈപ്പ് ചെയ്യുക",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "malayalam": "നിയമം",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "malayalam": "ബിറ്റ്",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "malayalam": "തീരം",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "malayalam": "പകര്പ്പ്",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "malayalam": "ശൈലി",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "malayalam": "നിശ്ശബ്ദമായ",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "malayalam": "പൊക്കമുള്ള",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "malayalam": "മണല്",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "malayalam": "മണ്ണ്",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "malayalam": "ഉരുളുക",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "malayalam": "താപനില",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "malayalam": "വിരല്",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "malayalam": "വ്യവസായം",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "malayalam": "വില",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "malayalam": "യുദ്ധം",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "malayalam": "നുണ",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "malayalam": "അടി",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "malayalam": "ഉണര്ത്തുക",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "malayalam": "പ്രകൃതി",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "malayalam": "കാഴ്ച",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "malayalam": "അർഥത്തിൽ",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "malayalam": "തലസ്ഥാനം",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "malayalam": "മനസ്സില്ല",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "malayalam": "കസേര",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "malayalam": "അപായം",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "malayalam": "പഴം",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "malayalam": "സമ്പന്നമായ",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "malayalam": "കട്ടിയുള്ള",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "malayalam": "സൈനികന്റെ",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "malayalam": "പ്രക്രിയ",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "malayalam": "ഓപ്പറേറ്റ്",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "malayalam": "പരിശീലനം",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "malayalam": "പ്രത്യേക",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "malayalam": "പ്രയാസമാണ്",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "malayalam": "ഡോക്ടര്",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "malayalam": "ദയവായി",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "malayalam": "സംരക്ഷിക്കുക",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "malayalam": "ഉച്ചയ്ക്ക്",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "malayalam": "വിളവ്",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "malayalam": "ആധുനികമായ",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "malayalam": "മൂലകം",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "malayalam": "തല്ലുക",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "malayalam": "വിദ്യാർത്ഥി",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "malayalam": "മൂല",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "malayalam": "കക്ഷി",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "malayalam": "വിതരണം",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "malayalam": "ആരുടെ",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "malayalam": "കണ്ടുപിടിക്കുക",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "malayalam": "വളയം",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "malayalam": "പ്രതീകം",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "malayalam": "പുഴു",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "malayalam": "പിടിച്ചു",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "malayalam": "കാലഘട്ടം",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "malayalam": "സൂചിപ്പിക്കുക",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "malayalam": "റേഡിയോ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "malayalam": "സ്പോക്",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "malayalam": "പരമാണു",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "malayalam": "മാനുഷികമായ",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "malayalam": "ചരിത്രം",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "malayalam": "ഫലം",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "malayalam": "വൈദ്യുത",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "malayalam": "പ്രതീക്ഷ",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "malayalam": "അസ്ഥി",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "malayalam": "റെയിൽ",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "malayalam": "സങ്കൽപ്പിക്കാൻ",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "malayalam": "നൽകുന്നതിന്",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "malayalam": "സമ്മതിക്കുക",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "malayalam": "ഇങ്ങനെ",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "malayalam": "ശാന്തനും",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "malayalam": "സ്ത്രീ",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "malayalam": "നായകൻ",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "malayalam": "ഊഹിക്കുക",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "malayalam": "ആവശ്യമായ",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "malayalam": "കൂര്ത്ത",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "malayalam": "ചിറക്",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "malayalam": "സൃഷ്ടിക്കുക",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "malayalam": "കൂട്ടുകാരനെ",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "malayalam": "കഴുകുക",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "malayalam": "ബാറ്റ്",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "malayalam": "അധികമായി",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "malayalam": "കൂട്ടം",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "malayalam": "ചോളം",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "malayalam": "താരതമ്യം",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "malayalam": "കവിത",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "malayalam": "സ്ട്രിംഗ്",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "malayalam": "മണി",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "malayalam": "ആശ്രയിച്ചിരിക്കുന്നു",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "malayalam": "മാംസം",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "malayalam": "തടവുക",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "malayalam": "കുഴല്",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "malayalam": "പേരുകേട്ട",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "malayalam": "ഡോളറിന്",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "malayalam": "സ്ട്രീം",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "malayalam": "ഭയം",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "malayalam": "കാഴ്ച",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "malayalam": "കനംകുറഞ്ഞ",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "malayalam": "തികോണം",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "malayalam": "ഗ്രഹം",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "malayalam": "ധൃതികൂട്ടുക",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "malayalam": "നേതാവ്",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "malayalam": "കോളനി",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "malayalam": "ഘടികാരം",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "malayalam": "എന്റെ",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "malayalam": "ടൈ",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "malayalam": "നൽകുക",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "malayalam": "പ്രധാന",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "malayalam": "പുതിയ",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "malayalam": "തിരയൽ",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "malayalam": "അയയ്ക്കുക",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "malayalam": "മഞ്ഞ",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "malayalam": "നോക്ക്",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "malayalam": "അനുവദിക്കുക",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "malayalam": "അച്ചടിക്കുക",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "malayalam": "മരിച്ച",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "malayalam": "പുള്ളി",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "malayalam": "മരുഭൂമിയിൽ",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "malayalam": "വസ്തം",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "malayalam": "നിലവിലെ",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "malayalam": "ലിഫ്റ്റ്",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "malayalam": "പനിനീര്പ്പൂവ്",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "malayalam": "എത്തും",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "malayalam": "യജമാനന്",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "malayalam": "പാത",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "malayalam": "പാരന്റ്",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "malayalam": "തീരം",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "malayalam": "ഡിവിഷൻ",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "malayalam": "ഷീറ്റ്",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "malayalam": "സമ്പത്തു",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "malayalam": "അനുഗ്രഹം",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "malayalam": "കണക്ട്",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "malayalam": "സ്ഥാനം",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "malayalam": "ചെലവഴിക്കുകയും",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "malayalam": "ശബ്ദവലയം",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "malayalam": "കൊഴുപ്പ്",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "malayalam": "സന്തോഷിച്ചു",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "malayalam": "യഥാർത്ഥ",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "malayalam": "പങ്കിടുക",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "malayalam": "സ്റ്റേഷൻ",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "malayalam": "അച്ഛന്",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "malayalam": "റൊട്ടി",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "malayalam": "ചാർജ്ജ്",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "malayalam": "ശരിയായ",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "malayalam": "ബാർ",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "malayalam": "വാഗ്ദാനം",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "malayalam": "സെഗ്മെന്റ്",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "malayalam": "അടിമ",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "malayalam": "ഡക്ക്",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "malayalam": "തൽക്ഷണ",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "malayalam": "വിപണി",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "malayalam": "ബിരുദം",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "malayalam": "ജനപ്രിയമാക്കുന്നതിന്",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "malayalam": "കൊഴി",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "malayalam": "പ്രിയ",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "malayalam": "ശത്രു",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "malayalam": "മറുപടി",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "malayalam": "പാനീയം",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "malayalam": "സംഭവിക്കുക",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "malayalam": "പിന്തുണ",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "malayalam": "മൊഴി",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "malayalam": "പ്രകൃതി",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "malayalam": "പരിധി",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "malayalam": "ആവി",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "malayalam": "ചലനം",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "malayalam": "പാത",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "malayalam": "ദ്രാവക",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "malayalam": "രേഖ",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "malayalam": "ഉദ്ദേശിച്ചത്",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "malayalam": "ഘടകഗ്രൂപ്പുകൾ",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "malayalam": "പല്ലുകൾ",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "malayalam": "ഷെൽ",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "malayalam": "കഴുത്ത്",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "malayalam": "ഓക്സിജൻ",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "malayalam": "പഞ്ചസാര",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "malayalam": "മരണം",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "malayalam": "പ്രെറ്റി",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "malayalam": "നൈപുണ്യ",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "malayalam": "സ്ത്രീകൾ",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "malayalam": "കാലം",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "malayalam": "പരിഹാരം",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "malayalam": "കാന്തം",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "malayalam": "വെള്ളി",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "malayalam": "നന്ദിപറയുക",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "malayalam": "ശാഖ",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "malayalam": "മത്സരം",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "malayalam": "പ്രത്യയം",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "malayalam": "വിശേഷാല്",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "malayalam": "അത്തിപ്പഴം",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "malayalam": "ഭയപ്പെട്ടു",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "malayalam": "വലിയ",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "malayalam": "സഹോദരി",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "malayalam": "ഉരുക്ക്",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "malayalam": "ചർച്ച",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "malayalam": "മുന്നോട്ട്",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "malayalam": "സമാനമായ",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "malayalam": "വഴികാട്ടി",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "malayalam": "പരിചയം",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "malayalam": "സ്കോർ",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "malayalam": "ആപ്പിൾ",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "malayalam": "വാങ്ങിയ",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "malayalam": "എൽഇഡി",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "malayalam": "പിച്ച്",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "malayalam": "അങ്കി",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "malayalam": "പിണ്ഡം",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "malayalam": "കാർഡ്",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "malayalam": "കൂട്ടം",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "malayalam": "കയര്",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "malayalam": "അടിവസ്തം",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "malayalam": "വിജയം",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "malayalam": "സ്വപ്നം",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "malayalam": "വൈകുന്നേരം",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "malayalam": "അവസ്ഥ",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "malayalam": "തീറ്റ",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "malayalam": "ഉപകരണം",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "malayalam": "മൊത്തം",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "malayalam": "അടിസ്ഥാനപരമായ",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "malayalam": "മണം",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "malayalam": "താഴ്വര",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "malayalam": "അരുതു",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "malayalam": "ഇരട്ട",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "malayalam": "ഇരിപ്പിടം",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "malayalam": "തുടരുക",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "malayalam": "ബ്ലോക്ക്",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "malayalam": "ചാർട്ട്",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "malayalam": "തൊപ്പി",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "malayalam": "വിറ്റു",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "malayalam": "വിജയം",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "malayalam": "സംഘം",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "malayalam": "കുറയ്ക്കുക",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "malayalam": "സംഭവം",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "malayalam": "പ്രത്യേക",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "malayalam": "കരാര്",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "malayalam": "നീന്തുക",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "malayalam": "കാലാവധി",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "malayalam": "സമ്മുഖ",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "malayalam": "ഭാര്യ",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "malayalam": "ചെരുപ്പ്",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "malayalam": "തോളിൽ",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "malayalam": "വിരിക്കുക",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "malayalam": "കമീകരിക്കുക",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "malayalam": "പാളയം",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "malayalam": "കെട്ടിയുണ്ടാക്കുകയുമാണ്",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "malayalam": "പരുത്തി",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "malayalam": "ജനിച്ച",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "malayalam": "തീരുമാനിക്കുക",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "malayalam": "നല്ലൊരു",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "malayalam": "ഒന്പത്",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "malayalam": "വണ്ടി",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "malayalam": "ശബ്ദം",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "malayalam": "നില",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "malayalam": "അവസരം",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "malayalam": "ശേഖരിച്ചു",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "malayalam": "കട",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "malayalam": "പരത്തുക",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "malayalam": "എറിയുക",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "malayalam": "തിളക്കം",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "malayalam": "യോഗ്യത",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "malayalam": "കോളം",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "malayalam": "തന്മാത്ര",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "malayalam": "തെരഞ്ഞെടുക്കുക",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "malayalam": "തെറ്റായ",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "malayalam": "ചാര",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "malayalam": "ആവര്ത്തിക്കുക",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "malayalam": "ആവശ്യമായ",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "malayalam": "വിശാലമായ",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "malayalam": "ഒരുക്കും",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "malayalam": "ഉപ്പ്",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "malayalam": "മൂക്ക്",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "malayalam": "പദത്തിന്റെ",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "malayalam": "കോപം",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "malayalam": "അവകാശം",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "malayalam": "ഭൂഖണ്ഡം",
+        "english": "continent"
+    }
+]

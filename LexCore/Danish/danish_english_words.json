@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "danish": "som",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "danish": "jeg",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "danish": "hans",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "danish": "at",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "danish": "han",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "danish": "var",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "danish": "til",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "danish": "på",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "danish": "er",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "danish": "med",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "danish": "de",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "danish": "være",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "danish": "på",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "danish": "en",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "danish": "har",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "danish": "dette",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "danish": "fra",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "danish": "ved",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "danish": "hot",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "danish": "ord",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "danish": "men",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "danish": "hvad",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "danish": "nogle",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "danish": "er",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "danish": "det",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "danish": "du",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "danish": "eller",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "danish": "havde",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "danish": "den",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "danish": "af",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "danish": "til",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "danish": "og",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "danish": "en",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "danish": "i",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "danish": "vi",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "danish": "kan",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "danish": "ud",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "danish": "andre",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "danish": "var",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "danish": "som",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "danish": "gøre",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "danish": "deres",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "danish": "tid",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "danish": "hvis",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "danish": "vil",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "danish": "hvordan",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "danish": "sagde",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "danish": "en",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "danish": "hver",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "danish": "fortælle",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "danish": "gør",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "danish": "sæt",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "danish": "tre",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "danish": "ønsker",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "danish": "luft",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "danish": "godt",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "danish": "også",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "danish": "spille",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "danish": "lille",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "danish": "ende",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "danish": "sætte",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "danish": "hjem",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "danish": "læse",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "danish": "hånd",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "danish": "havn",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "danish": "stor",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "danish": "stave",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "danish": "tilføje",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "danish": "selv",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "danish": "jord",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "danish": "her",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "danish": "skal",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "danish": "stor",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "danish": "høj",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "danish": "sådan",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "danish": "følg",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "danish": "handling",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "danish": "hvorfor",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "danish": "spørge",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "danish": "mænd",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "danish": "ændring",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "danish": "gik",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "danish": "lys",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "danish": "slags",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "danish": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "danish": "brug",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "danish": "hus",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "danish": "billede",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "danish": "prøv",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "danish": "os",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "danish": "igen",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "danish": "dyr",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "danish": "punkt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "danish": "mor",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "danish": "verden",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "danish": "nær",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "danish": "bygge",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "danish": "selv",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "danish": "jord",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "danish": "far",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "danish": "enhver",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "danish": "ny",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "danish": "arbejde",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "danish": "del",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "danish": "tage",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "danish": "få",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "danish": "sted",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "danish": "lavet",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "danish": "leve",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "danish": "hvor",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "danish": "efter",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "danish": "tilbage",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "danish": "lidt",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "danish": "kun",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "danish": "runde",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "danish": "mand",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "danish": "år",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "danish": "kom",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "danish": "vis",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "danish": "hver",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "danish": "god",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "danish": "mig",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "danish": "giver",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "danish": "vores",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "danish": "under",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "danish": "navn",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "danish": "meget",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "danish": "gennem",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "danish": "bare",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "danish": "formular",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "danish": "sætning",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "danish": "stor",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "danish": "tænke",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "danish": "sige",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "danish": "hjælpe",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "danish": "lav",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "danish": "linje",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "danish": "afvige",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "danish": "tur",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "danish": "årsag",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "danish": "meget",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "danish": "betyde",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "danish": "før",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "danish": "træk",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "danish": "højre",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "danish": "dreng",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "danish": "gamle",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "danish": "også",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "danish": "samme",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "danish": "hun",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "danish": "alle",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "danish": "der",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "danish": "når",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "danish": "op",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "danish": "brug",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "danish": "Deres",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "danish": "måde",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "danish": "om",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "danish": "mange",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "danish": "derefter",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "danish": "dem",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "danish": "skrive",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "danish": "ville",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "danish": "ligesom",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "danish": "så",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "danish": "disse",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "danish": "hende",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "danish": "lang",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "danish": "gøre",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "danish": "ting",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "danish": "se",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "danish": "ham",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "danish": "to",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "danish": "har",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "danish": "se",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "danish": "mere",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "danish": "dag",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "danish": "kunne",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "danish": "gå",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "danish": "komme",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "danish": "gjorde",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "danish": "nummer",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "danish": "lyd",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "danish": "nej",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "danish": "mest",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "danish": "mennesker",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "danish": "min",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "danish": "løbet",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "danish": "kende",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "danish": "vand",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "danish": "end",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "danish": "opkald",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "danish": "første",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "danish": "der",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "danish": "kan",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "danish": "ned",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "danish": "side",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "danish": "været",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "danish": "nu",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "danish": "finde",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "danish": "hoved",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "danish": "stå",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "danish": "egen",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "danish": "side",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "danish": "bør",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "danish": "land",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "danish": "fundet",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "danish": "svar",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "danish": "skole",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "danish": "vokse",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "danish": "undersøgelse",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "danish": "stadig",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "danish": "lære",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "danish": "plante",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "danish": "dæksel",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "danish": "mad",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "danish": "sol",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "danish": "fire",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "danish": "mellem",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "danish": "stat",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "danish": "holde",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "danish": "øje",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "danish": "aldrig",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "danish": "sidste",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "danish": "lad",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "danish": "tænkte",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "danish": "by",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "danish": "træ",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "danish": "krydse",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "danish": "gård",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "danish": "hårdt",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "danish": "begyndelse",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "danish": "måske",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "danish": "historie",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "danish": "sav",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "danish": "langt",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "danish": "hav",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "danish": "tegne",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "danish": "venstre",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "danish": "sent",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "danish": "køre",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "danish": "ikke",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "danish": "mens",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "danish": "presse",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "danish": "tæt",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "danish": "nat",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "danish": "real",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "danish": "liv",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "danish": "få",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "danish": "nord",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "danish": "bog",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "danish": "bære",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "danish": "tog",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "danish": "videnskab",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "danish": "spise",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "danish": "værelse",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "danish": "ven",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "danish": "begyndte",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "danish": "idé",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "danish": "fisk",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "danish": "bjerg",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "danish": "stoppe",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "danish": "en gang",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "danish": "basen",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "danish": "høre",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "danish": "hest",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "danish": "cut",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "danish": "sikker",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "danish": "ser",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "danish": "farve",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "danish": "ansigt",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "danish": "træ",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "danish": "main",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "danish": "åben",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "danish": "synes",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "danish": "sammen",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "danish": "næste",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "danish": "hvid",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "danish": "børn",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "danish": "begynde",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "danish": "fik",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "danish": "gang",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "danish": "eksempel",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "danish": "lethed",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "danish": "papir",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "danish": "gruppe",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "danish": "altid",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "danish": "musik",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "danish": "dem",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "danish": "både",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "danish": "mark",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "danish": "ofte",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "danish": "brev",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "danish": "indtil",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "danish": "mile",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "danish": "flod",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "danish": "bil",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "danish": "fødder",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "danish": "pleje",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "danish": "sekund",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "danish": "nok",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "danish": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "danish": "pige",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "danish": "sædvanlig",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "danish": "unge",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "danish": "klar",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "danish": "ovenfor",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "danish": "nogensinde",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "danish": "rød",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "danish": "liste",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "danish": "selv",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "danish": "føler",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "danish": "snak",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "danish": "fugl",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "danish": "snart",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "danish": "krop",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "danish": "hund",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "danish": "familie",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "danish": "direkte",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "danish": "udgøre",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "danish": "forlade",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "danish": "sang",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "danish": "måle",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "danish": "dør",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "danish": "produkt",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "danish": "sort",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "danish": "kort",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "danish": "talord",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "danish": "klasse",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "danish": "vind",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "danish": "spørgsmål",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "danish": "ske",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "danish": "komplet",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "danish": "skib",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "danish": "område",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "danish": "halvdelen",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "danish": "sten",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "danish": "ordre",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "danish": "brand",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "danish": "syd",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "danish": "problem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "danish": "stykke",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "danish": "fortalt",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "danish": "vidste",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "danish": "pass",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "danish": "siden",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "danish": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "danish": "hele",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "danish": "konge",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "danish": "gade",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "danish": "tommer",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "danish": "formere",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "danish": "intet",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "danish": "kursus",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "danish": "ophold",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "danish": "hjul",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "danish": "fuld",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "danish": "kraft",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "danish": "blå",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "danish": "objekt",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "danish": "beslutte",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "danish": "overflade",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "danish": "dyb",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "danish": "månen",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "danish": "ø",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "danish": "fod",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "danish": "systemet",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "danish": "travlt",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "danish": "test",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "danish": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "danish": "båd",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "danish": "fælles",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "danish": "guld",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "danish": "mulig",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "danish": "planet",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "danish": "stedet",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "danish": "tør",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "danish": "spekulerer",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "danish": "grine",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "danish": "tusinde",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "danish": "siden",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "danish": "løb",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "danish": "tjek",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "danish": "spil",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "danish": "form",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "danish": "sidestille",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "danish": "varmt",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "danish": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "danish": "bragt",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "danish": "varme",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "danish": "sne",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "danish": "dæk",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "danish": "bringe",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "danish": "ja",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "danish": "fjernt",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "danish": "fylde",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "danish": "øst",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "danish": "maling",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "danish": "sprog",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "danish": "blandt",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "danish": "enhed",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "danish": "magt",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "danish": "by",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "danish": "bøde",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "danish": "vis",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "danish": "flyve",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "danish": "falde",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "danish": "føre",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "danish": "råb",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "danish": "mørk",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "danish": "maskine",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "danish": "notat",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "danish": "vente",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "danish": "plan",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "danish": "figur",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "danish": "stjerne",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "danish": "kasse",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "danish": "navneord",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "danish": "felt",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "danish": "hvile",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "danish": "korrekt",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "danish": "stand",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "danish": "pund",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "danish": "gjort",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "danish": "skønhed",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "danish": "køretur",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "danish": "stod",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "danish": "indeholder",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "danish": "forside",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "danish": "undervise",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "danish": "uge",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "danish": "endelig",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "danish": "gav",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "danish": "grøn",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "danish": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "danish": "hurtig",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "danish": "udvikle",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "danish": "havet",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "danish": "varm",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "danish": "fri",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "danish": "minut",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "danish": "stærk",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "danish": "særlige",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "danish": "sind",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "danish": "bag",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "danish": "klar",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "danish": "hale",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "danish": "producere",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "danish": "kendsgerning",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "danish": "rum",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "danish": "hørt",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "danish": "bedst",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "danish": "time",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "danish": "bedre",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "danish": "sand",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "danish": "i løbet af",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "danish": "hundrede",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "danish": "fem",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "danish": "huske",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "danish": "trin",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "danish": "tidligt",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "danish": "holde",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "danish": "vest",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "danish": "jorden",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "danish": "interesse",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "danish": "nå",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "danish": "hurtigt",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "danish": "verbum",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "danish": "synge",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "danish": "lytte",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "danish": "seks",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "danish": "tabel",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "danish": "rejser",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "danish": "mindre",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "danish": "formiddag",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "danish": "ti",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "danish": "simpelt",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "danish": "flere",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "danish": "vokal",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "danish": "mod",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "danish": "krig",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "danish": "lægge",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "danish": "mod",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "danish": "mønster",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "danish": "langsom",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "danish": "centrum",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "danish": "elsker",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "danish": "person,",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "danish": "penge",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "danish": "tjene",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "danish": "synes",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "danish": "vej",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "danish": "kort",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "danish": "regn",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "danish": "regel",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "danish": "regere",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "danish": "træk",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "danish": "kold",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "danish": "varsel",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "danish": "stemme",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "danish": "energi",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "danish": "jagt",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "danish": "sandsynlig",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "danish": "seng",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "danish": "bror",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "danish": "æg",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "danish": "tur",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "danish": "celle",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "danish": "tro",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "danish": "måske",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "danish": "pick",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "danish": "pludselige",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "danish": "tælle",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "danish": "firkantet",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "danish": "årsag",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "danish": "længde",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "danish": "repræsentere",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "danish": "kunst",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "danish": "emne",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "danish": "regionen",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "danish": "størrelse",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "danish": "variere",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "danish": "bosætte",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "danish": "tale",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "danish": "vægt",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "danish": "generelt",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "danish": "is",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "danish": "stof",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "danish": "cirkel",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "danish": "pair",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "danish": "omfatter",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "danish": "kløft",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "danish": "stavelse",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "danish": "filt",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "danish": "store",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "danish": "kugle",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "danish": "endnu",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "danish": "bølge",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "danish": "drop",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "danish": "hjerte",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "danish": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "danish": "til stede",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "danish": "tung",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "danish": "dans",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "danish": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "danish": "stilling",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "danish": "armen",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "danish": "bred",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "danish": "sejl",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "danish": "materiale",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "danish": "fraktion",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "danish": "skov",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "danish": "sidde",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "danish": "løb",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "danish": "vindue",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "danish": "butik",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "danish": "sommer",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "danish": "tog",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "danish": "søvn",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "danish": "bevise",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "danish": "enlig",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "danish": "ben",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "danish": "motion",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "danish": "væg",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "danish": "fangst",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "danish": "monteringstid",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "danish": "ønske",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "danish": "himmel",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "danish": "bord",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "danish": "glæde",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "danish": "vinter",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "danish": "Lør",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "danish": "skriftlig",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "danish": "vild",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "danish": "redskab",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "danish": "holdt",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "danish": "glas",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "danish": "græs",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "danish": "ko",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "danish": "job",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "danish": "kant",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "danish": "tegn",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "danish": "besøg",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "danish": "fortid",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "danish": "blød",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "danish": "sjov",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "danish": "lyse",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "danish": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "danish": "vejr",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "danish": "måned",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "danish": "millioner",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "danish": "bære",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "danish": "slut",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "danish": "glad",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "danish": "håber",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "danish": "blomst",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "danish": "iklæde",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "danish": "mærkelig",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "danish": "væk",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "danish": "handel",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "danish": "melodi",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "danish": "tur",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "danish": "kontor",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "danish": "modtage",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "danish": "række",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "danish": "mund",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "danish": "eksakt",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "danish": "symbolet",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "danish": "dø",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "danish": "mindst",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "danish": "besvær",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "danish": "råbe",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "danish": "undtagen",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "danish": "skrev",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "danish": "frø",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "danish": "tone",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "danish": "slutte",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "danish": "tyder",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "danish": "ren",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "danish": "pause",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "danish": "dame",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "danish": "værftet",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "danish": "stige",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "danish": "dårlig",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "danish": "slag",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "danish": "olie",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "danish": "blod",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "danish": "røre",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "danish": "voksede",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "danish": "procent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "danish": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "danish": "hold",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "danish": "ledning",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "danish": "omkostninger",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "danish": "tabt",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "danish": "brun",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "danish": "slid",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "danish": "haven",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "danish": "lige",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "danish": "sendt",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "danish": "vælge",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "danish": "faldt",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "danish": "passe",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "danish": "flow",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "danish": "retfærdig",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "danish": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "danish": "indsamle",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "danish": "spare",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "danish": "kontrol",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "danish": "decimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "danish": "øre",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "danish": "andet",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "danish": "helt",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "danish": "brød",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "danish": "tilfælde",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "danish": "midten",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "danish": "dræbe",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "danish": "søn",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "danish": "sø",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "danish": "øjeblik",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "danish": "skala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "danish": "højt",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "danish": "fjeder",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "danish": "observere",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "danish": "barn",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "danish": "lige ud",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "danish": "konsonant",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "danish": "nation",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "danish": "ordbog",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "danish": "mælk",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "danish": "hastighed",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "danish": "metode",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "danish": "orgel",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "danish": "betale",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "danish": "alder",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "danish": "sektion",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "danish": "kjole",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "danish": "sky",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "danish": "overraskelse",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "danish": "stille",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "danish": "sten",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "danish": "lille",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "danish": "klatre",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "danish": "køligt",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "danish": "konstruktion",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "danish": "dårlig",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "danish": "parti",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "danish": "eksperiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "danish": "bund",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "danish": "nøgle",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "danish": "jern",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "danish": "enkelt",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "danish": "stick",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "danish": "flad",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "danish": "tyve",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "danish": "hud",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "danish": "smil",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "danish": "krølle",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "danish": "hul",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "danish": "hoppe",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "danish": "barn",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "danish": "otte",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "danish": "landsby",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "danish": "Mød",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "danish": "rod",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "danish": "købe",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "danish": "hæve",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "danish": "løse",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "danish": "metal",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "danish": "hvorvidt",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "danish": "skub",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "danish": "syv",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "danish": "afsnit",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "danish": "tredje",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "danish": "skal",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "danish": "Held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "danish": "hår",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "danish": "beskrive",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "danish": "kok",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "danish": "gulv",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "danish": "enten",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "danish": "resultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "danish": "brænde",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "danish": "bakke",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "danish": "sikker",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "danish": "kat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "danish": "århundrede",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "danish": "overveje",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "danish": "typen",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "danish": "lov",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "danish": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "danish": "kyst",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "danish": "kopi",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "danish": "sætning",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "danish": "lydløs",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "danish": "høj",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "danish": "sandet",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "danish": "jord",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "danish": "rulle",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "danish": "temperatur",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "danish": "finger",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "danish": "industri",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "danish": "værdi",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "danish": "kamp",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "danish": "løgn",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "danish": "slå",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "danish": "ophidse",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "danish": "naturlig",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "danish": "udsigt",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "danish": "fornuft",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "danish": "kapital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "danish": "vil ikke",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "danish": "stol",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "danish": "fare",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "danish": "frugt",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "danish": "rig",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "danish": "tyk",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "danish": "soldat",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "danish": "proces",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "danish": "operere",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "danish": "praksis",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "danish": "særskilt",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "danish": "svært",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "danish": "læge",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "danish": "venligst",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "danish": "beskytte",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "danish": "middag",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "danish": "afgrøde",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "danish": "moderne",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "danish": "elementet",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "danish": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "danish": "studerende",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "danish": "hjørne",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "danish": "parti",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "danish": "forsyning",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "danish": "hvis",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "danish": "lokalisere",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "danish": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "danish": "karakter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "danish": "insekt",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "danish": "fanget",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "danish": "periode",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "danish": "angive",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "danish": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "danish": "talte",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "danish": "atomet",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "danish": "menneske",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "danish": "historie",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "danish": "effekt",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "danish": "elektrisk",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "danish": "forventer",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "danish": "knogle",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "danish": "skinne",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "danish": "forestille",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "danish": "give",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "danish": "enige",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "danish": "således",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "danish": "blid",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "danish": "kvinde",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "danish": "kaptajn",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "danish": "gætte",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "danish": "nødvendig",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "danish": "skarp",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "danish": "vinge",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "danish": "skabe",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "danish": "nabo",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "danish": "vask",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "danish": "flagermus",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "danish": "snarere",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "danish": "mængden",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "danish": "majs",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "danish": "sammenligne",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "danish": "digt",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "danish": "streng",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "danish": "klokke",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "danish": "afhænge",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "danish": "kød",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "danish": "gnide",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "danish": "rør",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "danish": "berømt",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "danish": "dollaren",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "danish": "strøm",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "danish": "frygt",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "danish": "syn",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "danish": "tynd",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "danish": "trekant",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "danish": "verden",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "danish": "skynde",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "danish": "chef",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "danish": "koloni",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "danish": "ur",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "danish": "minen",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "danish": "slips",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "danish": "indtaste",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "danish": "større",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "danish": "frisk",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "danish": "Søg",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "danish": "sende",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "danish": "gul",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "danish": "pistol",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "danish": "tillade",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "danish": "udskriv",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "danish": "død",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "danish": "plet",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "danish": "ørken",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "danish": "kulør",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "danish": "strøm",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "danish": "elevator",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "danish": "steget",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "danish": "ankommer",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "danish": "mester",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "danish": "spor",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "danish": "forælder",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "danish": "kysten",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "danish": "opdeling",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "danish": "ark",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "danish": "stof",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "danish": "begunstige",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "danish": "forbinde",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "danish": "indlæg",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "danish": "tilbringe",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "danish": "akkord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "danish": "fedt",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "danish": "glad",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "danish": "originale",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "danish": "aktie",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "danish": "stationen",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "danish": "far",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "danish": "brød",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "danish": "oplade",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "danish": "korrekt",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "danish": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "danish": "tilbud",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "danish": "segmentet",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "danish": "slave",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "danish": "ænder",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "danish": "øjeblikkelig",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "danish": "marked",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "danish": "grad",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "danish": "befolke",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "danish": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "danish": "kære",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "danish": "fjende",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "danish": "svar",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "danish": "drikke",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "danish": "forekomme",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "danish": "støtte",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "danish": "tale",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "danish": "natur",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "danish": "rækkevidde",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "danish": "damp",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "danish": "bevægelse",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "danish": "sti",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "danish": "væske",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "danish": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "danish": "betød",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "danish": "kvotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "danish": "tænder",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "danish": "skallen",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "danish": "hals",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "danish": "ilt",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "danish": "sukker",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "danish": "død",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "danish": "temmelig",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "danish": "færdighed",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "danish": "kvinder",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "danish": "årstid",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "danish": "opløsning",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "danish": "magneten",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "danish": "sølv",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "danish": "tak",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "danish": "gren",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "danish": "kamp",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "danish": "endelse",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "danish": "især",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "danish": "figen",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "danish": "bange",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "danish": "enorm",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "danish": "søster",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "danish": "stål",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "danish": "diskutere",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "danish": "fremad",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "danish": "lignende",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "danish": "guide",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "danish": "erfaring",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "danish": "Baseret",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "danish": "æble",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "danish": "købte",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "danish": "ledede",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "danish": "tonehøjde",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "danish": "frakke",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "danish": "masse",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "danish": "kort",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "danish": "bånd",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "danish": "reb",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "danish": "slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "danish": "sejr",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "danish": "drømme",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "danish": "aften",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "danish": "betingelse",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "danish": "foder",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "danish": "værktøj",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "danish": "samlede",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "danish": "grundlæggende",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "danish": "lugt",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "danish": "dal",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "danish": "heller ikke",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "danish": "dobbelt",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "danish": "sæde",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "danish": "fortsætte",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "danish": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "danish": "diagram",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "danish": "hat",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "danish": "sælge",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "danish": "succes",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "danish": "selskab",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "danish": "fratrække",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "danish": "begivenhed",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "danish": "særlig",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "danish": "aftale",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "danish": "svømme",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "danish": "sigt",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "danish": "modsat",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "danish": "kone",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "danish": "sko",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "danish": "skulder",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "danish": "spredning",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "danish": "arrangere",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "danish": "lejr",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "danish": "opfinde",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "danish": "bomuld",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "danish": "Født",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "danish": "bestemme",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "danish": "kvart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "danish": "ni",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "danish": "lastbil",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "danish": "støj",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "danish": "niveau",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "danish": "mulighed",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "danish": "samle",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "danish": "butik",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "danish": "strækning",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "danish": "smide",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "danish": "skinne",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "danish": "ejendom",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "danish": "kolonne",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "danish": "molekyle",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "danish": "Vælg",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "danish": "forkert",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "danish": "grå",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "danish": "gentagelse",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "danish": "kræver",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "danish": "bred",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "danish": "forberede",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "danish": "salt",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "danish": "næse",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "danish": "flertal",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "danish": "vrede",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "danish": "fordring",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "danish": "kontinent",
+        "english": "continent"
+    }
+]

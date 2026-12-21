@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "welsh": "fel",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "welsh": "Yr wyf yn",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "welsh": "ei",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "welsh": "bod",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "welsh": "ef",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "welsh": "oedd",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "welsh": "gyfer",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "welsh": "ar",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "welsh": "yn",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "welsh": "gyda",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "welsh": "maent",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "welsh": "fod yn",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "welsh": "yn",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "welsh": "un",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "welsh": "wedi",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "welsh": "hwn",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "welsh": "o",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "welsh": "gan",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "welsh": "poeth",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "welsh": "gair",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "welsh": "ond",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "welsh": "beth",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "welsh": "rhai",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "welsh": "yw",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "welsh": "mae’n",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "welsh": "chi",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "welsh": "neu",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "welsh": "Roedd gan",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "welsh": "â’r",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "welsh": "yr",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "welsh": "i’r",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "welsh": "a’r",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "welsh": "mae",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "welsh": "yn",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "welsh": "rydym",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "welsh": "gall",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "welsh": "allan",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "welsh": "arall",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "welsh": "Roedd",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "welsh": "sy’n",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "welsh": "wneud",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "welsh": "eu",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "welsh": "amser",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "welsh": "os",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "welsh": "bydd",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "welsh": "sut",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "welsh": "Dywedodd",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "welsh": "mae",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "welsh": "pob un",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "welsh": "dweud",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "welsh": "gwneud",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "welsh": "set",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "welsh": "tri",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "welsh": "eisiau",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "welsh": "aer",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "welsh": "yn dda",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "welsh": "hefyd",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "welsh": "chwarae",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "welsh": "bach",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "welsh": "pen",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "welsh": "rhoi",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "welsh": "cartref",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "welsh": "darllen",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "welsh": "llaw",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "welsh": "porthladd",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "welsh": "mawr",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "welsh": "sillafu",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "welsh": "ychwanegu",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "welsh": "hyd yn oed",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "welsh": "tir",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "welsh": "yma",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "welsh": "rhaid",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "welsh": "mawr",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "welsh": "uchel",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "welsh": "fath",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "welsh": "dilyn",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "welsh": "gweithredu",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "welsh": "pam",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "welsh": "gofyn",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "welsh": "dynion",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "welsh": "newid",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "welsh": "aeth",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "welsh": "golau",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "welsh": "fath",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "welsh": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "welsh": "angen",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "welsh": "tŷ",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "welsh": "llun",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "welsh": "ceisiwch",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "welsh": "ni",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "welsh": "eto",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "welsh": "anifail",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "welsh": "pwynt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "welsh": "mam",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "welsh": "byd",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "welsh": "ger",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "welsh": "adeiladu",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "welsh": "hunan",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "welsh": "ddaear",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "welsh": "tad",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "welsh": "unrhyw",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "welsh": "newydd",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "welsh": "gwaith",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "welsh": "rhan",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "welsh": "cymryd",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "welsh": "cael",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "welsh": "lle",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "welsh": "wnaed",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "welsh": "byw",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "welsh": "lle",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "welsh": "ar ôl",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "welsh": "yn ôl",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "welsh": "bach",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "welsh": "yn unig",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "welsh": "rownd",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "welsh": "dyn",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "welsh": "flwyddyn",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "welsh": "Daeth",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "welsh": "sioe",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "welsh": "bob",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "welsh": "dda",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "welsh": "mi",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "welsh": "rhoi",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "welsh": "ein",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "welsh": "o dan",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "welsh": "enw",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "welsh": "iawn",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "welsh": "trwy",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "welsh": "yn unig",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "welsh": "ffurflen",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "welsh": "dedfryd",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "welsh": "mawr",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "welsh": "meddwl",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "welsh": "dweud",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "welsh": "helpu",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "welsh": "isel",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "welsh": "llinell",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "welsh": "yn wahanol",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "welsh": "dro",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "welsh": "achos",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "welsh": "llawer",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "welsh": "golygu",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "welsh": "cyn",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "welsh": "symud",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "welsh": "hawl",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "welsh": "bachgen",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "welsh": "oed",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "welsh": "rhy",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "welsh": "un fath",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "welsh": "hi",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "welsh": "gyd",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "welsh": "yno",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "welsh": "pan",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "welsh": "i fyny",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "welsh": "defnydd",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "welsh": "eich",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "welsh": "ffordd",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "welsh": "tua",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "welsh": "llawer",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "welsh": "yna,",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "welsh": "nhw",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "welsh": "ysgrifennu",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "welsh": "byddai",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "welsh": "hoffi",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "welsh": "felly",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "welsh": "rhain",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "welsh": "hi",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "welsh": "hir",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "welsh": "gwneud",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "welsh": "beth",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "welsh": "gweld",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "welsh": "iddo",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "welsh": "dau",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "welsh": "Mae gan",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "welsh": "edrych",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "welsh": "mwy",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "welsh": "diwrnod",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "welsh": "gallai",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "welsh": "fynd",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "welsh": "dod",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "welsh": "wnaeth",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "welsh": "rhif",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "welsh": "sain",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "welsh": "dim",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "welsh": "y rhan fwyaf",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "welsh": "pobl",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "welsh": "fy",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "welsh": "dros",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "welsh": "gwybod",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "welsh": "dŵr",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "welsh": "nag",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "welsh": "alwad",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "welsh": "yn gyntaf",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "welsh": "pwy",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "welsh": "gall",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "welsh": "i lawr",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "welsh": "ochr",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "welsh": "bod",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "welsh": "awr",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "welsh": "dod o hyd i",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "welsh": "pen",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "welsh": "sefyll",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "welsh": "eu hunain",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "welsh": "dudalen",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "welsh": "Dylai",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "welsh": "gwlad",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "welsh": "dod o hyd i",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "welsh": "ateb",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "welsh": "ysgol",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "welsh": "tyfu",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "welsh": "astudiaeth",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "welsh": "dal",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "welsh": "dysgu",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "welsh": "planhigion",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "welsh": "clawr",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "welsh": "bwyd",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "welsh": "haul",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "welsh": "pedwar",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "welsh": "rhwng",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "welsh": "cyflwr",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "welsh": "cadw",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "welsh": "llygad",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "welsh": "byth",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "welsh": "diwethaf",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "welsh": "gadewch",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "welsh": "meddwl",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "welsh": "ddinas",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "welsh": "goeden",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "welsh": "croesi",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "welsh": "fferm",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "welsh": "caled",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "welsh": "cychwyn",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "welsh": "allai",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "welsh": "stori",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "welsh": "welodd",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "welsh": "yn hyn",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "welsh": "môr",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "welsh": "tynnu",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "welsh": "Gadawodd",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "welsh": "hwyr",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "welsh": "rhedeg",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "welsh": "peidiwch â",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "welsh": "tra",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "welsh": "wasg",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "welsh": "agos",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "welsh": "nos",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "welsh": "go iawn",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "welsh": "bywyd",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "welsh": "ychydig",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "welsh": "gogledd",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "welsh": "llyfr",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "welsh": "cario",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "welsh": "cymerodd",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "welsh": "gwyddoniaeth",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "welsh": "bwyta",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "welsh": "ystafell",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "welsh": "ffrind",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "welsh": "dechreuodd",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "welsh": "syniad",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "welsh": "pysgod",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "welsh": "mynydd",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "welsh": "rhoi’r gorau i",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "welsh": "unwaith",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "welsh": "sylfaen",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "welsh": "clywed",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "welsh": "ceffyl",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "welsh": "torri",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "welsh": "siwr",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "welsh": "gwylio",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "welsh": "lliw",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "welsh": "wyneb",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "welsh": "pren",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "welsh": "prif",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "welsh": "agored",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "welsh": "ymddangos",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "welsh": "gyda’i gilydd",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "welsh": "nesaf",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "welsh": "gwyn",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "welsh": "plant",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "welsh": "dechrau",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "welsh": "got",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "welsh": "cerdded",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "welsh": "enghraifft",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "welsh": "leddfu",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "welsh": "papur",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "welsh": "grŵp",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "welsh": "bob amser",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "welsh": "cerddoriaeth",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "welsh": "y rhai",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "welsh": "ddau",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "welsh": "marc",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "welsh": "yn aml",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "welsh": "llythyr",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "welsh": "nes",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "welsh": "milltir",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "welsh": "afon",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "welsh": "car",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "welsh": "traed",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "welsh": "gofal",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "welsh": "yn ail",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "welsh": "ddigon",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "welsh": "plaen",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "welsh": "merch",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "welsh": "arferol",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "welsh": "ifanc",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "welsh": "barod",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "welsh": "uchod",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "welsh": "erioed",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "welsh": "coch",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "welsh": "rhestr",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "welsh": "er bod",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "welsh": "teimlo",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "welsh": "sgwrs",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "welsh": "adar",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "welsh": "yn fuan",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "welsh": "corff",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "welsh": "ci",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "welsh": "teulu",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "welsh": "uniongyrchol",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "welsh": "peri",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "welsh": "gadael",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "welsh": "cân",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "welsh": "mesur",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "welsh": "drws",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "welsh": "cynnyrch",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "welsh": "du",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "welsh": "byr",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "welsh": "rhifolyn",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "welsh": "dosbarth",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "welsh": "gwynt",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "welsh": "cwestiwn",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "welsh": "yn digwydd",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "welsh": "cwblhau",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "welsh": "llong",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "welsh": "ardal",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "welsh": "hanner",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "welsh": "graig",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "welsh": "gorchymyn",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "welsh": "tân",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "welsh": "de",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "welsh": "problem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "welsh": "darn",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "welsh": "gwybod",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "welsh": "gwybod",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "welsh": "pasio",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "welsh": "ers",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "welsh": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "welsh": "cyfan",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "welsh": "brenin",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "welsh": "stryd",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "welsh": "modfedd",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "welsh": "lluosi",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "welsh": "dim byd",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "welsh": "cwrs",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "welsh": "aros",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "welsh": "olwyn",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "welsh": "llawn",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "welsh": "grym",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "welsh": "glas",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "welsh": "gwrthrych",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "welsh": "penderfynu",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "welsh": "wyneb",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "welsh": "dwfn",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "welsh": "lleuad",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "welsh": "ynys",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "welsh": "droed",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "welsh": "system",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "welsh": "brysur",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "welsh": "prawf",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "welsh": "cofnod",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "welsh": "cwch",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "welsh": "gyffredin",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "welsh": "aur",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "welsh": "bosibl",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "welsh": "awyren",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "welsh": "le ef",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "welsh": "sych",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "welsh": "Tybed",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "welsh": "chwerthin",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "welsh": "mil",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "welsh": "yn ôl",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "welsh": "rhedodd",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "welsh": "gwirio",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "welsh": "gêm",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "welsh": "siâp",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "welsh": "cyfateb",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "welsh": "poeth",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "welsh": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "welsh": "dwyn",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "welsh": "gwres",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "welsh": "eira",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "welsh": "teiars",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "welsh": "dod â",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "welsh": "ie",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "welsh": "bell",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "welsh": "llenwi",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "welsh": "ddwyrain",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "welsh": "paent",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "welsh": "iaith",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "welsh": "ymhlith",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "welsh": "uned",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "welsh": "pŵer",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "welsh": "dref",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "welsh": "dirwy",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "welsh": "penodol",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "welsh": "hedfan",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "welsh": "disgyn",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "welsh": "arwain",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "welsh": "crio",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "welsh": "tywyll",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "welsh": "peiriant",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "welsh": "nodyn",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "welsh": "aros",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "welsh": "cynllun",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "welsh": "ffigur",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "welsh": "seren",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "welsh": "blwch",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "welsh": "enw",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "welsh": "maes",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "welsh": "gorffwys",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "welsh": "gywir",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "welsh": "gallu",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "welsh": "punt",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "welsh": "Da",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "welsh": "harddwch",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "welsh": "gyriant",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "welsh": "sefyll",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "welsh": "cynnwys",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "welsh": "blaen",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "welsh": "dysgu",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "welsh": "wythnos",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "welsh": "terfynol",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "welsh": "Rhoddodd",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "welsh": "gwyrdd",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "welsh": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "welsh": "cyflym",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "welsh": "datblygu",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "welsh": "cefnfor",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "welsh": "gynnes",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "welsh": "rhad ac am ddim",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "welsh": "munud",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "welsh": "gryf",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "welsh": "arbennig",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "welsh": "meddwl",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "welsh": "y tu ôl i",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "welsh": "glir",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "welsh": "gynffon",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "welsh": "cynhyrchu",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "welsh": "ffaith",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "welsh": "gofod",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "welsh": "clywed",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "welsh": "gorau",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "welsh": "awr",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "welsh": "gwell",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "welsh": "yn wir",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "welsh": "yn ystod",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "welsh": "cant",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "welsh": "pump",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "welsh": "cofio",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "welsh": "cam",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "welsh": "gynnar",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "welsh": "dal",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "welsh": "orllewin",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "welsh": "ddaear",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "welsh": "llog",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "welsh": "cyrraedd",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "welsh": "cyflym",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "welsh": "berf",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "welsh": "canu",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "welsh": "gwrando",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "welsh": "chwech",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "welsh": "tabl",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "welsh": "teithio",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "welsh": "llai",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "welsh": "bore",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "welsh": "deg",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "welsh": "syml",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "welsh": "nifer",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "welsh": "llafariad",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "welsh": "tuag",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "welsh": "rhyfel",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "welsh": "lleyg",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "welsh": "erbyn",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "welsh": "patrwm",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "welsh": "araf",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "welsh": "canolfan",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "welsh": "wrth eu bodd",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "welsh": "person",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "welsh": "arian",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "welsh": "gwasanaethu",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "welsh": "ymddangos",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "welsh": "ffordd",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "welsh": "fap",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "welsh": "glaw",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "welsh": "rheol",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "welsh": "llywodraethu",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "welsh": "tynnu",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "welsh": "oer",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "welsh": "rhybudd",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "welsh": "llais",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "welsh": "ynni",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "welsh": "helfa",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "welsh": "tebygol",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "welsh": "gwely",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "welsh": "brawd",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "welsh": "wy",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "welsh": "taith",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "welsh": "cell",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "welsh": "yn credu",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "welsh": "efallai",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "welsh": "ddewis",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "welsh": "sydyn",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "welsh": "cyfrif",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "welsh": "sgwâr",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "welsh": "rheswm",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "welsh": "hyd",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "welsh": "cynrychioli",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "welsh": "celf",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "welsh": "pwnc",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "welsh": "rhanbarth",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "welsh": "maint y",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "welsh": "amrywio",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "welsh": "setlo",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "welsh": "siarad",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "welsh": "pwysau",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "welsh": "gyffredinol",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "welsh": "iâ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "welsh": "mater",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "welsh": "cylch",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "welsh": "pâr",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "welsh": "cynnwys",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "welsh": "rhaniad",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "welsh": "sillaf",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "welsh": "Teimlwyd",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "welsh": "mawreddog",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "welsh": "pêl",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "welsh": "eto",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "welsh": "don",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "welsh": "gollwng",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "welsh": "galon",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "welsh": "wyf",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "welsh": "bresennol",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "welsh": "trwm",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "welsh": "dawns",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "welsh": "peiriant",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "welsh": "sefyllfa",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "welsh": "braich",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "welsh": "eang",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "welsh": "hwylio",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "welsh": "deunydd",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "welsh": "ffracsiwn",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "welsh": "goedwig",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "welsh": "eistedd",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "welsh": "hil",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "welsh": "ffenestr",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "welsh": "siop",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "welsh": "haf",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "welsh": "trên",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "welsh": "cysgu",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "welsh": "profi",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "welsh": "eich pen eich hun",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "welsh": "goes",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "welsh": "ymarfer corff",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "welsh": "wal",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "welsh": "dal",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "welsh": "mynydd",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "welsh": "dymuno",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "welsh": "awyr",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "welsh": "bwrdd",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "welsh": "llawenydd",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "welsh": "gaeaf",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "welsh": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "welsh": "ysgrifenedig",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "welsh": "gwyllt",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "welsh": "offeryn",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "welsh": "cadw",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "welsh": "gwydr",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "welsh": "glaswellt",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "welsh": "buwch",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "welsh": "swydd",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "welsh": "ymyl",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "welsh": "arwydd",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "welsh": "ymweliad",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "welsh": "gorffennol",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "welsh": "meddal",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "welsh": "hwyl",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "welsh": "llachar",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "welsh": "nwy",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "welsh": "tywydd",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "welsh": "mis",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "welsh": "miliwn",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "welsh": "arth",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "welsh": "gorffen",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "welsh": "hapus",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "welsh": "gobeithio",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "welsh": "blodyn",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "welsh": "dilladu",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "welsh": "rhyfedd",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "welsh": "wedi mynd",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "welsh": "masnach",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "welsh": "alaw",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "welsh": "daith",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "welsh": "swyddfa",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "welsh": "derbyn",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "welsh": "rhes",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "welsh": "geg",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "welsh": "union",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "welsh": "arwydd",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "welsh": "marw",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "welsh": "lleiaf",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "welsh": "trafferth",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "welsh": "gweiddi",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "welsh": "ac eithrio",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "welsh": "ysgrifennodd",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "welsh": "hadau",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "welsh": "tôn",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "welsh": "ymuno",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "welsh": "awgrymu",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "welsh": "lân",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "welsh": "egwyl",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "welsh": "wraig",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "welsh": "iard",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "welsh": "codi",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "welsh": "drwg",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "welsh": "ergyd",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "welsh": "olew",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "welsh": "gwaed",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "welsh": "cyffwrdd",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "welsh": "Tyfodd",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "welsh": "cant",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "welsh": "cymysgu",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "welsh": "tîm",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "welsh": "gwifren",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "welsh": "chost",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "welsh": "gollwyd",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "welsh": "brown",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "welsh": "gwisgo",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "welsh": "gardd",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "welsh": "gyfartal",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "welsh": "anfon",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "welsh": "dewis",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "welsh": "syrthiodd",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "welsh": "ffitio",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "welsh": "llif",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "welsh": "deg",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "welsh": "banc",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "welsh": "casglu",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "welsh": "arbed",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "welsh": "rheoli",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "welsh": "degol",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "welsh": "clust",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "welsh": "arall",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "welsh": "eithaf",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "welsh": "torrodd",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "welsh": "achos",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "welsh": "canol",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "welsh": "lladd",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "welsh": "mab",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "welsh": "llyn",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "welsh": "hyn o bryd",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "welsh": "graddfa",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "welsh": "uchel",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "welsh": "gwanwyn",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "welsh": "arsylwi",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "welsh": "plentyn",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "welsh": "syth",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "welsh": "cytseiniaid",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "welsh": "cenedl",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "welsh": "geiriadur",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "welsh": "llaeth",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "welsh": "cyflymder",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "welsh": "dull",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "welsh": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "welsh": "talu",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "welsh": "oedran",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "welsh": "adran",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "welsh": "gwisg",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "welsh": "cwmwl",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "welsh": "syndod",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "welsh": "dawel",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "welsh": "cerrig",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "welsh": "bach",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "welsh": "dringo",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "welsh": "oer",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "welsh": "dylunio",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "welsh": "gwael",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "welsh": "llawer",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "welsh": "arbrawf",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "welsh": "gwaelod",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "welsh": "allweddol",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "welsh": "haearn",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "welsh": "sengl",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "welsh": "ffon",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "welsh": "fflat",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "welsh": "ugain",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "welsh": "croen",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "welsh": "gwenu",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "welsh": "cris",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "welsh": "twll",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "welsh": "neidio",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "welsh": "babi",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "welsh": "wyth",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "welsh": "pentref",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "welsh": "cwrdd",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "welsh": "gwraidd",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "welsh": "prynu",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "welsh": "codi",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "welsh": "datrys",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "welsh": "metel",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "welsh": "p’un a",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "welsh": "gwthio",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "welsh": "saith",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "welsh": "paragraff",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "welsh": "trydydd",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "welsh": "rhaid",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "welsh": "a gedwir yn",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "welsh": "gwallt",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "welsh": "disgrifio",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "welsh": "cogydd",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "welsh": "llawr",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "welsh": "naill ai",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "welsh": "canlyniad",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "welsh": "llosgi",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "welsh": "bryn",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "welsh": "yn ddiogel",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "welsh": "cath",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "welsh": "ganrif",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "welsh": "ystyried",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "welsh": "math",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "welsh": "gyfraith",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "welsh": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "welsh": "arfordir",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "welsh": "copi",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "welsh": "ymadrodd",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "welsh": "dawel",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "welsh": "tal",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "welsh": "tywod",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "welsh": "pridd",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "welsh": "gofrestr",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "welsh": "tymheredd",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "welsh": "bys",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "welsh": "diwydiant",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "welsh": "gwerth",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "welsh": "frwydr",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "welsh": "gorwedd",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "welsh": "guro",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "welsh": "cyffroi",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "welsh": "naturiol",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "welsh": "barn",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "welsh": "synnwyr",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "welsh": "cyfalaf",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "welsh": "Ni fydd",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "welsh": "gadeirydd",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "welsh": "perygl",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "welsh": "ffrwythau",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "welsh": "gyfoethog",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "welsh": "trwchus",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "welsh": "milwr",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "welsh": "broses",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "welsh": "gweithredu",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "welsh": "ymarfer",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "welsh": "ar wahân",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "welsh": "anodd",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "welsh": "meddyg",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "welsh": "os gwelwch yn dda",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "welsh": "amddiffyn",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "welsh": "canol dydd",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "welsh": "cnwd",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "welsh": "modern",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "welsh": "elfen",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "welsh": "taro",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "welsh": "myfyriwr",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "welsh": "cornel",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "welsh": "parti",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "welsh": "cyflenwad",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "welsh": "y mae ei",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "welsh": "o hyd",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "welsh": "ffoniwch",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "welsh": "cymeriad",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "welsh": "pryfed",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "welsh": "dal",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "welsh": "cyfnod",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "welsh": "dangos",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "welsh": "Cymru",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "welsh": "Siaradodd",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "welsh": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "welsh": "dynol",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "welsh": "hanes",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "welsh": "effaith",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "welsh": "trydan",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "welsh": "disgwyl",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "welsh": "esgyrn",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "welsh": "rheilffyrdd",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "welsh": "dychmygu",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "welsh": "darparu",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "welsh": "cytuno",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "welsh": "felly",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "welsh": "ysgafn",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "welsh": "fenyw",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "welsh": "capten",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "welsh": "dyfalu",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "welsh": "angenrheidiol",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "welsh": "miniog",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "welsh": "adain",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "welsh": "creu",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "welsh": "cymydog",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "welsh": "golchi",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "welsh": "ystlumod",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "welsh": "yn hytrach",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "welsh": "dorf",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "welsh": "corn",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "welsh": "cymharu",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "welsh": "cerdd",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "welsh": "llinyn",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "welsh": "cloch",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "welsh": "dibynnu",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "welsh": "cig",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "welsh": "rhwbio",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "welsh": "tiwb",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "welsh": "enwog",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "welsh": "doler",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "welsh": "nant",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "welsh": "ofn",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "welsh": "golwg",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "welsh": "tenau",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "welsh": "triongl",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "welsh": "blaned",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "welsh": "frys",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "welsh": "prif",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "welsh": "nythfa",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "welsh": "cloc",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "welsh": "mwynglawdd",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "welsh": "tei",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "welsh": "fynd i mewn",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "welsh": "mawr",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "welsh": "ffres",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "welsh": "chwilio",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "welsh": "anfon",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "welsh": "melyn",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "welsh": "gwn",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "welsh": "caniatáu",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "welsh": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "welsh": "marw",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "welsh": "fan a’r lle",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "welsh": "anialwch",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "welsh": "siwt",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "welsh": "ar hyn o bryd",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "welsh": "lifft",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "welsh": "rhosyn",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "welsh": "cyrraedd",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "welsh": "meistr",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "welsh": "trac",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "welsh": "rhiant",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "welsh": "lan",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "welsh": "is-adran",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "welsh": "taflen",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "welsh": "sylweddau",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "welsh": "ffafrio",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "welsh": "cysylltu",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "welsh": "swydd",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "welsh": "gwario",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "welsh": "tant",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "welsh": "braster",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "welsh": "falch",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "welsh": "gwreiddiol",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "welsh": "rhannu",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "welsh": "orsaf",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "welsh": "dad",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "welsh": "bara",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "welsh": "codi tâl",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "welsh": "briodol",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "welsh": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "welsh": "cynnig",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "welsh": "gylchran",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "welsh": "gaethweision",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "welsh": "hwyaden",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "welsh": "amrantiad",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "welsh": "farchnad",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "welsh": "gradd",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "welsh": "boblogi",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "welsh": "cyw",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "welsh": "annwyl",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "welsh": "gelyn",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "welsh": "ateb",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "welsh": "diod",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "welsh": "yn digwydd",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "welsh": "cymorth",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "welsh": "lleferydd",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "welsh": "natur",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "welsh": "amrediad",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "welsh": "stêm",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "welsh": "cynnig",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "welsh": "llwybr",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "welsh": "hylif",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "welsh": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "welsh": "golygu",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "welsh": "cyniferydd",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "welsh": "dannedd",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "welsh": "cragen",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "welsh": "gwddf",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "welsh": "ocsigen",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "welsh": "siwgr",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "welsh": "marwolaeth",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "welsh": "’n bert",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "welsh": "sgiliau",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "welsh": "menywod",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "welsh": "tymor",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "welsh": "ateb",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "welsh": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "welsh": "arian",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "welsh": "diolch",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "welsh": "gangen",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "welsh": "gêm",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "welsh": "ôl-ddodiad",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "welsh": "yn enwedig",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "welsh": "ffig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "welsh": "ofn",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "welsh": "enfawr",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "welsh": "chwaer",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "welsh": "dur",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "welsh": "trafod",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "welsh": "ymlaen",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "welsh": "tebyg",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "welsh": "arwain",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "welsh": "profiad",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "welsh": "sgôr",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "welsh": "afal",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "welsh": "brynwyd",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "welsh": "arweinir",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "welsh": "traw",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "welsh": "côt",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "welsh": "màs",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "welsh": "cerdyn",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "welsh": "mand",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "welsh": "rhaff",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "welsh": "slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "welsh": "ennill",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "welsh": "freuddwyd",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "welsh": "gyda’r nos",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "welsh": "cyflwr",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "welsh": "porthiant",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "welsh": "offeryn",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "welsh": "cyfanswm",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "welsh": "sylfaenol",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "welsh": "arogl",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "welsh": "dyffryn",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "welsh": "nac",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "welsh": "dwbl",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "welsh": "sedd",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "welsh": "parhau",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "welsh": "bloc",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "welsh": "siart",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "welsh": "het",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "welsh": "gwerthu",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "welsh": "llwyddiant",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "welsh": "cwmni",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "welsh": "tynnu",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "welsh": "digwyddiad",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "welsh": "penodol",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "welsh": "delio",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "welsh": "nofio",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "welsh": "dymor",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "welsh": "gyferbyn",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "welsh": "gwraig",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "welsh": "esgid",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "welsh": "ysgwydd",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "welsh": "lledaenu",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "welsh": "trefnu",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "welsh": "gwersyll",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "welsh": "dyfeisio",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "welsh": "cotwm",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "welsh": "anwyd",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "welsh": "penderfynu",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "welsh": "chwart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "welsh": "naw",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "welsh": "lori",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "welsh": "sŵn",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "welsh": "lefel",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "welsh": "cyfle",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "welsh": "casglu",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "welsh": "siop",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "welsh": "ymestyn",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "welsh": "taflu",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "welsh": "disgleirio",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "welsh": "eiddo",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "welsh": "colofn",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "welsh": "moleciwl",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "welsh": "dewis",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "welsh": "anghywir",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "welsh": "llwyd",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "welsh": "ailadrodd",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "welsh": "ei gwneud yn ofynnol",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "welsh": "eang",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "welsh": "paratoi",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "welsh": "halen",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "welsh": "trwyn",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "welsh": "lluosog",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "welsh": "dicter",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "welsh": "hawliad",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "welsh": "cyfandir",
+        "english": "continent"
+    }
+]

@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "kannada": "ಮಾಹಿತಿ",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "kannada": "ನಾನು",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "kannada": "ಅವರ",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "kannada": "ಆ",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "kannada": "ಅವರು",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "kannada": "ಆಗಿತ್ತು",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "kannada": "ಫಾರ್",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "kannada": "ಮೇಲೆ",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "kannada": "ಇವೆ",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "kannada": "ಜೊತೆ",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "kannada": "ಅವರು",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "kannada": "ಎಂದು",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "kannada": "ನಲ್ಲಿ",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "kannada": "ಒಂದು",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "kannada": "ಹೊಂದಿವೆ",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "kannada": "ಈ",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "kannada": "ರಿಂದ",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "kannada": "ಮೂಲಕ",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "kannada": "ಬಿಸಿ",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "kannada": "ಪದ",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "kannada": "ಆದರೆ",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "kannada": "ಏನು",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "kannada": "ಕೆಲವು",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "kannada": "ಆಗಿದೆ",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "kannada": "ಇದು",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "kannada": "ನೀವು",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "kannada": "ಅಥವಾ",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "kannada": "ಹೊಂದಿತ್ತು",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "kannada": "ದಿ",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "kannada": "ನ",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "kannada": "ಗೆ",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "kannada": "ಮತ್ತು",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "kannada": "ಒಂದು",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "kannada": "ರಲ್ಲಿ",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "kannada": "ನಾವು",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "kannada": "ಮಾಡಬಹುದು",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "kannada": "ಔಟ್",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "kannada": "ಇತರ",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "kannada": "ಎಂದು",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "kannada": "ಇದು",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "kannada": "ಹಾಗೆ",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "kannada": "ತಮ್ಮ",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "kannada": "ಸಮಯ",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "kannada": "ವೇಳೆ",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "kannada": "ತಿನ್ನುವೆ",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "kannada": "ಹೇಗೆ",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "kannada": "ಹೇಳಿದರು",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "kannada": "ಒಂದು",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "kannada": "ಪ್ರತಿ",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "kannada": "ಹೇಳಲು",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "kannada": "ಮಾಡುತ್ತದೆ",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "kannada": "ಸೆಟ್",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "kannada": "ಮೂರು",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "kannada": "ಬಯಸುವ",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "kannada": "ಗಾಳಿ",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "kannada": "ಹಾಗೂ",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "kannada": "ಸಹ",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "kannada": "ಆಡಲು",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "kannada": "ಸಣ್ಣ",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "kannada": "ಕೊನೆಯಲ್ಲಿ",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "kannada": "ಪುಟ್",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "kannada": "ಮನೆ",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "kannada": "ಓದಲು",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "kannada": "ಕೈ",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "kannada": "ಬಂದರು",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "kannada": "ದೊಡ್ಡ",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "kannada": "ಕಾಗುಣಿತ",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "kannada": "ಸೇರಿಸಬಹುದು",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "kannada": "ಸಹ",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "kannada": "ಭೂಮಿ",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "kannada": "ಇಲ್ಲಿ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "kannada": "ಮಾಡಬೇಕಾಗುತ್ತದೆ",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "kannada": "ದೊಡ್ಡ",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "kannada": "ಹೆಚ್ಚಿನ",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "kannada": "ಇಂತಹ",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "kannada": "ಅನುಸರಿಸಿ",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "kannada": "ಆಕ್ಟ್",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "kannada": "ಏಕೆ",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "kannada": "ಕೇಳಿ",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "kannada": "ಪುರುಷರು",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "kannada": "ಬದಲಾವಣೆ",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "kannada": "ಹೋದರು",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "kannada": "ಬೆಳಕಿನ",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "kannada": "ರೀತಿಯ",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "kannada": "ಆಫ್",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "kannada": "ಅಗತ್ಯವಿದೆ",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "kannada": "ಮನೆ",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "kannada": "ಚಿತ್ರ",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "kannada": "ಪ್ರಯತ್ನಿಸಿ",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "kannada": "ನಮಗೆ",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "kannada": "ಮತ್ತೆ",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "kannada": "ಪ್ರಾಣಿ",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "kannada": "ಪಾಯಿಂಟ್",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "kannada": "ತಾಯಿ",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "kannada": "ವಿಶ್ವದ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "kannada": "ಬಳಿ",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "kannada": "ನಿರ್ಮಿಸಲು",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "kannada": "ಸ್ವಯಂ",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "kannada": "ಭೂಮಿಯ",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "kannada": "ತಂದೆ",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "kannada": "ಯಾವುದೇ",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "kannada": "ಹೊಸ",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "kannada": "ಕೆಲಸ",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "kannada": "ಭಾಗ",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "kannada": "ತೆಗೆದುಕೊಳ್ಳಲು",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "kannada": "ಪಡೆಯಲು",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "kannada": "ಸ್ಥಾನ",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "kannada": "ಮಾಡಿದ",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "kannada": "ಲೈವ್",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "kannada": "ಎಲ್ಲಿ",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "kannada": "ನಂತರ",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "kannada": "ಮತ್ತೆ",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "kannada": "ಕಡಿಮೆ",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "kannada": "ಮಾತ್ರ",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "kannada": "ಸುತ್ತಿನಲ್ಲಿ",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "kannada": "ವ್ಯಕ್ತಿ",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "kannada": "ವರ್ಷ",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "kannada": "ಬಂದರು",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "kannada": "ಪ್ರದರ್ಶನ",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "kannada": "ಪ್ರತಿ",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "kannada": "ಉತ್ತಮ",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "kannada": "ನನಗೆ",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "kannada": "ನೀಡಿ",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "kannada": "ನಮ್ಮ",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "kannada": "ಅಡಿಯಲ್ಲಿ",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "kannada": "ಹೆಸರು",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "kannada": "ಅತ್ಯಂತ",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "kannada": "ಮೂಲಕ",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "kannada": "ಕೇವಲ",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "kannada": "ರೂಪ",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "kannada": "ವಾಕ್ಯ",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "kannada": "ಮಹಾನ್",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "kannada": "ನಗರದ",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "kannada": "ಹೇಳಲು",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "kannada": "ಸಹಾಯ",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "kannada": "ಕಡಿಮೆ",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "kannada": "ಸಾಲು",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "kannada": "ಭಿನ್ನವಾಗಿರುತ್ತವೆ",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "kannada": "ತಿರುವು",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "kannada": "ಕಾರಣ",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "kannada": "ಹೆಚ್ಚು",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "kannada": "ಅರ್ಥ",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "kannada": "ಮೊದಲು",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "kannada": "ನಡೆಸುವಿಕೆಯನ್ನು",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "kannada": "ಬಲ",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "kannada": "ಹುಡುಗ",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "kannada": "ಹಳೆಯ",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "kannada": "ತುಂಬಾ",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "kannada": "ಅದೇ",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "kannada": "ಅವರು",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "kannada": "ಎಲ್ಲಾ",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "kannada": "ಇಲ್ಲ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "kannada": "ಯಾವಾಗ",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "kannada": "ಅಪ್",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "kannada": "ಬಳಕೆ",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "kannada": "ನಿಮ್ಮ",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "kannada": "ರೀತಿಯಲ್ಲಿ",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "kannada": "ಬಗ್ಗೆ",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "kannada": "ಅನೇಕ",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "kannada": "ನಂತರ",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "kannada": "ಅವುಗಳನ್ನು",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "kannada": "ಬರೆಯಲು",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "kannada": "ಎಂದು",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "kannada": "ಹಾಗೆ",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "kannada": "ಆದ್ದರಿಂದ",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "kannada": "ಈ",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "kannada": "ತನ್ನ",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "kannada": "ಉದ್ದ",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "kannada": "ಮಾಡಲು",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "kannada": "ವಿಷಯ",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "kannada": "ನೋಡಿ",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "kannada": "ಅವರಿಗೆ",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "kannada": "ಎರಡು",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "kannada": "ಹೊಂದಿದೆ",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "kannada": "ನೋಡಲು",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "kannada": "ಹೆಚ್ಚು",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "kannada": "ದಿನ",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "kannada": "ಸಾಧ್ಯವೋ",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "kannada": "ಹೋಗಿ",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "kannada": "ಬಂದು",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "kannada": "ಮಾಡಿದರು",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "kannada": "ಸಂಖ್ಯೆ",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "kannada": "ಧ್ವನಿ",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "kannada": "ಯಾವುದೇ",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "kannada": "ಅತ್ಯಂತ",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "kannada": "ಜನರು",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "kannada": "ನನ್ನ",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "kannada": "ಮೇಲೆ",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "kannada": "ಗೊತ್ತು",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "kannada": "ನೀರಿನ",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "kannada": "ಕ್ಕಿಂತ",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "kannada": "ಕರೆ",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "kannada": "ಮೊದಲ",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "kannada": "ಯಾರು",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "kannada": "ಮೇ",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "kannada": "ಕೆಳಗೆ",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "kannada": "ಅಡ್ಡ",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "kannada": "ಬಂದಿದೆ",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "kannada": "ಈಗ",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "kannada": "ಹೇಗೆ",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "kannada": "ತಲೆ",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "kannada": "ನಿಲ್ಲಲು",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "kannada": "ಶಾಲೆ",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "kannada": "ಪುಟ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "kannada": "ಮಾಡಬೇಕಾದುದು",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "kannada": "ದೇಶದ",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "kannada": "ಕಂಡುಬಂದಿಲ್ಲ",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "kannada": "ಉತ್ತರ",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "kannada": "ಶಾಲೆಯ",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "kannada": "ಬೆಳೆಯಲು",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "kannada": "ಅಧ್ಯಯನ",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "kannada": "ಇನ್ನೂ",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "kannada": "ತಿಳಿಯಲು",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "kannada": "ಸಸ್ಯ",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "kannada": "ಕವರ್",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "kannada": "ಆಹಾರ",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "kannada": "ಸೂರ್ಯ",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "kannada": "ನಾಲ್ಕು",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "kannada": "ನಡುವೆ",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "kannada": "ರಾಜ್ಯ",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "kannada": "ಇರಿಸಿಕೊಳ್ಳಲು",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "kannada": "ಕಣ್ಣಿನ",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "kannada": "ಎಂದಿಗೂ",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "kannada": "ಕಳೆದ",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "kannada": "ಅವಕಾಶ",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "kannada": "ಭಾವಿಸಲಾಗಿದೆ",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "kannada": "ನಗರದ",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "kannada": "ಮರ",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "kannada": "ದಾಟಲು",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "kannada": "ಕೃಷಿ",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "kannada": "ಹಾರ್ಡ್",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "kannada": "ಆರಂಭ",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "kannada": "ಅಧಿಕಬಲ",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "kannada": "ಕಥೆ",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "kannada": "ಗರಗಸದ",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "kannada": "ದೂರದ",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "kannada": "ಸಮುದ್ರ",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "kannada": "ಡ್ರಾ",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "kannada": "ಬಿಟ್ಟು",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "kannada": "ಕೊನೆಯ",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "kannada": "ರನ್",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "kannada": "ಹಾಗೆ",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "kannada": "ಹಾಗೆಯೇ",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "kannada": "ಪತ್ರಿಕಾ",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "kannada": "ಹತ್ತಿರ",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "kannada": "ರಾತ್ರಿ",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "kannada": "ನಿಜವಾದ",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "kannada": "ಜೀವನ",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "kannada": "ಕೆಲವು",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "kannada": "ಉತ್ತರ",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "kannada": "ಪುಸ್ತಕ",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "kannada": "ಸಾಗಿಸುವ",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "kannada": "ತೆಗೆದುಕೊಂಡಿತು",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "kannada": "ವಿಜ್ಞಾನ",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "kannada": "ತಿನ್ನಲು",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "kannada": "ಕೊಠಡಿ",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "kannada": "ಸ್ನೇಹಿತ",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "kannada": "ಆರಂಭಿಸಿದರು",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "kannada": "ಕಲ್ಪನೆ",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "kannada": "ಮೀನು",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "kannada": "ಪರ್ವತ",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "kannada": "ನಿಲ್ಲಿಸಲು",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "kannada": "ಒಮ್ಮೆ",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "kannada": "ಮೂಲ",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "kannada": "ಕೇಳಲು",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "kannada": "ಕುದುರೆ",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "kannada": "ಕಟ್",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "kannada": "ಖಚಿತವಾಗಿ",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "kannada": "ವೀಕ್ಷಿಸಲು",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "kannada": "ಬಣ್ಣ",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "kannada": "ಮುಖ",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "kannada": "ಮರದ",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "kannada": "ಮುಖ್ಯ",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "kannada": "ತೆರೆದ",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "kannada": "ತೋರುತ್ತದೆ",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "kannada": "ಒಟ್ಟಿಗೆ",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "kannada": "ಮುಂದಿನ",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "kannada": "ಬಿಳಿ",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "kannada": "ಮಕ್ಕಳ",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "kannada": "ಆರಂಭಿಸಲು",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "kannada": "ಸಿಕ್ಕಿತು",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "kannada": "ನಡೆಯಲು",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "kannada": "ಉದಾಹರಣೆಗೆ",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "kannada": "ಸರಾಗಗೊಳಿಸುವ",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "kannada": "ಕಾಗದದ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "kannada": "ಗುಂಪು",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "kannada": "ಯಾವಾಗಲೂ",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "kannada": "ಸಂಗೀತ",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "kannada": "ಆ",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "kannada": "ಎರಡೂ",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "kannada": "ಮಾರ್ಕ್",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "kannada": "ಸಾಮಾನ್ಯವಾಗಿ",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "kannada": "ಪತ್ರ",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "kannada": "ರವರೆಗೆ",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "kannada": "ಮೈಲಿ",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "kannada": "ನದಿ",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "kannada": "ಕಾರು",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "kannada": "ಅಡಿ",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "kannada": "ಆರೈಕೆ",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "kannada": "ಎರಡನೇ",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "kannada": "ಸಾಕಷ್ಟು",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "kannada": "ಸರಳ",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "kannada": "ಹುಡುಗಿ",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "kannada": "ಸಾಮಾನ್ಯ",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "kannada": "ಯುವ",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "kannada": "ಸಿದ್ಧ",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "kannada": "ಮೇಲೆ",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "kannada": "ಇದುವರೆಗೆ",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "kannada": "ಕೆಂಪು",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "kannada": "ಪಟ್ಟಿ",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "kannada": "ಆದರೂ",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "kannada": "ಅಭಿಪ್ರಾಯ",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "kannada": "ಚರ್ಚೆ",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "kannada": "ಹಕ್ಕಿ",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "kannada": "ಶೀಘ್ರದಲ್ಲೇ",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "kannada": "ದೇಹದ",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "kannada": "ನಾಯಿ",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "kannada": "ಕುಟುಂಬ",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "kannada": "ನೇರ",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "kannada": "ಭಂಗಿ",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "kannada": "ಬಿಟ್ಟು",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "kannada": "ಹಾಡು",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "kannada": "ಅಳೆಯಲು",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "kannada": "ಬಾಗಿಲು",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "kannada": "ಉತ್ಪನ್ನ",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "kannada": "ಕಪ್ಪು",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "kannada": "ಸಣ್ಣ",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "kannada": "ಸಂಖ್ಯಾವಾಚಕ",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "kannada": "ವರ್ಗ",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "kannada": "ಗಾಳಿ",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "kannada": "ಪ್ರಶ್ನೆ",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "kannada": "ಸಂಭವಿಸಿ",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "kannada": "ಸಂಪೂರ್ಣ",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "kannada": "ಹಡಗು",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "kannada": "ಪ್ರದೇಶ",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "kannada": "ಅರ್ಧ",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "kannada": "ರಾಕ್",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "kannada": "ಆದೇಶ",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "kannada": "ಬೆಂಕಿ",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "kannada": "ದಕ್ಷಿಣ",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "kannada": "ಸಮಸ್ಯೆ",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "kannada": "ತುಣುಕು",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "kannada": "ಹೇಳಿದರು",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "kannada": "ತಿಳಿದಿತ್ತು",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "kannada": "ಪಾಸ್",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "kannada": "ರಿಂದ",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "kannada": "ಟಾಪ್",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "kannada": "ಇಡೀ",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "kannada": "ರಾಜ",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "kannada": "ರಸ್ತೆ",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "kannada": "ಇಂಚು",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "kannada": "ಗುಣಿಸಿ",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "kannada": "ಏನೂ",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "kannada": "ಕೋರ್ಸ್",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "kannada": "ಉಳಿಯಲು",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "kannada": "ಚಕ್ರ",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "kannada": "ಪೂರ್ಣ",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "kannada": "ಶಕ್ತಿ",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "kannada": "ನೀಲಿ",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "kannada": "ವಸ್ತು",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "kannada": "ನಿರ್ಧರಿಸಲು",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "kannada": "ಮೇಲ್ಮೈ",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "kannada": "ಆಳವಾದ",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "kannada": "ಚಂದ್ರ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "kannada": "ದ್ವೀಪದ",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "kannada": "ಕಾಲು",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "kannada": "ವ್ಯವಸ್ಥೆಯ",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "kannada": "ಬಿಡುವಿಲ್ಲದ",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "kannada": "ಟೆಸ್ಟ್",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "kannada": "ದಾಖಲೆ",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "kannada": "ದೋಣಿ",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "kannada": "ಸಾಮಾನ್ಯ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "kannada": "ಚಿನ್ನದ",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "kannada": "ಸಾಧ್ಯ",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "kannada": "ವಿಮಾನ",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "kannada": "ಮುಂದಿನ",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "kannada": "ಒಣ",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "kannada": "ಆಶ್ಚರ್ಯ",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "kannada": "ನಗು",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "kannada": "ಸಾವಿರ",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "kannada": "ಹಿಂದೆ",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "kannada": "ಓಡಿ",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "kannada": "ಪರಿಶೀಲಿಸಿ",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "kannada": "ಆಟದ",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "kannada": "ಆಕಾರ",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "kannada": "ಪೂರಕವಾಗಿಲ್ಲ",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "kannada": "ಬಿಸಿ",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "kannada": "ಮಿಸ್",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "kannada": "ತಂದರು",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "kannada": "ಶಾಖ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "kannada": "ಹಿಮ",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "kannada": "ಟೈರ್",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "kannada": "ತರಲು",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "kannada": "ಹೌದು",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "kannada": "ದೂರದ",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "kannada": "ತುಂಬಲು",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "kannada": "ಪೂರ್ವ",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "kannada": "ಬಣ್ಣ",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "kannada": "ಭಾಷೆ",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "kannada": "ನಡುವೆ",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "kannada": "ಘಟಕ",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "kannada": "ವಿದ್ಯುತ್",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "kannada": "ಪಟ್ಟಣದ",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "kannada": "ದಂಡ",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "kannada": "ಕೆಲವು",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "kannada": "ಹಾರುವ",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "kannada": "ಬೀಳುತ್ತವೆ",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "kannada": "ದಾರಿ",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "kannada": "ಕೂಗು",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "kannada": "ಡಾರ್ಕ್",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "kannada": "ಯಂತ್ರ",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "kannada": "ಟಿಪ್ಪಣಿ",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "kannada": "ನಿರೀಕ್ಷಿಸಿ",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "kannada": "ಯೋಜನೆ",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "kannada": "ವ್ಯಕ್ತಿ",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "kannada": "ನಕ್ಷತ್ರ",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "kannada": "ಬಾಕ್ಸ್",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "kannada": "ನಾಮಪದ",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "kannada": "ಕ್ಷೇತ್ರ",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "kannada": "ಉಳಿದ",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "kannada": "ಸರಿಯಾದ",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "kannada": "ಸಾಧ್ಯವಾಗುತ್ತದೆ",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "kannada": "ಪೌಂಡ್",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "kannada": "ಮಾಡಲಾಗುತ್ತದೆ",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "kannada": "ಸೌಂದರ್ಯ",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "kannada": "ಡ್ರೈವ್",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "kannada": "ನಿಂತು",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "kannada": "ಹೊಂದಿರಬೇಕು",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "kannada": "ಮುಂದೆ",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "kannada": "ಕಲಿಸಲು",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "kannada": "ವಾರ",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "kannada": "ಅಂತಿಮ",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "kannada": "ನೀಡಿದರು",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "kannada": "ಹಸುರು",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "kannada": "ಓಹ್",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "kannada": "ತ್ವರಿತ",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "kannada": "ಅಭಿವೃದ್ಧಿ",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "kannada": "ಸಾಗರ",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "kannada": "ಬೆಚ್ಚಗಿನ",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "kannada": "ಉಚಿತ",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "kannada": "ನಿಮಿಷದ",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "kannada": "ಪ್ರಬಲ",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "kannada": "ವಿಶೇಷ",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "kannada": "ಮನಸ್ಸು",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "kannada": "ಹಿಂದೆ",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "kannada": "ಸ್ಪಷ್ಟ",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "kannada": "ಬಾಲ",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "kannada": "ಉತ್ಪತ್ತಿ",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "kannada": "ವಾಸ್ತವವಾಗಿ",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "kannada": "ಸ್ಪೇಸ್",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "kannada": "ಕೇಳಿದ",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "kannada": "ಉತ್ತಮ",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "kannada": "ಗಂಟೆ",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "kannada": "ಉತ್ತಮ",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "kannada": "ನಿಜ",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "kannada": "ಸಮಯದಲ್ಲಿ",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "kannada": "ನೂರು",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "kannada": "ಐದು",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "kannada": "ನೆನಪಿಡಿ",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "kannada": "ಹಂತ",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "kannada": "ಆರಂಭಿಕ",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "kannada": "ಹಿಡಿದುಕೊಳ್ಳಿ",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "kannada": "ಪಶ್ಚಿಮ",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "kannada": "ನೆಲದ",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "kannada": "ಆಸಕ್ತಿ",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "kannada": "ತಲುಪಲು",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "kannada": "ವೇಗವಾಗಿ",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "kannada": "ಕ್ರಿಯಾಪದ",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "kannada": "ಹಾಡಲು",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "kannada": "ಕೇಳಲು",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "kannada": "ಆರು",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "kannada": "ಟೇಬಲ್",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "kannada": "ಪ್ರವಾಸ",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "kannada": "ಕಡಿಮೆ",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "kannada": "ಬೆಳಿಗ್ಗೆ",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "kannada": "ಹತ್ತು",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "kannada": "ಸರಳ",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "kannada": "ಹಲವಾರು",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "kannada": "ಸ್ವರ",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "kannada": "ಕಡೆಗೆ",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "kannada": "ಯುದ್ಧ",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "kannada": "ಲೇ",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "kannada": "ವಿರುದ್ಧ",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "kannada": "ಮಾದರಿ",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "kannada": "ನಿಧಾನ",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "kannada": "ಸೆಂಟರ್",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "kannada": "ಪ್ರೀತಿ",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "kannada": "ವ್ಯಕ್ತಿ",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "kannada": "ಹಣ",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "kannada": "ಸೇವೆ",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "kannada": "ದೂರವಾಣಿ",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "kannada": "ರಸ್ತೆ",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "kannada": "ನಕ್ಷೆ",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "kannada": "ಮಳೆ",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "kannada": "ನಿಯಮ",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "kannada": "ಆಡಳಿತ",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "kannada": "ಪುಲ್",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "kannada": "ಶೀತ",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "kannada": "ಸೂಚನೆ",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "kannada": "ಧ್ವನಿ",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "kannada": "ಶಕ್ತಿ",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "kannada": "ಬೇಟೆ",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "kannada": "ಬಹುಶಃ",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "kannada": "ಹಾಸಿಗೆ",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "kannada": "ಸಹೋದರ",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "kannada": "ಮೊಟ್ಟೆ",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "kannada": "ಸವಾರಿ",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "kannada": "ಸೆಲ್",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "kannada": "ನಂಬಿಕೆ",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "kannada": "ಬಹುಶಃ",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "kannada": "ಆಯ್ಕೆ",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "kannada": "ಹಠಾತ್",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "kannada": "ಎಣಿಕೆ",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "kannada": "ಚದರ",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "kannada": "ಕಾರಣ",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "kannada": "ಉದ್ದ",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "kannada": "ಪ್ರತಿನಿಧಿಸುತ್ತವೆ",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "kannada": "ಕಲೆ",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "kannada": "ವಿಷಯದ",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "kannada": "ಪ್ರದೇಶದಲ್ಲಿ",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "kannada": "ಗಾತ್ರ",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "kannada": "ಬದಲಾಗುತ್ತವೆ",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "kannada": "ಇತ್ಯರ್ಥ",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "kannada": "ಮಾತನಾಡಲು",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "kannada": "ತೂಕದ",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "kannada": "ಸಾಮಾನ್ಯ",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "kannada": "ಐಸ್",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "kannada": "ಮ್ಯಾಟರ್",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "kannada": "ವೃತ್ತದ",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "kannada": "ಜೋಡಿ",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "kannada": "ಸೇರಿವೆ",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "kannada": "ವಿಭಜನೆಯನ್ನು",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "kannada": "ಉಚ್ಚಾರಗಳು",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "kannada": "ಅಭಿಪ್ರಾಯ",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "kannada": "ಮಹೋನ್ನತ",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "kannada": "ಚೆಂಡನ್ನು",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "kannada": "ಇನ್ನೂ",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "kannada": "ತರಂಗ",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "kannada": "ಬಿಡಿ",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "kannada": "ಹೃದಯ",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "kannada": "ನಾನು",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "kannada": "ಪ್ರಸ್ತುತ",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "kannada": "ಭಾರೀ",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "kannada": "ನೃತ್ಯ",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "kannada": "ಎಂಜಿನ್",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "kannada": "ಸ್ಥಾನ",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "kannada": "ಕೈ",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "kannada": "ವ್ಯಾಪಕ",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "kannada": "ಪಟ",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "kannada": "ವಸ್ತು",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "kannada": "ಕ",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "kannada": "ಅರಣ್ಯ",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "kannada": "ಕುಳಿತು",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "kannada": "ಓಟದ",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "kannada": "ವಿಂಡೋ",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "kannada": "ಅಂಗಡಿ",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "kannada": "ಬೇಸಿಗೆ",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "kannada": "ರೈಲು",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "kannada": "ನಿದ್ರೆ",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "kannada": "ಸಾಬೀತು",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "kannada": "ಒಂಟಿ",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "kannada": "ಲೆಗ್",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "kannada": "ವ್ಯಾಯಾಮ",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "kannada": "ಗೋಡೆಯ",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "kannada": "ಕ್ಯಾಚ್",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "kannada": "ಆರೋಹಣ",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "kannada": "ಬಯಸುವ",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "kannada": "ಆಕಾಶ",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "kannada": "ಬೋರ್ಡ್",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "kannada": "ಸಂತೋಷ",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "kannada": "ಚಳಿಗಾಲದ",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "kannada": "ಶನಿ",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "kannada": "ಬರೆದ",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "kannada": "ಕಾಡು",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "kannada": "ವಾದ್ಯ",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "kannada": "ಇದ್ದರು",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "kannada": "ಗಾಜಿನ",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "kannada": "ಹುಲ್ಲು",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "kannada": "ಹಸುವಿನ",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "kannada": "ಕೆಲಸ",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "kannada": "ಅಂಚಿನ",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "kannada": "ಸೈನ್",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "kannada": "ಭೇಟಿ",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "kannada": "ಕಳೆದ",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "kannada": "ಮೃದು",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "kannada": "ಮೋಜಿನ",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "kannada": "ಪ್ರಕಾಶಮಾನವಾದ",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "kannada": "ಅನಿಲ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "kannada": "ಹವಾಮಾನ",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "kannada": "ತಿಂಗಳು",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "kannada": "ಮಿಲಿಯನ್",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "kannada": "ಕರಡಿ",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "kannada": "ಅಂತಿಮ",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "kannada": "ಸಂತೋಷ",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "kannada": "ಭಾವಿಸುತ್ತೇವೆ",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "kannada": "ಹೂವಿನ",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "kannada": "ಬಟ್ಟೆಗೆ",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "kannada": "ವಿಚಿತ್ರ",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "kannada": "ಹೋದ",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "kannada": "ವ್ಯಾಪಾರ",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "kannada": "ಮಧುರ",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "kannada": "ಪ್ರವಾಸ",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "kannada": "ಕಚೇರಿ",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "kannada": "ಸ್ವೀಕರಿಸಲು",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "kannada": "ಸಾಲು",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "kannada": "ಬಾಯಿ",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "kannada": "ನಿಖರ",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "kannada": "ಚಿಹ್ನೆ",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "kannada": "ಸಾಯುವ",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "kannada": "ಕನಿಷ್ಠ",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "kannada": "ತೊಂದರೆ",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "kannada": "ಕೂಗು",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "kannada": "ಹೊರತುಪಡಿಸಿ",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "kannada": "ಬರೆದ",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "kannada": "ಬೀಜ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "kannada": "ಟೋನ್",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "kannada": "ಸೇರಲು",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "kannada": "ಸಲಹೆ",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "kannada": "ಕ್ಲೀನ್",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "kannada": "ಬ್ರೇಕ್",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "kannada": "ಮಹಿಳೆ",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "kannada": "ಹೊಲದಲ್ಲಿ",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "kannada": "ಏರಿಕೆ",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "kannada": "ಕೆಟ್ಟ",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "kannada": "ಬ್ಲೋ",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "kannada": "ತೈಲ",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "kannada": "ರಕ್ತ",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "kannada": "ಟಚ್",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "kannada": "ಬೆಳೆಯಿತು",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "kannada": "ಶೇ",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "kannada": "ಮಿಶ್ರಣ",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "kannada": "ತಂಡ",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "kannada": "ತಂತಿ",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "kannada": "ವೆಚ್ಚ",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "kannada": "ಕಳೆದು",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "kannada": "ಕಂದು",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "kannada": "ಭಾಷೆಗಳು",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "kannada": "ತೋಟದ",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "kannada": "ಸಮಾನ",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "kannada": "ಕಳುಹಿಸಿದ",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "kannada": "ಆಯ್ಕೆ",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "kannada": "ಕುಸಿಯಿತು",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "kannada": "ಸರಿಹೊಂದದ",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "kannada": "ಹರಿಯುವಂತೆ",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "kannada": "ನ್ಯಾಯೋಚಿತ",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "kannada": "ಬ್ಯಾಂಕ್",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "kannada": "ಸಂಗ್ರಹಿಸಲು",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "kannada": "ಉಳಿಸಲು",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "kannada": "ನಿಯಂತ್ರಣ",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "kannada": "ದಶಮಾಂಶ",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "kannada": "ಕಿವಿ",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "kannada": "ಬೇರೆ",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "kannada": "ಸಾಕಷ್ಟು",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "kannada": "ಮುರಿಯಿತು",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "kannada": "ಸಂದರ್ಭದಲ್ಲಿ",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "kannada": "ಮಧ್ಯಮ",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "kannada": "ಕೊಲ್ಲಲು",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "kannada": "ಮಗ",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "kannada": "ಸರೋವರದ",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "kannada": "ಕ್ಷಣ",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "kannada": "ಪ್ರಮಾಣದ",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "kannada": "ಜೋರಾಗಿ",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "kannada": "ವಸಂತ",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "kannada": "ಗಮನಿಸಿ",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "kannada": "ಮಗು",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "kannada": "ನೇರ",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "kannada": "ವ್ಯಂಜನ",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "kannada": "ರಾಷ್ಟ್ರದ",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "kannada": "ನಿಘಂಟು",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "kannada": "ಹಾಲು",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "kannada": "ವೇಗ",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "kannada": "ವಿಧಾನ",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "kannada": "ಅಂಗ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "kannada": "ಪಾವತಿ",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "kannada": "ವಯಸ್ಸು",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "kannada": "ವಿಭಾಗ",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "kannada": "ಉಡುಗೆ",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "kannada": "ಮೋಡದ",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "kannada": "ಅನಿರೀಕ್ಷಿತ",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "kannada": "ಸ್ತಬ್ಧ",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "kannada": "ಕಲ್ಲು",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "kannada": "ಸಣ್ಣ",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "kannada": "ಏರಿಕೆಗೆ",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "kannada": "ತಂಪಾಗಿದೆ",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "kannada": "ವಿನ್ಯಾಸ",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "kannada": "ಕಳಪೆ",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "kannada": "ಬಹಳಷ್ಟು",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "kannada": "ಪ್ರಯೋಗ",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "kannada": "ಕೆಳಗೆ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "kannada": "ಪ್ರಮುಖ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "kannada": "ಕಬ್ಬಿಣದ",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "kannada": "ಏಕ",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "kannada": "ಸ್ಟಿಕ್",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "kannada": "ಫ್ಲಾಟ್",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "kannada": "ಇಪ್ಪತ್ತು",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "kannada": "ಚರ್ಮದ",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "kannada": "ಸ್ಮೈಲ್",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "kannada": "ಕ್ರೀಸ್",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "kannada": "ರಂಧ್ರ",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "kannada": "ಜಿಗಿತವನ್ನು",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "kannada": "ಬೇಬಿ",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "kannada": "ಎಂಟು",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "kannada": "ಹಳ್ಳಿಯ",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "kannada": "ಭೇಟಿ",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "kannada": "ಮೂಲ",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "kannada": "ಖರೀದಿ",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "kannada": "ಹೆಚ್ಚಿಸಲು",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "kannada": "ಪರಿಹರಿಸಲು",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "kannada": "ಲೋಹದ",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "kannada": "ಎಂಬುದನ್ನು",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "kannada": "ಪುಶ್",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "kannada": "ಏಳು",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "kannada": "ಪ್ಯಾರಾಗ್ರಾಫ್",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "kannada": "ಮೂರನೇ",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "kannada": "ಶಲ್",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "kannada": "ನಡೆದ",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "kannada": "ಕೂದಲು",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "kannada": "ವಿವರಿಸಲು",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "kannada": "ಅಡುಗೆ",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "kannada": "ನೆಲದ",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "kannada": "ಎರಡೂ",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "kannada": "ಪರಿಣಾಮವಾಗಿ",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "kannada": "ಬರ್ನ್",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "kannada": "ಬೆಟ್ಟದ",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "kannada": "ಸುರಕ್ಷಿತ",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "kannada": "ಬೆಕ್ಕು",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "kannada": "ಶತಮಾನದ",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "kannada": "ಪರಿಗಣಿಸಲು",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "kannada": "ಮಾದರಿ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "kannada": "ಕಾನೂನು",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "kannada": "ಸ್ವಲ್ಪ",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "kannada": "ಕರಾವಳಿ",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "kannada": "ಪ್ರತಿಯನ್ನು",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "kannada": "ನುಡಿಗಟ್ಟು",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "kannada": "ಮೂಕ",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "kannada": "ಎತ್ತರದ",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "kannada": "ಮರಳು",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "kannada": "ಮಣ್ಣಿನ",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "kannada": "ರೋಲ್",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "kannada": "ತಾಪಮಾನ",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "kannada": "ಬೆರಳು",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "kannada": "ಉದ್ಯಮ",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "kannada": "ಮೌಲ್ಯ",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "kannada": "ಹೋರಾಟ",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "kannada": "ಸುಳ್ಳು",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "kannada": "ಬೀಟ್",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "kannada": "ಪ್ರಚೋದಿಸಲು",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "kannada": "ನೈಸರ್ಗಿಕ",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "kannada": "ವೀಕ್ಷಿಸಿ",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "kannada": "ಅರ್ಥದಲ್ಲಿ",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "kannada": "ಬಂಡವಾಳ",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "kannada": "ತಿನ್ನುವೆ",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "kannada": "ಕುರ್ಚಿ",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "kannada": "ಅಪಾಯ",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "kannada": "ಹಣ್ಣು",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "kannada": "ಶ್ರೀಮಂತ",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "kannada": "ದಪ್ಪ",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "kannada": "ಸೈನಿಕ",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "kannada": "ಪ್ರಕ್ರಿಯೆ",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "kannada": "ಕೆಲಸ",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "kannada": "ಅಭ್ಯಾಸ",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "kannada": "ಪ್ರತ್ಯೇಕ",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "kannada": "ಕಷ್ಟ",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "kannada": "ವೈದ್ಯರು",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "kannada": "ದಯವಿಟ್ಟು",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "kannada": "ರಕ್ಷಿಸಲು",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "kannada": "ಮಧ್ಯಾಹ್ನ",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "kannada": "ಬೆಳೆ",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "kannada": "ಆಧುನಿಕ",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "kannada": "ಅಂಶ",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "kannada": "ಹಿಟ್",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "kannada": "ವಿದ್ಯಾರ್ಥಿ",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "kannada": "ಮೂಲೆಯಲ್ಲಿ",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "kannada": "ಪಕ್ಷದ",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "kannada": "ಪೂರೈಕೆ",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "kannada": "ಅವರ",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "kannada": "ಪತ್ತೆ",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "kannada": "ರಿಂಗ್",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "kannada": "ರ",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "kannada": "ಕೀಟ",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "kannada": "ಕ್ಯಾಚ್",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "kannada": "ಅವಧಿ",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "kannada": "ಸೂಚಿಸುತ್ತದೆ",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "kannada": "ರೇಡಿಯೋ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "kannada": "ಮಾತನಾಡಿದರು",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "kannada": "ಪರಮಾಣು",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "kannada": "ಮಾನವ",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "kannada": "ಇತಿಹಾಸ",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "kannada": "ಪರಿಣಾಮ",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "kannada": "ವಿದ್ಯುತ್",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "kannada": "ನಿರೀಕ್ಷೆ",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "kannada": "ಮೂಳೆ",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "kannada": "ರೈಲು",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "kannada": "ಕಲ್ಪನೆ",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "kannada": "ಒದಗಿಸಲು",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "kannada": "ಒಪ್ಪುತ್ತೇನೆ",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "kannada": "ಹೀಗೆ",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "kannada": "ಶಾಂತ",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "kannada": "ಮಹಿಳೆ",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "kannada": "ನಾಯಕ",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "kannada": "ಊಹೆ",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "kannada": "ಅಗತ್ಯ",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "kannada": "ಚೂಪಾದ",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "kannada": "ರೆಕ್ಕೆ",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "kannada": "ರಚಿಸಲು",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "kannada": "ನೆರೆಯ",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "kannada": "ಮುಖ",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "kannada": "ಬ್ಯಾಟ್",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "kannada": "ಬದಲಿಗೆ",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "kannada": "ಗುಂಪು",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "kannada": "ಕಾರ್ನ್",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "kannada": "ಹೋಲಿಸಿ",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "kannada": "ಕವಿತೆಯ",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "kannada": "ಸ್ಟ್ರಿಂಗ್",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "kannada": "ಬೆಲ್",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "kannada": "ಅವಲಂಬಿಸಿರುತ್ತದೆ",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "kannada": "ಮಾಂಸ",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "kannada": "ರಬ್",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "kannada": "ಟ್ಯೂಬ್",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "kannada": "ಪ್ರಸಿದ್ಧ",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "kannada": "ಡಾಲರ್",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "kannada": "ಸ್ಟ್ರೀಮ್",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "kannada": "ಭಯ",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "kannada": "ದೃಷ್ಟಿ",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "kannada": "ತೆಳುವಾದ",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "kannada": "ತ್ರಿಕೋನ",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "kannada": "ಗ್ರಹದ",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "kannada": "ಯದ್ವಾತದ್ವಾ",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "kannada": "ಮುಖ್ಯ",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "kannada": "ವಸಾಹತು",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "kannada": "ಗಡಿಯಾರ",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "kannada": "ಗಣಿ",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "kannada": "ಟೈ",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "kannada": "ನಮೂದಿಸಿ",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "kannada": "ಪ್ರಮುಖ",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "kannada": "ತಾಜಾ",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "kannada": "ಹುಡುಕಾಟ",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "kannada": "ಕಳುಹಿಸಿ",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "kannada": "ಹಳದಿ",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "kannada": "ಗನ್",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "kannada": "ಅವಕಾಶ",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "kannada": "ಮುದ್ರಣ",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "kannada": "ಸತ್ತ",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "kannada": "ಸ್ಪಾಟ್",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "kannada": "ಮರುಭೂಮಿಯ",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "kannada": "ಸೂಟ್",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "kannada": "ಪ್ರಸ್ತುತ",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "kannada": "ಲಿಫ್ಟ್",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "kannada": "ಗುಲಾಬಿ",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "kannada": "ಬರುವ",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "kannada": "ಮಾಸ್ಟರ್",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "kannada": "ಟ್ರ್ಯಾಕ್",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "kannada": "ಮೂಲ",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "kannada": "ತೀರದ",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "kannada": "ವಿಭಾಗ",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "kannada": "ಹಾಳೆ",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "kannada": "ವಸ್ತುವಿನ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "kannada": "ಒಲವು",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "kannada": "ಸಂಪರ್ಕ",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "kannada": "ಪೋಸ್ಟ್",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "kannada": "ಖರ್ಚು",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "kannada": "ಸ್ವರಮೇಳ",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "kannada": "ಕೊಬ್ಬು",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "kannada": "ಸಂತೋಷವನ್ನು",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "kannada": "ಮೂಲ",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "kannada": "ಪಾಲು",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "kannada": "ಕೇಂದ್ರ",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "kannada": "ತಂದೆ",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "kannada": "ಬ್ರೆಡ್",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "kannada": "ಚಾರ್ಜ್",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "kannada": "ಸರಿಯಾದ",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "kannada": "ಬಾರ್",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "kannada": "ಪ್ರಸ್ತಾಪವನ್ನು",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "kannada": "ಭಾಗ",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "kannada": "ಗುಲಾಮ",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "kannada": "ಡಕ್",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "kannada": "ತ್ವರಿತ",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "kannada": "ಮಾರುಕಟ್ಟೆ",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "kannada": "ಪದವಿ",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "kannada": "ಜನಪ್ರಿಯಗೊಳಿಸುವುದಕ್ಕೆ",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "kannada": "ಮರಿಯನ್ನು",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "kannada": "ಪ್ರಿಯ",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "kannada": "ಶತ್ರು",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "kannada": "ಪ್ರತ್ಯುತ್ತರ",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "kannada": "ಪಾನೀಯ",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "kannada": "ಸಂಭವಿಸುತ್ತದೆ",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "kannada": "ಬೆಂಬಲ",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "kannada": "ಭಾಷಣ",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "kannada": "ಪ್ರಕೃತಿ",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "kannada": "ಶ್ರೇಣಿಯ",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "kannada": "ಉಗಿ",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "kannada": "ಚಲನೆಯ",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "kannada": "ಮಾರ್ಗ",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "kannada": "ದ್ರವ",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "kannada": "ಲಾಗ್",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "kannada": "ಅರ್ಥ",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "kannada": "ಭಾಗಲಬ್ಧ",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "kannada": "ಹಲ್ಲುಗಳು",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "kannada": "ಚಿಪ್ಪು",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "kannada": "ಕುತ್ತಿಗೆ",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "kannada": "ಆಮ್ಲಜನಕ",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "kannada": "ಸಕ್ಕರೆ",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "kannada": "ಸಾವು",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "kannada": "ಬಹಳ",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "kannada": "ಕೌಶಲ್ಯ",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "kannada": "ಮಹಿಳೆಯರು",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "kannada": "ಋತುವಿನ",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "kannada": "ಪರಿಹಾರ",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "kannada": "ಮ್ಯಾಗ್ನೆಟ್",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "kannada": "ಬೆಳ್ಳಿ",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "kannada": "ಧನ್ಯವಾದ",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "kannada": "ಶಾಖೆ",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "kannada": "ಪಂದ್ಯದ",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "kannada": "ಪ್ರತ್ಯಯ",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "kannada": "ವಿಶೇಷವಾಗಿ",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "kannada": "ಅಂಜೂರದ",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "kannada": "ಹೆದರುತ್ತಿದ್ದರು",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "kannada": "ಬೃಹತ್",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "kannada": "ಸಹೋದರಿ",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "kannada": "ಉಕ್ಕಿನ",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "kannada": "ಚರ್ಚೆ",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "kannada": "ಮುಂದೆ",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "kannada": "ಇದೇ",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "kannada": "ಮಾರ್ಗದರ್ಶನ",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "kannada": "ಅನುಭವ",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "kannada": "ಸ್ಕೋರ್",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "kannada": "ಸೇಬು",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "kannada": "ಖರೀದಿಸಿ",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "kannada": "ಕಾರಣವಾಯಿತು",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "kannada": "ಪಿಚ್",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "kannada": "ಕೋಟ್",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "kannada": "ಸಮೂಹ",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "kannada": "ಕಾರ್ಡ್",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "kannada": "ಬ್ಯಾಂಡ್",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "kannada": "ಹಗ್ಗ",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "kannada": "ಸ್ಲಿಪ್",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "kannada": "ಗೆಲುವು",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "kannada": "ಕನಸು",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "kannada": "ಸಂಜೆ",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "kannada": "ಸ್ಥಿತಿ",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "kannada": "ಫೀಡ್",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "kannada": "ಸಾಧನ",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "kannada": "ಒಟ್ಟು",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "kannada": "ಮೂಲ",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "kannada": "ವಾಸನೆ",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "kannada": "ಕಣಿವೆಯ",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "kannada": "ಅಥವಾ",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "kannada": "ಡಬಲ್",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "kannada": "ಸ್ಥಾನವನ್ನು",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "kannada": "ಮುಂದುವರೆಯಲು",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "kannada": "ಬ್ಲಾಕ್",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "kannada": "ಚಾರ್ಟ್",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "kannada": "ಹ್ಯಾಟ್",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "kannada": "ಮಾರಾಟ",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "kannada": "ಯಶಸ್ಸು",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "kannada": "ಕಂಪನಿ",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "kannada": "ಕಳೆಯಿರಿ",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "kannada": "ಈವೆಂಟ್",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "kannada": "ನಿರ್ದಿಷ್ಟ",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "kannada": "ಒಪ್ಪಂದ",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "kannada": "ಈಜು",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "kannada": "ಪದ",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "kannada": "ವಿರುದ್ಧ",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "kannada": "ಪತ್ನಿ",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "kannada": "ಶೂ",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "kannada": "ಭುಜದ",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "kannada": "ಹರಡುವಿಕೆ",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "kannada": "ವ್ಯವಸ್ಥೆ",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "kannada": "ಶಿಬಿರದಲ್ಲಿ",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "kannada": "ಆವಿಷ್ಕಾರ",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "kannada": "ಹತ್ತಿ",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "kannada": "ಜನನ",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "kannada": "ನಿರ್ಧರಿಸಲು",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "kannada": "ಕಾಲುಭಾಗ",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "kannada": "ಒಂಬತ್ತು",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "kannada": "ಟ್ರಕ್",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "kannada": "ಶಬ್ದ",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "kannada": "ಮಟ್ಟದ",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "kannada": "ಅವಕಾಶ",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "kannada": "ಸಂಗ್ರಹಿಸಲು",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "kannada": "ಅಂಗಡಿ",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "kannada": "ಏರಿಕೆಯ",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "kannada": "ಎಸೆಯಲು",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "kannada": "ಶೈನ್",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "kannada": "ಆಸ್ತಿ",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "kannada": "ಕಾಲಮ್",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "kannada": "ಅಣು",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "kannada": "ಆಯ್ಕೆ",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "kannada": "ತಪ್ಪು",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "kannada": "ಬೂದು",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "kannada": "ಮತ್ತೆ",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "kannada": "ಅಗತ್ಯವಿರುತ್ತದೆ",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "kannada": "ವಿಶಾಲ",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "kannada": "ತಯಾರು",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "kannada": "ಉಪ್ಪು",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "kannada": "ಮೂಗು",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "kannada": "ಬಹುವಚನ",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "kannada": "ಕೋಪ",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "kannada": "ಹಕ್ಕು",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "kannada": "ಖಂಡದ",
+        "english": "continent"
+    }
+]

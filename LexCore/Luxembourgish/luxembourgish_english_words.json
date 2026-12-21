@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "luxembourgish": "wéi",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "luxembourgish": "ech",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "luxembourgish": "sengem",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "luxembourgish": "datt",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "luxembourgish": "hien",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "luxembourgish": "war",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "luxembourgish": "fir",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "luxembourgish": "op",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "luxembourgish": "sinn",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "luxembourgish": "mat",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "luxembourgish": "si",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "luxembourgish": "ginn",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "luxembourgish": "op",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "luxembourgish": "eent",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "luxembourgish": "hunn",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "luxembourgish": "dëst",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "luxembourgish": "aus",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "luxembourgish": "vun",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "luxembourgish": "waarm",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "luxembourgish": "wuert",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "luxembourgish": "mä",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "luxembourgish": "waat",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "luxembourgish": "puer",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "luxembourgish": "ass",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "luxembourgish": "et",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "luxembourgish": "dir",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "luxembourgish": "oder",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "luxembourgish": "hu",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "luxembourgish": "der",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "luxembourgish": "vun",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "luxembourgish": "ze",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "luxembourgish": "an",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "luxembourgish": "eng",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "luxembourgish": "an",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "luxembourgish": "mir",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "luxembourgish": "kënnen",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "luxembourgish": "aus",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "luxembourgish": "aner",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "luxembourgish": "goufen",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "luxembourgish": "déi",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "luxembourgish": "maachen",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "luxembourgish": "hir",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "luxembourgish": "zäit",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "luxembourgish": "wann",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "luxembourgish": "wäert",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "luxembourgish": "wéi",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "luxembourgish": "gesot",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "luxembourgish": "eng",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "luxembourgish": "all",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "luxembourgish": "soen",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "luxembourgish": "heescht",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "luxembourgish": "formatioun",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "luxembourgish": "dräi",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "luxembourgish": "wëllen",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "luxembourgish": "loft",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "luxembourgish": "gutt",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "luxembourgish": "och",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "luxembourgish": "leeschtung",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "luxembourgish": "kleng",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "luxembourgish": "enn",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "luxembourgish": "no",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "luxembourgish": "doheem",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "luxembourgish": "liesen",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "luxembourgish": "dem",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "luxembourgish": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "luxembourgish": "grouss",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "luxembourgish": "heimatt",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "luxembourgish": "derbäi",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "luxembourgish": "souguer",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "luxembourgish": "land",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "luxembourgish": "hei",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "luxembourgish": "muss",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "luxembourgish": "grouss",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "luxembourgish": "héich",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "luxembourgish": "esou",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "luxembourgish": "verfollegen",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "luxembourgish": "akt",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "luxembourgish": "firwat",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "luxembourgish": "froen",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "luxembourgish": "männer",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "luxembourgish": "änneren",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "luxembourgish": "gaangen",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "luxembourgish": "liicht",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "luxembourgish": "aart",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "luxembourgish": "ugefaangen",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "luxembourgish": "brauchen",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "luxembourgish": "haus",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "luxembourgish": "eroplueden",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "luxembourgish": "probéieren",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "luxembourgish": "eis",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "luxembourgish": "erëm",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "luxembourgish": "déier",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "luxembourgish": "punkt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "luxembourgish": "mamm",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "luxembourgish": "welt",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "luxembourgish": "nieft",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "luxembourgish": "bauen",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "luxembourgish": "self",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "luxembourgish": "äerd",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "luxembourgish": "papp",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "luxembourgish": "all",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "luxembourgish": "nei",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "luxembourgish": "aarbecht",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "luxembourgish": "deel",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "luxembourgish": "huelen",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "luxembourgish": "kréien",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "luxembourgish": "plaz",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "luxembourgish": "gemaach",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "luxembourgish": "liewen",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "luxembourgish": "wou",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "luxembourgish": "no",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "luxembourgish": "zréck",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "luxembourgish": "wéineg",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "luxembourgish": "nëmmen",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "luxembourgish": "ronn",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "luxembourgish": "mënsch",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "luxembourgish": "joer",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "luxembourgish": "huet",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "luxembourgish": "weisen",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "luxembourgish": "all",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "luxembourgish": "gutt",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "luxembourgish": "mech",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "luxembourgish": "ginn",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "luxembourgish": "eiser",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "luxembourgish": "ënner",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "luxembourgish": "numm",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "luxembourgish": "ganz",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "luxembourgish": "duerch",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "luxembourgish": "just",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "luxembourgish": "form",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "luxembourgish": "saz",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "luxembourgish": "super",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "luxembourgish": "meenung",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "luxembourgish": "soen",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "luxembourgish": "hëllef",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "luxembourgish": "héich",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "luxembourgish": "linn",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "luxembourgish": "ënnerscheeden",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "luxembourgish": "béit",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "luxembourgish": "doudesursaach",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "luxembourgish": "vill",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "luxembourgish": "heeschen",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "luxembourgish": "virum",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "luxembourgish": "réckelen",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "luxembourgish": "riets",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "luxembourgish": "boy",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "luxembourgish": "al",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "luxembourgish": "ze",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "luxembourgish": "selwecht",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "luxembourgish": "si",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "luxembourgish": "all",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "luxembourgish": "do",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "luxembourgish": "wéini",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "luxembourgish": "weider",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "luxembourgish": "benotzung",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "luxembourgish": "är",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "luxembourgish": "manéier",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "luxembourgish": "iwwer",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "luxembourgish": "vill",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "luxembourgish": "duerno",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "luxembourgish": "iwwerleeën",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "luxembourgish": "schreiwen",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "luxembourgish": "géifen",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "luxembourgish": "wëll",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "luxembourgish": "sou",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "luxembourgish": "dës",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "luxembourgish": "hirem",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "luxembourgish": "laang",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "luxembourgish": "maachen",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "luxembourgish": "saach",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "luxembourgish": "gesinn",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "luxembourgish": "him",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "luxembourgish": "zwee",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "luxembourgish": "huet",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "luxembourgish": "wanterschlof",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "luxembourgish": "méi",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "luxembourgish": "dag",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "luxembourgish": "konnt",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "luxembourgish": "ginn",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "luxembourgish": "kommen",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "luxembourgish": "gemaach",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "luxembourgish": "zuel",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "luxembourgish": "Toun",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "luxembourgish": "nee",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "luxembourgish": "meeschte",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "luxembourgish": "leit",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "luxembourgish": "meng",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "luxembourgish": "iwwer",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "luxembourgish": "wëssen",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "luxembourgish": "waasser",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "luxembourgish": "wéi",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "luxembourgish": "opruff",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "luxembourgish": "éischten",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "luxembourgish": "déi",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "luxembourgish": "Mee",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "luxembourgish": "iwwer",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "luxembourgish": "säit",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "luxembourgish": "schonn",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "luxembourgish": "elo",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "luxembourgish": "fannen",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "luxembourgish": "Kapp",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "luxembourgish": "toleréieren",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "luxembourgish": "eege",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "luxembourgish": "säit",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "luxembourgish": "soll",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "luxembourgish": "Land",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "luxembourgish": "fonnt",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "luxembourgish": "äntwert",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "luxembourgish": "schoul",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "luxembourgish": "wuessen",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "luxembourgish": "studéieren",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "luxembourgish": "nach",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "luxembourgish": "léieren",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "luxembourgish": "planz",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "luxembourgish": "cover",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "luxembourgish": "liewensmëttel",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "luxembourgish": "sonn",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "luxembourgish": "véier",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "luxembourgish": "tëschent",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "luxembourgish": "staat",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "luxembourgish": "halen",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "luxembourgish": "aen",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "luxembourgish": "ni",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "luxembourgish": "leschte",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "luxembourgish": "loosse",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "luxembourgish": "geduecht",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "luxembourgish": "stad",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "luxembourgish": "bam",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "luxembourgish": "kräiz",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "luxembourgish": "bauerenhaff",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "luxembourgish": "schwéier",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "luxembourgish": "ufank",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "luxembourgish": "kéint",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "luxembourgish": "geschicht",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "luxembourgish": "gesinn",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "luxembourgish": "wäit",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "luxembourgish": "mier",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "luxembourgish": "zéien",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "luxembourgish": "lénks",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "luxembourgish": "spéit",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "luxembourgish": "lafen",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "luxembourgish": "maachen net",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "luxembourgish": "iwwerdeems",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "luxembourgish": "press",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "luxembourgish": "zoumaachen",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "luxembourgish": "nuecht",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "luxembourgish": "real",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "luxembourgish": "liewen",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "luxembourgish": "puer",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "luxembourgish": "norden",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "luxembourgish": "buch",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "luxembourgish": "droen",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "luxembourgish": "huet",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "luxembourgish": "wëssenschaft",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "luxembourgish": "iessen",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "luxembourgish": "zëmmer",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "luxembourgish": "frënd",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "luxembourgish": "ugefaang",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "luxembourgish": "iddi",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "luxembourgish": "fësch",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "luxembourgish": "bierg",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "luxembourgish": "ophalen",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "luxembourgish": "eemol",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "luxembourgish": "huel",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "luxembourgish": "héieren",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "luxembourgish": "päerd",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "luxembourgish": "géigewier",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "luxembourgish": "sécher",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "luxembourgish": "nuetswuecht",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "luxembourgish": "faarf",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "luxembourgish": "gesiicht",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "luxembourgish": "holz",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "luxembourgish": "haaptstrooss",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "luxembourgish": "open",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "luxembourgish": "schéngs",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "luxembourgish": "zesumme",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "luxembourgish": "nächst",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "luxembourgish": "wäiss",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "luxembourgish": "kanner",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "luxembourgish": "begin",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "luxembourgish": "ass",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "luxembourgish": "spadséiergank",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "luxembourgish": "beispill",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "luxembourgish": "liichtegkeet",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "luxembourgish": "pabeier",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "luxembourgish": "grupp",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "luxembourgish": "ëmmer",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "luxembourgish": "musek",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "luxembourgish": "deene",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "luxembourgish": "souwuel",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "luxembourgish": "uerg",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "luxembourgish": "oft",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "luxembourgish": "bréif",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "luxembourgish": "bis",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "luxembourgish": "haushéich",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "luxembourgish": "floss",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "luxembourgish": "auto",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "luxembourgish": "féiss",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "luxembourgish": "ëm",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "luxembourgish": "zweeten",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "luxembourgish": "genuch",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "luxembourgish": "kreon",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "luxembourgish": "girl",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "luxembourgish": "gewéinlech",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "luxembourgish": "jonk",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "luxembourgish": "prett",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "luxembourgish": "uewen",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "luxembourgish": "jee",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "luxembourgish": "rout",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "luxembourgish": "lëscht",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "luxembourgish": "obwuel",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "luxembourgish": "fillen",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "luxembourgish": "diskussioun",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "luxembourgish": "vugel",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "luxembourgish": "geschwënn",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "luxembourgish": "kierper",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "luxembourgish": "hond",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "luxembourgish": "famill",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "luxembourgish": "direkten",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "luxembourgish": "verkleeden",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "luxembourgish": "verloossen",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "luxembourgish": "lidd",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "luxembourgish": "moossnam",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "luxembourgish": "dier",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "luxembourgish": "produit",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "luxembourgish": "schwaarz",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "luxembourgish": "kuerz",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "luxembourgish": "numeral",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "luxembourgish": "klass",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "luxembourgish": "wand",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "luxembourgish": "fro",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "luxembourgish": "geschéien",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "luxembourgish": "komplett",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "luxembourgish": "schëff",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "luxembourgish": "beräich",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "luxembourgish": "halschent",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "luxembourgish": "rock",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "luxembourgish": "uerdnung",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "luxembourgish": "feier",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "luxembourgish": "süden",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "luxembourgish": "problem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "luxembourgish": "stéck",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "luxembourgish": "gesot",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "luxembourgish": "riwwer",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "luxembourgish": "virum",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "luxembourgish": "zënter",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "luxembourgish": "erop",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "luxembourgish": "ganz",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "luxembourgish": "kinnek",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "luxembourgish": "strooss",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "luxembourgish": "zoll",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "luxembourgish": "féngeren",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "luxembourgish": "näischt",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "luxembourgish": "natierlech",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "luxembourgish": "bleiwen",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "luxembourgish": "rad",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "luxembourgish": "voll",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "luxembourgish": "kraaft",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "luxembourgish": "blo",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "luxembourgish": "objet",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "luxembourgish": "decidéieren",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "luxembourgish": "uewerfläch",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "luxembourgish": "déif",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "luxembourgish": "äerdmound",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "luxembourgish": "insel",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "luxembourgish": "fouss",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "luxembourgish": "system",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "luxembourgish": "beschäftegt",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "luxembourgish": "test",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "luxembourgish": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "luxembourgish": "boot",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "luxembourgish": "gemeinsam",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "luxembourgish": "gold",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "luxembourgish": "méiglech",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "luxembourgish": "fliger",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "luxembourgish": "notzen",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "luxembourgish": "dréchnen",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "luxembourgish": "froe mech",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "luxembourgish": "laachen",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "luxembourgish": "dausend",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "luxembourgish": "ago",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "luxembourgish": "géigespiller",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "luxembourgish": "kontrolléieren",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "luxembourgish": "spill",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "luxembourgish": "form",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "luxembourgish": "näämlech",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "luxembourgish": "waarm",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "luxembourgish": "profitéiert",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "luxembourgish": "matbruecht",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "luxembourgish": "hëtzt",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "luxembourgish": "schnéi",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "luxembourgish": "verhaalen",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "luxembourgish": "bréngen",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "luxembourgish": "jo",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "luxembourgish": "wäit",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "luxembourgish": "fëllen",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "luxembourgish": "osten",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "luxembourgish": "fierwen",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "luxembourgish": "sprooch",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "luxembourgish": "ënnert",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "luxembourgish": "eenheet",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "luxembourgish": "muecht",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "luxembourgish": "stad",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "luxembourgish": "geldstrof",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "luxembourgish": "bestëmmte",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "luxembourgish": "fléien",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "luxembourgish": "hierscht",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "luxembourgish": "an",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "luxembourgish": "kräisch",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "luxembourgish": "däischter",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "luxembourgish": "maschinn",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "luxembourgish": "notéieren",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "luxembourgish": "wait",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "luxembourgish": "plangen",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "luxembourgish": "zuelen",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "luxembourgish": "stär",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "luxembourgish": "këscht",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "luxembourgish": "gehandelt ginn",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "luxembourgish": "beräich",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "luxembourgish": "rescht",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "luxembourgish": "korrekt",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "luxembourgish": "kënnen",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "luxembourgish": "weier",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "luxembourgish": "gemaach",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "luxembourgish": "schéinheet",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "luxembourgish": "fuert",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "luxembourgish": "stoung",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "luxembourgish": "enthalen",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "luxembourgish": "virun",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "luxembourgish": "léieren",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "luxembourgish": "woch",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "luxembourgish": "finale",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "luxembourgish": "huet",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "luxembourgish": "gréng",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "luxembourgish": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "luxembourgish": "quick",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "luxembourgish": "entwéckelen",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "luxembourgish": "ozean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "luxembourgish": "waarm",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "luxembourgish": "fräi",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "luxembourgish": "minutt",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "luxembourgish": "staark",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "luxembourgish": "besonnesch",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "luxembourgish": "geescht",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "luxembourgish": "hannert",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "luxembourgish": "kloer",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "luxembourgish": "schwäif",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "luxembourgish": "recycléieren",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "luxembourgish": "tatsaach",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "luxembourgish": "plaz",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "luxembourgish": "héieren",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "luxembourgish": "beschte",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "luxembourgish": "stonn",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "luxembourgish": "besser",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "luxembourgish": "richteg",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "luxembourgish": "während",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "luxembourgish": "honnert",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "luxembourgish": "fënnef",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "luxembourgish": "erënneren",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "luxembourgish": "schrëtt",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "luxembourgish": "fréi",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "luxembourgish": "engëm",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "luxembourgish": "westen",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "luxembourgish": "buedem",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "luxembourgish": "interesséieren",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "luxembourgish": "erreeche",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "luxembourgish": "séier",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "luxembourgish": "verb",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "luxembourgish": "sangen",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "luxembourgish": "haaptmenu",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "luxembourgish": "sechs",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "luxembourgish": "dësch",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "luxembourgish": "reesen",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "luxembourgish": "manner",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "luxembourgish": "moien",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "luxembourgish": "zéng",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "luxembourgish": "einfach",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "luxembourgish": "puer",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "luxembourgish": "vokal",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "luxembourgish": "richtung",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "luxembourgish": "krich",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "luxembourgish": "zougemaach",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "luxembourgish": "géint",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "luxembourgish": "muster",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "luxembourgish": "luesen",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "luxembourgish": "zentrum",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "luxembourgish": "léift",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "luxembourgish": "persoun",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "luxembourgish": "suen",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "luxembourgish": "zerwéieren",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "luxembourgish": "schéngen",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "luxembourgish": "strooss",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "luxembourgish": "uweisen",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "luxembourgish": "reen",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "luxembourgish": "regel",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "luxembourgish": "regéieren",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "luxembourgish": "erluecht",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "luxembourgish": "keelt",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "luxembourgish": "notiz",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "luxembourgish": "stëmm",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "luxembourgish": "energie",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "luxembourgish": "kentaur",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "luxembourgish": "probabel",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "luxembourgish": "bett",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "luxembourgish": "brudder",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "luxembourgish": "ee",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "luxembourgish": "corse",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "luxembourgish": "zell",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "luxembourgish": "gleewen",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "luxembourgish": "vläicht",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "luxembourgish": "Kiischt",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "luxembourgish": "drastesch",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "luxembourgish": "grof",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "luxembourgish": "metercarré",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "luxembourgish": "grond",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "luxembourgish": "längt",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "luxembourgish": "representéieren",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "luxembourgish": "konscht",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "luxembourgish": "sujet",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "luxembourgish": "regioun",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "luxembourgish": "gréisst",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "luxembourgish": "variéieren",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "luxembourgish": "begréisst",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "luxembourgish": "schwätzen",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "luxembourgish": "gewiicht",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "luxembourgish": "allgemeng",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "luxembourgish": "äis",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "luxembourgish": "matière",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "luxembourgish": "krees",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "luxembourgish": "hien huet misse",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "luxembourgish": "gehéiert",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "luxembourgish": "gruef",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "luxembourgish": "länner ze",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "luxembourgish": "gefillt",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "luxembourgish": "grouss",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "luxembourgish": "ball",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "luxembourgish": "nach",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "luxembourgish": "laangwelleg",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "luxembourgish": "lëscht",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "luxembourgish": "häerz",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "luxembourgish": "auer",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "luxembourgish": "presentéieren",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "luxembourgish": "schwéierindustrie",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "luxembourgish": "danz",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "luxembourgish": "moteur",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "luxembourgish": "positioun",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "luxembourgish": "aarm",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "luxembourgish": "verhënnert",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "luxembourgish": "segelen",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "luxembourgish": "material",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "luxembourgish": "fraktioun",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "luxembourgish": "bësch",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "luxembourgish": "sëtzt",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "luxembourgish": "course",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "luxembourgish": "fënster",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "luxembourgish": "store",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "luxembourgish": "summer",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "luxembourgish": "zuch",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "luxembourgish": "schlof",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "luxembourgish": "beweise",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "luxembourgish": "kommissiounen",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "luxembourgish": "been",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "luxembourgish": "trainéieren",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "luxembourgish": "mauer",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "luxembourgish": "verdreiwen",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "luxembourgish": "montéierung",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "luxembourgish": "wënschen",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "luxembourgish": "himmel",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "luxembourgish": "verwaltungsrot",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "luxembourgish": "glécksgefill",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "luxembourgish": "wanter",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "luxembourgish": "deputéierten",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "luxembourgish": "schrëftlech",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "luxembourgish": "wëllschwäin",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "luxembourgish": "instrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "luxembourgish": "huet",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "luxembourgish": "glas",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "luxembourgish": "ausgerëtscht",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "luxembourgish": "waaser",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "luxembourgish": "aarbecht",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "luxembourgish": "wäitschoss",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "luxembourgish": "z’ënnerschreiwen",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "luxembourgish": "visite",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "luxembourgish": "vergaangenheet",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "luxembourgish": "mëll",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "luxembourgish": "spaass",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "luxembourgish": "schéin",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "luxembourgish": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "luxembourgish": "wiederstatioun",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "luxembourgish": "mount",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "luxembourgish": "milliounen",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "luxembourgish": "bier",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "luxembourgish": "virum",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "luxembourgish": "glécklech",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "luxembourgish": "hoffen",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "luxembourgish": "kiischtebléieschau",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "luxembourgish": "unzedoe",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "luxembourgish": "komësch",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "luxembourgish": "eriwwer",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "luxembourgish": "handel",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "luxembourgish": "ouverture",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "luxembourgish": "rees",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "luxembourgish": "büro",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "luxembourgish": "kréien",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "luxembourgish": "rudderen",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "luxembourgish": "mond",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "luxembourgish": "genau",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "luxembourgish": "symbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "luxembourgish": "stierwen",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "luxembourgish": "mannst",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "luxembourgish": "Ierger",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "luxembourgish": "gefaang",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "luxembourgish": "ausser",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "luxembourgish": "geschriwwen",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "luxembourgish": "som",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "luxembourgish": "ervirhiewen",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "luxembourgish": "anzeschreiwen",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "luxembourgish": "proposéiere",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "luxembourgish": "propper",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "luxembourgish": "ennerbriechung",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "luxembourgish": "fra",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "luxembourgish": "haff",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "luxembourgish": "klammen",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "luxembourgish": "schlecht",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "luxembourgish": "nidderzeloossen",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "luxembourgish": "ueleg",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "luxembourgish": "blutt",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "luxembourgish": "déngschtleeschtunge",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "luxembourgish": "gewuess",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "luxembourgish": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "luxembourgish": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "luxembourgish": "team",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "luxembourgish": "drot",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "luxembourgish": "kascht",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "luxembourgish": "verluer",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "luxembourgish": "brong",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "luxembourgish": "opléisen",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "luxembourgish": "gaart",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "luxembourgish": "gläichberechtegt",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "luxembourgish": "geschéckt",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "luxembourgish": "decidéieren",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "luxembourgish": "gefall",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "luxembourgish": "fit",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "luxembourgish": "onkontrolléiert",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "luxembourgish": "fair",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "luxembourgish": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "luxembourgish": "sammelen",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "luxembourgish": "spueren",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "luxembourgish": "kontroll",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "luxembourgish": "dezimalzuel",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "luxembourgish": "ouer",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "luxembourgish": "soss",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "luxembourgish": "relativ",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "luxembourgish": "fräi",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "luxembourgish": "fall",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "luxembourgish": "mëtt",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "luxembourgish": "ëmzebréngen",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "luxembourgish": "jong",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "luxembourgish": "séi",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "luxembourgish": "moment",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "luxembourgish": "skala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "luxembourgish": "haart",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "luxembourgish": "fréijoer",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "luxembourgish": "observéieren",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "luxembourgish": "kand",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "luxembourgish": "riichtaus",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "luxembourgish": "konsonant",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "luxembourgish": "natioun",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "luxembourgish": "këscht",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "luxembourgish": "mëllech",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "luxembourgish": "vitesse",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "luxembourgish": "method",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "luxembourgish": "uergel",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "luxembourgish": "bezuelen",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "luxembourgish": "alter",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "luxembourgish": "sektioun",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "luxembourgish": "rack",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "luxembourgish": "wollek",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "luxembourgish": "iwwerraschung",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "luxembourgish": "roueg",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "luxembourgish": "stee",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "luxembourgish": "klinzeg",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "luxembourgish": "erauszefuerderen",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "luxembourgish": "cool",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "luxembourgish": "design",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "luxembourgish": "aarmséileg",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "luxembourgish": "vill",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "luxembourgish": "experimenter",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "luxembourgish": "ënnen",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "luxembourgish": "schlëssel",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "luxembourgish": "eisen",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "luxembourgish": "eenzel",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "luxembourgish": "duergestallt",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "luxembourgish": "appartement",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "luxembourgish": "zwanzeg",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "luxembourgish": "haut",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "luxembourgish": "smile",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "luxembourgish": "crease",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "luxembourgish": "lach",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "luxembourgish": "sprangen",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "luxembourgish": "baby",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "luxembourgish": "aacht",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "luxembourgish": "duerf",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "luxembourgish": "treffen",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "luxembourgish": "root",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "luxembourgish": "kafen",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "luxembourgish": "dréimoment",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "luxembourgish": "léisen",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "luxembourgish": "metal",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "luxembourgish": "ob",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "luxembourgish": "auslänner",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "luxembourgish": "siwen",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "luxembourgish": "paragraph",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "luxembourgish": "drëtten",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "luxembourgish": "duerf",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "luxembourgish": "ofgehale ginn",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "luxembourgish": "hoer",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "luxembourgish": "beschreiwen",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "luxembourgish": "kreéiert",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "luxembourgish": "stack",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "luxembourgish": "entweder",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "luxembourgish": "resultat",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "luxembourgish": "ëmbruecht",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "luxembourgish": "bierg",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "luxembourgish": "sécher",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "luxembourgish": "cat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "luxembourgish": "joerhonnert",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "luxembourgish": "betruecht",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "luxembourgish": "typ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "luxembourgish": "Gesetz",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "luxembourgish": "bëssen",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "luxembourgish": "küst",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "luxembourgish": "kopéieren",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "luxembourgish": "ausdrock",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "luxembourgish": "silent",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "luxembourgish": "grouss",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "luxembourgish": "sand",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "luxembourgish": "Buedem",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "luxembourgish": "däerfs",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "luxembourgish": "temperatur",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "luxembourgish": "Fanger",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "luxembourgish": "industrie",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "luxembourgish": "wäert",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "luxembourgish": "kampf",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "luxembourgish": "gelunn",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "luxembourgish": "schloën",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "luxembourgish": "provozéiert",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "luxembourgish": "natierlech",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "luxembourgish": "vue",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "luxembourgish": "sënn",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "luxembourgish": "haaptstad",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "luxembourgish": "wäert net",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "luxembourgish": "presidence",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "luxembourgish": "gefor",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "luxembourgish": "uebst",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "luxembourgish": "räich",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "luxembourgish": "déck",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "luxembourgish": "beruffsoffizéier",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "luxembourgish": "prozess",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "luxembourgish": "bedreiwen",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "luxembourgish": "praxis",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "luxembourgish": "separat",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "luxembourgish": "schwéier",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "luxembourgish": "dokter",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "luxembourgish": "wann ech glift",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "luxembourgish": "protegéieren",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "luxembourgish": "mëttes",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "luxembourgish": "boun",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "luxembourgish": "modern",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "luxembourgish": "element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "luxembourgish": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "luxembourgish": "schüler",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "luxembourgish": "corner",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "luxembourgish": "partei",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "luxembourgish": "fourniture",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "luxembourgish": "deenen hir",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "luxembourgish": "situéiert",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "luxembourgish": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "luxembourgish": "charakter",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "luxembourgish": "insekt",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "luxembourgish": "séier",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "luxembourgish": "zäitraum",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "luxembourgish": "charakteriséieren",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "luxembourgish": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "luxembourgish": "geschwat",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "luxembourgish": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "luxembourgish": "mënsch",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "luxembourgish": "geschicht",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "luxembourgish": "effet",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "luxembourgish": "elektrescht",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "luxembourgish": "erwaart",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "luxembourgish": "schanken",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "luxembourgish": "persounegare",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "luxembourgish": "envisagéieren",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "luxembourgish": "déi",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "luxembourgish": "averstanen",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "luxembourgish": "domat",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "luxembourgish": "sanft",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "luxembourgish": "fra",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "luxembourgish": "kapitän",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "luxembourgish": "roden",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "luxembourgish": "néideg",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "luxembourgish": "mëttele",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "luxembourgish": "säit",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "luxembourgish": "schafen",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "luxembourgish": "noper",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "luxembourgish": "wäschen",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "luxembourgish": "fliedermaus",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "luxembourgish": "éischter",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "luxembourgish": "gedonnert",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "luxembourgish": "feierblumm",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "luxembourgish": "vergläichen",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "luxembourgish": "gedicht",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "luxembourgish": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "luxembourgish": "klackespill",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "luxembourgish": "ofhängeg",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "luxembourgish": "fleesch",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "luxembourgish": "reift",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "luxembourgish": "kielech",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "luxembourgish": "berühmte",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "luxembourgish": "dollar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "luxembourgish": "bäiginn",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "luxembourgish": "angscht",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "luxembourgish": "gesinn",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "luxembourgish": "dënn",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "luxembourgish": "dräieck",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "luxembourgish": "Planéit",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "luxembourgish": "presséiert",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "luxembourgish": "chef",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "luxembourgish": "kolonisatioun",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "luxembourgish": "auer",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "luxembourgish": "grouf",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "luxembourgish": "tie",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "luxembourgish": "gitt",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "luxembourgish": "grouss",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "luxembourgish": "frësch",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "luxembourgish": "sich",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "luxembourgish": "schéckt",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "luxembourgish": "giel",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "luxembourgish": "eng pistoul",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "luxembourgish": "erlaben",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "luxembourgish": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "luxembourgish": "dout",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "luxembourgish": "plaz",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "luxembourgish": "Wüst",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "luxembourgish": "kostüm",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "luxembourgish": "aktuell",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "luxembourgish": "ëmdréien",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "luxembourgish": "opgefuer",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "luxembourgish": "ukommen",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "luxembourgish": "meeschtesch",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "luxembourgish": "normaliséieren",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "luxembourgish": "elterendeel",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "luxembourgish": "bord",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "luxembourgish": "divisioun",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "luxembourgish": "drécken",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "luxembourgish": "substanz",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "luxembourgish": "dofir",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "luxembourgish": "konnektéieren",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "luxembourgish": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "luxembourgish": "vakanz",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "luxembourgish": "niwwelt",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "luxembourgish": "fett",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "luxembourgish": "frou",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "luxembourgish": "original",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "luxembourgish": "deelen",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "luxembourgish": "statioun",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "luxembourgish": "papp",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "luxembourgish": "brout",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "luxembourgish": "zoustänneg",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "luxembourgish": "zäitmiessung",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "luxembourgish": "verhënnert",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "luxembourgish": "offer",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "luxembourgish": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "luxembourgish": "prophéit",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "luxembourgish": "int",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "luxembourgish": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "luxembourgish": "maart",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "luxembourgish": "ofschloss",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "luxembourgish": "rouegen",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "luxembourgish": "schüler",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "luxembourgish": "léiwe",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "luxembourgish": "géigner",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "luxembourgish": "reply",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "luxembourgish": "drénken",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "luxembourgish": "geschéien",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "luxembourgish": "Ënnerstëtzung",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "luxembourgish": "ried",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "luxembourgish": "natur",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "luxembourgish": "rei",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "luxembourgish": "dampbad",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "luxembourgish": "dréchnen",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "luxembourgish": "ugebonne",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "luxembourgish": "flësseg",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "luxembourgish": "läschlëscht",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "luxembourgish": "gemengt",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "luxembourgish": "quotient",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "luxembourgish": "zänn",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "luxembourgish": "réibau",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "luxembourgish": "verwonnt",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "luxembourgish": "sauerstoff",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "luxembourgish": "zocker",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "luxembourgish": "doud",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "luxembourgish": "flott",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "luxembourgish": "fäegkeet",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "luxembourgish": "fraen",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "luxembourgish": "saison",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "luxembourgish": "léisung",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "luxembourgish": "magnéit",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "luxembourgish": "sëlwer",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "luxembourgish": "merci",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "luxembourgish": "sparten",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "luxembourgish": "match",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "luxembourgish": "derivéiert",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "luxembourgish": "besonnesch",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "luxembourgish": "figebam",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "luxembourgish": "angscht",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "luxembourgish": "grousse",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "luxembourgish": "schwëster",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "luxembourgish": "stol",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "luxembourgish": "diskutéieren",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "luxembourgish": "vir",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "luxembourgish": "ähnleche",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "luxembourgish": "guide",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "luxembourgish": "erfahrung",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "luxembourgish": "stoung",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "luxembourgish": "apel",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "luxembourgish": "kaaft",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "luxembourgish": "LED",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "luxembourgish": "ofwierzentrum",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "luxembourgish": "wope",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "luxembourgish": "mass",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "luxembourgish": "attack",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "luxembourgish": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "luxembourgish": "seel",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "luxembourgish": "réck",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "luxembourgish": "win",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "luxembourgish": "dram",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "luxembourgish": "owend",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "luxembourgish": "zoustand",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "luxembourgish": "feed",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "luxembourgish": "blockéieren",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "luxembourgish": "total",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "luxembourgish": "basis",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "luxembourgish": "gerochssënn",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "luxembourgish": "dall",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "luxembourgish": "nach",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "luxembourgish": "duebel",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "luxembourgish": "sëtz",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "luxembourgish": "weider",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "luxembourgish": "blockéieren",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "luxembourgish": "beräich",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "luxembourgish": "hittchen",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "luxembourgish": "verkafen",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "luxembourgish": "succès",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "luxembourgish": "firma",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "luxembourgish": "subtract",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "luxembourgish": "héichwaasser",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "luxembourgish": "besonnesch",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "luxembourgish": "bäigeléiert",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "luxembourgish": "schwammen",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "luxembourgish": "laangfristeg",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "luxembourgish": "géigendeel",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "luxembourgish": "fra",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "luxembourgish": "schongbuttek",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "luxembourgish": "schëller",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "luxembourgish": "verbreedung",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "luxembourgish": "rendez",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "luxembourgish": "camp",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "luxembourgish": "sort",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "luxembourgish": "kotteng",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "luxembourgish": "gebuer",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "luxembourgish": "bestëmmen",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "luxembourgish": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "luxembourgish": "néng",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "luxembourgish": "camion",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "luxembourgish": "kaméidi",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "luxembourgish": "niveau",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "luxembourgish": "chance",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "luxembourgish": "léeen",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "luxembourgish": "buttek",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "luxembourgish": "zéien",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "luxembourgish": "geheien",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "luxembourgish": "iwwerzeegen",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "luxembourgish": "propriétéit",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "luxembourgish": "kolonn",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "luxembourgish": "protein",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "luxembourgish": "wielt",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "luxembourgish": "falsch",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "luxembourgish": "gro",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "luxembourgish": "widderhuelen",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "luxembourgish": "verlaangen",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "luxembourgish": "wäitleefegen",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "luxembourgish": "preparéieren",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "luxembourgish": "salz",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "luxembourgish": "nues",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "luxembourgish": "méizuel",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "luxembourgish": "roserei",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "luxembourgish": "virgëtt",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "luxembourgish": "kontinent",
+        "english": "continent"
+    }
+]

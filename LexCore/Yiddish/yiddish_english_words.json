@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "yiddish": "ווי",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "yiddish": "איך",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "yiddish": "זיין",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "yiddish": "אַז",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "yiddish": "ער",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "yiddish": "איז געווען",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "yiddish": "פֿאַר",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "yiddish": "אויף",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "yiddish": "זענען",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "yiddish": "מיט",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "yiddish": "זיי",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "yiddish": "זיין",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "yiddish": "אין",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "yiddish": "איינער",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "yiddish": "האָבן",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "yiddish": "דעם",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "yiddish": "פון",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "yiddish": "דורך",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "yiddish": "וואַרעם",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "yiddish": "וואָרט",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "yiddish": "אָבער",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "yiddish": "וואָס",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "yiddish": "עטלעכע",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "yiddish": "איז",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "yiddish": "עס",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "yiddish": "איר",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "yiddish": "אָדער",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "yiddish": "האט",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "yiddish": "די",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "yiddish": "פון",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "yiddish": "צו",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "yiddish": "און",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "yiddish": "אַ",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "yiddish": "אין",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "yiddish": "מיר",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "yiddish": "קענען",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "yiddish": "אויס",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "yiddish": "אנדערע",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "yiddish": "זענען",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "yiddish": "וואָס",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "yiddish": "טאָן",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "yiddish": "זייער",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "yiddish": "צייַט",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "yiddish": "אויב",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "yiddish": "וועט",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "yiddish": "ווי",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "yiddish": "האט",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "yiddish": "אַן",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "yiddish": "יעדער",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "yiddish": "דערציילן",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "yiddish": "טוט",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "yiddish": "שטעלן",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "yiddish": "דרייַ",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "yiddish": "ווילן",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "yiddish": "לופט",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "yiddish": "געזונט",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "yiddish": "אויך",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "yiddish": "שפּילן",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "yiddish": "קליין",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "yiddish": "עק",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "yiddish": "שטעלן",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "yiddish": "היים",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "yiddish": "לייענען",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "yiddish": "האַנט",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "yiddish": "פּאָרט",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "yiddish": "גרויס",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "yiddish": "רעגע",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "yiddish": "לייגן",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "yiddish": "אפילו",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "yiddish": "לאַנד",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "yiddish": "דאָ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "yiddish": "מוזן",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "yiddish": "גרויס",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "yiddish": "הויך",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "yiddish": "אַזאַ",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "yiddish": "נאָכפאָלגן",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "yiddish": "אַקט",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "yiddish": "פארוואס",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "yiddish": "פרעגן",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "yiddish": "מענער",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "yiddish": "טוישן",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "yiddish": "געגאנגען",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "yiddish": "ליכט",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "yiddish": "מין",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "yiddish": "אַוועק",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "yiddish": "דאַרפֿן",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "yiddish": "הויז",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "yiddish": "בילד",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "yiddish": "פּרובירן",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "yiddish": "אונדז",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "yiddish": "ווידער",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "yiddish": "כייַע",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "yiddish": "פונט",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "yiddish": "מוטער",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "yiddish": "וועלט",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "yiddish": "נעבן",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "yiddish": "בויען",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "yiddish": "זיך",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "yiddish": "ערד",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "yiddish": "פאטער",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "yiddish": "קיין",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "yiddish": "נייַ",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "yiddish": "אַרבעט",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "yiddish": "טייל",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "yiddish": "נעמען",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "yiddish": "באַקומען",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "yiddish": "אָרט",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "yiddish": "געמאכט",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "yiddish": "לעבן",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "yiddish": "ווו",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "yiddish": "נאָך",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "yiddish": "צוריק",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "yiddish": "ביסל",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "yiddish": "בלויז",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "yiddish": "קייַלעכיק",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "yiddish": "מענטש",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "yiddish": "יאָר",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "yiddish": "געקומען",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "yiddish": "ווייַזן",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "yiddish": "יעדער",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "yiddish": "גוט",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "yiddish": "מיר",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "yiddish": "געבן",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "yiddish": "אונדזער",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "yiddish": "אונטער",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "yiddish": "נאָמען",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "yiddish": "זייער",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "yiddish": "דורך",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "yiddish": "נאָר",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "yiddish": "פאָרעם",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "yiddish": "זאַץ",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "yiddish": "גרויס",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "yiddish": "טראַכטן",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "yiddish": "זאָגן",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "yiddish": "הילף",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "yiddish": "נידעריק",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "yiddish": "שורה",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "yiddish": "אַנדערש זייַן",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "yiddish": "קערן",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "yiddish": "גרונט",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "yiddish": "פיל",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "yiddish": "מיינען",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "yiddish": "איידער",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "yiddish": "מאַך",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "yiddish": "רעכט",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "yiddish": "יינגל",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "yiddish": "אַלט",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "yiddish": "אויך",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "yiddish": "זעלביקער",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "yiddish": "זי",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "yiddish": "אַלע",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "yiddish": "דאָרט",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "yiddish": "ווען",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "yiddish": "אַרויף",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "yiddish": "נוצן",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "yiddish": "דיין",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "yiddish": "וועג",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "yiddish": "וועגן",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "yiddish": "פילע",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "yiddish": "דעמאָלט",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "yiddish": "זיי",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "yiddish": "שרייַבן",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "yiddish": "וואָלט",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "yiddish": "ווי",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "yiddish": "אַזוי",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "yiddish": "די",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "yiddish": "זי",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "yiddish": "לאַנג",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "yiddish": "מאַכן",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "yiddish": "זאַך",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "yiddish": "זען",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "yiddish": "אים",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "yiddish": "צוויי",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "yiddish": "האט",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "yiddish": "קוקן",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "yiddish": "מער",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "yiddish": "טאָג",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "yiddish": "קען",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "yiddish": "גיין",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "yiddish": "קומען",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "yiddish": "האט",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "yiddish": "נומער",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "yiddish": "געזונט",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "yiddish": "קיין",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "yiddish": "מערסט",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "yiddish": "מען",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "yiddish": "מייַן",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "yiddish": "איבער",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "yiddish": "וויסן",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "yiddish": "וואַסער",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "yiddish": "ווי",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "yiddish": "רופן",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "yiddish": "ערשטער",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "yiddish": "וואס",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "yiddish": "קען",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "yiddish": "אַראָפּ",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "yiddish": "זייַט",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "yiddish": "געווען",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "yiddish": "איצט",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "yiddish": "געפינען",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "yiddish": "קאָפּ",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "yiddish": "שטיין",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "yiddish": "אייגן",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "yiddish": "Page",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "yiddish": "זאָל",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "yiddish": "לאַנד",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "yiddish": "געפונען",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "yiddish": "ענטפֿערן",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "yiddish": "שולע",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "yiddish": "וואַקסן",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "yiddish": "לערנען",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "yiddish": "נאָך",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "yiddish": "לערנען",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "yiddish": "געוויקס",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "yiddish": "דעקן",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "yiddish": "עסנוואַרג",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "yiddish": "זון",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "yiddish": "פיר",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "yiddish": "צווישן",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "yiddish": "שטאַט",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "yiddish": "האַלטן",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "yiddish": "אויג",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "yiddish": "קיינמאָל",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "yiddish": "לעצט",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "yiddish": "לאָזן",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "yiddish": "געדאַנק",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "yiddish": "שטאָט",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "yiddish": "בוים",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "yiddish": "קרייַז",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "yiddish": "פאַרם",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "yiddish": "שווער",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "yiddish": "אָנהייב",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "yiddish": "זאל",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "yiddish": "געשיכטע",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "yiddish": "געזען",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "yiddish": "ווייַט",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "yiddish": "ים",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "yiddish": "ציען",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "yiddish": "לינקס",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "yiddish": "שפּעט",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "yiddish": "לויפן",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "yiddish": "טאָן ניט",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "yiddish": "בשעת",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "yiddish": "דריקן",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "yiddish": "נאָענט",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "yiddish": "נאַכט",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "yiddish": "פאַקטיש",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "yiddish": "לעבן",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "yiddish": "ווייניק",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "yiddish": "צפון",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "yiddish": "בוך",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "yiddish": "פירן",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "yiddish": "גענומען",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "yiddish": "וויסנשאַפֿט",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "yiddish": "עסן",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "yiddish": "צימער",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "yiddish": "פרייַנד",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "yiddish": "אנגעהויבן",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "yiddish": "געדאַנק",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "yiddish": "פיש",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "yiddish": "באַרג",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "yiddish": "האַלטן",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "yiddish": "אַמאָל",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "yiddish": "באַזע",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "yiddish": "הערן",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "yiddish": "פערד",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "yiddish": "דורכשניט",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "yiddish": "זיכער",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "yiddish": "וואַך",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "yiddish": "קאָליר",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "yiddish": "פּנים",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "yiddish": "האָלץ",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "yiddish": "הויפּט",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "yiddish": "עפענען",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "yiddish": "ויסקומען",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "yiddish": "צוזאַמען",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "yiddish": "ווייַטער",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "yiddish": "ווייַס",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "yiddish": "קינדער",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "yiddish": "אָנהייבן",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "yiddish": "גאַט",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "yiddish": "גיין",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "yiddish": "בייַשפּיל",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "yiddish": "יז",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "yiddish": "פּאַפּיר",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "yiddish": "גרופּע",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "yiddish": "שטענדיק",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "yiddish": "מוזיק",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "yiddish": "יענע",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "yiddish": "ביידע",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "yiddish": "צייכן",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "yiddish": "אָפֿט",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "yiddish": "בריוו",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "yiddish": "ביז",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "yiddish": "מייל",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "yiddish": "טייַך",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "yiddish": "מאַשין",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "yiddish": "פֿיס",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "yiddish": "זאָרגן",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "yiddish": "רגע",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "yiddish": "גענוג",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "yiddish": "קלאָר",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "yiddish": "מיידל",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "yiddish": "געוויינטלעך",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "yiddish": "יונג",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "yiddish": "גרייט",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "yiddish": "אויבן",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "yiddish": "אלץ",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "yiddish": "רויט",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "yiddish": "רשימה",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "yiddish": "כאָטש",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "yiddish": "פילן",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "yiddish": "רעדן",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "yiddish": "פויגל",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "yiddish": "באַלד",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "yiddish": "גוף",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "yiddish": "הונט",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "yiddish": "משפּחה",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "yiddish": "דירעקט",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "yiddish": "פּאָזע",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "yiddish": "לאָזן",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "yiddish": "ליד",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "yiddish": "מאָס",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "yiddish": "טיר",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "yiddish": "פּראָדוקט",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "yiddish": "שוואַרץ",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "yiddish": "קורץ",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "yiddish": "ציפער",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "yiddish": "קלאַס",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "yiddish": "ווינט",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "yiddish": "קשיא",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "yiddish": "פּאַסירן",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "yiddish": "גאַנץ",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "yiddish": "שיף",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "yiddish": "געגנט",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "yiddish": "האַלב",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "yiddish": "שטיין",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "yiddish": "סדר",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "yiddish": "פייַער",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "yiddish": "דרום",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "yiddish": "פּראָבלעם",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "yiddish": "שטיק",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "yiddish": "דערציילט",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "yiddish": "געוואוסט",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "yiddish": "פאָרן",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "yiddish": "זינט",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "yiddish": "שפּיץ",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "yiddish": "גאַנץ",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "yiddish": "קעניג",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "yiddish": "גאַס",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "yiddish": "אינטש",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "yiddish": "מערן",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "yiddish": "גאָרנישט",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "yiddish": "קורס",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "yiddish": "בלייַבן",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "yiddish": "ראָד",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "yiddish": "פול",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "yiddish": "קראַפט",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "yiddish": "בלוי",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "yiddish": "כייפעץ",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "yiddish": "באַשליסן",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "yiddish": "ייבערפלאַך",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "yiddish": "טיף",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "yiddish": "לעוואָנע",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "yiddish": "אינזל",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "yiddish": "פֿיס",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "yiddish": "סיסטעם",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "yiddish": "פאַרנומען",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "yiddish": "פּרובירן",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "yiddish": "רעקאָרד",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "yiddish": "שיפל",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "yiddish": "פּראָסט",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "yiddish": "גאָלד",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "yiddish": "מעגלעך",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "yiddish": "פלאַך",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "yiddish": "סטעד",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "yiddish": "טרוקן",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "yiddish": "ווונדער",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "yiddish": "לאַכן",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "yiddish": "טויזנט",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "yiddish": "צוריק",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "yiddish": "געלאפן",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "yiddish": "טשעק",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "yiddish": "שפּיל",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "yiddish": "פאָרעם",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "yiddish": "יקווייט",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "yiddish": "וואַרעם",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "yiddish": "פאַרפירן",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "yiddish": "געבראכט",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "yiddish": "היץ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "yiddish": "שניי",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "yiddish": "רייַף",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "yiddish": "ברענגען",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "yiddish": "יאָ",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "yiddish": "ווייַט",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "yiddish": "פּלאָמבירן",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "yiddish": "מזרח",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "yiddish": "פאַרב",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "yiddish": "שפּראַך",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "yiddish": "צווישן",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "yiddish": "אַפּאַראַט",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "yiddish": "מאַכט",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "yiddish": "שטאָט",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "yiddish": "פייַן",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "yiddish": "זיכער",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "yiddish": "פליען",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "yiddish": "פאַלן",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "yiddish": "פירן",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "yiddish": "וויינען",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "yiddish": "פינצטער",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "yiddish": "מאַשין",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "yiddish": "צעטל",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "yiddish": "וואַרטן",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "yiddish": "פּלאַן",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "yiddish": "פיגורע",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "yiddish": "שטערן",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "yiddish": "קעסטל",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "yiddish": "נאָון",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "yiddish": "פעלד",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "yiddish": "רו",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "yiddish": "ריכטיק",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "yiddish": "קענען",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "yiddish": "פונט",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "yiddish": "געשען",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "yiddish": "שיינקייט",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "yiddish": "פאָר",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "yiddish": "געשטאנען",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "yiddish": "אַנטהאַלטן",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "yiddish": "פראָנט",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "yiddish": "לערנען",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "yiddish": "וואָך",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "yiddish": "לעצט",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "yiddish": "האט",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "yiddish": "גרין",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "yiddish": "אוי",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "yiddish": "שנעל",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "yiddish": "אַנטוויקלען",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "yiddish": "אָקעאַן",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "yiddish": "וואַרעם",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "yiddish": "פֿרייַ",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "yiddish": "מינוט",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "yiddish": "שטאַרק",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "yiddish": "ספּעציעל",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "yiddish": "מיינונג",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "yiddish": "הינטער",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "yiddish": "קלאָר",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "yiddish": "עק",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "yiddish": "פּראָדוצירן",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "yiddish": "פאַקט",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "yiddish": "פּלאַץ",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "yiddish": "געהערט",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "yiddish": "בעסטער",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "yiddish": "שעה",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "yiddish": "בעסער",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "yiddish": "עמעס",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "yiddish": "בעשאַס",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "yiddish": "הונדערט",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "yiddish": "פינף",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "yiddish": "געדענקען",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "yiddish": "טרעטן",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "yiddish": "פרי",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "yiddish": "האַלטן",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "yiddish": "מייַרעוו",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "yiddish": "ערד",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "yiddish": "אינטערעס",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "yiddish": "דערגרייכן",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "yiddish": "פעסט",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "yiddish": "ווערב",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "yiddish": "זינגען",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "yiddish": "הערן",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "yiddish": "זעקס",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "yiddish": "טיש",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "yiddish": "אַרומפאָרן",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "yiddish": "ווייניקער",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "yiddish": "מאָרגן",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "yiddish": "צען",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "yiddish": "פּשוט",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "yiddish": "עטלעכע",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "yiddish": "וואַואַל",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "yiddish": "צו",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "yiddish": "מלחמה",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "yiddish": "לייגן",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "yiddish": "קעגן",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "yiddish": "מוסטער",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "yiddish": "פּאַמעלעך",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "yiddish": "צענטער",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "yiddish": "ליבע",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "yiddish": "מענטש",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "yiddish": "געלט",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "yiddish": "דינען",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "yiddish": "דערשייַנען",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "yiddish": "וועג",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "yiddish": "מאַפּע",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "yiddish": "רעגן",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "yiddish": "הערשן",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "yiddish": "רעגירן",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "yiddish": "ציען",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "yiddish": "קאַלט",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "yiddish": "באַמערקן",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "yiddish": "קול",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "yiddish": "ענערגיע",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "yiddish": "גיינ אַף",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "yiddish": "פּראַבאַבאַל",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "yiddish": "בעט",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "yiddish": "ברודער",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "yiddish": "יי",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "yiddish": "פאָר",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "yiddish": "צעל",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "yiddish": "גלויבן",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "yiddish": "טאָמער",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "yiddish": "פּיקן",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "yiddish": "פּלוצעמדיק",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "yiddish": "ציילן",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "yiddish": "קוואַדראַט",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "yiddish": "סיבה",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "yiddish": "לענג",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "yiddish": "פאָרשטעלן",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "yiddish": "קונסט",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "yiddish": "ונטערטעניק",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "yiddish": "געגנט",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "yiddish": "גרייס",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "yiddish": "בייַטן",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "yiddish": "פאַרענטפערן",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "yiddish": "רעדן",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "yiddish": "וואָג",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "yiddish": "אַלגעמיינע",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "yiddish": "ייַז",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "yiddish": "ענין",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "yiddish": "קרייַז",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "yiddish": "פּאָר",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "yiddish": "אַרייַננעמען",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "yiddish": "צעטיילן",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "yiddish": "סילאַבאַל",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "yiddish": "פּעלץ",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "yiddish": "גרויס",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "yiddish": "פּילקע",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "yiddish": "נאָך",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "yiddish": "כוואַליע",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "yiddish": "פאַלן",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "yiddish": "האַרץ",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "yiddish": "בין",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "yiddish": "פאָרשטעלן",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "yiddish": "שווער",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "yiddish": "טאַנצן",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "yiddish": "מאָטאָר",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "yiddish": "שטעלע",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "yiddish": "אָרעם",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "yiddish": "ברייט",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "yiddish": "זעגל",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "yiddish": "מאַטעריאַל",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "yiddish": "בראָכצאָל",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "yiddish": "וואַלד",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "yiddish": "זיצן",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "yiddish": "ראַסע",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "yiddish": "פֿענצטער",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "yiddish": "קראָם",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "yiddish": "זומער",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "yiddish": "באַן",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "yiddish": "שלאָפן",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "yiddish": "באַווייַזן",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "yiddish": "יינציק",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "yiddish": "פוס",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "yiddish": "געניטונג",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "yiddish": "וואַנט",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "yiddish": "כאַפּן",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "yiddish": "אָנקלאַפּן",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "yiddish": "ווינטשן",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "yiddish": "הימל",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "yiddish": "ברעט",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "yiddish": "פרייד",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "yiddish": "ווינטער",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "yiddish": "געזעצט",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "yiddish": "געשריבן",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "yiddish": "ווילד",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "yiddish": "קיילע",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "yiddish": "געהיט",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "yiddish": "גלאז",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "yiddish": "גראָז",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "yiddish": "קו",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "yiddish": "אַרבעט",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "yiddish": "ברעג",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "yiddish": "צייכן",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "yiddish": "באַזוכן",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "yiddish": "פאַרגאַנגענהייַט",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "yiddish": "ווייך",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "yiddish": "שפּאַס",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "yiddish": "ליכטיק",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "yiddish": "גאַז",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "yiddish": "וועטער",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "yiddish": "חודש",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "yiddish": "מיליאָן",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "yiddish": "בער",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "yiddish": "ענדיקן",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "yiddish": "גליקלעך",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "yiddish": "האָפענונג",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "yiddish": "בלום",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "yiddish": "אָנטאָן",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "yiddish": "מאָדנע",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "yiddish": "ניטאָ",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "yiddish": "האַנדל",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "yiddish": "ניגון",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "yiddish": "יאַזדע",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "yiddish": "אָפיס",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "yiddish": "באַקומען",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "yiddish": "רודערן",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "yiddish": "מויל",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "yiddish": "פּינקטלעך",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "yiddish": "סימבאָל",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "yiddish": "שטאַרבן",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "yiddish": "קלענסטער",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "yiddish": "קאָנפליקט",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "yiddish": "שרייַען",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "yiddish": "אַחוץ",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "yiddish": "געשריבן",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "yiddish": "זוימען",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "yiddish": "טאָן",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "yiddish": "פאַרבינדן",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "yiddish": "פֿאָרשלאָגן",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "yiddish": "ריין",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "yiddish": "ברעכן",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "yiddish": "דאַמע",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "yiddish": "הויף",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "yiddish": "העכערונג",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "yiddish": "שלעכט",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "yiddish": "קלאַפּ",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "yiddish": "ייל",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "yiddish": "בלוט",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "yiddish": "פאַרבינדן",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "yiddish": "געוואקסן",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "yiddish": "סענט",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "yiddish": "מישן",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "yiddish": "קאָלעקטיוו",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "yiddish": "דראָט",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "yiddish": "קאָסטן",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "yiddish": "פאַרפאַלן",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "yiddish": "ברוין",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "yiddish": "טראָגן",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "yiddish": "גאָרטן",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "yiddish": "גלייַך",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "yiddish": "געשיקט",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "yiddish": "קלייַבן",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "yiddish": "געפאלן",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "yiddish": "צופּאַסן",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "yiddish": "לויפן",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "yiddish": "יריד",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "yiddish": "באַנק",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "yiddish": "זאַמלען",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "yiddish": "ראַטעווען",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "yiddish": "קאָנטראָל",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "yiddish": "דעצימאַל",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "yiddish": "אויער",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "yiddish": "אַנדערש",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "yiddish": "גאַנץ",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "yiddish": "אָנ געלט",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "yiddish": "פאַל",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "yiddish": "מיטן",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "yiddish": "טייטן",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "yiddish": "זון",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "yiddish": "אָזערע",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "yiddish": "מאָמענט",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "yiddish": "וואָג",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "yiddish": "הויכן",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "yiddish": "פרילינג",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "yiddish": "אָבסערווירן",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "yiddish": "קינד",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "yiddish": "גלייַך",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "yiddish": "קאָנסאָנאַנט",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "yiddish": "פאָלק",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "yiddish": "ווערטערבוך",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "yiddish": "מילך",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "yiddish": "גיכקייַט",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "yiddish": "אופֿן",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "yiddish": "אָרגאַן",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "yiddish": "באַצאָלן",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "yiddish": "עלטער",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "yiddish": "אָפּטיילונג",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "yiddish": "קלייד",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "yiddish": "וואָלקן",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "yiddish": "יבערראַשן",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "yiddish": "שטיל",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "yiddish": "שטיין",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "yiddish": "קליינטשיק",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "yiddish": "קריכן",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "yiddish": "קילן",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "yiddish": "פּלאַן",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "yiddish": "נעבעך",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "yiddish": "פּלאַץ",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "yiddish": "עקספּערימענט",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "yiddish": "דנאָ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "yiddish": "שליסל",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "yiddish": "פּרעסן",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "yiddish": "איין",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "yiddish": "שטעקן",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "yiddish": "פלאַך",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "yiddish": "צוואַנציק",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "yiddish": "הויט",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "yiddish": "שמייכל",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "yiddish": "קנייטש",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "yiddish": "לאָך",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "yiddish": "שפּרינגען",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "yiddish": "בעיבי",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "yiddish": "אַכט",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "yiddish": "דאָרף",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "yiddish": "טרעפן",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "yiddish": "וואָרצל",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "yiddish": "קויפן",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "yiddish": "כאַפּן",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "yiddish": "סאָלווע",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "yiddish": "מעטאַל",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "yiddish": "צי",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "yiddish": "שטופּן",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "yiddish": "זיבן",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "yiddish": "פּאַראַגראַף",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "yiddish": "דריט",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "yiddish": "וועט",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "yiddish": "געהאלטן",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "yiddish": "האָר",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "yiddish": "באַשרייַבן",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "yiddish": "קאָכן",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "yiddish": "פּאָדלאָגע",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "yiddish": "יעדער",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "yiddish": "רעזולטאַט",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "yiddish": "ברענען",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "yiddish": "בערגל",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "yiddish": "זיכער",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "yiddish": "קאַץ",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "yiddish": "יאָרהונדערט",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "yiddish": "באַטראַכטן",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "yiddish": "טיפּ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "yiddish": "געזעץ",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "yiddish": "שטיקל",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "yiddish": "ברעג",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "yiddish": "קאָפּי",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "yiddish": "פראַזע",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "yiddish": "שטיל",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "yiddish": "הויך",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "yiddish": "זאַמד",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "yiddish": "באָדן",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "yiddish": "זעמל",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "yiddish": "טעמפּעראַטור",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "yiddish": "פינגער",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "yiddish": "אינדוסטריע",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "yiddish": "ווערט",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "yiddish": "קאַמף",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "yiddish": "ליגן",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "yiddish": "קלאַפּן",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "yiddish": "אָנצינדן",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "yiddish": "נאַטירלעך",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "yiddish": "View",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "yiddish": "זינען",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "yiddish": "קאפיטאל",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "yiddish": "וועט נישט",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "yiddish": "שטול",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "yiddish": "געפאַר",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "yiddish": "פרוכט",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "yiddish": "רייַך",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "yiddish": "דיק",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "yiddish": "זעלנער",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "yiddish": "פּראָצעס",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "yiddish": "אַרבעטן",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "yiddish": "פיר",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "yiddish": "באַזונדער",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "yiddish": "שווער",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "yiddish": "דאָקטער",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "yiddish": "ביטע",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "yiddish": "באַשיצן",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "yiddish": "מיטאָגצייַט",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "yiddish": "גערעטעניש",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "yiddish": "מאָדערן",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "yiddish": "עלעמענט",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "yiddish": "שלאָגן",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "yiddish": "תּלמיד",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "yiddish": "ווינקל",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "yiddish": "פּאַרטיי",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "yiddish": "צושטעלן",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "yiddish": "וועמענס",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "yiddish": "געפינען",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "yiddish": "רינג",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "yiddish": "פּאַרשוין",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "yiddish": "ינסעקט",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "yiddish": "געכאפט",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "yiddish": "צייַט",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "yiddish": "אָנווייַזן",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "yiddish": "ראַדיאָ",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "yiddish": "גערעדט",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "yiddish": "אַטאָם",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "yiddish": "מענטשלעך",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "yiddish": "געשיכטע",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "yiddish": "ווירקונג",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "yiddish": "עלעקטריש",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "yiddish": "דערוואַרטן",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "yiddish": "ביין",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "yiddish": "רעלס",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "yiddish": "ימאַדזשאַן",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "yiddish": "צושטעלן",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "yiddish": "שטימען",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "yiddish": "אַזוי אַרום",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "yiddish": "צאַרט",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "yiddish": "פרוי",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "yiddish": "קאַפּיטאַן",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "yiddish": "טרעפן",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "yiddish": "נייטיק",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "yiddish": "שאַרף",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "yiddish": "פליגל",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "yiddish": "שאַפֿן",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "yiddish": "שאָכן",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "yiddish": "וואַשן",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "yiddish": "פלעדערמויז",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "yiddish": "אלא",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "yiddish": "מאַסע",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "yiddish": "פּאַפּשוי",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "yiddish": "פאַרגלייַכן",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "yiddish": "פּאָעמע",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "yiddish": "שטריקל",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "yiddish": "גלאָק",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "yiddish": "אָפענגען",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "yiddish": "פלייש",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "yiddish": "רייַבן",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "yiddish": "רער",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "yiddish": "באַרימט",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "yiddish": "דאָלאַר",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "yiddish": "טייַך",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "yiddish": "מורא",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "yiddish": "דערזען",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "yiddish": "דין",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "yiddish": "דרייַעק",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "yiddish": "פּלאַנעט",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "yiddish": "ייַלן",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "yiddish": "ראשי",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "yiddish": "קאַלאַני",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "yiddish": "זייגער",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "yiddish": "מייַן",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "yiddish": "בינדן",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "yiddish": "אַרייַן",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "yiddish": "הויפּט",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "yiddish": "פריש",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "yiddish": "זוכן",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "yiddish": "שיקן",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "yiddish": "געל",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "yiddish": "ביקס",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "yiddish": "לאָזן",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "yiddish": "דרוק",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "yiddish": "טויט",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "yiddish": "פלעק",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "yiddish": "מדבר",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "yiddish": "פּאַסן",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "yiddish": "קראַנט",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "yiddish": "הייב",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "yiddish": "רויז",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "yiddish": "אָנקומען",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "yiddish": "בעל",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "yiddish": "שפּור",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "yiddish": "פאָטער",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "yiddish": "ברעג",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "yiddish": "טיילונג",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "yiddish": "בויגן",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "yiddish": "מאַטעריע",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "yiddish": "טויווע",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "yiddish": "פאַרבינדן",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "yiddish": "פּאָסטן",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "yiddish": "פאַרברענגען",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "yiddish": "קאָרד",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "yiddish": "פעט",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "yiddish": "צופרידן",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "yiddish": "אָריגינעל",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "yiddish": "Share",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "yiddish": "סטאַנציע",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "yiddish": "טאַטע",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "yiddish": "ברויט",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "yiddish": "אָפּצאָל",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "yiddish": "געהעריק",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "yiddish": "באַר",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "yiddish": "פאָרשלאָגן",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "yiddish": "אָפּשניט",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "yiddish": "שקלאַף",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "yiddish": "קאַטשקע",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "yiddish": "רעגע",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "yiddish": "מאַרק",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "yiddish": "דיפּלאָם",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "yiddish": "באַפעלקערן",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "yiddish": "פייגעלע",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "yiddish": "ליב",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "yiddish": "פייַנט",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "yiddish": "ענטפער",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "yiddish": "טרינקען",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "yiddish": "פאַלן",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "yiddish": "שטיצן",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "yiddish": "רעדע",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "yiddish": "נאַטור",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "yiddish": "קייט",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "yiddish": "פּאַרע",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "yiddish": "באַוועגונג",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "yiddish": "דרך",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "yiddish": "פליסיק",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "yiddish": "קלאָץ",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "yiddish": "מענט",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "yiddish": "וויפלטער",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "yiddish": "ציין",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "yiddish": "שאָל",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "yiddish": "האַלדז",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "yiddish": "זויערשטאָף",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "yiddish": "צוקער",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "yiddish": "טויט",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "yiddish": "שיין",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "yiddish": "בקיעס",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "yiddish": "פרויען",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "yiddish": "צייַט",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "yiddish": "לייזונג",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "yiddish": "מאַגנעט",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "yiddish": "זילבער",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "yiddish": "דאַנקען",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "yiddish": "צווייַג",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "yiddish": "גלייַכן",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "yiddish": "סאַפיקס",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "yiddish": "ספּעציעל",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "yiddish": "פייַג",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "yiddish": "דערשראָקן",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "yiddish": "ריזיק",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "yiddish": "שוועסטער",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "yiddish": "שטאָל",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "yiddish": "דיסקוטירן",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "yiddish": "פאָרויס",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "yiddish": "ענלעך",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "yiddish": "פירן",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "yiddish": "דערפאַרונג",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "yiddish": "כעזשבן",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "yiddish": "עפּל",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "yiddish": "געקויפט",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "yiddish": "געפירט",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "yiddish": "גראַד",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "yiddish": "מאַנטל",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "yiddish": "מאַסע",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "yiddish": "קאָרט",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "yiddish": "באַנדע",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "yiddish": "שטריק",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "yiddish": "צעטל",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "yiddish": "געווינען",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "yiddish": "חלום",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "yiddish": "אָוונט",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "yiddish": "צושטאַנד",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "yiddish": "פּאַטשן",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "yiddish": "געצייַג",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "yiddish": "גאַנץ",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "yiddish": "יקערדיק",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "yiddish": "שמעקן",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "yiddish": "טאָל",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "yiddish": "אדער",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "yiddish": "טאָפּל",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "yiddish": "אַוועקזעצן",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "yiddish": "פאָרזעצן",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "yiddish": "פאַרשפּאַרן",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "yiddish": "טשאַרט",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "yiddish": "קאַפּל",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "yiddish": "פאַרקויפן",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "yiddish": "הצלחה",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "yiddish": "פירמע",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "yiddish": "אַראָפּרעכענען",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "yiddish": "געשעעניש",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "yiddish": "באַזונדער",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "yiddish": "האַנדלען",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "yiddish": "שווימען",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "yiddish": "טערמין",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "yiddish": "פאַרקערט",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "yiddish": "פרוי",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "yiddish": "שוך",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "yiddish": "אַקסל",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "yiddish": "פאַרשפּרייטן",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "yiddish": "צולייגן",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "yiddish": "לאַגער",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "yiddish": "אויסטראַכטן",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "yiddish": "וואַטע",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "yiddish": "געבוירן",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "yiddish": "באַשטימען",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "yiddish": "קווארט",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "yiddish": "נייַן",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "yiddish": "טראָק",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "yiddish": "ראַש",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "yiddish": "גלייַך",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "yiddish": "געלעגנהייַט",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "yiddish": "דרינגען",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "yiddish": "קראָם",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "yiddish": "אויסשטרעקן",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "yiddish": "וואַרפן",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "yiddish": "שייַנען",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "yiddish": "פאַרמאָג",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "yiddish": "זייַל",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "yiddish": "מאַלאַקיול",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "yiddish": "אויסקלייַבן",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "yiddish": "קאַליע",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "yiddish": "גרוי",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "yiddish": "איבערחזרן",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "yiddish": "דאַרפן",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "yiddish": "ברייט",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "yiddish": "גרייטן",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "yiddish": "זאַלץ",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "yiddish": "נאָז",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "yiddish": "מערצאָל",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "yiddish": "קאַס",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "yiddish": "טענה",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "yiddish": "קאָנטינענט",
+        "english": "continent"
+    }
+]

@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "kyrgyz": "катары",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "kyrgyz": "мен",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "kyrgyz": "анын",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "kyrgyz": "ошол",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "kyrgyz": "ал",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "kyrgyz": "болду",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "kyrgyz": "үчүн",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "kyrgyz": "боюнча",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "kyrgyz": "болуп саналат",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "kyrgyz": "менен",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "kyrgyz": "алар",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "kyrgyz": "болуу",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "kyrgyz": "боюнча",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "kyrgyz": "бир",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "kyrgyz": "бар",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "kyrgyz": "бул",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "kyrgyz": "чейин",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "kyrgyz": "менен",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "kyrgyz": "ысык",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "kyrgyz": "сөз",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "kyrgyz": "бирок",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "kyrgyz": "эмне",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "kyrgyz": "кээ бир",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "kyrgyz": "болуп саналат",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "kyrgyz": "ал",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "kyrgyz": "сиз",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "kyrgyz": "же",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "kyrgyz": "бар болчу",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "kyrgyz": "тиштер",
+        "english": "teeth"
+    },
+    {
+        "number": 30,
+        "kyrgyz": "боюнча",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "kyrgyz": "үчүн",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "kyrgyz": "жана",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "kyrgyz": "бир",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "kyrgyz": "боюнча",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "kyrgyz": "биз",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "kyrgyz": "алат",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "kyrgyz": "чыккан",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "kyrgyz": "башка",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "kyrgyz": "болгон",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "kyrgyz": "кайсы",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "kyrgyz": "эмне",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "kyrgyz": "алардын",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "kyrgyz": "убакыт",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "kyrgyz": "эгер",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "kyrgyz": "болот",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "kyrgyz": "кантип",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "kyrgyz": "мындай деди:",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "kyrgyz": "бир",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "kyrgyz": "ар бир",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "kyrgyz": "айтып",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "kyrgyz": "кылат",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "kyrgyz": "коюлган",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "kyrgyz": "үч",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "kyrgyz": "каалоо",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "kyrgyz": "аба",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "kyrgyz": "жакшы",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "kyrgyz": "дагы",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "kyrgyz": "ойноо",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "kyrgyz": "кичине",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "kyrgyz": "Бир мезгилдин акырына карата",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "kyrgyz": "коюу",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "kyrgyz": "үй",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "kyrgyz": "окуу",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "kyrgyz": "кол",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "kyrgyz": "порт",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "kyrgyz": "чоң",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "kyrgyz": "сыйкырлоо",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "kyrgyz": "кошуу",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "kyrgyz": "ал тургай,",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "kyrgyz": "жер",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "kyrgyz": "бул жерде",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "kyrgyz": "керек",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "kyrgyz": "чоң",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "kyrgyz": "бийик",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "kyrgyz": "ушундай",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "kyrgyz": "ээрчүү",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "kyrgyz": "иш",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "kyrgyz": "неге",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "kyrgyz": "суроо",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "kyrgyz": "эркектер",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "kyrgyz": "өзгөртүү",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "kyrgyz": "барды",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "kyrgyz": "жарык",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "kyrgyz": "түр",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "kyrgyz": "өчүрүү",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "kyrgyz": "керек",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "kyrgyz": "үй",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "kyrgyz": "сүрөт",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "kyrgyz": "аракет кылуу",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "kyrgyz": "бизге",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "kyrgyz": "дагы бир жолу",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "kyrgyz": "жаныбар",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "kyrgyz": "чекит",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "kyrgyz": "эне",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "kyrgyz": "дүйнө",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "kyrgyz": "жанында",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "kyrgyz": "куруу",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "kyrgyz": "өз алдынча башкаруу",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "kyrgyz": "жер",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "kyrgyz": "ата",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "kyrgyz": "кандайдыр",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "kyrgyz": "жаңы",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "kyrgyz": "иш",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "kyrgyz": "бөлүк",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "kyrgyz": "кабыл алуу",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "kyrgyz": "алуу",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "kyrgyz": "орун",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "kyrgyz": "жасалган",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "kyrgyz": "жашоо",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "kyrgyz": "кайда",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "kyrgyz": "кийин",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "kyrgyz": "кайра",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "kyrgyz": "кичине",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "kyrgyz": "гана",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "kyrgyz": "тегерек",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "kyrgyz": "адам",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "kyrgyz": "жыл",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "kyrgyz": "болду",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "kyrgyz": "көрсөтүү",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "kyrgyz": "ар бир",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "kyrgyz": "жакшы",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "kyrgyz": "мага",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "kyrgyz": "берүү",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "kyrgyz": "биздин",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "kyrgyz": "астында",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "kyrgyz": "ысым",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "kyrgyz": "абдан",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "kyrgyz": "аркылуу",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "kyrgyz": "так",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "kyrgyz": "түрү",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "kyrgyz": "сүйлөм",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "kyrgyz": "абдан жакшы",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "kyrgyz": "ойлоо",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "kyrgyz": "айтуу",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "kyrgyz": "жардам",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "kyrgyz": "төмөн",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "kyrgyz": "сызык",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "kyrgyz": "ар кандай",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "kyrgyz": "бурулуш",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "kyrgyz": "себеп",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "kyrgyz": "көп",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "kyrgyz": "деген",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "kyrgyz": "мурун",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "kyrgyz": "жылуу",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "kyrgyz": "туура",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "kyrgyz": "бала",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "kyrgyz": "карыган",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "kyrgyz": "дагы",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "kyrgyz": "ошондой",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "kyrgyz": "ал",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "kyrgyz": "бардык",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "kyrgyz": "жок",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "kyrgyz": "качан",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "kyrgyz": "чейин",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "kyrgyz": "колдонуу",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "kyrgyz": "сенин",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "kyrgyz": "жол",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "kyrgyz": "жөнүндө",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "kyrgyz": "көп",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "kyrgyz": "ошондо",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "kyrgyz": "аларды",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "kyrgyz": "жазуу",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "kyrgyz": "турган",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "kyrgyz": "сыяктуу",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "kyrgyz": "ушундай",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "kyrgyz": "бул",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "kyrgyz": "анын",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "kyrgyz": "узун",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "kyrgyz": "жасоо",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "kyrgyz": "буюм",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "kyrgyz": "көрүү",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "kyrgyz": "анын",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "kyrgyz": "эки",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "kyrgyz": "элек",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "kyrgyz": "кароо",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "kyrgyz": "дагы",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "kyrgyz": "күн",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "kyrgyz": "мүмкүн",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "kyrgyz": "барып,",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "kyrgyz": "келген",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "kyrgyz": "кылды",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "kyrgyz": "сан",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "kyrgyz": "тыбыш",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "kyrgyz": "жок",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "kyrgyz": "көпчүлүк",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "kyrgyz": "эл",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "kyrgyz": "менин",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "kyrgyz": "үстүндө",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "kyrgyz": "билүү",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "kyrgyz": "суу",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "kyrgyz": "караганда",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "kyrgyz": "чакыруу",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "kyrgyz": "алгачкы",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "kyrgyz": "ким",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "kyrgyz": "Май",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "kyrgyz": "төмөн",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "kyrgyz": "жак",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "kyrgyz": "болуп",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "kyrgyz": "азыр",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "kyrgyz": "табуу",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "kyrgyz": "баш",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "kyrgyz": "тура",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "kyrgyz": "өз",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "kyrgyz": "бет",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "kyrgyz": "керек",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "kyrgyz": "мамлекет",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "kyrgyz": "табылган",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "kyrgyz": "жооп",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "kyrgyz": "мектеп",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "kyrgyz": "өсүү",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "kyrgyz": "окуу",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "kyrgyz": "дагы",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "kyrgyz": "үйрөнүү",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "kyrgyz": "өсүмдүк",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "kyrgyz": "жабуу",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "kyrgyz": "тамак-аш",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "kyrgyz": "күн",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "kyrgyz": "төрт",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "kyrgyz": "ортосунда",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "kyrgyz": "мамлекет",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "kyrgyz": "кармоо",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "kyrgyz": "көз",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "kyrgyz": "эч качан",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "kyrgyz": "акыркы",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "kyrgyz": "жол",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "kyrgyz": "ой",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "kyrgyz": "шаары",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "kyrgyz": "дарак",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "kyrgyz": "кесип",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "kyrgyz": "чарба",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "kyrgyz": "катуу",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "kyrgyz": "баштоо",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "kyrgyz": "күч",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "kyrgyz": "баян",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "kyrgyz": "араа",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "kyrgyz": "алыс",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "kyrgyz": "деңиз",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "kyrgyz": "тартуу",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "kyrgyz": "сол",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "kyrgyz": "кеч",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "kyrgyz": "Нускасы:",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "kyrgyz": "кыла албайт",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "kyrgyz": "жатканда",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "kyrgyz": "басма сөз",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "kyrgyz": "жакын",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "kyrgyz": "түн",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "kyrgyz": "чын",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "kyrgyz": "жашоо",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "kyrgyz": "бир нече",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "kyrgyz": "түндүк",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "kyrgyz": "китеп",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "kyrgyz": "ашырууга",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "kyrgyz": "алды",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "kyrgyz": "илим",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "kyrgyz": "жеш",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "kyrgyz": "бөлмө",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "kyrgyz": "дос",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "kyrgyz": "баштады",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "kyrgyz": "ой",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "kyrgyz": "балык",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "kyrgyz": "тоо",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "kyrgyz": "токтотуу",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "kyrgyz": "бир жолу",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "kyrgyz": "база",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "kyrgyz": "угуу",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "kyrgyz": "ат",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "kyrgyz": "кесүү",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "kyrgyz": "ишенимдүү",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "kyrgyz": "байкоо",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "kyrgyz": "түс",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "kyrgyz": "бет",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "kyrgyz": "жыгач",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "kyrgyz": "негизги",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "kyrgyz": "ачык",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "kyrgyz": "көрүнүшү",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "kyrgyz": "бирге",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "kyrgyz": "кийинки",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "kyrgyz": "ак",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "kyrgyz": "балдар",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "kyrgyz": "баштоо",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "kyrgyz": "турду",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "kyrgyz": "басуу",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "kyrgyz": "мисал",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "kyrgyz": "тынчылык",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "kyrgyz": "кагаз",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "kyrgyz": "группа",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "kyrgyz": "дайыма",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "kyrgyz": "музыка",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "kyrgyz": "ошол",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "kyrgyz": "экөө тең",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "kyrgyz": "белги",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "kyrgyz": "көп",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "kyrgyz": "кат",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "kyrgyz": "чейин",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "kyrgyz": "миля",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "kyrgyz": "дарыя",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "kyrgyz": "унаа",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "kyrgyz": "буттары",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "kyrgyz": "камкордук",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "kyrgyz": "экинчи",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "kyrgyz": "жетишет",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "kyrgyz": "ачык",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "kyrgyz": "кыз",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "kyrgyz": "демейдеги",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "kyrgyz": "жаш",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "kyrgyz": "даяр",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "kyrgyz": "жогору",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "kyrgyz": "дайыма",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "kyrgyz": "кызыл",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "kyrgyz": "тизме",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "kyrgyz": "карабастан",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "kyrgyz": "сезүү",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "kyrgyz": "сүйлөшүү",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "kyrgyz": "чымчык",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "kyrgyz": "жакында",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "kyrgyz": "дене",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "kyrgyz": "ит",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "kyrgyz": "үй-бүлө",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "kyrgyz": "түз",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "kyrgyz": "поза",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "kyrgyz": "калтыруу",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "kyrgyz": "ыр",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "kyrgyz": "ченөө",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "kyrgyz": "эшик",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "kyrgyz": "продукт",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "kyrgyz": "кара",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "kyrgyz": "кыска",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "kyrgyz": "сан атооч",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "kyrgyz": "тап",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "kyrgyz": "шамал",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "kyrgyz": "суроо",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "kyrgyz": "эмне",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "kyrgyz": "аяктоо",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "kyrgyz": "кеме",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "kyrgyz": "аймак",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "kyrgyz": "жарым",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "kyrgyz": "аска",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "kyrgyz": "тартип",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "kyrgyz": "от",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "kyrgyz": "түштүк",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "kyrgyz": "маселе",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "kyrgyz": "үзүм",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "kyrgyz": "айтып",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "kyrgyz": "билген",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "kyrgyz": "өтүү",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "kyrgyz": "бери",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "kyrgyz": "жогорку",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "kyrgyz": "бүт",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "kyrgyz": "падыша",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "kyrgyz": "көчө",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "kyrgyz": "дюйм",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "kyrgyz": "көп",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "kyrgyz": "эч нерсе",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "kyrgyz": "Албетте,",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "kyrgyz": "кал",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "kyrgyz": "дөңгөлөк",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "kyrgyz": "толук",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "kyrgyz": "күч",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "kyrgyz": "көк",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "kyrgyz": "зат",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "kyrgyz": "чечүү",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "kyrgyz": "жер үстүндөгү",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "kyrgyz": "терең",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "kyrgyz": "ай",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "kyrgyz": "арал",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "kyrgyz": "таман",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "kyrgyz": "система",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "kyrgyz": "алек",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "kyrgyz": "текшерүү",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "kyrgyz": "жазуу",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "kyrgyz": "кайык",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "kyrgyz": "жалпы",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "kyrgyz": "алтын",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "kyrgyz": "мүмкүн болгон",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "kyrgyz": "учак",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "kyrgyz": "ордуна",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "kyrgyz": "кургак",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "kyrgyz": "таң калуу",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "kyrgyz": "күлүү",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "kyrgyz": "мын",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "kyrgyz": "мурда",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "kyrgyz": "чуркап",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "kyrgyz": "текшерүү",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "kyrgyz": "оюн",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "kyrgyz": "келбет",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "kyrgyz": "өмүрү",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "kyrgyz": "ысык",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "kyrgyz": "кечигүү",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "kyrgyz": "алып келди",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "kyrgyz": "ысык",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "kyrgyz": "кар",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "kyrgyz": "дөңгөлөктүн алкагы",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "kyrgyz": "алып келүү",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "kyrgyz": "ооба",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "kyrgyz": "алыс",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "kyrgyz": "толтуруу",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "kyrgyz": "чыгыш",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "kyrgyz": "боек",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "kyrgyz": "тил",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "kyrgyz": "арасында",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "kyrgyz": "бирдиги",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "kyrgyz": "кубат",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "kyrgyz": "шаар",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "kyrgyz": "айып",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "kyrgyz": "белгилүү",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "kyrgyz": "учуу",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "kyrgyz": "түшөт",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "kyrgyz": "жетектөө",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "kyrgyz": "ыйлоо",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "kyrgyz": "караңгы",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "kyrgyz": "машина",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "kyrgyz": "Эскертүү",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "kyrgyz": "күтүү",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "kyrgyz": "план",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "kyrgyz": "көрсөткүч",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "kyrgyz": "жылдыз",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "kyrgyz": "кутуча",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "kyrgyz": "зат атооч",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "kyrgyz": "талаа",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "kyrgyz": "эс алуу",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "kyrgyz": "туура",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "kyrgyz": "алат",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "kyrgyz": "фунт",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "kyrgyz": "аткарылган",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "kyrgyz": "сулуулук",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "kyrgyz": "кубалоо",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "kyrgyz": "турду",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "kyrgyz": "камтылган",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "kyrgyz": "алдыңкы",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "kyrgyz": "окутуу",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "kyrgyz": "жума",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "kyrgyz": "акыркы",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "kyrgyz": "берди",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "kyrgyz": "жашыл",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "kyrgyz": "пияз",
+        "english": "onion"
+    },
+    {
+        "number": 436,
+        "kyrgyz": "ылдам",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "kyrgyz": "иштеп чыгуу",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "kyrgyz": "океан",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "kyrgyz": "жылуу",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "kyrgyz": "бекер",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "kyrgyz": "мүнөт",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "kyrgyz": "күчтүү",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "kyrgyz": "атайын",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "kyrgyz": "акыл-эс",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "kyrgyz": "артынан",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "kyrgyz": "ачык",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "kyrgyz": "куйрук",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "kyrgyz": "чыгаруу",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "kyrgyz": "чындык",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "kyrgyz": "мейкиндик",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "kyrgyz": "уккан",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "kyrgyz": "мыкты",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "kyrgyz": "саат",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "kyrgyz": "сонун",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "kyrgyz": "чыныгы",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "kyrgyz": "убагында",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "kyrgyz": "жүз",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "kyrgyz": "беш",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "kyrgyz": "эстөө",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "kyrgyz": "кадам",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "kyrgyz": "эрте",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "kyrgyz": "кармоо",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "kyrgyz": "батыш",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "kyrgyz": "жер",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "kyrgyz": "пайыздык",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "kyrgyz": "жетүү",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "kyrgyz": "орозо",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "kyrgyz": "этиш",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "kyrgyz": "ырдоо",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "kyrgyz": "угуу",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "kyrgyz": "алты",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "kyrgyz": "стол",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "kyrgyz": "саякаттоо",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "kyrgyz": "азыраак",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "kyrgyz": "эртең менен",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "kyrgyz": "он",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "kyrgyz": "жөнөкөй",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "kyrgyz": "бир топ",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "kyrgyz": "үндүү",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "kyrgyz": "болгон",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "kyrgyz": "согуш",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "kyrgyz": "жатты",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "kyrgyz": "каршы",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "kyrgyz": "узор",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "kyrgyz": "жай",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "kyrgyz": "борбор",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "kyrgyz": "сүйүү",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "kyrgyz": "адам",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "kyrgyz": "акча",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "kyrgyz": "кызмат кылуу",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "kyrgyz": "көрүнүшү",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "kyrgyz": "жол",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "kyrgyz": "карта",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "kyrgyz": "жаан",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "kyrgyz": "бийлик",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "kyrgyz": "башкаруу",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "kyrgyz": "тартуу",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "kyrgyz": "суук",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "kyrgyz": "билдирүү",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "kyrgyz": "үн",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "kyrgyz": "энергия",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "kyrgyz": "аң уулоо",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "kyrgyz": "мүмкүн болгон",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "kyrgyz": "төшөк",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "kyrgyz": "байке, ини",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "kyrgyz": "жумуртка",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "kyrgyz": "жүрүү",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "kyrgyz": "клетка",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "kyrgyz": "ишенүү",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "kyrgyz": "балким,",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "kyrgyz": "чогултуу",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "kyrgyz": "кокус",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "kyrgyz": "эсептөө",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "kyrgyz": "аянт",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "kyrgyz": "акыл",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "kyrgyz": "узундук",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "kyrgyz": "билдирет",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "kyrgyz": "искусство",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "kyrgyz": "тема",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "kyrgyz": "регион",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "kyrgyz": "көлөм",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "kyrgyz": "өзгөрүү",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "kyrgyz": "чечүү",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "kyrgyz": "сүйлөө",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "kyrgyz": "салмак",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "kyrgyz": "жалпы",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "kyrgyz": "муз",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "kyrgyz": "зат",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "kyrgyz": "тегерек",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "kyrgyz": "жуп",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "kyrgyz": "кирет",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "kyrgyz": "бөлүнүү",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "kyrgyz": "муун",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "kyrgyz": "сезип",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "kyrgyz": "улуу",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "kyrgyz": "топ",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "kyrgyz": "дагы",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "kyrgyz": "толкун",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "kyrgyz": "тамчы",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "kyrgyz": "жүрөк",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "kyrgyz": "жатам",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "kyrgyz": "азыркы",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "kyrgyz": "оор",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "kyrgyz": "бий",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "kyrgyz": "машина",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "kyrgyz": "абал",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "kyrgyz": "кол",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "kyrgyz": "кең",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "kyrgyz": "парус менен жүрүү",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "kyrgyz": "буюм",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "kyrgyz": "бөлчөк",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "kyrgyz": "токой",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "kyrgyz": "отуруу",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "kyrgyz": "тукум",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "kyrgyz": "терезе",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "kyrgyz": "дүкөн",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "kyrgyz": "жай",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "kyrgyz": "поезд",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "kyrgyz": "уйку",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "kyrgyz": "далилдөө",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "kyrgyz": "жалгыз",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "kyrgyz": "бут",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "kyrgyz": "көнүгүү",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "kyrgyz": "дубал",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "kyrgyz": "кармоо",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "kyrgyz": "тоосунда",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "kyrgyz": "каалоо",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "kyrgyz": "асман",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "kyrgyz": "башкарма",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "kyrgyz": "кубаныч",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "kyrgyz": "кыш",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "kyrgyz": "Sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "kyrgyz": "жазылган",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "kyrgyz": "жапайы",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "kyrgyz": "аспап",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "kyrgyz": "сакталат",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "kyrgyz": "айнек",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "kyrgyz": "чөп",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "kyrgyz": "уй",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "kyrgyz": "иш",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "kyrgyz": "чет",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "kyrgyz": "белги",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "kyrgyz": "баруу",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "kyrgyz": "өткөн",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "kyrgyz": "жумшак",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "kyrgyz": "тамаша",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "kyrgyz": "жаркырак",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "kyrgyz": "газ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "kyrgyz": "аба-ырайы",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "kyrgyz": "ай",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "kyrgyz": "миллион",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "kyrgyz": "көтөрүү",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "kyrgyz": "бүтүрүү",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "kyrgyz": "бактылуу",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "kyrgyz": "үмүт",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "kyrgyz": "гүл",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "kyrgyz": "кийинүү",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "kyrgyz": "бөлөк",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "kyrgyz": "кетти",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "kyrgyz": "соода",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "kyrgyz": "мелодия",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "kyrgyz": "на",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "kyrgyz": "кызматы",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "kyrgyz": "кабыл алуу",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "kyrgyz": "катар",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "kyrgyz": "ооз",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "kyrgyz": "так",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "kyrgyz": "белги",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "kyrgyz": "өлүү",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "kyrgyz": "эң кичине",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "kyrgyz": "оор",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "kyrgyz": "кыйкыруу",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "kyrgyz": "тышкары",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "kyrgyz": "жазган",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "kyrgyz": "тукум",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "kyrgyz": "түс",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "kyrgyz": "кошулуу",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "kyrgyz": "сунуш",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "kyrgyz": "таза",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "kyrgyz": "тыныгуу",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "kyrgyz": "айым",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "kyrgyz": "ярд",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "kyrgyz": "көтөрүлүү",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "kyrgyz": "жаман",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "kyrgyz": "ышкыруу",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "kyrgyz": "май",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "kyrgyz": "кан",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "kyrgyz": "тийүү",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "kyrgyz": "өстү",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "kyrgyz": "пайыз",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "kyrgyz": "аралаштыруу",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "kyrgyz": "команда",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "kyrgyz": "зым",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "kyrgyz": "нарк",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "kyrgyz": "жоголгон",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "kyrgyz": "күрөң",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "kyrgyz": "кийүү",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "kyrgyz": "бакча",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "kyrgyz": "бирдей",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "kyrgyz": "жөнөтүлдү",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "kyrgyz": "тандап алуу",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "kyrgyz": "төмөндөдү",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "kyrgyz": "туура",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "kyrgyz": "агуу",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "kyrgyz": "туура",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "kyrgyz": "банк",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "kyrgyz": "жыйноо",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "kyrgyz": "куткаруу",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "kyrgyz": "башкаруу",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "kyrgyz": "ондук",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "kyrgyz": "кулак",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "kyrgyz": "дагы",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "kyrgyz": "абдан",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "kyrgyz": "сындырды",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "kyrgyz": "окуя",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "kyrgyz": "орто",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "kyrgyz": "өлтүрүү",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "kyrgyz": "уул",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "kyrgyz": "көл",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "kyrgyz": "ирмем",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "kyrgyz": "масштабы",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "kyrgyz": "катуу",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "kyrgyz": "жаз",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "kyrgyz": "сактоо",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "kyrgyz": "бала",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "kyrgyz": "түз",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "kyrgyz": "үнсүз тыбыш",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "kyrgyz": "улут",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "kyrgyz": "сөздүк",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "kyrgyz": "сүт",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "kyrgyz": "ылдамдык",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "kyrgyz": "ыкма",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "kyrgyz": "орган",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "kyrgyz": "төлөө",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "kyrgyz": "жашы",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "kyrgyz": "бөлүк",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "kyrgyz": "көйнөк",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "kyrgyz": "булут",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "kyrgyz": "күтүлбөстүк",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "kyrgyz": "тынч",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "kyrgyz": "таш",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "kyrgyz": "кичинекей",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "kyrgyz": "көтөрүлүү",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "kyrgyz": "баракелде",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "kyrgyz": "дизайн",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "kyrgyz": "жарды",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "kyrgyz": "көп",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "kyrgyz": "тажрыйба",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "kyrgyz": "Жыйынтык",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "kyrgyz": "ачкыч",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "kyrgyz": "темир",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "kyrgyz": "жалгыз",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "kyrgyz": "таяк",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "kyrgyz": "жалпак",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "kyrgyz": "жыйырма",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "kyrgyz": "тери",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "kyrgyz": "жылмаюу",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "kyrgyz": "көбөйткөнгө",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "kyrgyz": "тешик",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "kyrgyz": "секирүү",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "kyrgyz": "бала",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "kyrgyz": "сегиз",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "kyrgyz": "кыштак",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "kyrgyz": "жолугуу",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "kyrgyz": "тамыр",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "kyrgyz": "сатып алуу",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "kyrgyz": "көтөрүү",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "kyrgyz": "чечүү",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "kyrgyz": "метал",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "kyrgyz": "же",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "kyrgyz": "түртүү",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "kyrgyz": "жети",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "kyrgyz": "абзац",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "kyrgyz": "үчүнчү",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "kyrgyz": "милдеттүү",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "kyrgyz": "өткөрдүк",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "kyrgyz": "чач",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "kyrgyz": "баяндоо",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "kyrgyz": "ашпозчу аял",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "kyrgyz": "кабат",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "kyrgyz": "же",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "kyrgyz": "жыйынтык",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "kyrgyz": "өрттөө",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "kyrgyz": "дөбө",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "kyrgyz": "аман-эсен",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "kyrgyz": "мышык",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "kyrgyz": "кылым",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "kyrgyz": "кароо",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "kyrgyz": "түрү",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "kyrgyz": "мыйзам",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "kyrgyz": "бит",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "kyrgyz": "деңиз жээги",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "kyrgyz": "копия",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "kyrgyz": "түрмөк",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "kyrgyz": "үнсүз",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "kyrgyz": "бийик",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "kyrgyz": "кум",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "kyrgyz": "жер",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "kyrgyz": "айландыруу",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "kyrgyz": "Абанын температурасы:",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "kyrgyz": "манжа",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "kyrgyz": "өнөр жай",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "kyrgyz": "Наркы",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "kyrgyz": "салгылаш",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "kyrgyz": "калп",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "kyrgyz": "сабап,",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "kyrgyz": "козгоо",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "kyrgyz": "жаратылыш",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "kyrgyz": "көрүнүш",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "kyrgyz": "сезим",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "kyrgyz": "борбор",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "kyrgyz": "эркин эмес,",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "kyrgyz": "стул",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "kyrgyz": "коркунуч",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "kyrgyz": "жемиш",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "kyrgyz": "бай",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "kyrgyz": "жоон",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "kyrgyz": "аскер",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "kyrgyz": "тартиби",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "kyrgyz": "иштөө",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "kyrgyz": "практика",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "kyrgyz": "бөлүнгөн",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "kyrgyz": "татаал",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "kyrgyz": "доктор",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "kyrgyz": "өтүнөмүн",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "kyrgyz": "коргоо",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "kyrgyz": "түш маалы",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "kyrgyz": "түшүм",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "kyrgyz": "азыркы",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "kyrgyz": "элемент",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "kyrgyz": "Даражасы:",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "kyrgyz": "окуучу",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "kyrgyz": "бурч",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "kyrgyz": "партия",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "kyrgyz": "жабдуу",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "kyrgyz": "кимдин",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "kyrgyz": "жайгаштыруу",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "kyrgyz": "шакек",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "kyrgyz": "белги",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "kyrgyz": "курт-кумурска",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "kyrgyz": "кармалды",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "kyrgyz": "мезгил",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "kyrgyz": "көрсөтүү",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "kyrgyz": "радио",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "kyrgyz": "мындай деди:",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "kyrgyz": "атом",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "kyrgyz": "адам",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "kyrgyz": "тарых",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "kyrgyz": "таасири",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "kyrgyz": "электрдик",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "kyrgyz": "күтүү",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "kyrgyz": "сөөк",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "kyrgyz": "тосмо",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "kyrgyz": "элестетүү",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "kyrgyz": "камсыз кылуу",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "kyrgyz": "макул",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "kyrgyz": "Ошентип,",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "kyrgyz": "жумшак",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "kyrgyz": "аял",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "kyrgyz": "капитан",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "kyrgyz": "баамдоо",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "kyrgyz": "керектүү",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "kyrgyz": "курч",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "kyrgyz": "канат",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "kyrgyz": "түзүү",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "kyrgyz": "коңшу",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "kyrgyz": "жуунуу",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "kyrgyz": "жар канат",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "kyrgyz": "эмес,",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "kyrgyz": "эл",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "kyrgyz": "дан",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "kyrgyz": "салыштыруу",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "kyrgyz": "ыр",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "kyrgyz": "аркан",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "kyrgyz": "коңгуроо",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "kyrgyz": "көз каранды",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "kyrgyz": "эт",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "kyrgyz": "руб",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "kyrgyz": "түтүк",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "kyrgyz": "атактуу",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "kyrgyz": "доллар",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "kyrgyz": "агым",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "kyrgyz": "коркунуч",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "kyrgyz": "көрүш",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "kyrgyz": "арык",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "kyrgyz": "үч бурчтук",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "kyrgyz": "планета",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "kyrgyz": "шашуу",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "kyrgyz": "башчы",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "kyrgyz": "колония",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "kyrgyz": "саат",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "kyrgyz": "кен",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "kyrgyz": "галстук",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "kyrgyz": "кирүү",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "kyrgyz": "майор",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "kyrgyz": "жаңы",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "kyrgyz": "издөө",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "kyrgyz": "жиберүү",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "kyrgyz": "сары",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "kyrgyz": "курал",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "kyrgyz": "уруксат берүү",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "kyrgyz": "басма",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "kyrgyz": "өлгөн",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "kyrgyz": "так",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "kyrgyz": "ээн",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "kyrgyz": "туура келүү",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "kyrgyz": "учурдагы",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "kyrgyz": "көтөргүч",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "kyrgyz": "роза",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "kyrgyz": "келүү",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "kyrgyz": "кожоюн",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "kyrgyz": "жол",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "kyrgyz": "ата-эне",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "kyrgyz": "жээк",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "kyrgyz": "бөлүм",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "kyrgyz": "барак",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "kyrgyz": "зат",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "kyrgyz": "пайда",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "kyrgyz": "байланышуу",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "kyrgyz": "кызмат",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "kyrgyz": "сарптоо",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "kyrgyz": "аккорд",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "kyrgyz": "май",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "kyrgyz": "бактылуу",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "kyrgyz": "баштапкы",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "kyrgyz": "үлүшү",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "kyrgyz": "бекети",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "kyrgyz": "ата",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "kyrgyz": "нан",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "kyrgyz": "күнөө",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "kyrgyz": "ылайык",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "kyrgyz": "бар",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "kyrgyz": "сунуш",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "kyrgyz": "кесинди",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "kyrgyz": "кул",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "kyrgyz": "өрдөк",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "kyrgyz": "көз ирмем",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "kyrgyz": "базар",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "kyrgyz": "даражасы",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "kyrgyz": "толтуруш",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "kyrgyz": "жөжө",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "kyrgyz": "кымбаттуу",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "kyrgyz": "душман",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "kyrgyz": "жооп",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "kyrgyz": "ичүү",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "kyrgyz": "пайда болушу",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "kyrgyz": "колдоо",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "kyrgyz": "сүйлөө",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "kyrgyz": "жаратылыш",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "kyrgyz": "кырка",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "kyrgyz": "буу",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "kyrgyz": "кыймыл",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "kyrgyz": "жол",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "kyrgyz": "суюктук",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "kyrgyz": "журналы",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "kyrgyz": "билдирген",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "kyrgyz": "болуп саналат",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "kyrgyz": "тиштер",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "kyrgyz": "жумуртканын кабыгы",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "kyrgyz": "моюн",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "kyrgyz": "кычкылтек",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "kyrgyz": "кант",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "kyrgyz": "өлүм",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "kyrgyz": "сулуу",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "kyrgyz": "өнөрдүүлүк",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "kyrgyz": "аялдар",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "kyrgyz": "сезону",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "kyrgyz": "чечим",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "kyrgyz": "магнит",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "kyrgyz": "күмүш",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "kyrgyz": "рахмат",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "kyrgyz": "бутак",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "kyrgyz": "мелдеш",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "kyrgyz": "SUFFIX",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "kyrgyz": "айрыкча",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "kyrgyz": "анжыр",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "kyrgyz": "коркуп",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "kyrgyz": "абдан чоң",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "kyrgyz": "бир тууган",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "kyrgyz": "болот",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "kyrgyz": "талкуулашат",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "kyrgyz": "алдыга",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "kyrgyz": "окшош",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "kyrgyz": "жетектөө",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "kyrgyz": "тажрыйба",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "kyrgyz": "упай",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "kyrgyz": "алма",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "kyrgyz": "сатып алган",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "kyrgyz": "алып келди",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "kyrgyz": "чымкый",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "kyrgyz": "жүн",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "kyrgyz": "массалык маалымат",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "kyrgyz": "карта",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "kyrgyz": "банда",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "kyrgyz": "аркан",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "kyrgyz": "тайгалануу",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "kyrgyz": "жеңүү",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "kyrgyz": "түш",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "kyrgyz": "кечинде",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "kyrgyz": "абал",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "kyrgyz": "тамактануу",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "kyrgyz": "курал",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "kyrgyz": "жалпы",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "kyrgyz": "негизги",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "kyrgyz": "жыт",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "kyrgyz": "өрөөн",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "kyrgyz": "да,",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "kyrgyz": "эки эсе көп",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "kyrgyz": "отургуч",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "kyrgyz": "улантуу",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "kyrgyz": "тосуу",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "kyrgyz": "диаграмма",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "kyrgyz": "калпак",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "kyrgyz": "сатуу",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "kyrgyz": "ийгилик",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "kyrgyz": "компания",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "kyrgyz": "кемитүү",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "kyrgyz": "окуя",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "kyrgyz": "атап айтканда,",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "kyrgyz": "иш",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "kyrgyz": "сүзүү",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "kyrgyz": "мөөнөт",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "kyrgyz": "карама каршы",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "kyrgyz": "аял",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "kyrgyz": "бут кийим",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "kyrgyz": "ийин",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "kyrgyz": "жайылуу",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "kyrgyz": "уюштуруу",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "kyrgyz": "лагерь",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "kyrgyz": "ойлоп",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "kyrgyz": "пахта",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "kyrgyz": "тубаса",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "kyrgyz": "белгилөө",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "kyrgyz": "өлчөм",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "kyrgyz": "тогуз",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "kyrgyz": "жүк ташуучу",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "kyrgyz": "ызы-чуу",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "kyrgyz": "деңгээл",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "kyrgyz": "учур",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "kyrgyz": "жыйноо",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "kyrgyz": "дүкөн",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "kyrgyz": "чоюу",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "kyrgyz": "ыргытуу",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "kyrgyz": "жарык",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "kyrgyz": "мүлк",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "kyrgyz": "колонна",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "kyrgyz": "молекуласы",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "kyrgyz": "тандоо",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "kyrgyz": "ката",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "kyrgyz": "боз",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "kyrgyz": "кайтолоо",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "kyrgyz": "талап кылуу",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "kyrgyz": "кенен",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "kyrgyz": "даярдоо",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "kyrgyz": "туз",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "kyrgyz": "мурун",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "kyrgyz": "көптөгөн",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "kyrgyz": "ачуулануу",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "kyrgyz": "талап",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "kyrgyz": "континент",
+        "english": "continent"
+    }
+]

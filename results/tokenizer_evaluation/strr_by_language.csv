@@ -1,0 +1,531 @@
+tokenizer,vocab_size,iso3,language,family,script,resource,num_words,strr,p_eq_2,p_ge_3
+tiktoken:gpt-4,100277,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,0.9230769230769231,8.512820512820513,90.56410256410257
+tiktoken:gpt-4,100277,eus,Basque,Isolate,Latn,High,985,17.15736040609137,37.56345177664975,45.27918781725889
+tiktoken:gpt-4,100277,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,0.0,0.6256517205422315,99.37434827945776
+tiktoken:gpt-4,100277,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,0.3021148036253776,1.107754279959718,98.5901309164149
+tiktoken:gpt-4,100277,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,3.3811475409836067,16.39344262295082,80.22540983606558
+tiktoken:gpt-4,100277,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,3.722334004024145,31.48893360160966,64.78873239436619
+tiktoken:gpt-4,100277,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,21.830985915492956,47.686116700201204,30.482897384305836
+tiktoken:gpt-4,100277,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,21.218274111675125,48.3248730964467,30.456852791878173
+tiktoken:gpt-4,100277,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,14.1602634467618,36.223929747530185,49.61580680570801
+tiktoken:gpt-4,100277,fin,Finnish,Uralic > Finnic,Latn,Mid,996,7.028112449799197,40.863453815261046,52.10843373493976
+tiktoken:gpt-4,100277,fra,French,Indo-European > Italic > Romance,Latn,High,972,26.954732510288064,50.10288065843621,22.94238683127572
+tiktoken:gpt-4,100277,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,22.356495468277945,53.373615307150054,24.269889224572005
+tiktoken:gpt-4,100277,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,1.0256410256410255,2.769230769230769,96.2051282051282
+tiktoken:gpt-4,100277,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,0.0,0.7299270072992701,99.27007299270073
+tiktoken:gpt-4,100277,hat,Haitian Creole,Creole > French-based,Latn,Low,864,18.51851851851852,47.916666666666664,33.56481481481482
+tiktoken:gpt-4,100277,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,29.039812646370024,42.27166276346604,28.688524590163933
+tiktoken:gpt-4,100277,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,0.21436227224008575,2.572347266881029,97.10610932475885
+tiktoken:gpt-4,100277,hun,Hungarian,Uralic > Ugric,Latn,High,990,10.707070707070708,37.07070707070707,52.22222222222222
+tiktoken:gpt-4,100277,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,20.697674418604652,37.906976744186046,41.395348837209305
+tiktoken:gpt-4,100277,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,14.169215086646279,54.02650356778797,31.804281345565748
+tiktoken:gpt-4,100277,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,9.851088201603666,39.74799541809851,50.40091638029782
+tiktoken:gpt-4,100277,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,15.107913669064748,53.44295991778006,31.44912641315519
+tiktoken:gpt-4,100277,jpn,Japanese,Japonic,Jpan,High,1000,8.2,25.2,66.6
+tiktoken:gpt-4,100277,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,17.192268565615464,48.83011190233977,33.97761953204476
+tiktoken:gpt-4,100277,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,0.0,0.7,99.3
+tiktoken:gpt-4,100277,kor,Korean,Koreanic,Kore,Mid,986,7.606490872210953,31.33874239350913,61.054766734279916
+tiktoken:gpt-4,100277,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,2.481121898597627,12.837108953613807,84.68176914778857
+tiktoken:gpt-4,100277,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,4.444444444444445,26.464646464646464,68.98989898989899
+tiktoken:gpt-4,100277,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,0.6006006006006006,0.6006006006006006,98.7987987987988
+tiktoken:gpt-4,100277,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,0.0,1.3471502590673574,98.65284974093264
+tiktoken:gpt-4,100277,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,0.45454545454545453,14.659090909090908,84.88636363636364
+tiktoken:gpt-4,100277,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,9.693877551020408,29.79591836734694,60.51020408163265
+tiktoken:gpt-4,100277,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,15.955284552845528,57.6219512195122,26.422764227642276
+tiktoken:gpt-4,100277,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,0.4784688995215311,0.4784688995215311,99.04306220095694
+tiktoken:gpt-4,100277,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,3.121852970795569,18.22759315206445,78.65055387713998
+tiktoken:gpt-4,100277,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,3.2225579053373616,18.328298086606242,78.4491440080564
+tiktoken:gpt-4,100277,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,5.763397371081901,41.96157735085946,52.27502527805864
+tiktoken:gpt-4,100277,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,0.6688963210702341,11.594202898550725,87.73690078037905
+tiktoken:gpt-4,100277,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,0.43010752688172044,0.43010752688172044,99.13978494623656
+tiktoken:gpt-4,100277,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,11.176470588235293,28.823529411764707,60.0
+tiktoken:gpt-4,100277,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,16.358024691358025,57.61316872427984,26.02880658436214
+tiktoken:gpt-4,100277,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,9.873949579831933,51.15546218487395,38.970588235294116
+tiktoken:gpt-4,100277,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,21.987951807228917,43.47389558232932,34.53815261044177
+tiktoken:gpt-4,100277,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,0.0,0.2014098690835851,99.79859013091641
+tiktoken:gpt-4,100277,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,0.0,0.8040201005025126,99.19597989949749
+tiktoken:gpt-4,100277,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,0.10040160642570281,8.333333333333334,91.56626506024097
+tiktoken:gpt-4,100277,tur,Turkish,Turkic > Oghuz,Latn,High,976,11.270491803278688,40.368852459016395,48.25819672131148
+tiktoken:gpt-4,100277,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,1.5151515151515151,12.424242424242424,85.95959595959596
+tiktoken:gpt-4,100277,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,1.1376564277588168,10.80773606370876,88.05460750853243
+tiktoken:gpt-4,100277,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,8.921933085501859,52.78810408921933,38.28996282527881
+tiktoken:gpt-4,100277,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,3.451776649746193,33.09644670050761,63.45177664974619
+tiktoken:gpt-4,100277,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,23.857302118171685,42.58639910813824,33.55629877369008
+tiktoken:gpt-4,100277,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,6.55241935483871,25.201612903225808,68.24596774193549
+tiktoken:o200k_base,200019,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,15.897435897435898,63.38461538461539,20.71794871794872
+tiktoken:o200k_base,200019,eus,Basque,Isolate,Latn,High,985,19.898477157360407,47.005076142131976,33.09644670050761
+tiktoken:o200k_base,200019,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,5.630865484880084,40.041710114702816,54.3274244004171
+tiktoken:o200k_base,200019,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,3.323262839879154,17.522658610271904,79.15407854984895
+tiktoken:o200k_base,200019,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,10.55327868852459,39.03688524590164,50.40983606557377
+tiktoken:o200k_base,200019,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,6.639839034205232,48.69215291750503,44.668008048289735
+tiktoken:o200k_base,200019,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,32.29376257545272,50.503018108651915,17.20321931589537
+tiktoken:o200k_base,200019,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,41.21827411167513,44.974619289340104,13.807106598984772
+tiktoken:o200k_base,200019,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,18.22173435784852,51.15257958287596,30.625686059275523
+tiktoken:o200k_base,200019,fin,Finnish,Uralic > Finnic,Latn,Mid,996,10.542168674698795,53.91566265060241,35.54216867469879
+tiktoken:o200k_base,200019,fra,French,Indo-European > Italic > Romance,Latn,High,972,32.098765432098766,55.1440329218107,12.757201646090534
+tiktoken:o200k_base,200019,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,42.799597180261834,46.52567975830816,10.67472306143001
+tiktoken:o200k_base,200019,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,4.615384615384615,24.307692307692307,71.07692307692308
+tiktoken:o200k_base,200019,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,5.526590198123045,38.581856100104275,55.89155370177268
+tiktoken:o200k_base,200019,hat,Haitian Creole,Creole > French-based,Latn,Low,864,23.84259259259259,59.375,16.78240740740741
+tiktoken:o200k_base,200019,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,34.07494145199063,51.99063231850117,13.934426229508198
+tiktoken:o200k_base,200019,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,9.217577706323688,49.19614147909968,41.47909967845659
+tiktoken:o200k_base,200019,hun,Hungarian,Uralic > Ugric,Latn,High,990,15.05050505050505,45.05050505050505,39.898989898989896
+tiktoken:o200k_base,200019,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,32.7906976744186,43.48837209302326,23.72093023255814
+tiktoken:o200k_base,200019,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,20.89704383282365,60.34658511722732,18.75637104994903
+tiktoken:o200k_base,200019,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,13.860252004581902,48.10996563573883,38.02978235967927
+tiktoken:o200k_base,200019,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,19.21891058581706,57.45118191161357,23.329907502569373
+tiktoken:o200k_base,200019,jpn,Japanese,Japonic,Jpan,High,1000,26.3,46.1,27.6
+tiktoken:o200k_base,200019,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,21.770091556459818,56.86673448626653,21.363173957273652
+tiktoken:o200k_base,200019,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,2.0,23.7,74.3
+tiktoken:o200k_base,200019,kor,Korean,Koreanic,Kore,Mid,986,23.83367139959432,62.37322515212982,13.793103448275861
+tiktoken:o200k_base,200019,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,12.081984897518877,43.25782092772384,44.66019417475728
+tiktoken:o200k_base,200019,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,6.565656565656566,39.39393939393939,53.93939393939394
+tiktoken:o200k_base,200019,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,1.8018018018018018,17.81781781781782,80.38038038038039
+tiktoken:o200k_base,200019,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,5.803108808290156,39.79274611398964,54.40414507772021
+tiktoken:o200k_base,200019,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,17.954545454545453,56.36363636363637,25.681818181818183
+tiktoken:o200k_base,200019,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,12.448979591836734,38.46938775510204,49.08163265306123
+tiktoken:o200k_base,200019,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,22.5609756097561,61.6869918699187,15.752032520325203
+tiktoken:o200k_base,200019,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,2.3923444976076556,21.850079744816586,75.75757575757575
+tiktoken:o200k_base,200019,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,10.67472306143001,44.51158106747231,44.813695871097686
+tiktoken:o200k_base,200019,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,11.278952668680766,45.61933534743203,43.10171198388721
+tiktoken:o200k_base,200019,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,9.100101112234581,54.398382204246715,36.50151668351871
+tiktoken:o200k_base,200019,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,14.715719063545151,54.40356744704571,30.880713489409143
+tiktoken:o200k_base,200019,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,1.5053763440860215,19.462365591397848,79.03225806451613
+tiktoken:o200k_base,200019,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,14.588235294117647,40.8235294117647,44.588235294117645
+tiktoken:o200k_base,200019,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,21.810699588477366,62.65432098765432,15.534979423868313
+tiktoken:o200k_base,200019,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,14.705882352941176,58.71848739495798,26.57563025210084
+tiktoken:o200k_base,200019,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,30.42168674698795,50.803212851405625,18.775100401606426
+tiktoken:o200k_base,200019,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,1.309164149043303,19.335347432024168,79.35548841893252
+tiktoken:o200k_base,200019,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,1.7085427135678393,18.29145728643216,80.0
+tiktoken:o200k_base,200019,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,23.19277108433735,32.93172690763052,43.87550200803213
+tiktoken:o200k_base,200019,tur,Turkish,Turkic > Oghuz,Latn,High,976,15.573770491803279,50.717213114754095,33.60655737704918
+tiktoken:o200k_base,200019,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,9.696969696969697,34.84848484848485,55.35353535353536
+tiktoken:o200k_base,200019,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,16.72354948805461,51.763367463026164,31.513083048919228
+tiktoken:o200k_base,200019,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,10.037174721189592,83.82899628252788,6.133828996282528
+tiktoken:o200k_base,200019,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,6.903553299492386,53.60406091370558,39.49238578680203
+tiktoken:o200k_base,200019,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,35.785953177257525,47.937569676700114,16.276477146042364
+tiktoken:o200k_base,200019,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,9.576612903225806,41.53225806451613,48.891129032258064
+hf:openai/gpt-oss-120b,200019,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,15.897435897435898,63.38461538461539,20.71794871794872
+hf:openai/gpt-oss-120b,200019,eus,Basque,Isolate,Latn,High,985,19.898477157360407,47.005076142131976,33.09644670050761
+hf:openai/gpt-oss-120b,200019,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,5.630865484880084,40.041710114702816,54.3274244004171
+hf:openai/gpt-oss-120b,200019,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,3.323262839879154,17.522658610271904,79.15407854984895
+hf:openai/gpt-oss-120b,200019,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,10.55327868852459,39.03688524590164,50.40983606557377
+hf:openai/gpt-oss-120b,200019,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,6.639839034205232,48.69215291750503,44.668008048289735
+hf:openai/gpt-oss-120b,200019,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,32.29376257545272,50.503018108651915,17.20321931589537
+hf:openai/gpt-oss-120b,200019,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,41.21827411167513,44.974619289340104,13.807106598984772
+hf:openai/gpt-oss-120b,200019,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,18.22173435784852,51.15257958287596,30.625686059275523
+hf:openai/gpt-oss-120b,200019,fin,Finnish,Uralic > Finnic,Latn,Mid,996,10.542168674698795,53.91566265060241,35.54216867469879
+hf:openai/gpt-oss-120b,200019,fra,French,Indo-European > Italic > Romance,Latn,High,972,32.098765432098766,55.1440329218107,12.757201646090534
+hf:openai/gpt-oss-120b,200019,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,42.799597180261834,46.52567975830816,10.67472306143001
+hf:openai/gpt-oss-120b,200019,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,4.615384615384615,24.307692307692307,71.07692307692308
+hf:openai/gpt-oss-120b,200019,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,5.526590198123045,38.581856100104275,55.89155370177268
+hf:openai/gpt-oss-120b,200019,hat,Haitian Creole,Creole > French-based,Latn,Low,864,23.84259259259259,59.375,16.78240740740741
+hf:openai/gpt-oss-120b,200019,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,34.07494145199063,51.99063231850117,13.934426229508198
+hf:openai/gpt-oss-120b,200019,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,9.217577706323688,49.19614147909968,41.47909967845659
+hf:openai/gpt-oss-120b,200019,hun,Hungarian,Uralic > Ugric,Latn,High,990,15.05050505050505,45.05050505050505,39.898989898989896
+hf:openai/gpt-oss-120b,200019,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,32.7906976744186,43.48837209302326,23.72093023255814
+hf:openai/gpt-oss-120b,200019,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,20.89704383282365,60.34658511722732,18.75637104994903
+hf:openai/gpt-oss-120b,200019,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,13.860252004581902,48.10996563573883,38.02978235967927
+hf:openai/gpt-oss-120b,200019,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,19.21891058581706,57.45118191161357,23.329907502569373
+hf:openai/gpt-oss-120b,200019,jpn,Japanese,Japonic,Jpan,High,1000,26.3,46.1,27.6
+hf:openai/gpt-oss-120b,200019,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,21.770091556459818,56.86673448626653,21.363173957273652
+hf:openai/gpt-oss-120b,200019,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,2.0,23.7,74.3
+hf:openai/gpt-oss-120b,200019,kor,Korean,Koreanic,Kore,Mid,986,23.83367139959432,62.37322515212982,13.793103448275861
+hf:openai/gpt-oss-120b,200019,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,12.081984897518877,43.25782092772384,44.66019417475728
+hf:openai/gpt-oss-120b,200019,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,6.565656565656566,39.39393939393939,53.93939393939394
+hf:openai/gpt-oss-120b,200019,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,1.8018018018018018,17.81781781781782,80.38038038038039
+hf:openai/gpt-oss-120b,200019,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,5.803108808290156,39.79274611398964,54.40414507772021
+hf:openai/gpt-oss-120b,200019,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,17.954545454545453,56.36363636363637,25.681818181818183
+hf:openai/gpt-oss-120b,200019,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,12.448979591836734,38.46938775510204,49.08163265306123
+hf:openai/gpt-oss-120b,200019,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,22.5609756097561,61.6869918699187,15.752032520325203
+hf:openai/gpt-oss-120b,200019,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,2.3923444976076556,21.850079744816586,75.75757575757575
+hf:openai/gpt-oss-120b,200019,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,10.67472306143001,44.51158106747231,44.813695871097686
+hf:openai/gpt-oss-120b,200019,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,11.278952668680766,45.61933534743203,43.10171198388721
+hf:openai/gpt-oss-120b,200019,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,9.100101112234581,54.398382204246715,36.50151668351871
+hf:openai/gpt-oss-120b,200019,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,14.715719063545151,54.40356744704571,30.880713489409143
+hf:openai/gpt-oss-120b,200019,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,1.5053763440860215,19.462365591397848,79.03225806451613
+hf:openai/gpt-oss-120b,200019,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,14.588235294117647,40.8235294117647,44.588235294117645
+hf:openai/gpt-oss-120b,200019,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,21.810699588477366,62.65432098765432,15.534979423868313
+hf:openai/gpt-oss-120b,200019,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,14.705882352941176,58.71848739495798,26.57563025210084
+hf:openai/gpt-oss-120b,200019,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,30.42168674698795,50.803212851405625,18.775100401606426
+hf:openai/gpt-oss-120b,200019,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,1.309164149043303,19.335347432024168,79.35548841893252
+hf:openai/gpt-oss-120b,200019,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,1.7085427135678393,18.29145728643216,80.0
+hf:openai/gpt-oss-120b,200019,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,23.19277108433735,32.93172690763052,43.87550200803213
+hf:openai/gpt-oss-120b,200019,tur,Turkish,Turkic > Oghuz,Latn,High,976,15.573770491803279,50.717213114754095,33.60655737704918
+hf:openai/gpt-oss-120b,200019,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,9.696969696969697,34.84848484848485,55.35353535353536
+hf:openai/gpt-oss-120b,200019,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,16.72354948805461,51.763367463026164,31.513083048919228
+hf:openai/gpt-oss-120b,200019,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,10.037174721189592,83.82899628252788,6.133828996282528
+hf:openai/gpt-oss-120b,200019,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,6.903553299492386,53.60406091370558,39.49238578680203
+hf:openai/gpt-oss-120b,200019,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,35.785953177257525,47.937569676700114,16.276477146042364
+hf:openai/gpt-oss-120b,200019,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,9.576612903225806,41.53225806451613,48.891129032258064
+hf:CohereLabs/aya-expanse-32b,255029,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,14.35897435897436,62.46153846153846,23.17948717948718
+hf:CohereLabs/aya-expanse-32b,255029,eus,Basque,Isolate,Latn,High,985,21.421319796954315,44.06091370558376,34.51776649746193
+hf:CohereLabs/aya-expanse-32b,255029,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,0.0,2.3983315954118876,97.60166840458811
+hf:CohereLabs/aya-expanse-32b,255029,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,0.5035246727089627,0.9063444108761329,98.5901309164149
+hf:CohereLabs/aya-expanse-32b,255029,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,14.03688524590164,41.90573770491803,44.057377049180324
+hf:CohereLabs/aya-expanse-32b,255029,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,5.633802816901408,41.75050301810865,52.61569416498994
+hf:CohereLabs/aya-expanse-32b,255029,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,30.482897384305836,43.66197183098591,25.85513078470825
+hf:CohereLabs/aya-expanse-32b,255029,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,42.43654822335025,44.87309644670051,12.690355329949238
+hf:CohereLabs/aya-expanse-32b,255029,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,17.78265642151482,48.40834248079034,33.80900109769484
+hf:CohereLabs/aya-expanse-32b,255029,fin,Finnish,Uralic > Finnic,Latn,Mid,996,10.642570281124499,45.98393574297189,43.373493975903614
+hf:CohereLabs/aya-expanse-32b,255029,fra,French,Indo-European > Italic > Romance,Latn,High,972,48.35390946502058,42.489711934156375,9.156378600823045
+hf:CohereLabs/aya-expanse-32b,255029,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,42.497482376636455,46.52567975830816,10.976837865055387
+hf:CohereLabs/aya-expanse-32b,255029,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,8.512820512820513,38.87179487179487,52.61538461538461
+hf:CohereLabs/aya-expanse-32b,255029,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,0.0,0.7299270072992701,99.27007299270073
+hf:CohereLabs/aya-expanse-32b,255029,hat,Haitian Creole,Creole > French-based,Latn,Low,864,25.11574074074074,51.388888888888886,23.49537037037037
+hf:CohereLabs/aya-expanse-32b,255029,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,35.94847775175644,46.721311475409834,17.330210772833723
+hf:CohereLabs/aya-expanse-32b,255029,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,4.501607717041801,11.468381564844588,83.92282958199357
+hf:CohereLabs/aya-expanse-32b,255029,hun,Hungarian,Uralic > Ugric,Latn,High,990,14.545454545454545,43.43434343434343,42.02020202020202
+hf:CohereLabs/aya-expanse-32b,255029,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,29.069767441860463,32.44186046511628,38.48837209302326
+hf:CohereLabs/aya-expanse-32b,255029,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,26.809378185524974,61.671763506625894,11.518858307849133
+hf:CohereLabs/aya-expanse-32b,255029,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,15.922107674684995,41.580756013745706,42.4971363115693
+hf:CohereLabs/aya-expanse-32b,255029,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,28.365878725590957,56.32065775950668,15.313463514902363
+hf:CohereLabs/aya-expanse-32b,255029,jpn,Japanese,Japonic,Jpan,High,1000,58.5,36.5,5.0
+hf:CohereLabs/aya-expanse-32b,255029,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,25.025432349949135,53.40793489318413,21.566632756866735
+hf:CohereLabs/aya-expanse-32b,255029,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,0.0,0.7,99.3
+hf:CohereLabs/aya-expanse-32b,255029,kor,Korean,Koreanic,Kore,Mid,986,36.206896551724135,54.462474645030426,9.330628803245435
+hf:CohereLabs/aya-expanse-32b,255029,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,9.81661272923409,33.1175836030205,57.06580366774541
+hf:CohereLabs/aya-expanse-32b,255029,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,7.373737373737374,35.55555555555556,56.96969696969697
+hf:CohereLabs/aya-expanse-32b,255029,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,0.6006006006006006,0.6006006006006006,98.7987987987988
+hf:CohereLabs/aya-expanse-32b,255029,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,1.761658031088083,7.357512953367876,90.88082901554404
+hf:CohereLabs/aya-expanse-32b,255029,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,25.90909090909091,55.68181818181818,18.40909090909091
+hf:CohereLabs/aya-expanse-32b,255029,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,15.510204081632653,46.63265306122449,37.857142857142854
+hf:CohereLabs/aya-expanse-32b,255029,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,28.963414634146343,58.63821138211382,12.398373983739837
+hf:CohereLabs/aya-expanse-32b,255029,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,0.4784688995215311,0.4784688995215311,99.04306220095694
+hf:CohereLabs/aya-expanse-32b,255029,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,15.105740181268882,53.27291037260826,31.62134944612286
+hf:CohereLabs/aya-expanse-32b,255029,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,13.997985901309164,47.3313192346425,38.670694864048336
+hf:CohereLabs/aya-expanse-32b,255029,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,10.212335692618806,49.03943377148635,40.74823053589484
+hf:CohereLabs/aya-expanse-32b,255029,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,13.154960981047937,34.448160535117054,52.396878483835
+hf:CohereLabs/aya-expanse-32b,255029,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,0.43010752688172044,0.43010752688172044,99.13978494623656
+hf:CohereLabs/aya-expanse-32b,255029,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,15.058823529411764,36.94117647058823,48.0
+hf:CohereLabs/aya-expanse-32b,255029,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,25.411522633744855,62.13991769547325,12.448559670781894
+hf:CohereLabs/aya-expanse-32b,255029,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,17.752100840336134,57.45798319327731,24.789915966386555
+hf:CohereLabs/aya-expanse-32b,255029,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,29.216867469879517,44.678714859437754,26.104417670682732
+hf:CohereLabs/aya-expanse-32b,255029,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,0.10070493454179255,1.107754279959718,98.79154078549848
+hf:CohereLabs/aya-expanse-32b,255029,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,0.0,0.8040201005025126,99.19597989949749
+hf:CohereLabs/aya-expanse-32b,255029,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,0.10040160642570281,6.024096385542169,93.87550200803213
+hf:CohereLabs/aya-expanse-32b,255029,tur,Turkish,Turkic > Oghuz,Latn,High,976,18.852459016393443,56.25,24.795081967213115
+hf:CohereLabs/aya-expanse-32b,255029,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,13.83838383838384,46.36363636363637,39.696969696969695
+hf:CohereLabs/aya-expanse-32b,255029,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,14.220705346985211,34.926052332195674,50.85324232081911
+hf:CohereLabs/aya-expanse-32b,255029,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,21.74721189591078,76.95167286245353,1.3011152416356877
+hf:CohereLabs/aya-expanse-32b,255029,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,5.0761421319796955,41.31979695431472,53.60406091370558
+hf:CohereLabs/aya-expanse-32b,255029,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,29.988851727982162,46.82274247491639,23.18840579710145
+hf:CohereLabs/aya-expanse-32b,255029,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,7.358870967741935,33.66935483870968,58.971774193548384
+hf:mistralai/Ministral-3-14B-Base-2512,131072,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,19.487179487179485,62.46153846153846,18.05128205128205
+hf:mistralai/Ministral-3-14B-Base-2512,131072,eus,Basque,Isolate,Latn,High,985,17.868020304568528,44.77157360406091,37.36040609137056
+hf:mistralai/Ministral-3-14B-Base-2512,131072,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,1.251303441084463,30.76120959332638,67.98748696558916
+hf:mistralai/Ministral-3-14B-Base-2512,131072,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,1.4098690835850958,7.955689828801611,90.6344410876133
+hf:mistralai/Ministral-3-14B-Base-2512,131072,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,11.37295081967213,39.549180327868854,49.07786885245902
+hf:mistralai/Ministral-3-14B-Base-2512,131072,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,4.225352112676056,33.501006036217305,62.27364185110664
+hf:mistralai/Ministral-3-14B-Base-2512,131072,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,25.050301810865193,50.70422535211268,24.24547283702213
+hf:mistralai/Ministral-3-14B-Base-2512,131072,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,25.380710659898476,50.0507614213198,24.568527918781726
+hf:mistralai/Ministral-3-14B-Base-2512,131072,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,14.37980241492865,40.944017563117455,44.6761800219539
+hf:mistralai/Ministral-3-14B-Base-2512,131072,fin,Finnish,Uralic > Finnic,Latn,Mid,996,8.433734939759036,48.092369477911646,43.47389558232932
+hf:mistralai/Ministral-3-14B-Base-2512,131072,fra,French,Indo-European > Italic > Romance,Latn,High,972,29.012345679012345,52.674897119341566,18.31275720164609
+hf:mistralai/Ministral-3-14B-Base-2512,131072,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,34.34038267875126,53.77643504531722,11.88318227593152
+hf:mistralai/Ministral-3-14B-Base-2512,131072,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,4.0,25.641025641025642,70.35897435897436
+hf:mistralai/Ministral-3-14B-Base-2512,131072,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,0.8342022940563086,13.347236704900938,85.81856100104275
+hf:mistralai/Ministral-3-14B-Base-2512,131072,hat,Haitian Creole,Creole > French-based,Latn,Low,864,19.90740740740741,52.77777777777778,27.314814814814813
+hf:mistralai/Ministral-3-14B-Base-2512,131072,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,29.625292740046838,46.37002341920375,24.004683840749415
+hf:mistralai/Ministral-3-14B-Base-2512,131072,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,4.715969989281886,38.37084673097535,56.80600214362272
+hf:mistralai/Ministral-3-14B-Base-2512,131072,hun,Hungarian,Uralic > Ugric,Latn,High,990,18.181818181818183,45.75757575757576,36.06060606060606
+hf:mistralai/Ministral-3-14B-Base-2512,131072,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,23.372093023255815,35.93023255813954,40.69767441860465
+hf:mistralai/Ministral-3-14B-Base-2512,131072,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,16.207951070336392,56.98267074413864,26.809378185524974
+hf:mistralai/Ministral-3-14B-Base-2512,131072,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,11.45475372279496,39.97709049255441,48.56815578465063
+hf:mistralai/Ministral-3-14B-Base-2512,131072,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,16.649537512846866,57.965056526207604,25.38540596094553
+hf:mistralai/Ministral-3-14B-Base-2512,131072,jpn,Japanese,Japonic,Jpan,High,1000,28.3,46.8,24.9
+hf:mistralai/Ministral-3-14B-Base-2512,131072,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,16.7853509664293,51.98372329603255,31.230925737538147
+hf:mistralai/Ministral-3-14B-Base-2512,131072,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,0.9,13.8,85.3
+hf:mistralai/Ministral-3-14B-Base-2512,131072,kor,Korean,Koreanic,Kore,Mid,986,23.123732251521297,65.21298174442191,11.663286004056795
+hf:mistralai/Ministral-3-14B-Base-2512,131072,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,7.335490830636462,33.441208198489754,59.22330097087379
+hf:mistralai/Ministral-3-14B-Base-2512,131072,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,5.757575757575758,34.24242424242424,59.898989898989896
+hf:mistralai/Ministral-3-14B-Base-2512,131072,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,0.7007007007007007,7.807807807807808,91.49149149149149
+hf:mistralai/Ministral-3-14B-Base-2512,131072,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,3.1088082901554404,29.326424870466322,67.56476683937824
+hf:mistralai/Ministral-3-14B-Base-2512,131072,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,17.15909090909091,57.61363636363637,25.227272727272727
+hf:mistralai/Ministral-3-14B-Base-2512,131072,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,10.816326530612244,38.775510204081634,50.40816326530612
+hf:mistralai/Ministral-3-14B-Base-2512,131072,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,17.58130081300813,58.333333333333336,24.085365853658537
+hf:mistralai/Ministral-3-14B-Base-2512,131072,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,1.1164274322169059,13.237639553429027,85.64593301435407
+hf:mistralai/Ministral-3-14B-Base-2512,131072,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,9.566968781470292,43.80664652567976,46.626384692849946
+hf:mistralai/Ministral-3-14B-Base-2512,131072,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,10.574018126888218,48.036253776435046,41.389728096676734
+hf:mistralai/Ministral-3-14B-Base-2512,131072,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,6.774519716885743,43.882709807886755,49.3427704752275
+hf:mistralai/Ministral-3-14B-Base-2512,131072,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,13.154960981047937,35.67447045707915,51.17056856187291
+hf:mistralai/Ministral-3-14B-Base-2512,131072,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,0.43010752688172044,0.0,99.56989247311827
+hf:mistralai/Ministral-3-14B-Base-2512,131072,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,11.529411764705882,32.23529411764706,56.23529411764706
+hf:mistralai/Ministral-3-14B-Base-2512,131072,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,16.97530864197531,60.390946502057616,22.633744855967077
+hf:mistralai/Ministral-3-14B-Base-2512,131072,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,11.239495798319327,53.36134453781513,35.39915966386555
+hf:mistralai/Ministral-3-14B-Base-2512,131072,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,25.100401606425702,48.89558232931727,26.004016064257026
+hf:mistralai/Ministral-3-14B-Base-2512,131072,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,0.4028197381671702,11.278952668680766,88.31822759315206
+hf:mistralai/Ministral-3-14B-Base-2512,131072,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,1.0050251256281406,11.055276381909549,87.93969849246231
+hf:mistralai/Ministral-3-14B-Base-2512,131072,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,8.333333333333334,29.116465863453815,62.55020080321285
+hf:mistralai/Ministral-3-14B-Base-2512,131072,tur,Turkish,Turkic > Oghuz,Latn,High,976,13.524590163934427,48.15573770491803,38.217213114754095
+hf:mistralai/Ministral-3-14B-Base-2512,131072,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,8.98989898989899,36.464646464646464,54.44444444444444
+hf:mistralai/Ministral-3-14B-Base-2512,131072,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,13.310580204778157,50.73947667804323,35.94994311717861
+hf:mistralai/Ministral-3-14B-Base-2512,131072,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,11.152416356877323,82.8996282527881,5.947955390334572
+hf:mistralai/Ministral-3-14B-Base-2512,131072,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,3.7563451776649748,34.41624365482234,61.82741116751269
+hf:mistralai/Ministral-3-14B-Base-2512,131072,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,25.975473801560756,45.48494983277592,28.539576365663322
+hf:mistralai/Ministral-3-14B-Base-2512,131072,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,5.94758064516129,26.713709677419356,67.33870967741936
+hf:meta-llama/Llama-3.1-70B,128256,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,9.333333333333334,55.69230769230769,34.97435897435897
+hf:meta-llama/Llama-3.1-70B,128256,eus,Basque,Isolate,Latn,High,985,17.360406091370557,37.868020304568525,44.77157360406091
+hf:meta-llama/Llama-3.1-70B,128256,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,0.0,0.6256517205422315,99.37434827945776
+hf:meta-llama/Llama-3.1-70B,128256,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,0.3021148036253776,1.107754279959718,98.5901309164149
+hf:meta-llama/Llama-3.1-70B,128256,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,8.094262295081966,30.43032786885246,61.47540983606557
+hf:meta-llama/Llama-3.1-70B,128256,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,4.426559356136821,32.69617706237425,62.87726358148893
+hf:meta-llama/Llama-3.1-70B,128256,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,22.334004024144868,47.88732394366197,29.77867203219316
+hf:meta-llama/Llama-3.1-70B,128256,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,21.522842639593907,48.83248730964467,29.64467005076142
+hf:meta-llama/Llama-3.1-70B,128256,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,14.270032930845225,38.85839736553238,46.87156970362239
+hf:meta-llama/Llama-3.1-70B,128256,fin,Finnish,Uralic > Finnic,Latn,Mid,996,7.6305220883534135,41.265060240963855,51.10441767068273
+hf:meta-llama/Llama-3.1-70B,128256,fra,French,Indo-European > Italic > Romance,Latn,High,972,26.954732510288064,50.925925925925924,22.11934156378601
+hf:meta-llama/Llama-3.1-70B,128256,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,22.557905337361532,53.77643504531722,23.66565961732125
+hf:meta-llama/Llama-3.1-70B,128256,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,5.230769230769231,24.71794871794872,70.05128205128206
+hf:meta-llama/Llama-3.1-70B,128256,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,0.0,0.7299270072992701,99.27007299270073
+hf:meta-llama/Llama-3.1-70B,128256,hat,Haitian Creole,Creole > French-based,Latn,Low,864,19.791666666666668,50.34722222222222,29.86111111111111
+hf:meta-llama/Llama-3.1-70B,128256,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,29.508196721311474,43.20843091334895,27.283372365339577
+hf:meta-llama/Llama-3.1-70B,128256,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,2.679528403001072,27.65273311897106,69.56055734190782
+hf:meta-llama/Llama-3.1-70B,128256,hun,Hungarian,Uralic > Ugric,Latn,High,990,11.717171717171718,39.09090909090909,49.19191919191919
+hf:meta-llama/Llama-3.1-70B,128256,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,23.25581395348837,35.81395348837209,40.93023255813954
+hf:meta-llama/Llama-3.1-70B,128256,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,14.88277268093782,54.12844036697248,30.988786952089704
+hf:meta-llama/Llama-3.1-70B,128256,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,10.767468499427263,41.23711340206186,47.99541809851088
+hf:meta-llama/Llama-3.1-70B,128256,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,15.210688591983557,53.648509763617675,31.140801644398767
+hf:meta-llama/Llama-3.1-70B,128256,jpn,Japanese,Japonic,Jpan,High,1000,28.8,52.1,19.1
+hf:meta-llama/Llama-3.1-70B,128256,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,18.107833163784335,49.03357070193286,32.858596134282806
+hf:meta-llama/Llama-3.1-70B,128256,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,0.0,0.7,99.3
+hf:meta-llama/Llama-3.1-70B,128256,kor,Korean,Koreanic,Kore,Mid,986,23.02231237322515,62.47464503042596,14.503042596348884
+hf:meta-llama/Llama-3.1-70B,128256,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,5.17799352750809,23.948220064724918,70.87378640776699
+hf:meta-llama/Llama-3.1-70B,128256,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,4.848484848484849,26.96969696969697,68.08080808080808
+hf:meta-llama/Llama-3.1-70B,128256,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,0.6006006006006006,0.6006006006006006,98.7987987987988
+hf:meta-llama/Llama-3.1-70B,128256,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,0.8290155440414507,19.378238341968913,79.79274611398964
+hf:meta-llama/Llama-3.1-70B,128256,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,14.772727272727273,58.97727272727273,26.25
+hf:meta-llama/Llama-3.1-70B,128256,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,10.204081632653061,30.714285714285715,59.08163265306123
+hf:meta-llama/Llama-3.1-70B,128256,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,16.260162601626018,57.82520325203252,25.914634146341463
+hf:meta-llama/Llama-3.1-70B,128256,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,0.4784688995215311,0.4784688995215311,99.04306220095694
+hf:meta-llama/Llama-3.1-70B,128256,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,8.157099697885196,40.28197381671702,51.560926485397786
+hf:meta-llama/Llama-3.1-70B,128256,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,8.559919436052366,38.16717019133937,53.27291037260826
+hf:meta-llama/Llama-3.1-70B,128256,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,6.066734074823054,43.27603640040445,50.6572295247725
+hf:meta-llama/Llama-3.1-70B,128256,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,10.144927536231885,33.55629877369008,56.298773690078036
+hf:meta-llama/Llama-3.1-70B,128256,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,0.43010752688172044,0.43010752688172044,99.13978494623656
+hf:meta-llama/Llama-3.1-70B,128256,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,11.176470588235293,29.764705882352942,59.05882352941177
+hf:meta-llama/Llama-3.1-70B,128256,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,16.56378600823045,58.02469135802469,25.411522633744855
+hf:meta-llama/Llama-3.1-70B,128256,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,10.504201680672269,52.73109243697479,36.76470588235294
+hf:meta-llama/Llama-3.1-70B,128256,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,22.48995983935743,43.273092369477915,34.23694779116466
+hf:meta-llama/Llama-3.1-70B,128256,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,0.0,0.2014098690835851,99.79859013091641
+hf:meta-llama/Llama-3.1-70B,128256,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,0.0,0.8040201005025126,99.19597989949749
+hf:meta-llama/Llama-3.1-70B,128256,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,11.44578313253012,35.54216867469879,53.01204819277108
+hf:meta-llama/Llama-3.1-70B,128256,tur,Turkish,Turkic > Oghuz,Latn,High,976,14.754098360655737,50.717213114754095,34.42622950819672
+hf:meta-llama/Llama-3.1-70B,128256,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,9.191919191919192,34.64646464646464,56.06060606060606
+hf:meta-llama/Llama-3.1-70B,128256,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,9.215017064846416,36.6325369738339,54.15244596131968
+hf:meta-llama/Llama-3.1-70B,128256,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,9.66542750929368,85.68773234200744,4.646840148698884
+hf:meta-llama/Llama-3.1-70B,128256,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,3.6548223350253806,34.01015228426396,62.33502538071066
+hf:meta-llama/Llama-3.1-70B,128256,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,24.972129319955407,44.70457079152731,30.32329988851728
+hf:meta-llama/Llama-3.1-70B,128256,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,6.653225806451613,25.907258064516128,67.43951612903226
+hf:Qwen/Qwen3-32B,151669,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,28.205128205128204,46.76923076923077,25.025641025641026
+hf:Qwen/Qwen3-32B,151669,eus,Basque,Isolate,Latn,High,985,17.15736040609137,37.766497461928935,45.076142131979694
+hf:Qwen/Qwen3-32B,151669,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,0.10427528675703858,4.2752867570385815,95.62043795620438
+hf:Qwen/Qwen3-32B,151669,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,0.9063444108761329,0.8056394763343404,98.28801611278952
+hf:Qwen/Qwen3-32B,151669,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,9.836065573770492,28.483606557377048,61.68032786885246
+hf:Qwen/Qwen3-32B,151669,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,3.722334004024145,31.48893360160966,64.78873239436619
+hf:Qwen/Qwen3-32B,151669,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,21.830985915492956,47.686116700201204,30.482897384305836
+hf:Qwen/Qwen3-32B,151669,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,21.218274111675125,48.4263959390863,30.35532994923858
+hf:Qwen/Qwen3-32B,151669,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,14.270032930845225,36.11416026344676,49.61580680570801
+hf:Qwen/Qwen3-32B,151669,fin,Finnish,Uralic > Finnic,Latn,Mid,996,7.028112449799197,41.06425702811245,51.907630522088354
+hf:Qwen/Qwen3-32B,151669,fra,French,Indo-European > Italic > Romance,Latn,High,972,28.80658436213992,49.382716049382715,21.810699588477366
+hf:Qwen/Qwen3-32B,151669,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,23.867069486404834,53.87713997985901,22.255790533736153
+hf:Qwen/Qwen3-32B,151669,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,1.0256410256410255,2.871794871794872,96.1025641025641
+hf:Qwen/Qwen3-32B,151669,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,0.4171011470281543,1.1470281543274243,98.43587069864442
+hf:Qwen/Qwen3-32B,151669,hat,Haitian Creole,Creole > French-based,Latn,Low,864,18.63425925925926,49.074074074074076,32.291666666666664
+hf:Qwen/Qwen3-32B,151669,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,29.039812646370024,42.857142857142854,28.10304449648712
+hf:Qwen/Qwen3-32B,151669,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,0.3215434083601286,7.717041800643087,91.85423365487674
+hf:Qwen/Qwen3-32B,151669,hun,Hungarian,Uralic > Ugric,Latn,High,990,11.313131313131313,38.38383838383838,50.303030303030305
+hf:Qwen/Qwen3-32B,151669,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,20.697674418604652,38.25581395348837,41.04651162790697
+hf:Qwen/Qwen3-32B,151669,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,14.169215086646279,54.02650356778797,31.804281345565748
+hf:Qwen/Qwen3-32B,151669,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,10.767468499427263,40.893470790378004,48.33906071019473
+hf:Qwen/Qwen3-32B,151669,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,15.313463514902363,53.340184994861254,31.346351490236383
+hf:Qwen/Qwen3-32B,151669,jpn,Japanese,Japonic,Jpan,High,1000,43.0,40.8,16.2
+hf:Qwen/Qwen3-32B,151669,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,17.192268565615464,48.83011190233977,33.97761953204476
+hf:Qwen/Qwen3-32B,151669,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,0.5,0.9,98.6
+hf:Qwen/Qwen3-32B,151669,kor,Korean,Koreanic,Kore,Mid,986,23.732251521298174,63.488843813387426,12.778904665314402
+hf:Qwen/Qwen3-32B,151669,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,5.6094929881337645,23.08522114347357,71.30528586839266
+hf:Qwen/Qwen3-32B,151669,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,4.646464646464646,27.67676767676768,67.57575757575758
+hf:Qwen/Qwen3-32B,151669,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,0.8008008008008008,1.1011011011011012,98.09809809809809
+hf:Qwen/Qwen3-32B,151669,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,0.0,3.937823834196891,96.06217616580311
+hf:Qwen/Qwen3-32B,151669,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,13.636363636363637,41.02272727272727,45.34090909090909
+hf:Qwen/Qwen3-32B,151669,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,10.714285714285714,33.87755102040816,55.40816326530612
+hf:Qwen/Qwen3-32B,151669,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,16.463414634146343,57.6219512195122,25.914634146341463
+hf:Qwen/Qwen3-32B,151669,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,0.9569377990430622,0.7974481658692185,98.24561403508773
+hf:Qwen/Qwen3-32B,151669,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,10.070493454179255,38.87210473313193,51.05740181268882
+hf:Qwen/Qwen3-32B,151669,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,9.164149043303121,34.13897280966767,56.6968781470292
+hf:Qwen/Qwen3-32B,151669,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,5.864509605662285,41.86046511627907,52.27502527805864
+hf:Qwen/Qwen3-32B,151669,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,13.935340022296543,37.01226309921962,49.05239687848383
+hf:Qwen/Qwen3-32B,151669,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,0.8602150537634409,3.118279569892473,96.02150537634408
+hf:Qwen/Qwen3-32B,151669,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,11.176470588235293,28.823529411764707,60.0
+hf:Qwen/Qwen3-32B,151669,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,16.56378600823045,58.02469135802469,25.411522633744855
+hf:Qwen/Qwen3-32B,151669,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,9.978991596638656,51.15546218487395,38.865546218487395
+hf:Qwen/Qwen3-32B,151669,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,22.08835341365462,44.47791164658634,33.433734939759034
+hf:Qwen/Qwen3-32B,151669,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,0.2014098690835851,0.9063444108761329,98.89224572004028
+hf:Qwen/Qwen3-32B,151669,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,0.5025125628140703,1.0050251256281406,98.49246231155779
+hf:Qwen/Qwen3-32B,151669,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,17.971887550200805,25.301204819277107,56.726907630522085
+hf:Qwen/Qwen3-32B,151669,tur,Turkish,Turkic > Oghuz,Latn,High,976,12.90983606557377,44.97950819672131,42.00819672131148
+hf:Qwen/Qwen3-32B,151669,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,7.2727272727272725,22.22222222222222,70.4040404040404
+hf:Qwen/Qwen3-32B,151669,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,10.80773606370876,29.806598407281,59.38566552901024
+hf:Qwen/Qwen3-32B,151669,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,11.524163568773234,78.43866171003718,10.037174721189592
+hf:Qwen/Qwen3-32B,151669,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,3.451776649746193,33.19796954314721,63.3502538071066
+hf:Qwen/Qwen3-32B,151669,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,24.1917502787068,45.819397993311036,29.988851727982162
+hf:Qwen/Qwen3-32B,151669,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,6.55241935483871,25.201612903225808,68.24596774193549
+hf:google/gemma-3-27b-pt,262145,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,14.153846153846153,62.666666666666664,23.17948717948718
+hf:google/gemma-3-27b-pt,262145,eus,Basque,Isolate,Latn,High,985,22.03045685279188,44.87309644670051,33.09644670050761
+hf:google/gemma-3-27b-pt,262145,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,28.779979144942647,51.511991657977056,19.708029197080293
+hf:google/gemma-3-27b-pt,262145,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,9.4662638469285,24.773413897280967,65.76032225579053
+hf:google/gemma-3-27b-pt,262145,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,13.934426229508198,47.131147540983605,38.9344262295082
+hf:google/gemma-3-27b-pt,262145,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,5.73440643863179,41.4486921529175,52.816901408450704
+hf:google/gemma-3-27b-pt,262145,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,33.098591549295776,47.987927565392354,18.91348088531187
+hf:google/gemma-3-27b-pt,262145,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,34.923857868020306,48.73096446700507,16.34517766497462
+hf:google/gemma-3-27b-pt,262145,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,18.990120746432492,50.27442371020856,30.735455543358945
+hf:google/gemma-3-27b-pt,262145,fin,Finnish,Uralic > Finnic,Latn,Mid,996,10.441767068273093,54.01606425702811,35.54216867469879
+hf:google/gemma-3-27b-pt,262145,fra,French,Indo-European > Italic > Romance,Latn,High,972,43.82716049382716,45.88477366255144,10.2880658436214
+hf:google/gemma-3-27b-pt,262145,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,43.605236656596176,46.22356495468278,10.171198388721047
+hf:google/gemma-3-27b-pt,262145,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,4.82051282051282,23.692307692307693,71.48717948717949
+hf:google/gemma-3-27b-pt,262145,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,6.0479666319082375,42.857142857142854,51.09489051094891
+hf:google/gemma-3-27b-pt,262145,hat,Haitian Creole,Creole > French-based,Latn,Low,864,25.578703703703702,53.7037037037037,20.71759259259259
+hf:google/gemma-3-27b-pt,262145,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,35.36299765807963,48.00936768149883,16.627634660421545
+hf:google/gemma-3-27b-pt,262145,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,34.08360128617363,51.554126473740624,14.255091103965702
+hf:google/gemma-3-27b-pt,262145,hun,Hungarian,Uralic > Ugric,Latn,High,990,17.07070707070707,49.292929292929294,33.63636363636363
+hf:google/gemma-3-27b-pt,262145,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,29.302325581395348,33.13953488372093,37.55813953488372
+hf:google/gemma-3-27b-pt,262145,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,27.828746177370032,60.85626911314985,11.314984709480122
+hf:google/gemma-3-27b-pt,262145,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,14.43298969072165,44.78808705612829,40.778923253150055
+hf:google/gemma-3-27b-pt,262145,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,27.132579650565262,57.142857142857146,15.724563206577596
+hf:google/gemma-3-27b-pt,262145,jpn,Japanese,Japonic,Jpan,High,1000,66.0,31.2,2.8
+hf:google/gemma-3-27b-pt,262145,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,24.923702950152595,55.13733468972533,19.938962360122076
+hf:google/gemma-3-27b-pt,262145,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,2.2,30.6,67.2
+hf:google/gemma-3-27b-pt,262145,kor,Korean,Koreanic,Kore,Mid,986,30.425963488843813,61.76470588235294,7.809330628803245
+hf:google/gemma-3-27b-pt,262145,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,9.60086299892125,39.48220064724919,50.916936353829556
+hf:google/gemma-3-27b-pt,262145,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,7.878787878787879,39.5959595959596,52.42424242424242
+hf:google/gemma-3-27b-pt,262145,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,3.2032032032032034,32.432432432432435,64.36436436436436
+hf:google/gemma-3-27b-pt,262145,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,22.383419689119172,52.95336787564767,24.66321243523316
+hf:google/gemma-3-27b-pt,262145,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,20.227272727272727,58.29545454545455,21.477272727272727
+hf:google/gemma-3-27b-pt,262145,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,14.081632653061224,42.244897959183675,43.673469387755105
+hf:google/gemma-3-27b-pt,262145,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,27.642276422764226,59.34959349593496,13.008130081300813
+hf:google/gemma-3-27b-pt,262145,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,1.9138755980861244,17.384370015948964,80.70175438596492
+hf:google/gemma-3-27b-pt,262145,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,14.602215508559919,56.49546827794562,28.902316213494462
+hf:google/gemma-3-27b-pt,262145,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,13.091641490433032,50.55387713997986,36.35448136958711
+hf:google/gemma-3-27b-pt,262145,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,9.30232558139535,49.140546006066735,41.557128412537914
+hf:google/gemma-3-27b-pt,262145,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,13.154960981047937,49.38684503901895,37.458193979933114
+hf:google/gemma-3-27b-pt,262145,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,2.4731182795698925,27.311827956989248,70.21505376344086
+hf:google/gemma-3-27b-pt,262145,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,15.294117647058824,38.23529411764706,46.470588235294116
+hf:google/gemma-3-27b-pt,262145,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,26.85185185185185,60.699588477366255,12.448559670781894
+hf:google/gemma-3-27b-pt,262145,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,18.067226890756302,57.35294117647059,24.57983193277311
+hf:google/gemma-3-27b-pt,262145,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,32.1285140562249,48.59437751004016,19.27710843373494
+hf:google/gemma-3-27b-pt,262145,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,10.070493454179255,48.6404833836858,41.289023162134946
+hf:google/gemma-3-27b-pt,262145,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,3.5175879396984926,36.984924623115575,59.49748743718593
+hf:google/gemma-3-27b-pt,262145,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,40.863453815261046,34.83935742971887,24.29718875502008
+hf:google/gemma-3-27b-pt,262145,tur,Turkish,Turkic > Oghuz,Latn,High,976,17.110655737704917,55.02049180327869,27.766393442622952
+hf:google/gemma-3-27b-pt,262145,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,11.919191919191919,45.85858585858586,42.121212121212125
+hf:google/gemma-3-27b-pt,262145,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,19.226393629124004,56.996587030716725,23.77701934015927
+hf:google/gemma-3-27b-pt,262145,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,18.029739776951672,79.182156133829,2.7881040892193307
+hf:google/gemma-3-27b-pt,262145,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,5.583756345177665,41.421319796954315,52.994923857868024
+hf:google/gemma-3-27b-pt,262145,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,29.87736900780379,47.045707915273134,23.076923076923077
+hf:google/gemma-3-27b-pt,262145,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,7.661290322580645,33.36693548387097,58.971774193548384
+hf:allenai/Olmo-3-1125-32B,100278,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,0.9230769230769231,8.512820512820513,90.56410256410257
+hf:allenai/Olmo-3-1125-32B,100278,eus,Basque,Isolate,Latn,High,985,17.15736040609137,37.56345177664975,45.27918781725889
+hf:allenai/Olmo-3-1125-32B,100278,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,0.0,0.6256517205422315,99.37434827945776
+hf:allenai/Olmo-3-1125-32B,100278,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,0.3021148036253776,1.107754279959718,98.5901309164149
+hf:allenai/Olmo-3-1125-32B,100278,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,3.3811475409836067,16.39344262295082,80.22540983606558
+hf:allenai/Olmo-3-1125-32B,100278,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,3.722334004024145,31.48893360160966,64.78873239436619
+hf:allenai/Olmo-3-1125-32B,100278,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,21.830985915492956,47.686116700201204,30.482897384305836
+hf:allenai/Olmo-3-1125-32B,100278,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,21.218274111675125,48.3248730964467,30.456852791878173
+hf:allenai/Olmo-3-1125-32B,100278,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,14.1602634467618,36.223929747530185,49.61580680570801
+hf:allenai/Olmo-3-1125-32B,100278,fin,Finnish,Uralic > Finnic,Latn,Mid,996,7.028112449799197,40.863453815261046,52.10843373493976
+hf:allenai/Olmo-3-1125-32B,100278,fra,French,Indo-European > Italic > Romance,Latn,High,972,26.954732510288064,50.10288065843621,22.94238683127572
+hf:allenai/Olmo-3-1125-32B,100278,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,22.356495468277945,53.373615307150054,24.269889224572005
+hf:allenai/Olmo-3-1125-32B,100278,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,1.0256410256410255,2.769230769230769,96.2051282051282
+hf:allenai/Olmo-3-1125-32B,100278,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,0.0,0.7299270072992701,99.27007299270073
+hf:allenai/Olmo-3-1125-32B,100278,hat,Haitian Creole,Creole > French-based,Latn,Low,864,18.51851851851852,47.916666666666664,33.56481481481482
+hf:allenai/Olmo-3-1125-32B,100278,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,29.039812646370024,42.27166276346604,28.688524590163933
+hf:allenai/Olmo-3-1125-32B,100278,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,0.21436227224008575,2.572347266881029,97.10610932475885
+hf:allenai/Olmo-3-1125-32B,100278,hun,Hungarian,Uralic > Ugric,Latn,High,990,10.707070707070708,37.07070707070707,52.22222222222222
+hf:allenai/Olmo-3-1125-32B,100278,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,20.697674418604652,37.906976744186046,41.395348837209305
+hf:allenai/Olmo-3-1125-32B,100278,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,14.169215086646279,54.02650356778797,31.804281345565748
+hf:allenai/Olmo-3-1125-32B,100278,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,9.851088201603666,39.74799541809851,50.40091638029782
+hf:allenai/Olmo-3-1125-32B,100278,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,15.107913669064748,53.44295991778006,31.44912641315519
+hf:allenai/Olmo-3-1125-32B,100278,jpn,Japanese,Japonic,Jpan,High,1000,8.2,25.2,66.6
+hf:allenai/Olmo-3-1125-32B,100278,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,17.192268565615464,48.83011190233977,33.97761953204476
+hf:allenai/Olmo-3-1125-32B,100278,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,0.0,0.7,99.3
+hf:allenai/Olmo-3-1125-32B,100278,kor,Korean,Koreanic,Kore,Mid,986,7.606490872210953,31.33874239350913,61.054766734279916
+hf:allenai/Olmo-3-1125-32B,100278,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,2.481121898597627,12.837108953613807,84.68176914778857
+hf:allenai/Olmo-3-1125-32B,100278,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,4.444444444444445,26.464646464646464,68.98989898989899
+hf:allenai/Olmo-3-1125-32B,100278,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,0.6006006006006006,0.6006006006006006,98.7987987987988
+hf:allenai/Olmo-3-1125-32B,100278,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,0.0,1.3471502590673574,98.65284974093264
+hf:allenai/Olmo-3-1125-32B,100278,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,0.45454545454545453,14.659090909090908,84.88636363636364
+hf:allenai/Olmo-3-1125-32B,100278,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,9.693877551020408,29.79591836734694,60.51020408163265
+hf:allenai/Olmo-3-1125-32B,100278,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,15.955284552845528,57.6219512195122,26.422764227642276
+hf:allenai/Olmo-3-1125-32B,100278,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,0.4784688995215311,0.4784688995215311,99.04306220095694
+hf:allenai/Olmo-3-1125-32B,100278,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,3.121852970795569,18.22759315206445,78.65055387713998
+hf:allenai/Olmo-3-1125-32B,100278,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,3.2225579053373616,18.328298086606242,78.4491440080564
+hf:allenai/Olmo-3-1125-32B,100278,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,5.763397371081901,41.96157735085946,52.27502527805864
+hf:allenai/Olmo-3-1125-32B,100278,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,0.6688963210702341,11.594202898550725,87.73690078037905
+hf:allenai/Olmo-3-1125-32B,100278,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,0.43010752688172044,0.43010752688172044,99.13978494623656
+hf:allenai/Olmo-3-1125-32B,100278,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,11.176470588235293,28.823529411764707,60.0
+hf:allenai/Olmo-3-1125-32B,100278,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,16.358024691358025,57.61316872427984,26.02880658436214
+hf:allenai/Olmo-3-1125-32B,100278,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,9.873949579831933,51.15546218487395,38.970588235294116
+hf:allenai/Olmo-3-1125-32B,100278,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,21.987951807228917,43.47389558232932,34.53815261044177
+hf:allenai/Olmo-3-1125-32B,100278,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,0.0,0.2014098690835851,99.79859013091641
+hf:allenai/Olmo-3-1125-32B,100278,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,0.0,0.8040201005025126,99.19597989949749
+hf:allenai/Olmo-3-1125-32B,100278,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,0.10040160642570281,8.333333333333334,91.56626506024097
+hf:allenai/Olmo-3-1125-32B,100278,tur,Turkish,Turkic > Oghuz,Latn,High,976,11.270491803278688,40.368852459016395,48.25819672131148
+hf:allenai/Olmo-3-1125-32B,100278,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,1.5151515151515151,12.424242424242424,85.95959595959596
+hf:allenai/Olmo-3-1125-32B,100278,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,1.1376564277588168,10.80773606370876,88.05460750853243
+hf:allenai/Olmo-3-1125-32B,100278,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,8.921933085501859,52.78810408921933,38.28996282527881
+hf:allenai/Olmo-3-1125-32B,100278,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,3.451776649746193,33.09644670050761,63.45177664974619
+hf:allenai/Olmo-3-1125-32B,100278,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,23.857302118171685,42.58639910813824,33.55629877369008
+hf:allenai/Olmo-3-1125-32B,100278,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,6.55241935483871,25.201612903225808,68.24596774193549
+hf:deepseek-ai/DeepSeek-V3.2,128815,arb,Arabic,Afro-Asiatic > Semitic > Central Semitic,Arab,High,975,9.538461538461538,57.23076923076923,33.23076923076923
+hf:deepseek-ai/DeepSeek-V3.2,128815,eus,Basque,Isolate,Latn,High,985,17.66497461928934,40.81218274111675,41.52284263959391
+hf:deepseek-ai/DeepSeek-V3.2,128815,ben,Bengali,Indo-European > Indo-Iranian > Indo-Aryan,Beng,Mid,959,1.8769551616266944,30.552659019812303,67.57038581856101
+hf:deepseek-ai/DeepSeek-V3.2,128815,mya,Burmese,Sino-Tibetan > Lolo-Burmese > Burmese,Mymr,Low,993,0.9063444108761329,1.6112789526686808,97.48237663645519
+hf:deepseek-ai/DeepSeek-V3.2,128815,ceb,Cebuano,Austronesian > Malayo-Polynesian > Philippine,Latn,Low,976,9.938524590163935,31.454918032786885,58.60655737704918
+hf:deepseek-ai/DeepSeek-V3.2,128815,nya,Chichewa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,994,3.8229376257545273,32.69617706237425,63.480885311871226
+hf:deepseek-ai/DeepSeek-V3.2,128815,dan,Danish,Indo-European > Germanic > North Germanic,Latn,Mid,994,23.34004024144869,47.38430583501006,29.27565392354125
+hf:deepseek-ai/DeepSeek-V3.2,128815,nld,Dutch,Indo-European > Germanic > West Germanic,Latn,High,985,23.85786802030457,50.558375634517766,25.583756345177665
+hf:deepseek-ai/DeepSeek-V3.2,128815,fil,Filipino,Austronesian > Malayo-Polynesian > Philippine,Latn,Mid,911,13.501646542261252,42.0417124039517,44.456641053787045
+hf:deepseek-ai/DeepSeek-V3.2,128815,fin,Finnish,Uralic > Finnic,Latn,Mid,996,7.228915662650603,45.18072289156626,47.59036144578313
+hf:deepseek-ai/DeepSeek-V3.2,128815,fra,French,Indo-European > Italic > Romance,Latn,High,972,27.57201646090535,51.851851851851855,20.5761316872428
+hf:deepseek-ai/DeepSeek-V3.2,128815,deu,German,Indo-European > Germanic > West Germanic,Latn,High,993,26.08257804632427,54.58207452165156,19.335347432024168
+hf:deepseek-ai/DeepSeek-V3.2,128815,ell,Greek,Indo-European > Hellenic,Grek,Mid,975,3.3846153846153846,15.076923076923077,81.53846153846153
+hf:deepseek-ai/DeepSeek-V3.2,128815,guj,Gujarati,Indo-European > Indo-Iranian > Indo-Aryan,Gujr,Low,959,0.31282586027111575,4.37956204379562,95.30761209593327
+hf:deepseek-ai/DeepSeek-V3.2,128815,hat,Haitian Creole,Creole > French-based,Latn,Low,864,19.212962962962962,51.620370370370374,29.166666666666668
+hf:deepseek-ai/DeepSeek-V3.2,128815,hau,Hausa,Afro-Asiatic > Chadic > West Chadic,Arab,Low,854,30.09367681498829,45.31615925058548,24.59016393442623
+hf:deepseek-ai/DeepSeek-V3.2,128815,hin,Hindi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,High,933,1.1789924973204715,17.470525187566988,81.2433011789925
+hf:deepseek-ai/DeepSeek-V3.2,128815,hun,Hungarian,Uralic > Ugric,Latn,High,990,12.828282828282829,42.323232323232325,44.84848484848485
+hf:deepseek-ai/DeepSeek-V3.2,128815,ibo,Igbo,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,860,23.25581395348837,35.58139534883721,41.16279069767442
+hf:deepseek-ai/DeepSeek-V3.2,128815,ind,Indonesian,Austronesian > Malayo-Polynesian > Western Malayo-Polynesian,Latn,Mid,981,16.207951070336392,56.98267074413864,26.809378185524974
+hf:deepseek-ai/DeepSeek-V3.2,128815,gle,Irish,Indo-European > Celtic > Goidelic,Latn,Low,873,10.882016036655212,40.893470790378004,48.22451317296678
+hf:deepseek-ai/DeepSeek-V3.2,128815,ita,Italian,Indo-European > Italic > Romance,Latn,High,973,14.59403905447071,56.73175745118191,28.674203494347378
+hf:deepseek-ai/DeepSeek-V3.2,128815,jpn,Japanese,Japonic,Jpan,High,1000,35.2,46.0,18.8
+hf:deepseek-ai/DeepSeek-V3.2,128815,jav,Javanese,Austronesian > Malayo-Polynesian > Javanese,Java,Low,983,17.192268565615464,50.661241098677515,32.14649033570702
+hf:deepseek-ai/DeepSeek-V3.2,128815,kan,Kannada,Dravidian > South Dravidian,Knda,Low,1000,0.3,3.0,96.7
+hf:deepseek-ai/DeepSeek-V3.2,128815,kor,Korean,Koreanic,Kore,Mid,986,15.61866125760649,59.83772819472617,24.543610547667342
+hf:deepseek-ai/DeepSeek-V3.2,128815,kir,Kyrgyz,Turkic > Common Turkic > Kipchak,Cyrl,Low,927,4.53074433656958,26.429341963322546,69.03991370010787
+hf:deepseek-ai/DeepSeek-V3.2,128815,lit,Lithuanian,Indo-European > Balto-Slavic > Baltic,Latn,Mid,990,5.151515151515151,29.09090909090909,65.65656565656566
+hf:deepseek-ai/DeepSeek-V3.2,128815,mal,Malayalam,Dravidian > South Dravidian,Mlym,Low,999,0.5005005005005005,2.002002002002002,97.49749749749749
+hf:deepseek-ai/DeepSeek-V3.2,128815,mar,Marathi,Indo-European > Indo-Iranian > Indo-Aryan,Deva,Low,965,1.0362694300518134,12.849740932642487,86.11398963730569
+hf:deepseek-ai/DeepSeek-V3.2,128815,fas,Persian,Indo-European > Indo-Iranian > Iranian,Arab,High,880,12.045454545454545,56.81818181818182,31.136363636363637
+hf:deepseek-ai/DeepSeek-V3.2,128815,pol,Polish,Indo-European > Balto-Slavic > Slavic > West Slavic,Latn,High,980,10.612244897959183,37.04081632653061,52.3469387755102
+hf:deepseek-ai/DeepSeek-V3.2,128815,por,Portuguese,Indo-European > Italic > Romance,Latn,High,984,14.024390243902438,60.264227642276424,25.711382113821138
+hf:deepseek-ai/DeepSeek-V3.2,128815,pan,Punjabi,Indo-European > Indo-Iranian > Indo-Aryan,Guru,Low,627,0.4784688995215311,3.508771929824561,96.01275917065391
+hf:deepseek-ai/DeepSeek-V3.2,128815,rus,Russian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,High,993,8.862034239677744,41.591137965760325,49.546827794561935
+hf:deepseek-ai/DeepSeek-V3.2,128815,srp,Serbian,Indo-European > Balto-Slavic > Slavic > South Slavic,Cyrl,Mid,993,8.761329305135952,43.50453172205438,47.73413897280967
+hf:deepseek-ai/DeepSeek-V3.2,128815,sna,Shona,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,989,5.6622851365015165,43.47826086956522,50.859453993933265
+hf:deepseek-ai/DeepSeek-V3.2,128815,snd,Sindhi,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Low,897,8.58416945373467,33.22185061315496,58.19397993311037
+hf:deepseek-ai/DeepSeek-V3.2,128815,sin,Sinhala,Indo-European > Indo-Iranian > Indo-Aryan,Sinh,Low,930,0.8602150537634409,3.6559139784946235,95.48387096774194
+hf:deepseek-ai/DeepSeek-V3.2,128815,som,Somali,Afro-Asiatic > Cushitic > Lowland East Cushitic,Latn,Low,850,11.294117647058824,31.058823529411764,57.64705882352941
+hf:deepseek-ai/DeepSeek-V3.2,128815,spa,Spanish,Indo-European > Italic > Romance,Latn,High,972,13.065843621399177,60.90534979423868,26.02880658436214
+hf:deepseek-ai/DeepSeek-V3.2,128815,sun,Sundanese,Austronesian > Malayo-Polynesian > Sundanese,Latn,Low,952,10.399159663865547,53.57142857142857,36.029411764705884
+hf:deepseek-ai/DeepSeek-V3.2,128815,swe,Swedish,Indo-European > Germanic > North Germanic,Latn,High,996,23.19277108433735,48.493975903614455,28.313253012048193
+hf:deepseek-ai/DeepSeek-V3.2,128815,tam,Tamil,Dravidian > South Dravidian,Taml,Mid,993,0.3021148036253776,5.13595166163142,94.5619335347432
+hf:deepseek-ai/DeepSeek-V3.2,128815,tel,Telugu,Dravidian > South Central Dravidian,Telu,Low,995,0.20100502512562815,2.71356783919598,97.08542713567839
+hf:deepseek-ai/DeepSeek-V3.2,128815,tha,Thai,Tai–Kadai > Kam–Tai > Tai,Thai,Mid,996,32.630522088353416,34.63855421686747,32.730923694779115
+hf:deepseek-ai/DeepSeek-V3.2,128815,tur,Turkish,Turkic > Oghuz,Latn,High,976,11.168032786885245,40.471311475409834,48.25819672131148
+hf:deepseek-ai/DeepSeek-V3.2,128815,ukr,Ukrainian,Indo-European > Balto-Slavic > Slavic > East Slavic,Cyrl,Mid,990,7.575757575757576,30.707070707070706,61.61616161616162
+hf:deepseek-ai/DeepSeek-V3.2,128815,urd,Urdu,Indo-European > Indo-Iranian > Indo-Aryan,Arab,Mid,879,6.939704209328783,41.52445961319682,51.5358361774744
+hf:deepseek-ai/DeepSeek-V3.2,128815,vie,Vietnamese,Austroasiatic > Vietic,Latn,High,538,9.66542750929368,68.40148698884758,21.933085501858734
+hf:deepseek-ai/DeepSeek-V3.2,128815,xho,Xhosa,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,985,3.451776649746193,34.619289340101524,61.92893401015228
+hf:deepseek-ai/DeepSeek-V3.2,128815,yor,Yoruba,Niger–Congo > Atlantic–Congo > Volta–Niger,Latn,Low,897,25.08361204013378,44.03567447045708,30.880713489409143
+hf:deepseek-ai/DeepSeek-V3.2,128815,zul,Zulu,Niger–Congo > Atlantic–Congo > Benue–Congo > Bantu,Latn,Low,992,5.745967741935484,27.822580645161292,66.43145161290323

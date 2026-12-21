@@ -1,0 +1,19 @@
+display_name,plain_display_name,tokenizer_source,base_model,variant,greedy_vocab_types,flores_its,flores_itu,fineweb_its,fineweb_itu
+"\includegraphics[height=0.32cm]{figures/icons/gemini.png}\,\hspace{0.18em}Gemma-3",Gemma-3,hf,google/gemma-3-1b-pt,base,0.0,0.0,,0.0,
+"\includegraphics[height=0.32cm]{figures/icons/gemini.png}\,\hspace{0.18em}Gemma-3 + Greedy (34,809)","Gemma-3 + Greedy (34,809)",custom,google/gemma-3-1b-pt,greedy_all__subword_mean,34809.0,0.1366006995769324,0.7477376540549858,0.1258700425244991,0.9290126116808872
+"\includegraphics[height=0.32cm]{figures/icons/gemini.png}\,\hspace{0.18em}Gemma-3 + LIFT-5000",Gemma-3 + LIFT-5000,custom,google/gemma-3-1b-pt,milp_5000__subword_mean,5000.0,0.0125988946602722,0.613,0.0120733049783479,0.9138
+"\includegraphics[height=0.32cm]{figures/icons/gemini.png}\,\hspace{0.18em}Gemma-3 + LIFT-10000",Gemma-3 + LIFT-10000,custom,google/gemma-3-1b-pt,milp_10000__subword_mean,10000.0,0.0231374961690993,0.6438,0.0210650390973569,0.9177
+"\includegraphics[height=0.32cm]{figures/icons/gemini.png}\,\hspace{0.18em}Gemma-3 + LIFT-20000",Gemma-3 + LIFT-20000,custom,google/gemma-3-1b-pt,milp_20000__subword_mean,20000.0,0.0602963142929129,0.7001,0.0554033402336303,0.92395
+"\includegraphics[height=0.32cm]{figures/icons/cohere.png}\,\hspace{0.18em}Aya-Expanse",Aya-Expanse,hf,CohereLabs/aya-expanse-8b,base,0.0,0.0,,0.0,
+"\includegraphics[height=0.32cm]{figures/icons/cohere.png}\,\hspace{0.18em}Aya-Expanse + Greedy (37,647)","Aya-Expanse + Greedy (37,647)",custom,CohereLabs/aya-expanse-8b,greedy_all__subword_mean,37647.0,0.2133372498273302,0.762796504369538,0.228869775178815,0.9336733338645842
+"\includegraphics[height=0.32cm]{figures/icons/cohere.png}\,\hspace{0.18em}Aya-Expanse + LIFT-5000",Aya-Expanse + LIFT-5000,custom,CohereLabs/aya-expanse-8b,milp_5000__subword_mean,5000.0,0.0073839813124517,0.6264,0.007971662530068,0.9092
+"\includegraphics[height=0.32cm]{figures/icons/cohere.png}\,\hspace{0.18em}Aya-Expanse + LIFT-10000",Aya-Expanse + LIFT-10000,custom,CohereLabs/aya-expanse-8b,milp_10000__subword_mean,10000.0,0.0147564717289378,0.6559,0.0150041289182705,0.9148
+"\includegraphics[height=0.32cm]{figures/icons/cohere.png}\,\hspace{0.18em}Aya-Expanse + LIFT-20000",Aya-Expanse + LIFT-20000,custom,CohereLabs/aya-expanse-8b,milp_20000__subword_mean,20000.0,0.0386384149469548,0.7029,0.0395617941667231,0.92175
+"\includegraphics[height=0.32cm]{figures/icons/qwen.png}\,\hspace{0.18em}Qwen3",Qwen3,hf,Qwen/Qwen3-4B,base,0.0,0.0,,0.0,
+"\includegraphics[height=0.32cm]{figures/icons/qwen.png}\,\hspace{0.18em}Qwen3 + Greedy (38,846)","Qwen3 + Greedy (38,846)",custom,Qwen/Qwen3-4B,greedy_all__subword_mean,38846.0,0.227759809405759,0.7686505689131442,0.2423514015506957,0.9356947948308706
+"\includegraphics[height=0.32cm]{figures/icons/qwen.png}\,\hspace{0.18em}Qwen3 + LIFT-5000",Qwen3 + LIFT-5000,custom,Qwen/Qwen3-4B,milp_5000__subword_mean,5000.0,0.0092840975637353,0.6474,0.0093616440186194,0.9122
+"\includegraphics[height=0.32cm]{figures/icons/qwen.png}\,\hspace{0.18em}Qwen3 + LIFT-10000",Qwen3 + LIFT-10000,custom,Qwen/Qwen3-4B,milp_10000__subword_mean,9997.0,0.0183779127073784,0.6646994098229468,0.0188444999364524,0.9176753025907772
+"\includegraphics[height=0.32cm]{figures/icons/qwen.png}\,\hspace{0.18em}Qwen3 + LIFT-20000",Qwen3 + LIFT-20000,custom,Qwen/Qwen3-4B,milp_20000__subword_mean,20000.0,0.0399017002656208,0.7024,0.0399558351078202,0.9241
+"\includegraphics[height=0.32cm]{figures/icons/AI2.png}\,\hspace{0.18em}OLMo-3",OLMo-3,hf,allenai/Olmo-3-1025-7B,base,0.0,0.0,,0.0,
+"\includegraphics[height=0.32cm]{figures/icons/meta-llama.png}\,\hspace{0.18em}Llama-3.1",Llama-3.1,hf,meta-llama/Llama-3.1-8B,base,0.0,0.0,,0.0,
+"\includegraphics[height=0.32cm]{figures/icons/mistral.png}\,\hspace{0.18em}Ministral-3",Ministral-3,hf,mistralai/Ministral-3-3B-Base-2512,base,0.0,0.0,,0.0,

@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "finnish": "kuin",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "finnish": "minä",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "finnish": "hänen",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "finnish": "että",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "finnish": "hän",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "finnish": "oli",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "finnish": "varten",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "finnish": "päälle",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "finnish": "olemme",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "finnish": "kanssa",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "finnish": "ne",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "finnish": "olla",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "finnish": "klo",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "finnish": "yksi",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "finnish": "olla",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "finnish": "tämä",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "finnish": "alkaen",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "finnish": "mukaan",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "finnish": "kuuma",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "finnish": "sana",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "finnish": "mutta",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "finnish": "mitä",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "finnish": "jotkut",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "finnish": "on",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "finnish": "se",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "finnish": "sinua",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "finnish": "tai",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "finnish": "oli",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "finnish": "päälle",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "finnish": "jos",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "finnish": "to",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "finnish": "ja",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "finnish": "tehdä",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "finnish": "sisään",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "finnish": "me",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "finnish": "voida",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "finnish": "ulos",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "finnish": "muut",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "finnish": "olivat",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "finnish": "joka",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "finnish": "tehdä",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "finnish": "niiden",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "finnish": "aika",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "finnish": "jos",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "finnish": "tahtoa",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "finnish": "miten",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "finnish": "sanoi",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "finnish": "pieni",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "finnish": "kukin",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "finnish": "kertoa",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "finnish": "tekee",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "finnish": "setti",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "finnish": "kolme",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "finnish": "haluta",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "finnish": "ilma",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "finnish": "hyvin",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "finnish": "myös",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "finnish": "pelata",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "finnish": "pieni",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "finnish": "pää",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "finnish": "laittaa",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "finnish": "koti",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "finnish": "lue",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "finnish": "käsi",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "finnish": "portti",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "finnish": "suuri",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "finnish": "oikeinkirjoituksen",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "finnish": "lisätä",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "finnish": "jopa",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "finnish": "maa",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "finnish": "täällä",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "finnish": "must",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "finnish": "iso",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "finnish": "korkea",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "finnish": "niin",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "finnish": "seurata",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "finnish": "säädös",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "finnish": "miksi",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "finnish": "kysyä",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "finnish": "miehet",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "finnish": "muutos",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "finnish": "meni",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "finnish": "valo",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "finnish": "kind",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "finnish": "pois",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "finnish": "tarvitsevat",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "finnish": "talo",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "finnish": "kuva",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "finnish": "yrittää",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "finnish": "meille",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "finnish": "jälleen",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "finnish": "eläin",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "finnish": "kohta",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "finnish": "äiti",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "finnish": "maailma",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "finnish": "lähellä",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "finnish": "rakentaa",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "finnish": "itse",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "finnish": "maa",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "finnish": "isä",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "finnish": "kaikki",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "finnish": "uusi",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "finnish": "työ",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "finnish": "osa",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "finnish": "ottaa",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "finnish": "saada",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "finnish": "paikka",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "finnish": "tehty",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "finnish": "elää",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "finnish": "jossa",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "finnish": "jälkeen",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "finnish": "takaisin",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "finnish": "vähän",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "finnish": "vain",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "finnish": "pyöreä",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "finnish": "mies",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "finnish": "vuosi",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "finnish": "tuli",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "finnish": "show",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "finnish": "joka",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "finnish": "hyvä",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "finnish": "minua",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "finnish": "antaa",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "finnish": "meidän",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "finnish": "alle",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "finnish": "nimi",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "finnish": "hyvin",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "finnish": "kautta",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "finnish": "vain",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "finnish": "lomake",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "finnish": "virke",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "finnish": "suuri",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "finnish": "ajatella",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "finnish": "sanoa",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "finnish": "auttaa",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "finnish": "alhainen",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "finnish": "linja",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "finnish": "erota",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "finnish": "vuoro",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "finnish": "syy",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "finnish": "paljon",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "finnish": "tarkoittaa",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "finnish": "ennen",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "finnish": "liikkua",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "finnish": "oikea",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "finnish": "poika",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "finnish": "vanha",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "finnish": "liian",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "finnish": "sama",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "finnish": "hän",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "finnish": "kaikki",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "finnish": "siellä",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "finnish": "kun",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "finnish": "ylös",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "finnish": "käyttää",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "finnish": "sinun",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "finnish": "tapa",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "finnish": "noin",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "finnish": "monet",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "finnish": "sitten",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "finnish": "niitä",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "finnish": "kirjoittaa",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "finnish": "olisi",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "finnish": "kuten",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "finnish": "niin",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "finnish": "nämä",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "finnish": "hänen",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "finnish": "pitkä",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "finnish": "tehdä",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "finnish": "asia",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "finnish": "nähdä",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "finnish": "häntä",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "finnish": "kaksi",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "finnish": "on",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "finnish": "katso",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "finnish": "lisää",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "finnish": "päivä",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "finnish": "voisi",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "finnish": "mennä",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "finnish": "tulevat",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "finnish": "teki",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "finnish": "numero",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "finnish": "ääni",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "finnish": "ei",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "finnish": "eniten",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "finnish": "ihmiset",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "finnish": "minun",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "finnish": "yli",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "finnish": "tietää",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "finnish": "vesi",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "finnish": "kuin",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "finnish": "puhelu",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "finnish": "ensimmäinen",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "finnish": "jotka",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "finnish": "saattaa",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "finnish": "alas",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "finnish": "puoli",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "finnish": "ollut",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "finnish": "nyt",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "finnish": "löytää",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "finnish": "pää",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "finnish": "seistä",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "finnish": "oma",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "finnish": "sivu",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "finnish": "pitäisi",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "finnish": "maa",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "finnish": "löytyi",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "finnish": "vastaus",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "finnish": "koulu",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "finnish": "kasvaa",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "finnish": "tutkimus",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "finnish": "vielä",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "finnish": "oppia",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "finnish": "kasvi",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "finnish": "kansi",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "finnish": "ruoka",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "finnish": "aurinko",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "finnish": "neljä",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "finnish": "välillä",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "finnish": "valtio",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "finnish": "pitää",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "finnish": "silmä",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "finnish": "ei koskaan",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "finnish": "viime",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "finnish": "antaa",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "finnish": "ajatus",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "finnish": "kaupunki",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "finnish": "puu",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "finnish": "cross",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "finnish": "maatila",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "finnish": "kova",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "finnish": "alku",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "finnish": "ehkä",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "finnish": "tarina",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "finnish": "saha",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "finnish": "pitkälle",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "finnish": "meri",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "finnish": "piirtää",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "finnish": "vasen",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "finnish": "myöhään",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "finnish": "run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "finnish": "eivät",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "finnish": "taas",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "finnish": "lehdistö",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "finnish": "lähellä",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "finnish": "yö",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "finnish": "todellinen",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "finnish": "elämä",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "finnish": "harvat",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "finnish": "pohjoiseen",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "finnish": "kirja",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "finnish": "kuljettaa",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "finnish": "otti",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "finnish": "tiede",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "finnish": "syödä",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "finnish": "huone",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "finnish": "ystävä",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "finnish": "alkoi",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "finnish": "idea",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "finnish": "kala",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "finnish": "vuori",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "finnish": "lopettaa",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "finnish": "kerran",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "finnish": "pohja",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "finnish": "kuulla",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "finnish": "hevonen",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "finnish": "leikkaus",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "finnish": "varma",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "finnish": "katsella",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "finnish": "väri",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "finnish": "kasvot",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "finnish": "puu",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "finnish": "tärkein",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "finnish": "avoin",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "finnish": "näyttää",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "finnish": "yhdessä",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "finnish": "seuraava",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "finnish": "valkoinen",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "finnish": "lapset",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "finnish": "alkaa",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "finnish": "sai",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "finnish": "kävellä",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "finnish": "esimerkiksi",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "finnish": "helppous",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "finnish": "paperi",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "finnish": "ryhmä",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "finnish": "aina",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "finnish": "musiikki",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "finnish": "ne",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "finnish": "molemmat",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "finnish": "merkki",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "finnish": "usein",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "finnish": "kirje",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "finnish": "saakka",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "finnish": "maili",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "finnish": "joki",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "finnish": "auto",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "finnish": "jalat",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "finnish": "hoito",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "finnish": "toinen",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "finnish": "tarpeeksi",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "finnish": "tavallinen",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "finnish": "tyttö",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "finnish": "tavallinen",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "finnish": "nuori",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "finnish": "valmis",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "finnish": "edellä",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "finnish": "koskaan",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "finnish": "punainen",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "finnish": "lista",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "finnish": "vaikka",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "finnish": "tuntea",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "finnish": "puhua",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "finnish": "lintu",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "finnish": "pian",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "finnish": "elin",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "finnish": "koira",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "finnish": "perhe",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "finnish": "suora",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "finnish": "aiheuttaa",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "finnish": "jätä",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "finnish": "laulu",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "finnish": "mitata",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "finnish": "ovi",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "finnish": "tuote",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "finnish": "musta",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "finnish": "lyhyt",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "finnish": "numero",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "finnish": "luokka",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "finnish": "tuuli",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "finnish": "kysymys",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "finnish": "tapahtua",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "finnish": "täydellinen",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "finnish": "laiva",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "finnish": "alue",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "finnish": "puoli",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "finnish": "kallio",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "finnish": "järjestys",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "finnish": "palo",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "finnish": "etelään",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "finnish": "ongelma",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "finnish": "pala",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "finnish": "kertoi",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "finnish": "tiesi",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "finnish": "kulkea",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "finnish": "koska",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "finnish": "alkuun",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "finnish": "koko",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "finnish": "kuningas",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "finnish": "katu",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "finnish": "tuuma",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "finnish": "lisääntyä",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "finnish": "ei mitään",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "finnish": "kurssi",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "finnish": "pysyä",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "finnish": "pyörä",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "finnish": "täysi",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "finnish": "voima",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "finnish": "sininen",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "finnish": "esine",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "finnish": "päättää",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "finnish": "pinta",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "finnish": "syvä",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "finnish": "moon",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "finnish": "saari",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "finnish": "jalka",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "finnish": "järjestelmä",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "finnish": "kiireinen",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "finnish": "testi",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "finnish": "ennätys",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "finnish": "veneen",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "finnish": "yhteinen",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "finnish": "kulta",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "finnish": "mahdollinen",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "finnish": "kone",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "finnish": "sijaansa",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "finnish": "kuiva",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "finnish": "ihme",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "finnish": "nauraa",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "finnish": "tuhatta",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "finnish": "sitten",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "finnish": "juoksi",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "finnish": "tarkistaa",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "finnish": "peli",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "finnish": "muoto",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "finnish": "rinnastaa",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "finnish": "kuuma",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "finnish": "neiti",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "finnish": "toi",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "finnish": "lämpö",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "finnish": "lumi",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "finnish": "rengas",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "finnish": "tuoda",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "finnish": "kyllä",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "finnish": "kaukainen",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "finnish": "täyttää",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "finnish": "itään",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "finnish": "maali",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "finnish": "kieli",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "finnish": "keskuudessa",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "finnish": "yksikkö",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "finnish": "voima",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "finnish": "kaupunki",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "finnish": "hieno",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "finnish": "tietty",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "finnish": "lentää",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "finnish": "pudota",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "finnish": "johtaa",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "finnish": "itkeä",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "finnish": "pimeä",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "finnish": "kone",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "finnish": "huomautus",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "finnish": "odottaa",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "finnish": "suunnitelma",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "finnish": "kuva",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "finnish": "tähti",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "finnish": "laatikko",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "finnish": "substantiivi",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "finnish": "kenttä",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "finnish": "levätä",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "finnish": "oikea",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "finnish": "pystyy",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "finnish": "punta",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "finnish": "tehty",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "finnish": "kauneus",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "finnish": "ajaa",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "finnish": "seisoi",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "finnish": "sisältävät",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "finnish": "etuosa",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "finnish": "opettaa",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "finnish": "viikko",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "finnish": "lopullinen",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "finnish": "antoi",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "finnish": "vihreä",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "finnish": "oi",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "finnish": "nopea",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "finnish": "kehittää",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "finnish": "valtameri",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "finnish": "lämmin",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "finnish": "vapaa",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "finnish": "minuutti",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "finnish": "vahva",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "finnish": "erityistä",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "finnish": "mieli",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "finnish": "takana",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "finnish": "selkeä",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "finnish": "pyrstö",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "finnish": "tuottaa",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "finnish": "tosiasia",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "finnish": "tilaa",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "finnish": "kuuli",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "finnish": "paras",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "finnish": "tunti",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "finnish": "parempi",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "finnish": "totta",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "finnish": "aikana",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "finnish": "sata",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "finnish": "viisi",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "finnish": "muistaa",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "finnish": "vaihe",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "finnish": "varhainen",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "finnish": "pidä",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "finnish": "länsi",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "finnish": "maa",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "finnish": "etua",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "finnish": "tavoittaa",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "finnish": "nopeasti",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "finnish": "verbi",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "finnish": "laulaa",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "finnish": "kuunnella",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "finnish": "kuusi",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "finnish": "taulukko",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "finnish": "matkailu",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "finnish": "vähemmän",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "finnish": "aamu",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "finnish": "kymmenen",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "finnish": "yksinkertainen",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "finnish": "useat",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "finnish": "vokaali",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "finnish": "kohti",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "finnish": "sota",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "finnish": "asettaa",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "finnish": "vastaan",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "finnish": "kuvio",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "finnish": "hidas",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "finnish": "keskus",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "finnish": "rakkaus",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "finnish": "henkilö",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "finnish": "raha",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "finnish": "palvella",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "finnish": "ilmestyä",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "finnish": "tie",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "finnish": "kartta",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "finnish": "sade",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "finnish": "sääntö",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "finnish": "säätelevät",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "finnish": "vetää",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "finnish": "kylmä",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "finnish": "huomautus",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "finnish": "ääni",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "finnish": "energia",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "finnish": "metsästää",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "finnish": "todennäköinen",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "finnish": "sängyssä",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "finnish": "veli",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "finnish": "muna",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "finnish": "ratsastaa",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "finnish": "solu",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "finnish": "uskoa",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "finnish": "ehkä",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "finnish": "poimia",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "finnish": "äkillinen",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "finnish": "luottaa",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "finnish": "neliö",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "finnish": "syy",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "finnish": "pituus",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "finnish": "edustaa",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "finnish": "taide",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "finnish": "aihe",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "finnish": "alue",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "finnish": "koko",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "finnish": "vaihdella",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "finnish": "asettua",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "finnish": "puhua",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "finnish": "paino",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "finnish": "yleinen",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "finnish": "jää",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "finnish": "asia",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "finnish": "ympyrä",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "finnish": "pari",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "finnish": "sisältävät",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "finnish": "kahtiajaon",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "finnish": "tavu",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "finnish": "huopa",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "finnish": "suuri",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "finnish": "pallo",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "finnish": "vielä",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "finnish": "aalto",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "finnish": "pudota",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "finnish": "sydän",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "finnish": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "finnish": "nykyinen",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "finnish": "raskas",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "finnish": "tanssi",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "finnish": "moottori",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "finnish": "asema",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "finnish": "varsi",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "finnish": "leveä",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "finnish": "purje",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "finnish": "materiaali",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "finnish": "osa",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "finnish": "metsä",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "finnish": "istua",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "finnish": "kilpailu",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "finnish": "ikkuna",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "finnish": "myymälä",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "finnish": "kesä",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "finnish": "juna",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "finnish": "uni",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "finnish": "todistaa",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "finnish": "yksinäinen",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "finnish": "jalka",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "finnish": "liikunta",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "finnish": "seinä",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "finnish": "saalis",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "finnish": "mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "finnish": "toivottaa",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "finnish": "taivas",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "finnish": "lauta",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "finnish": "ilo",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "finnish": "talvi",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "finnish": "kyll",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "finnish": "kirjallinen",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "finnish": "villi",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "finnish": "väline",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "finnish": "säilytettävä",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "finnish": "lasi",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "finnish": "ruoho",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "finnish": "lehmä",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "finnish": "työ",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "finnish": "reuna",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "finnish": "merkki",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "finnish": "Vierailun",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "finnish": "ohi",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "finnish": "pehmeä",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "finnish": "hauskaa",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "finnish": "kirkas",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "finnish": "kaasu",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "finnish": "sää",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "finnish": "kuukausi",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "finnish": "miljoona",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "finnish": "bear",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "finnish": "viimeistely",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "finnish": "onnellinen",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "finnish": "Toivottavasti",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "finnish": "kukka",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "finnish": "vaatettaa",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "finnish": "outo",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "finnish": "poissa",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "finnish": "kauppa",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "finnish": "melodia",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "finnish": "matka",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "finnish": "toimisto",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "finnish": "vastaanottaa",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "finnish": "rivi",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "finnish": "suu",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "finnish": "tarkka",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "finnish": "symboli",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "finnish": "die",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "finnish": "vähiten",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "finnish": "ongelmia",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "finnish": "huutaa",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "finnish": "paitsi",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "finnish": "kirjoitti",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "finnish": "siemen",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "finnish": "sävy",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "finnish": "yhtyä",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "finnish": "ehdottaa",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "finnish": "puhtaita",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "finnish": "tauko",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "finnish": "lady",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "finnish": "piha",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "finnish": "nousta",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "finnish": "huono",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "finnish": "puhallus",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "finnish": "öljy",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "finnish": "veri",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "finnish": "koskettaa",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "finnish": "kasvoi",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "finnish": "sentti",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "finnish": "sekoittaa",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "finnish": "joukkue",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "finnish": "lanka",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "finnish": "kustannukset",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "finnish": "menetetty",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "finnish": "ruskea",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "finnish": "kuluminen",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "finnish": "puutarha",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "finnish": "yhtäläinen",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "finnish": "lähetetty",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "finnish": "valita",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "finnish": "laski",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "finnish": "sovittaa",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "finnish": "virtaus",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "finnish": "oikeudenmukainen",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "finnish": "pankki",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "finnish": "kerätä",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "finnish": "tallentaa",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "finnish": "ohjaus",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "finnish": "desimaalin",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "finnish": "korva",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "finnish": "muu",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "finnish": "melko",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "finnish": "rikkoi",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "finnish": "asia",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "finnish": "keskellä",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "finnish": "tappaa",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "finnish": "poika",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "finnish": "järvi",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "finnish": "hetki",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "finnish": "asteikko",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "finnish": "äänekäs",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "finnish": "kevät",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "finnish": "tarkkailla",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "finnish": "lapsi",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "finnish": "suora",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "finnish": "konsonantti",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "finnish": "kansakunta",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "finnish": "sanakirja",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "finnish": "maito",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "finnish": "nopeus",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "finnish": "menetelmä",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "finnish": "urut",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "finnish": "maksaa",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "finnish": "ikä",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "finnish": "jakso",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "finnish": "mekko",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "finnish": "pilvi",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "finnish": "yllätys",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "finnish": "hiljainen",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "finnish": "kivi",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "finnish": "pikkuruinen",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "finnish": "kiivetä",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "finnish": "viileä",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "finnish": "suunnittelu",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "finnish": "kehno",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "finnish": "paljon",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "finnish": "kokeilu",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "finnish": "pohja",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "finnish": "avain",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "finnish": "rauta",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "finnish": "single",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "finnish": "stick",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "finnish": "tasainen",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "finnish": "kaksikymmentä",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "finnish": "iho",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "finnish": "hymy",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "finnish": "prässi",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "finnish": "reikä",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "finnish": "hyppy",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "finnish": "vauva",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "finnish": "kahdeksan",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "finnish": "kylä",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "finnish": "tavata",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "finnish": "juuri",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "finnish": "ostaa",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "finnish": "nostaa",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "finnish": "ratkaista",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "finnish": "metalli",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "finnish": "onko",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "finnish": "push",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "finnish": "seitsemän",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "finnish": "kohta",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "finnish": "kolmas",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "finnish": "on",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "finnish": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "finnish": "hiukset",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "finnish": "kuvata",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "finnish": "kokki",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "finnish": "lattia",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "finnish": "jompikumpi",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "finnish": "tulos",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "finnish": "polttaa",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "finnish": "mäki",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "finnish": "turvallinen",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "finnish": "kissa",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "finnish": "luvulla",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "finnish": "harkita",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "finnish": "tyyppi",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "finnish": "laki",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "finnish": "bitti",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "finnish": "rannikolla",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "finnish": "kopio",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "finnish": "lause",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "finnish": "hiljainen",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "finnish": "pitkä",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "finnish": "hiekka",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "finnish": "maaperä",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "finnish": "rulla",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "finnish": "lämpötila",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "finnish": "sormi",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "finnish": "teollisuus",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "finnish": "arvo",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "finnish": "taistelu",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "finnish": "valhe",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "finnish": "voittaa",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "finnish": "kiihottaa",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "finnish": "luonnollinen",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "finnish": "näkymä",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "finnish": "merkityksessä",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "finnish": "pääoma",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "finnish": "eivät",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "finnish": "tuoli",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "finnish": "vaara",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "finnish": "hedelmät",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "finnish": "rikas",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "finnish": "paksu",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "finnish": "sotilas",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "finnish": "prosessi",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "finnish": "toimivat",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "finnish": "käytäntö",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "finnish": "erillinen",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "finnish": "vaikea",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "finnish": "lääkäri",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "finnish": "olkaa hyvä",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "finnish": "suojella",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "finnish": "keskipäivällä",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "finnish": "kasvuston",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "finnish": "nykyaikainen",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "finnish": "elementti",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "finnish": "osuma",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "finnish": "opiskelija",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "finnish": "kulma",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "finnish": "puolue",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "finnish": "tarjonta",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "finnish": "joiden",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "finnish": "paikantaa",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "finnish": "rengas",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "finnish": "merkki",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "finnish": "hyönteinen",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "finnish": "kiinni",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "finnish": "aika",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "finnish": "osoittaa",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "finnish": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "finnish": "puhui",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "finnish": "atomi",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "finnish": "ihmisen",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "finnish": "historia",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "finnish": "vaikutus",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "finnish": "sähköinen",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "finnish": "odottaa",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "finnish": "luu",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "finnish": "kisko",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "finnish": "kuvitella",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "finnish": "antaa",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "finnish": "suostua",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "finnish": "näin",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "finnish": "lempeä",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "finnish": "nainen",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "finnish": "kapteeni",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "finnish": "arvata",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "finnish": "välttämätön",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "finnish": "teräviä",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "finnish": "siipi",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "finnish": "luoda",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "finnish": "naapuri",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "finnish": "pesu",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "finnish": "lepakko",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "finnish": "pikemminkin",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "finnish": "väkijoukko",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "finnish": "maissi",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "finnish": "vertaa",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "finnish": "runo",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "finnish": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "finnish": "soittokello",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "finnish": "riippua",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "finnish": "liha",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "finnish": "hieroa",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "finnish": "putki",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "finnish": "kuuluisa",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "finnish": "dollari",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "finnish": "virta",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "finnish": "pelko",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "finnish": "näky",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "finnish": "ohut",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "finnish": "kolmio",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "finnish": "planeetta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "finnish": "kiire",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "finnish": "päällikkö",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "finnish": "siirtomaa",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "finnish": "kello",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "finnish": "mine",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "finnish": "sitoa",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "finnish": "astua",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "finnish": "merkittävä",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "finnish": "tuore",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "finnish": "haku",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "finnish": "lähettää",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "finnish": "keltainen",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "finnish": "gun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "finnish": "sallia",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "finnish": "painatus",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "finnish": "kuollut",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "finnish": "paikka",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "finnish": "aavikko",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "finnish": "puku",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "finnish": "nykyinen",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "finnish": "hissi",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "finnish": "Rose",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "finnish": "saapua",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "finnish": "mestari",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "finnish": "raita",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "finnish": "vanhempi",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "finnish": "rannikko",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "finnish": "jako",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "finnish": "arkki",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "finnish": "aine",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "finnish": "suosia",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "finnish": "kytkeä",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "finnish": "virka",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "finnish": "viettää",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "finnish": "sointu",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "finnish": "rasva",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "finnish": "iloinen",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "finnish": "alkuperäinen",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "finnish": "osake",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "finnish": "asema",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "finnish": "isä",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "finnish": "leipä",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "finnish": "veloittaa",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "finnish": "oikea",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "finnish": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "finnish": "tarjous",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "finnish": "segmentti",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "finnish": "orja",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "finnish": "ankka",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "finnish": "välitön",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "finnish": "markkinat",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "finnish": "aste",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "finnish": "asuttaa",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "finnish": "poikasen",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "finnish": "rakas",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "finnish": "vihollinen",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "finnish": "vastata",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "finnish": "juoma",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "finnish": "esiintyä",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "finnish": "tuki",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "finnish": "puhe",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "finnish": "luonto",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "finnish": "alue",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "finnish": "höyry",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "finnish": "motion",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "finnish": "polku",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "finnish": "neste",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "finnish": "loki",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "finnish": "tarkoitti",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "finnish": "osamäärä",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "finnish": "hampaat",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "finnish": "kuori",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "finnish": "niska",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "finnish": "happi",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "finnish": "sokeri",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "finnish": "kuolema",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "finnish": "aika",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "finnish": "taito",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "finnish": "naiset",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "finnish": "kausi",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "finnish": "ratkaisu",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "finnish": "magneetti",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "finnish": "hopea",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "finnish": "kiitos",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "finnish": "sivuliike",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "finnish": "ottelu",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "finnish": "pääte",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "finnish": "erityisesti",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "finnish": "viikuna",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "finnish": "peloissaan",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "finnish": "valtava",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "finnish": "sisko",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "finnish": "teräs",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "finnish": "keskustella",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "finnish": "eteenpäin",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "finnish": "samankaltainen",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "finnish": "opas",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "finnish": "kokemus",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "finnish": "pisteet",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "finnish": "omena",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "finnish": "ostivat",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "finnish": "led",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "finnish": "piki",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "finnish": "takki",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "finnish": "massa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "finnish": "kortti",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "finnish": "bändi",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "finnish": "köysi",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "finnish": "lipsahdus",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "finnish": "voittaa",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "finnish": "unelma",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "finnish": "ilta",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "finnish": "ehto",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "finnish": "rehu",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "finnish": "työkalu",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "finnish": "yhteensä",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "finnish": "perus",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "finnish": "haju",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "finnish": "laakso",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "finnish": "eikä myöskään",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "finnish": "kaksinkertainen",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "finnish": "istuin",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "finnish": "jatkaa",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "finnish": "lohko",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "finnish": "kaavio",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "finnish": "hattu",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "finnish": "myydä",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "finnish": "menestys",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "finnish": "yritys",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "finnish": "vähentää",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "finnish": "tapahtuma",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "finnish": "erityinen",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "finnish": "sopimus",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "finnish": "uida",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "finnish": "termi",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "finnish": "päinvastainen",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "finnish": "vaimo",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "finnish": "kenkä",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "finnish": "olkapää",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "finnish": "leviäminen",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "finnish": "järjestää",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "finnish": "leiri",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "finnish": "keksiä",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "finnish": "puuvilla",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "finnish": "Born",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "finnish": "määrittää",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "finnish": "gallona",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "finnish": "yhdeksän",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "finnish": "truck",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "finnish": "melu",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "finnish": "taso",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "finnish": "mahdollisuus",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "finnish": "kerätä",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "finnish": "kauppa",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "finnish": "venyttää",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "finnish": "heittää",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "finnish": "paistaa",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "finnish": "omaisuus",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "finnish": "sarake",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "finnish": "molekyyli",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "finnish": "valita",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "finnish": "väärä",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "finnish": "harmaa",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "finnish": "toistaa",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "finnish": "vaatia",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "finnish": "laaja",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "finnish": "valmistella",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "finnish": "suola",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "finnish": "nenä",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "finnish": "monikko",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "finnish": "viha",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "finnish": "vaatimus",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "finnish": "maanosa",
+        "english": "continent"
+    }
+]

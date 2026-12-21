@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "estonian": "kui",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "estonian": "I",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "estonian": "tema",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "estonian": "et",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "estonian": "ta",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "estonian": "oli",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "estonian": "jaoks",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "estonian": "kohta",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "estonian": "on",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "estonian": "koos",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "estonian": "nad",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "estonian": "olema",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "estonian": "juures",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "estonian": "üks",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "estonian": "olema",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "estonian": "Selle",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "estonian": "alates",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "estonian": "poolt",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "estonian": "kuum",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "estonian": "Sõna",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "estonian": "kuid",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "estonian": "mida",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "estonian": "mõned",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "estonian": "on",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "estonian": "see",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "estonian": "sa",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "estonian": "või",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "estonian": "tuli",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "estonian": "alates",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "estonian": "kohta",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "estonian": "kuni",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "estonian": "ja",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "estonian": "aeg",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "estonian": "aastal",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "estonian": "me",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "estonian": "saab",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "estonian": "välja",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "estonian": "muu",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "estonian": "olid",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "estonian": "mis",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "estonian": "teha",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "estonian": "oma",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "estonian": "aeg",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "estonian": "kui",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "estonian": "teeb",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "estonian": "kuidas",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "estonian": "ütles",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "estonian": "lugema",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "estonian": "iga",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "estonian": "öelda",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "estonian": "ei",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "estonian": "komplekt",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "estonian": "kolm",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "estonian": "tahad",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "estonian": "õhk",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "estonian": "hästi",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "estonian": "Samuti",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "estonian": "mängida",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "estonian": "väike",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "estonian": "lõpuks",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "estonian": "pane",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "estonian": "kodu",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "estonian": "lugema",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "estonian": "käsi",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "estonian": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "estonian": "suur",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "estonian": "õigekirja",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "estonian": "lisada",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "estonian": "isegi",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "estonian": "maa",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "estonian": "siin",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "estonian": "must",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "estonian": "suur",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "estonian": "kõrge",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "estonian": "selline",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "estonian": "järgima",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "estonian": "tegu",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "estonian": "miks",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "estonian": "küsi",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "estonian": "mehed",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "estonian": "muutus",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "estonian": "läks",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "estonian": "tuli",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "estonian": "liiki",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "estonian": "välja",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "estonian": "vaja",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "estonian": "maja",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "estonian": "pilt",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "estonian": "proovida",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "estonian": "us",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "estonian": "jälle",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "estonian": "loomade",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "estonian": "punkti",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "estonian": "ema",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "estonian": "maailma",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "estonian": "lähedal",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "estonian": "ehitada",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "estonian": "ise",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "estonian": "Maa",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "estonian": "isa",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "estonian": "tahes",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "estonian": "uus",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "estonian": "töö",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "estonian": "osa",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "estonian": "võtta",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "estonian": "saada",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "estonian": "koht",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "estonian": "tehtud",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "estonian": "elada",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "estonian": "kus",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "estonian": "pärast",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "estonian": "tagasi",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "estonian": "vähe",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "estonian": "ainult",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "estonian": "ringi",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "estonian": "mees",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "estonian": "aasta",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "estonian": "tuli",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "estonian": "näita",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "estonian": "kõik",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "estonian": "hea",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "estonian": "mind",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "estonian": "anda",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "estonian": "meie",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "estonian": "alla",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "estonian": "nimi",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "estonian": "väga",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "estonian": "läbi",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "estonian": "lihtsalt",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "estonian": "vorm",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "estonian": "lause",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "estonian": "suur",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "estonian": "arvan",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "estonian": "öelda",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "estonian": "aidata",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "estonian": "madal",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "estonian": "line",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "estonian": "erinevad",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "estonian": "Omakorda",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "estonian": "põhjus",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "estonian": "palju",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "estonian": "tähendab",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "estonian": "enne",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "estonian": "liikuda",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "estonian": "õigus",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "estonian": "poiss",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "estonian": "vana",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "estonian": "liiga",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "estonian": "sama",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "estonian": "ta",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "estonian": "kõik",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "estonian": "seal",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "estonian": "kui",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "estonian": "üles",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "estonian": "kasutamine",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "estonian": "oma",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "estonian": "viis",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "estonian": "umbes",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "estonian": "palju",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "estonian": "siis",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "estonian": "neid",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "estonian": "kirjuta",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "estonian": "oleks",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "estonian": "nagu",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "estonian": "nii",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "estonian": "need",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "estonian": "tema",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "estonian": "pikk",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "estonian": "teha",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "estonian": "asi",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "estonian": "vaata",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "estonian": "Tema",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "estonian": "kaks",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "estonian": "on",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "estonian": "vaata",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "estonian": "rohkem",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "estonian": "päev",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "estonian": "võiks",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "estonian": "minna",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "estonian": "tule",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "estonian": "tegi",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "estonian": "number",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "estonian": "heli",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "estonian": "ei",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "estonian": "kõige",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "estonian": "inimesed",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "estonian": "minu",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "estonian": "üle",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "estonian": "tea",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "estonian": "vesi",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "estonian": "kui",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "estonian": "üleskutse",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "estonian": "Esimene",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "estonian": "kes",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "estonian": "võib",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "estonian": "alla",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "estonian": "pool",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "estonian": "olnud",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "estonian": "nüüd",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "estonian": "leida",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "estonian": "juht",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "estonian": "seisma",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "estonian": "enda",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "estonian": "lehekülg",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "estonian": "peaks",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "estonian": "riik",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "estonian": "leitud",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "estonian": "vastus",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "estonian": "kool",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "estonian": "kasvama",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "estonian": "uuring",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "estonian": "veel",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "estonian": "õppida",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "estonian": "tehase",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "estonian": "kate",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "estonian": "toidu",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "estonian": "päike",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "estonian": "neli",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "estonian": "vahel",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "estonian": "riik",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "estonian": "hoida",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "estonian": "silma",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "estonian": "kunagi",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "estonian": "viimane",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "estonian": "lase",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "estonian": "arvasin",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "estonian": "linna",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "estonian": "puu",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "estonian": "rist",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "estonian": "farm",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "estonian": "raske",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "estonian": "algus",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "estonian": "võiks",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "estonian": "lugu",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "estonian": "saag",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "estonian": "palju",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "estonian": "meri",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "estonian": "juhtida",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "estonian": "vasakule",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "estonian": "hilja",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "estonian": "run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "estonian": "ei",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "estonian": "kuigi",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "estonian": "vajutage",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "estonian": "lähedal",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "estonian": "öö",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "estonian": "reaalne",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "estonian": "elu",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "estonian": "paari",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "estonian": "Põhja-",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "estonian": "raamat",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "estonian": "läbi",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "estonian": "võttis",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "estonian": "teadus",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "estonian": "sööma",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "estonian": "tuba",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "estonian": "sõber",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "estonian": "hakkas",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "estonian": "mõte",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "estonian": "kala",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "estonian": "mägi",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "estonian": "peatus",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "estonian": "üks kord",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "estonian": "alus",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "estonian": "hear",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "estonian": "hobune",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "estonian": "lõigatud",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "estonian": "kindlasti",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "estonian": "vaata",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "estonian": "värv",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "estonian": "nägu",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "estonian": "puit",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "estonian": "Peamine",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "estonian": "avatud",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "estonian": "tunduvad",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "estonian": "kokku",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "estonian": "järgmine",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "estonian": "valge",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "estonian": "lapsed",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "estonian": "alustada",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "estonian": "sain",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "estonian": "kõndida",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "estonian": "Näiteks",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "estonian": "leevendada",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "estonian": "paber",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "estonian": "rühm",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "estonian": "alati",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "estonian": "muusika",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "estonian": "need",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "estonian": "nii",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "estonian": "märgi",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "estonian": "sageli",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "estonian": "kiri",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "estonian": "kuni",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "estonian": "miil",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "estonian": "jõgi",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "estonian": "auto",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "estonian": "jalad",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "estonian": "hooldus",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "estonian": "teine",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "estonian": "piisavalt",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "estonian": "tavaline",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "estonian": "tüdruk",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "estonian": "tavaline",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "estonian": "noored",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "estonian": "valmis",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "estonian": "eespool",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "estonian": "kunagi",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "estonian": "punane",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "estonian": "nimekiri",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "estonian": "kuigi",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "estonian": "tunda",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "estonian": "jutt",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "estonian": "lind",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "estonian": "varsti",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "estonian": "keha",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "estonian": "koer",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "estonian": "pere",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "estonian": "otsene",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "estonian": "kujutavad",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "estonian": "lahkuma",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "estonian": "laul",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "estonian": "mõõtma",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "estonian": "uks",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "estonian": "toode",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "estonian": "must",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "estonian": "lühike",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "estonian": "numbritega",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "estonian": "klass",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "estonian": "Tuul",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "estonian": "küsimus",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "estonian": "juhtuma",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "estonian": "täielik",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "estonian": "laev",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "estonian": "piirkond",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "estonian": "poole",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "estonian": "Rock",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "estonian": "selleks",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "estonian": "tulekahju",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "estonian": "Lõuna",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "estonian": "probleem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "estonian": "töö",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "estonian": "ütles",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "estonian": "teadsin",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "estonian": "edasi",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "estonian": "alates",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "estonian": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "estonian": "kogu",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "estonian": "kuningas",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "estonian": "street",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "estonian": "tolli",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "estonian": "korrutada",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "estonian": "midagi",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "estonian": "Loomulikult",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "estonian": "jääda",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "estonian": "rool",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "estonian": "täis",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "estonian": "jõud",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "estonian": "sinine",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "estonian": "objekti",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "estonian": "otsustada",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "estonian": "pind",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "estonian": "sügav",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "estonian": "Kuu",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "estonian": "saarel",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "estonian": "suu",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "estonian": "süsteem",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "estonian": "kinni",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "estonian": "test",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "estonian": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "estonian": "paat",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "estonian": "ühise",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "estonian": "kuld",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "estonian": "võimalik",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "estonian": "lennuk",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "estonian": "asemel",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "estonian": "kuiv",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "estonian": "Huvitav",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "estonian": "naer",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "estonian": "tuhat",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "estonian": "tagasi",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "estonian": "jooksis",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "estonian": "kontrollima",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "estonian": "mäng",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "estonian": "kuju",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "estonian": "võrdsustama",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "estonian": "kuum",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "estonian": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "estonian": "toonud",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "estonian": "soojus",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "estonian": "lumi",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "estonian": "rehv",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "estonian": "tuua",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "estonian": "jah",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "estonian": "kauge",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "estonian": "täita",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "estonian": "ida",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "estonian": "maalima",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "estonian": "keel",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "estonian": "vahel",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "estonian": "üksus",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "estonian": "võimsus",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "estonian": "linn",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "estonian": "trahvi",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "estonian": "teatud",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "estonian": "lendama",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "estonian": "langeda",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "estonian": "kaasa",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "estonian": "Nutma",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "estonian": "tume",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "estonian": "masin",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "estonian": "märkus",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "estonian": "ootama",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "estonian": "kava",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "estonian": "Joonis",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "estonian": "star",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "estonian": "kast",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "estonian": "nimisõna",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "estonian": "valdkonnas",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "estonian": "Ülejäänud",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "estonian": "õige",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "estonian": "võimalik",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "estonian": "nael",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "estonian": "Valmis",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "estonian": "ilu",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "estonian": "drive",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "estonian": "seisis",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "estonian": "sisaldama",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "estonian": "ees",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "estonian": "õpetada",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "estonian": "nädal",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "estonian": "lõplik",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "estonian": "andis",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "estonian": "roheline",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "estonian": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "estonian": "kiire",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "estonian": "arendama",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "estonian": "ookean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "estonian": "soe",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "estonian": "tasuta",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "estonian": "minut",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "estonian": "tugev",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "estonian": "erilist",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "estonian": "meeles",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "estonian": "taga",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "estonian": "selge",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "estonian": "saba",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "estonian": "tootma",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "estonian": "Tegelikult",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "estonian": "ruumi",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "estonian": "kuulnud",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "estonian": "parim",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "estonian": "tund",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "estonian": "parem",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "estonian": "tõsi",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "estonian": "jooksul",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "estonian": "sada",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "estonian": "viis",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "estonian": "mäletan",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "estonian": "samm",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "estonian": "alguses",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "estonian": "hoidke",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "estonian": "lääne",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "estonian": "maa",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "estonian": "huvi",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "estonian": "jõuda",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "estonian": "kiire",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "estonian": "verb",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "estonian": "laulda",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "estonian": "kuula",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "estonian": "kuus",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "estonian": "tabelis",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "estonian": "reisimine",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "estonian": "vähem",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "estonian": "hommikul",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "estonian": "Kümne",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "estonian": "lihtne",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "estonian": "mitu",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "estonian": "vokaali",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "estonian": "poole",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "estonian": "sõda",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "estonian": "näha",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "estonian": "vastu",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "estonian": "muster",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "estonian": "aeglane",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "estonian": "keskus",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "estonian": "armastus",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "estonian": "inimene",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "estonian": "raha",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "estonian": "teenima",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "estonian": "ilmub",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "estonian": "tee",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "estonian": "kaart",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "estonian": "vihm",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "estonian": "reegel",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "estonian": "reguleerima",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "estonian": "tõmba",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "estonian": "külm",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "estonian": "teade",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "estonian": "hääl",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "estonian": "energia",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "estonian": "jaht",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "estonian": "tõenäoline",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "estonian": "voodi",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "estonian": "vend",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "estonian": "muna",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "estonian": "ride",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "estonian": "raku",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "estonian": "usun",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "estonian": "võib-olla",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "estonian": "vali",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "estonian": "ootamatu",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "estonian": "loe",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "estonian": "ruut",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "estonian": "põhjus",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "estonian": "pikkus",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "estonian": "esindama",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "estonian": "kunst",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "estonian": "teema",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "estonian": "piirkond",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "estonian": "suurus",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "estonian": "erinevad",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "estonian": "elama",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "estonian": "rääkida",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "estonian": "kaal",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "estonian": "üldiselt",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "estonian": "jää",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "estonian": "küsimus",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "estonian": "ringi",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "estonian": "paari",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "estonian": "sisaldama",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "estonian": "lõhe",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "estonian": "silp",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "estonian": "vilt",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "estonian": "grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "estonian": "ball",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "estonian": "veel",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "estonian": "laine",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "estonian": "tilk",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "estonian": "süda",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "estonian": "olen",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "estonian": "praegu",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "estonian": "raske",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "estonian": "tants",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "estonian": "mootori",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "estonian": "asend",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "estonian": "arm",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "estonian": "suur",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "estonian": "puri",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "estonian": "materjal",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "estonian": "fraktsioon",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "estonian": "metsa",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "estonian": "istuda",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "estonian": "rassi",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "estonian": "aken",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "estonian": "Kauplus",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "estonian": "suvel",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "estonian": "rong",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "estonian": "uni",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "estonian": "tõestama",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "estonian": "üksildane",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "estonian": "jalg",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "estonian": "kasutamise",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "estonian": "seina",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "estonian": "saak",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "estonian": "mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "estonian": "soovida",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "estonian": "taevas",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "estonian": "juhatus",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "estonian": "rõõm",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "estonian": "talv",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "estonian": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "estonian": "kirjalik",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "estonian": "looduses",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "estonian": "instrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "estonian": "hoida",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "estonian": "klaas",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "estonian": "muru",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "estonian": "lehm",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "estonian": "töö",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "estonian": "äär",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "estonian": "märk",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "estonian": "Visiidi",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "estonian": "varem",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "estonian": "pehme",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "estonian": "lõbus",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "estonian": "ere",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "estonian": "gaasi",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "estonian": "Ilm",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "estonian": "kuu",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "estonian": "miljonit",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "estonian": "kandma",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "estonian": "viimistlus",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "estonian": "õnnelik",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "estonian": "loodan",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "estonian": "lill",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "estonian": "riietama",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "estonian": "kummaline",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "estonian": "Möödas",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "estonian": "kaubandus",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "estonian": "meloodia",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "estonian": "reis",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "estonian": "kontor",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "estonian": "saada",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "estonian": "rida",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "estonian": "suu",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "estonian": "täpne",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "estonian": "sümbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "estonian": "surra",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "estonian": "vähemalt",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "estonian": "hädas",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "estonian": "shout",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "estonian": "välja arvatud",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "estonian": "kirjutas",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "estonian": "seeme",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "estonian": "toon",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "estonian": "liituda",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "estonian": "soovitan",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "estonian": "puhas",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "estonian": "break",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "estonian": "lady",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "estonian": "õu",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "estonian": "tõusma",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "estonian": "halb",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "estonian": "löök",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "estonian": "õli",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "estonian": "veri",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "estonian": "puudutage",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "estonian": "kasvas",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "estonian": "senti",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "estonian": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "estonian": "meeskond",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "estonian": "juhe",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "estonian": "maksumus",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "estonian": "kadunud",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "estonian": "pruun",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "estonian": "kandma",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "estonian": "aed",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "estonian": "võrdne",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "estonian": "saatis",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "estonian": "vali",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "estonian": "langes",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "estonian": "sobi",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "estonian": "voolama",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "estonian": "õiglane",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "estonian": "pank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "estonian": "koguda",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "estonian": "säästa",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "estonian": "kontroll",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "estonian": "kohaga",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "estonian": "kõrva",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "estonian": "teine",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "estonian": "üsna",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "estonian": "murdis",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "estonian": "puhul",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "estonian": "keskel",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "estonian": "tappa",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "estonian": "poeg",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "estonian": "järve",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "estonian": "Praegu",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "estonian": "skaala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "estonian": "vali",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "estonian": "aasta kevadel",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "estonian": "kinni",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "estonian": "laps",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "estonian": "sirge",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "estonian": "kaashäälik",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "estonian": "rahvas",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "estonian": "sõnastik",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "estonian": "piim",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "estonian": "kiirus",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "estonian": "meetod",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "estonian": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "estonian": "maksma",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "estonian": "vanus",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "estonian": "lõik",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "estonian": "kleit",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "estonian": "pilv",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "estonian": "üllatus",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "estonian": "vaikne",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "estonian": "kivi",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "estonian": "väike",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "estonian": "ronida",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "estonian": "cool",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "estonian": "disain",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "estonian": "vaene",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "estonian": "palju",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "estonian": "eksperiment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "estonian": "alt",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "estonian": "võti",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "estonian": "raud",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "estonian": "ühe",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "estonian": "stick",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "estonian": "korter",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "estonian": "kakskümmend",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "estonian": "nahk",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "estonian": "naeratus",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "estonian": "kortsu",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "estonian": "auk",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "estonian": "hüpata",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "estonian": "beebi",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "estonian": "kaheksa",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "estonian": "küla",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "estonian": "meet",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "estonian": "root",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "estonian": "osta",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "estonian": "tõsta",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "estonian": "lahendada",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "estonian": "metallist",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "estonian": "kas",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "estonian": "push",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "estonian": "seitse",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "estonian": "lõikes",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "estonian": "kolmas",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "estonian": "peab",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "estonian": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "estonian": "juuksed",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "estonian": "kirjeldama",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "estonian": "cook",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "estonian": "korrus",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "estonian": "kas",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "estonian": "tulemus",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "estonian": "põletada",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "estonian": "hill",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "estonian": "ohutu",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "estonian": "kass",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "estonian": "sajandil",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "estonian": "kaaluda",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "estonian": "tüüp",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "estonian": "seadus",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "estonian": "natuke",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "estonian": "rannikul",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "estonian": "koopia",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "estonian": "fraasi",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "estonian": "vaikne",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "estonian": "pikk",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "estonian": "liiv",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "estonian": "pinnase",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "estonian": "rull",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "estonian": "temperatuur",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "estonian": "sõrme",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "estonian": "tööstus",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "estonian": "väärtus",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "estonian": "võitlus",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "estonian": "vale",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "estonian": "võita",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "estonian": "erutada",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "estonian": "loomulik",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "estonian": "vaade",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "estonian": "mõttes",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "estonian": "kapitali",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "estonian": "mitte",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "estonian": "tool",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "estonian": "oht",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "estonian": "puu",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "estonian": "rikas",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "estonian": "paks",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "estonian": "sõdur",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "estonian": "protsessi",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "estonian": "tegutseda",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "estonian": "tava",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "estonian": "eraldi",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "estonian": "raske",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "estonian": "Arst",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "estonian": "palun",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "estonian": "kaitsta",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "estonian": "keskpäeval",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "estonian": "crop",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "estonian": "kaasaegne",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "estonian": "element",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "estonian": "löögi",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "estonian": "õpilane",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "estonian": "nurgas",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "estonian": "poole",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "estonian": "pakkumine",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "estonian": "kelle",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "estonian": "leida",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "estonian": "ring",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "estonian": "märgi",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "estonian": "putukate",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "estonian": "püütud",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "estonian": "perioodil",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "estonian": "näitama",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "estonian": "raadio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "estonian": "rääkis",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "estonian": "aatom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "estonian": "inimese",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "estonian": "ajalugu",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "estonian": "mõju",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "estonian": "elektriline",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "estonian": "oota",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "estonian": "luu",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "estonian": "raudtee",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "estonian": "kujutage ette",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "estonian": "anda",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "estonian": "nõus",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "estonian": "seega",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "estonian": "õrn",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "estonian": "naine",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "estonian": "kapten",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "estonian": "arvan",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "estonian": "vajalik",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "estonian": "terav",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "estonian": "tiib",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "estonian": "luua",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "estonian": "naaber",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "estonian": "pesu",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "estonian": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "estonian": "pigem",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "estonian": "Rahvas",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "estonian": "mais",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "estonian": "võrrelda",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "estonian": "luuletus",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "estonian": "string",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "estonian": "bell",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "estonian": "sõltuvad",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "estonian": "liha",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "estonian": "hõõruda",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "estonian": "toru",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "estonian": "kuulus",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "estonian": "dollari",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "estonian": "oja",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "estonian": "hirm",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "estonian": "vaatepilt",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "estonian": "õhuke",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "estonian": "kolmnurk",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "estonian": "planeet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "estonian": "kiirustama",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "estonian": "juht",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "estonian": "koloonia",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "estonian": "kell",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "estonian": "minu",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "estonian": "tie",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "estonian": "sisestage",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "estonian": "suur",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "estonian": "värske",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "estonian": "otsing",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "estonian": "Kirjuta",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "estonian": "kollane",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "estonian": "gun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "estonian": "lubada",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "estonian": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "estonian": "surnud",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "estonian": "koha",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "estonian": "kõrb",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "estonian": "ülikond",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "estonian": "praegune",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "estonian": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "estonian": "roos",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "estonian": "saabuma",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "estonian": "kapten",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "estonian": "track",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "estonian": "vanem",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "estonian": "shore",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "estonian": "jaotus",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "estonian": "leht",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "estonian": "Aine",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "estonian": "soodustama",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "estonian": "ühendada",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "estonian": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "estonian": "kulutada",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "estonian": "akord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "estonian": "rasva",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "estonian": "rõõmus",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "estonian": "originaal",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "estonian": "osa",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "estonian": "jaama",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "estonian": "isa",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "estonian": "leib",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "estonian": "tasuta",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "estonian": "korralik",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "estonian": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "estonian": "pakkumisi",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "estonian": "segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "estonian": "ori",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "estonian": "part",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "estonian": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "estonian": "turul",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "estonian": "aste",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "estonian": "asustada",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "estonian": "tibu",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "estonian": "kallis",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "estonian": "vaenlane",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "estonian": "vastus",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "estonian": "jook",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "estonian": "esineda",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "estonian": "toetus",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "estonian": "kõne",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "estonian": "laadi",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "estonian": "vahemik",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "estonian": "auru",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "estonian": "motion",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "estonian": "tee",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "estonian": "vedelik",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "estonian": "logi",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "estonian": "tähendas",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "estonian": "jagatis",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "estonian": "hambad",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "estonian": "kest",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "estonian": "kaela",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "estonian": "hapnik",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "estonian": "suhkur",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "estonian": "surm",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "estonian": "päris",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "estonian": "oskus",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "estonian": "naised",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "estonian": "hooaeg",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "estonian": "lahendus",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "estonian": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "estonian": "hõbe",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "estonian": "tänan",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "estonian": "filiaali",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "estonian": "Kohtumise",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "estonian": "järelliide",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "estonian": "eriti",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "estonian": "joonis",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "estonian": "karda",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "estonian": "suur",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "estonian": "õde",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "estonian": "teras",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "estonian": "arutama",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "estonian": "edasi",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "estonian": "sarnane",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "estonian": "suunama",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "estonian": "kogemus",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "estonian": "tulemus",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "estonian": "õun",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "estonian": "ostis",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "estonian": "viinud",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "estonian": "pigi",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "estonian": "mantel",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "estonian": "mass",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "estonian": "kaart",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "estonian": "bänd",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "estonian": "köis",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "estonian": "libisemine",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "estonian": "win",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "estonian": "unistada",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "estonian": "õhtu",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "estonian": "tingimus",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "estonian": "feed",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "estonian": "tööriist",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "estonian": "kokku",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "estonian": "põhi",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "estonian": "lõhn",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "estonian": "org",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "estonian": "ega",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "estonian": "topelt",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "estonian": "iste",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "estonian": "jätkama",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "estonian": "plokk",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "estonian": "skeem",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "estonian": "müts",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "estonian": "müüa",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "estonian": "edu",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "estonian": "Ettevõte",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "estonian": "lahutama",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "estonian": "sündmus",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "estonian": "eriti",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "estonian": "palju",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "estonian": "ujuda",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "estonian": "Mõiste",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "estonian": "vastand",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "estonian": "naine",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "estonian": "kinga",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "estonian": "õlg",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "estonian": "leviku",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "estonian": "korraldada",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "estonian": "laager",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "estonian": "leiutada",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "estonian": "puuvill",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "estonian": "Sündinud",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "estonian": "kindlaks",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "estonian": "liiter",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "estonian": "üheksa",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "estonian": "veoauto",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "estonian": "müra",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "estonian": "tase",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "estonian": "võimalus",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "estonian": "koguda",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "estonian": "pood",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "estonian": "venitada",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "estonian": "visata",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "estonian": "sära",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "estonian": "kinnisvara",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "estonian": "veerg",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "estonian": "molekuli",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "estonian": "vali",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "estonian": "vale",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "estonian": "hall",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "estonian": "korrake",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "estonian": "vaja",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "estonian": "lai",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "estonian": "valmistada",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "estonian": "soola",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "estonian": "nina",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "estonian": "mitmus",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "estonian": "viha",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "estonian": "nõue",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "estonian": "mandril",
+        "english": "continent"
+    }
+]

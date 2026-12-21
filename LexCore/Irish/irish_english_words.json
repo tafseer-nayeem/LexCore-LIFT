@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "irish": "mar",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "irish": "mé",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "irish": "a",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "irish": "go",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "irish": "sé",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "irish": "bhí",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "irish": "do",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "irish": "ar",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "irish": "Tá",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "irish": "le",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "irish": "siad",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "irish": "bheith",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "irish": "ag",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "irish": "amháin",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "irish": "tá",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "irish": "seo",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "irish": "ó",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "irish": "ag",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "irish": "te",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "irish": "focal",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "irish": "ach",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "irish": "cad",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "irish": "roinnt",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "irish": "tá",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "irish": "sé",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "irish": "tú",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "irish": "nó",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "irish": "bhí",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "irish": "an",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "irish": "ar",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "irish": "go",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "irish": "agus",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "irish": "a",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "irish": "i",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "irish": "againn",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "irish": "Is féidir",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "irish": "amach",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "irish": "eile",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "irish": "bhí",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "irish": "a",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "irish": "dhéanamh",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "irish": "n-",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "irish": "am",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "irish": "más rud é",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "irish": "beidh",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "irish": "conas",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "irish": "dúirt",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "irish": "ar",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "irish": "gach",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "irish": "insint",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "irish": "dhéanann",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "irish": "leagtha",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "irish": "trí",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "irish": "Ba mhaith",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "irish": "aer",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "irish": "go maith",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "irish": "freisin",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "irish": "imirt",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "irish": "beag",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "irish": "deireadh",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "irish": "chur",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "irish": "baile",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "irish": "léamh",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "irish": "lámh",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "irish": "calafoirt",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "irish": "mór",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "irish": "litriú",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "irish": "cuir",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "irish": "fiú",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "irish": "talamh",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "irish": "anseo",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "irish": "Ní mór",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "irish": "mór",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "irish": "ard",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "irish": "den sórt sin a",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "irish": "leanúint",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "irish": "gníomh",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "irish": "cén fáth",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "irish": "a iarraidh",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "irish": "fir",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "irish": "athraithe",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "irish": "chuaigh",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "irish": "solas",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "irish": "chineál",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "irish": "amach",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "irish": "Ní mór",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "irish": "teach",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "irish": "pictiúr",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "irish": "iarracht",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "irish": "dúinn",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "irish": "arís",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "irish": "ainmhithe",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "irish": "pointe",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "irish": "máthair",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "irish": "domhan",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "irish": "in aice le",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "irish": "a thógáil",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "irish": "féin",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "irish": "cré",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "irish": "athair",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "irish": "aon",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "irish": "nua",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "irish": "obair",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "irish": "chuid",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "irish": "ghlacadh",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "irish": "a fháil",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "irish": "áit",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "irish": "déanta",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "irish": "beo",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "irish": "i gcás ina",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "irish": "tar éis",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "irish": "ar ais",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "irish": "beag",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "irish": "ach",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "irish": "bhabhta",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "irish": "fear",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "irish": "bliain",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "irish": "tháinig",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "irish": "thaispeáint",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "irish": "gach",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "irish": "maith",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "irish": "dom",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "irish": "thabhairt",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "irish": "ár n-",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "irish": "faoi",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "irish": "ainm",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "irish": "an-",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "irish": "trí",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "irish": "ach",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "irish": "fhoirm",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "irish": "abairt",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "irish": "mór",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "irish": "I mo thuairimse,",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "irish": "rá",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "irish": "cabhrú",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "irish": "íseal",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "irish": "líne",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "irish": "difriúil",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "irish": "cas",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "irish": "faoi deara",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "irish": "i bhfad",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "irish": "ciallóidh",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "irish": "roimh",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "irish": "bogadh",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "irish": "ceart",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "irish": "buachaill",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "irish": "d’aois",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "irish": "freisin",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "irish": "céanna",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "irish": "sí",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "irish": "go léir",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "irish": "ann",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "irish": "nuair",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "irish": "suas",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "irish": "úsáid",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "irish": "do",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "irish": "bhealach",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "irish": "faoi",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "irish": "go leor",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "irish": "ansin",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "irish": "iad",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "irish": "scríobh",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "irish": "bheadh",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "irish": "cosúil le",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "irish": "mar sin",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "irish": "na",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "irish": "di",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "irish": "fada",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "irish": "dhéanamh",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "irish": "rud",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "irish": "féach",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "irish": "air",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "irish": "dhá",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "irish": "Tá",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "irish": "breathnú",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "irish": "níos mó",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "irish": "lá",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "irish": "D’fhéadfadh",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "irish": "dul",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "irish": "teacht",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "irish": "rinne",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "irish": "líon",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "irish": "fuaim",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "irish": "aon",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "irish": "an chuid is mó",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "irish": "daoine",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "irish": "mo",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "irish": "níos mó ná",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "irish": "Tá a fhios",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "irish": "uisce",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "irish": "ná",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "irish": "glao",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "irish": "ar dtús",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "irish": "a",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "irish": "féadfaidh",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "irish": "síos",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "irish": "taobh",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "irish": "curtha",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "irish": "anois",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "irish": "aimsiú",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "irish": "ceann",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "irish": "seasamh",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "irish": "féin",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "irish": "leathanach",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "irish": "Ba chóir",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "irish": "tír",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "irish": "fuair",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "irish": "freagra",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "irish": "scoil",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "irish": "fás",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "irish": "staidéar",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "irish": "fós",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "irish": "foghlaim",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "irish": "plandaí",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "irish": "chlúdach",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "irish": "bia",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "irish": "ghrian",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "irish": "ceithre",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "irish": "idir",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "irish": "stáit",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "irish": "choinneáil",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "irish": "súl",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "irish": "riamh",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "irish": "seo caite",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "irish": "a ligean",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "irish": "shíl",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "irish": "cathair",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "irish": "crann",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "irish": "tras",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "irish": "feirme",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "irish": "crua",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "irish": "tús",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "irish": "d’fhéadfadh",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "irish": "scéal",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "irish": "chonaic",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "irish": "i bhfad",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "irish": "farraige",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "irish": "a tharraingt",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "irish": "chlé",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "irish": "déanach",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "irish": "rith",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "irish": "nach",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "irish": "cé go",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "irish": "preas",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "irish": "gar",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "irish": "oíche",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "irish": "fíor",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "irish": "saol",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "irish": "beag",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "irish": "ó thuaidh",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "irish": "leabhar",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "irish": "iompar",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "irish": "ghlac",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "irish": "eolaíocht",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "irish": "ithe",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "irish": "seomra",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "irish": "cara",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "irish": "thosaigh",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "irish": "smaoineamh",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "irish": "iasc",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "irish": "sliabh",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "irish": "stad",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "irish": "uair amháin",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "irish": "bonn",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "irish": "chloisteáil",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "irish": "capall",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "irish": "gearrtha",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "irish": "cinnte",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "irish": "féachaint ar",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "irish": "dath",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "irish": "aghaidh",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "irish": "adhmad",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "irish": "príomh-",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "irish": "oscailte",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "irish": "Is cosúil go",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "irish": "le chéile",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "irish": "seo chugainn",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "irish": "bán",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "irish": "leanaí",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "irish": "tús a chur",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "irish": "fuair",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "irish": "siúl",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "irish": "Mar shampla",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "irish": "maolú ar",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "irish": "páipéar",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "irish": "grúpa",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "irish": "i gcónaí",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "irish": "ceol",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "irish": "sin",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "irish": "dá",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "irish": "marc",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "irish": "Is minic",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "irish": "litir",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "irish": "go dtí",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "irish": "míle",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "irish": "abhainn",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "irish": "carr",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "irish": "cosa",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "irish": "cúram",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "irish": "an dara",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "irish": "leor",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "irish": "plain",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "irish": "cailín",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "irish": "gnách",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "irish": "óg",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "irish": "réidh",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "irish": "thuas",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "irish": "riamh",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "irish": "dearg",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "irish": "liosta",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "irish": "cé go",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "irish": "bhraitheann",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "irish": "Plé",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "irish": "éan",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "irish": "go luath",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "irish": "comhlacht",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "irish": "madra",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "irish": "teaghlach",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "irish": "díreach",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "irish": "údar",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "irish": "saoire",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "irish": "song",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "irish": "a thomhas",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "irish": "doras",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "irish": "táirge",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "irish": "dubh",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "irish": "gearr",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "irish": "Uimhreán",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "irish": "rang",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "irish": "gaoithe",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "irish": "ceist",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "irish": "tharlóidh",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "irish": "críochnaithe",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "irish": "long",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "irish": "limistéar",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "irish": "leath",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "irish": "carraig",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "irish": "ordú",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "irish": "dóiteáin",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "irish": "ó dheas",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "irish": "fhadhb",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "irish": "píosa",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "irish": "inis",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "irish": "Bhí a fhios",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "irish": "pas a fháil",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "irish": "ós rud é",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "irish": "barr",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "irish": "fad",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "irish": "rí",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "irish": "ainm",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "irish": "orlach",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "irish": "iolrú",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "irish": "aon rud",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "irish": "cúrsa",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "irish": "fanacht",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "irish": "roth",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "irish": "lán",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "irish": "bhfeidhm",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "irish": "gorm",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "irish": "réad",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "irish": "cinneadh a dhéanamh",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "irish": "dromchla",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "irish": "domhain",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "irish": "gealach",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "irish": "oileán",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "irish": "cos",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "irish": "córas",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "irish": "gnóthach",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "irish": "tástáil",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "irish": "taifead",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "irish": "bád",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "irish": "coitianta",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "irish": "óir",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "irish": "féidir",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "irish": "eitleán",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "irish": "ionad",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "irish": "tirim",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "irish": "Wonder",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "irish": "gáire",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "irish": "míle",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "irish": "ó shin",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "irish": "Rith",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "irish": "seiceáil",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "irish": "cluiche",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "irish": "cruth",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "irish": "ionann",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "irish": "te",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "irish": "chailleann",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "irish": "thug",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "irish": "teas",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "irish": "sneachta",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "irish": "bonn",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "irish": "thabhairt",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "irish": "yes",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "irish": "i bhfad i gcéin",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "irish": "líonadh",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "irish": "soir",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "irish": "péint",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "irish": "teanga",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "irish": "i measc",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "irish": "aonad",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "irish": "cumhacht",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "irish": "baile",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "irish": "fíneáil",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "irish": "áirithe",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "irish": "eitilt",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "irish": "titim",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "irish": "luaidhe",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "irish": "caoin",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "irish": "dorcha",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "irish": "meaisín",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "irish": "nóta",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "irish": "fan",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "irish": "plean",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "irish": "figiúr",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "irish": "réalta",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "irish": "bosca",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "irish": "ainmfhocail",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "irish": "réimse",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "irish": "chuid eile",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "irish": "ceart",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "irish": "ann",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "irish": "punt",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "irish": "rinneadh",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "irish": "áilleacht",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "irish": "tiomáint",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "irish": "sheas",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "irish": "go bhfuil",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "irish": "tosaigh",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "irish": "mhúineadh",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "irish": "seachtain",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "irish": "deiridh",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "irish": "thug",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "irish": "glas",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "irish": "curfá",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "irish": "tapaidh",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "irish": "fhorbairt",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "irish": "farraige",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "irish": "te",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "irish": "saor in aisce",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "irish": "nóiméad",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "irish": "láidir",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "irish": "speisialta",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "irish": "aigne",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "irish": "taobh thiar",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "irish": "soiléir",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "irish": "eireaball",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "irish": "ar aird",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "irish": "Go deimhin",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "irish": "spás",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "irish": "éisteacht",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "irish": "fearr",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "irish": "uair an chloig",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "irish": "níos fearr",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "irish": "fíor",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "irish": "le linn",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "irish": "céad",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "irish": "cúig",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "irish": "cuimhnigh",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "irish": "céim",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "irish": "go luath",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "irish": "shealbhú",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "irish": "siar",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "irish": "talamh",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "irish": "ús",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "irish": "a bhaint amach",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "irish": "tapa",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "irish": "briathar",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "irish": "chanadh",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "irish": "éisteacht",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "irish": "sé",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "irish": "tábla",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "irish": "taisteal",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "irish": "níos lú",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "irish": "maidin",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "irish": "deich",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "irish": "simplí",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "irish": "roinnt",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "irish": "guta",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "irish": "i dtreo",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "irish": "cogadh",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "irish": "leagan",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "irish": "i gcoinne",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "irish": "patrún",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "irish": "mall",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "irish": "ionad",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "irish": "grá",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "irish": "duine",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "irish": "airgead",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "irish": "freastal",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "irish": "le feiceáil",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "irish": "bóthar",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "irish": "léarscáil",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "irish": "báisteach",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "irish": "riail",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "irish": "rialaíonn",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "irish": "tarraingt",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "irish": "fuar",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "irish": "Fógra",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "irish": "guth",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "irish": "fuinnimh",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "irish": "fiach",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "irish": "is dócha",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "irish": "leaba",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "irish": "deartháir",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "irish": "ubh",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "irish": "marcaíochta",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "irish": "cill",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "irish": "Creidim",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "irish": "b’fhéidir",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "irish": "Pioc",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "irish": "tobann",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "irish": "comhaireamh",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "irish": "cearnach",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "irish": "chúis",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "irish": "fad",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "irish": "ionadaíocht a dhéanamh",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "irish": "ealaín",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "irish": "ábhar",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "irish": "réigiún",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "irish": "méid",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "irish": "athrú",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "irish": "réiteach",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "irish": "labhairt",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "irish": "meáchan",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "irish": "ginearálta",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "irish": "oighear",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "irish": "ábhar",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "irish": "ciorcal",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "irish": "péire",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "irish": "I measc na",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "irish": "deighilt",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "irish": "siolla",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "irish": "bhraith",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "irish": "mhór",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "irish": "liathróid",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "irish": "fós",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "irish": "tonn",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "irish": "titim",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "irish": "croí",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "irish": "rn",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "irish": "i láthair",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "irish": "trom",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "irish": "rince",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "irish": "inneall",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "irish": "seasamh",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "irish": "lámh",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "irish": "ar fud an",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "irish": "seol",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "irish": "ábhar",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "irish": "chodán",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "irish": "foraoise",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "irish": "suí",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "irish": "cine",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "irish": "fuinneog",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "irish": "siopa",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "irish": "samhradh",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "irish": "traein",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "irish": "codlata",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "irish": "chruthú",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "irish": "aonaracha",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "irish": "cos",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "irish": "a fheidhmiú",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "irish": "balla",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "irish": "ghabháil",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "irish": "mount",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "irish": "Is mian",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "irish": "spéir",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "irish": "bord",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "irish": "áthas",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "irish": "gheimhridh",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "irish": "shuigh",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "irish": "scríofa",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "irish": "fiáin",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "irish": "ionstraim",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "irish": "choimeád",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "irish": "gloine",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "irish": "féar",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "irish": "bó",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "irish": "post",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "irish": "imeall",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "irish": "comhartha",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "irish": "cuairt a thabhairt ar",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "irish": "am atá thart",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "irish": "bog",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "irish": "spraoi",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "irish": "geal",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "irish": "gáis",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "irish": "aimsir",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "irish": "mí",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "irish": "milliún",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "irish": "iompróidh",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "irish": "chríochnú",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "irish": "sásta",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "irish": "Tá súil",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "irish": "bláth",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "irish": "clothe",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "irish": "aisteach",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "irish": "imithe",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "irish": "trádáil",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "irish": "séis",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "irish": "turas",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "irish": "oifig",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "irish": "fháil",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "irish": "as a chéile",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "irish": "béal",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "irish": "cruinn",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "irish": "siombail",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "irish": "bás",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "irish": "ar a laghad",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "irish": "dtrioblóid",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "irish": "shout",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "irish": "ach amháin",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "irish": "Scríobh",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "irish": "síol",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "irish": "ton",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "irish": "páirt a",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "irish": "fios",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "irish": "glan",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "irish": "sos",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "irish": "bhean",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "irish": "clós",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "irish": "ardú",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "irish": "dona",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "irish": "buille",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "irish": "ola",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "irish": "fuil",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "irish": "teagmháil",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "irish": "D’fhás",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "irish": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "irish": "meascán",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "irish": "fhoireann",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "irish": "sreang",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "irish": "costas",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "irish": "caillte",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "irish": "donn",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "irish": "chaitheamh",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "irish": "gairdín",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "irish": "comhionann",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "irish": "sheoladh",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "irish": "roghnaigh",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "irish": "thit",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "irish": "oiriúnach",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "irish": "sreabhadh",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "irish": "cóir",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "irish": "banc",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "irish": "bhailiú",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "irish": "shábháil",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "irish": "rialú",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "irish": "dheachúlach",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "irish": "cluas",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "irish": "eile",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "irish": "go leor",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "irish": "bhris",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "irish": "cás",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "irish": "lár",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "irish": "mharú",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "irish": "mac",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "irish": "loch",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "irish": "nóiméad",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "irish": "scála",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "irish": "glórach",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "irish": "earrach",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "irish": "breathnú ar",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "irish": "leanbh",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "irish": "díreach",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "irish": "consan",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "irish": "náisiún",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "irish": "foclóir",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "irish": "bainne",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "irish": "luas",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "irish": "modh",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "irish": "orgán",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "irish": "íoc",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "irish": "aois",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "irish": "alt",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "irish": "gúna",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "irish": "scamall",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "irish": "iontas",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "irish": "ciúin",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "irish": "cloch",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "irish": "beag bídeach",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "irish": "tóg",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "irish": "fionnuar",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "irish": "dearadh",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "irish": "droch-",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "irish": "leor",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "irish": "turgnamh",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "irish": "bun",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "irish": "eochair",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "irish": "iarann",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "irish": "singil",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "irish": "bata",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "irish": "árasán",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "irish": "fiche",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "irish": "craiceann",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "irish": "aoibh gháire",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "irish": "crease",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "irish": "poll",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "irish": "léim",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "irish": "leanbh",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "irish": "ocht",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "irish": "sráidbhaile",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "irish": "le chéile",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "irish": "fréimhe",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "irish": "cheannach",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "irish": "ardú",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "irish": "réiteach",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "irish": "miotail",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "irish": "cé acu",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "irish": "bhrú",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "irish": "seacht",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "irish": "mír",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "irish": "tríú",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "irish": "déanfaidh",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "irish": "seilbh",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "irish": "gruaig",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "irish": "cur síos a dhéanamh",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "irish": "cócaireacht",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "irish": "urlár",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "irish": "ceachtar",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "irish": "toradh",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "irish": "sruthán",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "irish": "cnoc",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "irish": "sábháilte",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "irish": "cat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "irish": "haois",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "irish": "a mheas",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "irish": "cineál",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "irish": "dlí",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "irish": "giotán",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "irish": "chósta",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "irish": "cóip",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "irish": "frása",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "irish": "adh",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "irish": "ard",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "irish": "gaineamh",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "irish": "ithir",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "irish": "rolla",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "irish": "teocht",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "irish": "mhéar",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "irish": "tionscal",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "irish": "luach",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "irish": "troid i",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "irish": "bréag",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "irish": "buille",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "irish": "spreagfaidh",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "irish": "nádúrtha",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "irish": "dearcadh",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "irish": "ciall",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "irish": "caipitil",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "irish": "Ní bheidh",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "irish": "cathaoir",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "irish": "contúirt",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "irish": "torthaí",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "irish": "saibhir",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "irish": "tiubh",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "irish": "saighdiúir",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "irish": "próiseas",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "irish": "oibriú",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "irish": "cleachtas",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "irish": "ar leithligh",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "irish": "deacair",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "irish": "dochtúir",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "irish": "le do thoil",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "irish": "chosaint",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "irish": "meán lae",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "irish": "barr",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "irish": "nua-aimseartha",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "irish": "eilimint",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "irish": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "irish": "mac léinn",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "irish": "cúinne",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "irish": "páirtí",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "irish": "soláthar",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "irish": "a bhfuil a",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "irish": "aimsiú",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "irish": "fáinne",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "irish": "charachtar",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "irish": "feithidí",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "irish": "ghabh",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "irish": "tréimhse",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "irish": "Léiríonn",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "irish": "raidió",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "irish": "labhair",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "irish": "adamh",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "irish": "daonna",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "irish": "stair",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "irish": "éifeacht",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "irish": "leictreacha",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "irish": "ag súil leis",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "irish": "cnámh",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "irish": "iarnróid",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "irish": "shamhlú",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "irish": "a chur ar fáil",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "irish": "aontaíonn",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "irish": "dá bhrí sin",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "irish": "mhín",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "irish": "bean",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "irish": "captaen",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "irish": "buille faoi thuairim",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "irish": "gá",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "irish": "géar",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "irish": "sciathán",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "irish": "chruthú",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "irish": "comharsa",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "irish": "nigh",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "irish": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "irish": "in áit",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "irish": "slua",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "irish": "arbhar",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "irish": "a chur i gcomparáid",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "irish": "dán",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "irish": "teaghrán",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "irish": "clog",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "irish": "ag brath",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "irish": "feoil",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "irish": "rub",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "irish": "feadán",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "irish": "cáiliúil",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "irish": "cheadú",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "irish": "sruth",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "irish": "eagla",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "irish": "radharc",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "irish": "tanaí",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "irish": "triantáin",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "irish": "pláinéad",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "irish": "Hurry",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "irish": "príomhfheidhmeannach",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "irish": "coilíneacht",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "irish": "clog",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "irish": "mianach",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "irish": "comhionannas vótaí",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "irish": "isteach",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "irish": "mór-",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "irish": "úr",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "irish": "cuardach",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "irish": "sheoladh",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "irish": "buí",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "irish": "gunna",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "irish": "ar chumas",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "irish": "cló",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "irish": "marbh",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "irish": "láthair",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "irish": "fásach",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "irish": "oireann",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "irish": "atá ann faoi láthair",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "irish": "ardaitheoir",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "irish": "ardaigh",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "irish": "teacht",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "irish": "máistir",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "irish": "rian",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "irish": "tuismitheoir",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "irish": "gcósta",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "irish": "roinn",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "irish": "bileog",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "irish": "substaint",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "irish": "bhfabhar",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "irish": "ceangal",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "irish": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "irish": "chaitheamh",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "irish": "corda",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "irish": "saill",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "irish": "sásta",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "irish": "bunaidh",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "irish": "scair",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "irish": "stáisiún",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "irish": "daidí",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "irish": "arán",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "irish": "muirear",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "irish": "ceart",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "irish": "barra",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "irish": "tairiscint",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "irish": "deighleog",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "irish": "daor",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "irish": "lacha",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "irish": "toirt",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "irish": "margadh",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "irish": "céim",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "irish": "populate",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "irish": "chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "irish": "daor",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "irish": "namhaid",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "irish": "freagra",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "irish": "deoch",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "irish": "tharlaíonn",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "irish": "tacaíocht",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "irish": "urlabhra",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "irish": "nádúr",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "irish": "raon",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "irish": "gaile",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "irish": "tairiscint",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "irish": "cosán",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "irish": "leacht",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "irish": "logáil isteach",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "irish": "i gceist",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "irish": "chomhrann",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "irish": "fiacla",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "irish": "bhlaosc",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "irish": "muineál",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "irish": "ocsaigin",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "irish": "siúcra",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "irish": "bás",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "irish": "deas",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "irish": "scil",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "irish": "mná",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "irish": "séasúr",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "irish": "réiteach",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "irish": "maighnéad",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "irish": "airgid",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "irish": "go raibh maith",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "irish": "brainse",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "irish": "cluiche",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "irish": "iarmhír",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "irish": "go háirithe",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "irish": "fige",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "irish": "eagla",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "irish": "ollmhór",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "irish": "deirfiúr",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "irish": "cruach",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "irish": "plé a dhéanamh ar",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "irish": "ar aghaidh",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "irish": "den chineál céanna",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "irish": "treoir",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "irish": "taithí",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "irish": "scór",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "irish": "úll",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "irish": "cheannaigh",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "irish": "faoi stiúir",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "irish": "tuinairde",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "irish": "cóta",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "irish": "mais",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "irish": "cárta",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "irish": "banna",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "irish": "téad",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "irish": "duillín",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "irish": "bhuachan",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "irish": "aisling",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "irish": "tráthnóna",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "irish": "coinníoll",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "irish": "beatha",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "irish": "uirlis",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "irish": "iomlán",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "irish": "bunúsach",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "irish": "boladh",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "irish": "gleann",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "irish": "ná",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "irish": "dúbailte",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "irish": "suíochán",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "irish": "leanúint ar aghaidh",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "irish": "bloc",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "irish": "chairt",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "irish": "hata",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "irish": "dhíol",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "irish": "rath",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "irish": "cuideachta",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "irish": "dealaigh",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "irish": "imeacht",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "irish": "ar leith",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "irish": "déileáil",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "irish": "snámh",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "irish": "téarma",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "irish": "os coinne",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "irish": "bean chéile",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "irish": "bróg",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "irish": "ghualainn",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "irish": "leathadh",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "irish": "socrú a",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "irish": "campa",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "irish": "chumadh",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "irish": "cadás",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "irish": "Rugadh",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "irish": "chinneadh",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "irish": "leanna",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "irish": "naoi",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "irish": "trucail",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "irish": "torann",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "irish": "leibhéal",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "irish": "seans",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "irish": "bhailiú",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "irish": "siopa",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "irish": "stráice",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "irish": "caith",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "irish": "Shine",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "irish": "maoin",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "irish": "colún",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "irish": "móilín",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "irish": "roghnaigh",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "irish": "mícheart",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "irish": "liath",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "irish": "athuair",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "irish": "a cheangal ar",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "irish": "leathan",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "irish": "ullmhú",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "irish": "salann",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "irish": "srón",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "irish": "iolra",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "irish": "fearg",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "irish": "éileamh",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "irish": "mór-roinn",
+        "english": "continent"
+    }
+]

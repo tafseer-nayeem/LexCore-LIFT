@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "tatar": "кебек",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "tatar": "Мин",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "tatar": "аның",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "tatar": "Бу",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "tatar": "Ул",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "tatar": "булган",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "tatar": "өчен",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "tatar": "өстендә",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "tatar": "бар",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "tatar": "белән",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "tatar": "Алар",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "tatar": "бул",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "tatar": "чыгыш",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "tatar": "бер",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "tatar": "бар",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "tatar": "бу",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "tatar": "дан",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "tatar": "тарафыннан",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "tatar": "кайнар",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "tatar": "сүз",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "tatar": "ләкин",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "tatar": "Нәрсә",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "tatar": "кайберләре",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "tatar": "була",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "tatar": "it",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "tatar": "син",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "tatar": "яки",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "tatar": "булган",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "tatar": "бу",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "tatar": "һәм",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "tatar": "to",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "tatar": "һәм",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "tatar": "а",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "tatar": ".әр сүзнең",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "tatar": "без",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "tatar": "булдыра ала",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "tatar": "чыга",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "tatar": "бүтән",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "tatar": "булган",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "tatar": "Кайсы",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "tatar": "эшлә",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "tatar": "Аларның",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "tatar": "вакыт",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "tatar": "if",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "tatar": "булачак",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "tatar": "Ничек",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "tatar": "– диде",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "tatar": "ан",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "tatar": "һәрберсе",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "tatar": "әйт",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "tatar": "эшли",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "tatar": "көйләү",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "tatar": "өч",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "tatar": "кирәк",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "tatar": "һава",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "tatar": "әйбәт",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "tatar": "шулай ук",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "tatar": "уйнау",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "tatar": "кечкенә",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "tatar": "ахыр",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "tatar": "куегыз",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "tatar": "өй",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "tatar": "укыгыз",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "tatar": "кул",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "tatar": "порт",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "tatar": "зур",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "tatar": "имла",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "tatar": "өстәргә",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "tatar": "хәтта",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "tatar": "җир",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "tatar": "Монда",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "tatar": "булырга тиеш",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "tatar": "зур",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "tatar": "биек",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "tatar": "Мондый",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "tatar": "иярегез",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "tatar": "акт",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "tatar": "нигә",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "tatar": "сора",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "tatar": "ирләр",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "tatar": "үзгәртү",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "tatar": "китте",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "tatar": "яктылык",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "tatar": "игелекле",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "tatar": "сүндерелгән",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "tatar": "кирәк",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "tatar": "йорт",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "tatar": "рәсем",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "tatar": "тырышып кара",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "tatar": "без",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "tatar": "тагын",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "tatar": "хайван",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "tatar": "пункт",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "tatar": "әни",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "tatar": "дөнья",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "tatar": "янында",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "tatar": "төзү",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "tatar": "үзең",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "tatar": "җир",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "tatar": "әтисе",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "tatar": "теләсә нинди",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "tatar": "яңа",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "tatar": "эш",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "tatar": "өлеше",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "tatar": "алыгыз",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "tatar": "алу",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "tatar": "урын",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "tatar": "ясалган",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "tatar": "яшә",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "tatar": "кайда",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "tatar": "аннан соң",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "tatar": "кире",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "tatar": "аз",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "tatar": "гына",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "tatar": "түгәрәк",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "tatar": "кеше",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "tatar": "ел",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "tatar": "килде",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "tatar": "шоу",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "tatar": "һәрбер",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "tatar": "яхшы",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "tatar": "мин",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "tatar": "бир",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "tatar": "безнең",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "tatar": "астында",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "tatar": "исем",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "tatar": "бик",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "tatar": "аша",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "tatar": "гадел",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "tatar": "форма",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "tatar": "җөмлә",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "tatar": "бик яхшы",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "tatar": "уйла",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "tatar": "әйтегез",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "tatar": "Ярдәм итегез",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "tatar": "түбән",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "tatar": "сызык",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "tatar": "төрле",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "tatar": "борылу",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "tatar": "сәбәп",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "tatar": "күп",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "tatar": "уртача",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "tatar": "элек",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "tatar": "хәрәкәт",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "tatar": "уң",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "tatar": "малай",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "tatar": "карт",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "tatar": "шулай ук",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "tatar": "шул ук",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "tatar": "ул",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "tatar": "Барысы да",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "tatar": "Тегендә",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "tatar": "кайчан",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "tatar": "өскә",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "tatar": "куллану",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "tatar": "сезнең",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "tatar": "юл",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "tatar": "турында",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "tatar": "күп",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "tatar": "аннары",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "tatar": "Алар",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "tatar": "яз",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "tatar": ".әр сүзнең",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "tatar": "кебек",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "tatar": "шулай",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "tatar": "Болар",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "tatar": "herәр сүзнең",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "tatar": "озын",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "tatar": "ясарга",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "tatar": "нәрсә",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "tatar": "кара",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "tatar": "аны",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "tatar": "ике",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "tatar": "бар",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "tatar": "кара",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "tatar": "Күбрәк",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "tatar": "көн",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "tatar": "булдыра алыр иде",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "tatar": "бар",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "tatar": "кил",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "tatar": "эшләде",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "tatar": "саны",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "tatar": "тавыш",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "tatar": "юк",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "tatar": "күпчелек",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "tatar": "кешеләр",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "tatar": "минем",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "tatar": "бетте",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "tatar": "бел",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "tatar": "су",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "tatar": "караганда",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "tatar": "шалтырату",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "tatar": "башта",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "tatar": "кем",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "tatar": "булырга мөмкин",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "tatar": "аста",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "tatar": "ягы",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "tatar": "булды",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "tatar": "хәзер",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "tatar": "табу",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "tatar": "баш",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "tatar": "тор",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "tatar": "үз",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "tatar": "бит",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "tatar": "тиеш",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "tatar": "ил",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "tatar": "табылды",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "tatar": "җавап",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "tatar": "мәктәп",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "tatar": "үсә",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "tatar": "өйрәнү",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "tatar": "һаман",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "tatar": "өйрәнү",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "tatar": "үсемлек",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "tatar": "каплау",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "tatar": "ризык",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "tatar": "кояш",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "tatar": "дүрт",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "tatar": "арасында",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "tatar": "дәүләт",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "tatar": "саклагыз",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "tatar": "күз",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "tatar": "беркайчан да",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "tatar": "соңгы",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "tatar": "рөхсәт ит",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "tatar": "– дип уйлады",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "tatar": "шәһәр",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "tatar": "агач",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "tatar": "кросс",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "tatar": "фермасы",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "tatar": "авыр",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "tatar": "башлау",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "tatar": "булырга мөмкин",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "tatar": "хикәя",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "tatar": "кара",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "tatar": "ерак",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "tatar": "диңгез",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "tatar": "рәсем",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "tatar": "сулда",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "tatar": "соң",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "tatar": "йөгер",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "tatar": "эшләмә",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "tatar": "шул вакытта",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "tatar": "басыгыз",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "tatar": "ябык",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "tatar": "төн",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "tatar": "реаль",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "tatar": "тормыш",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "tatar": "бик аз",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "tatar": "төньяк",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "tatar": "китап",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "tatar": "алып бару",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "tatar": "алды",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "tatar": "фән",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "tatar": "ашау",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "tatar": "бүлмә",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "tatar": "дус",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "tatar": "башланды",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "tatar": "идея",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "tatar": "балык",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "tatar": "тау",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "tatar": "Тукта",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "tatar": "бер тапкыр",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "tatar": "нигез",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "tatar": "ишет",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "tatar": "ат",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "tatar": "кисү",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "tatar": "sureичшиксез",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "tatar": "карау",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "tatar": "төс",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "tatar": "йөз",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "tatar": "агач",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "tatar": "төп",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "tatar": "ачык",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "tatar": "кебек",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "tatar": "бергә",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "tatar": "Алга",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "tatar": "белый",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "tatar": "балалар",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "tatar": "башларга",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "tatar": "алдым",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "tatar": "йөрергә",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "tatar": "мисал",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "tatar": "җиңеллек",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "tatar": "кәгазь",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "tatar": "төркем",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "tatar": "гел",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "tatar": "музыка",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "tatar": "Алар",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "tatar": "икесе дә",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "tatar": "билгесе",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "tatar": "еш",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "tatar": "хат",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "tatar": "кадәр",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "tatar": "миль",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "tatar": "елга",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "tatar": "машина",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "tatar": "аяк",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "tatar": "кайгырту",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "tatar": "икенче",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "tatar": "җитте",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "tatar": "гади",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "tatar": "кыз",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "tatar": "гадәти",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "tatar": "яшь",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "tatar": "әзер",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "tatar": "өстә",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "tatar": "гел",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "tatar": "кызыл",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "tatar": "исемлеге",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "tatar": "булса да",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "tatar": "тою",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "tatar": "сөйләшү",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "tatar": "кош",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "tatar": "тиздән",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "tatar": "тән",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "tatar": "эт",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "tatar": "гаилә",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "tatar": "туры",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "tatar": "поза",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "tatar": "китү",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "tatar": "җыр",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "tatar": "үлчәү",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "tatar": "ишек",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "tatar": "продукт",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "tatar": "кара",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "tatar": "кыска",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "tatar": "сан",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "tatar": "класс",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "tatar": "җил",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "tatar": "сорау",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "tatar": "була",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "tatar": "тулы",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "tatar": "кораб",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "tatar": "мәйданы",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "tatar": "ярты",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "tatar": "кыя",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "tatar": "заказ",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "tatar": "ут",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "tatar": "көньяк",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "tatar": "проблема",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "tatar": "кисәк",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "tatar": "– диде",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "tatar": "белә иде",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "tatar": "узу",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "tatar": "шуннан",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "tatar": "өстә",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "tatar": "тулы",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "tatar": "патша",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "tatar": "урам",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "tatar": "дюйм",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "tatar": "тапкырлау",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "tatar": "бернәрсә дә",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "tatar": "курс",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "tatar": "калыгыз",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "tatar": "тәгәрмәч",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "tatar": "тулы",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "tatar": "көч",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "tatar": "зәңгәр",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "tatar": "объект",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "tatar": "карар",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "tatar": "өслеге",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "tatar": "тирән",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "tatar": "ай",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "tatar": "утрау",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "tatar": "аяк",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "tatar": "системасы",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "tatar": "мәшгуль",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "tatar": "тест",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "tatar": "язма",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "tatar": "көймә",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "tatar": "уртак",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "tatar": "алтын",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "tatar": "мөмкин",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "tatar": "самолет",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "tatar": "урынына",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "tatar": "коры",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "tatar": "гаҗәпләнү",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "tatar": "көлү",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "tatar": "мең",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "tatar": "элек",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "tatar": "йөгерде",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "tatar": "тикшерегез",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "tatar": "уен",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "tatar": "формасы",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "tatar": "тигезләү",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "tatar": "кайнар",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "tatar": "сагыну",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "tatar": "алып килделәр",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "tatar": "җылылык",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "tatar": "кар",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "tatar": "шина",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "tatar": "алып кил",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "tatar": "әйе",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "tatar": "ерак",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "tatar": "тутыру",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "tatar": "көнчыгыш",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "tatar": "буяу",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "tatar": "тел",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "tatar": "арасында",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "tatar": "берәмлек",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "tatar": "көче",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "tatar": "шәһәр",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "tatar": "әйбәт",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "tatar": "билгеле",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "tatar": "оча",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "tatar": "егылу",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "tatar": "кургаш",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "tatar": "ела",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "tatar": "караңгы",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "tatar": "машина",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "tatar": "Тамга",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "tatar": "көт",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "tatar": "план",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "tatar": "фигурасы",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "tatar": "йолдыз",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "tatar": "тартма",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "tatar": "исем",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "tatar": "кыр",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "tatar": "ял",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "tatar": "дөрес",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "tatar": "сәләтле",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "tatar": "фунт",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "tatar": "эшләнде",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "tatar": "матурлык",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "tatar": "диск",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "tatar": "торды",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "tatar": "эчендә",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "tatar": "фронт",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "tatar": "өйрәт",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "tatar": "атна",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "tatar": "финал",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "tatar": "бирде",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "tatar": "яшел",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "tatar": "о",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "tatar": "тиз",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "tatar": "үсеш",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "tatar": "океан",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "tatar": "җылы",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "tatar": "бушлай",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "tatar": "минут",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "tatar": "көчле",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "tatar": "махсус",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "tatar": "акыл",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "tatar": "артта",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "tatar": "чиста",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "tatar": "койрыгы",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "tatar": "җитештермә",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "tatar": "факт",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "tatar": "киңлек",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "tatar": "ишеттеләр",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "tatar": "иң яхшы",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "tatar": "сәгать",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "tatar": "яхшырак",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "tatar": "ЧЫН",
+        "english": "TRUE"
+    },
+    {
+        "number": 456,
+        "tatar": "вакытында",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "tatar": "йөз",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "tatar": "биш",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "tatar": "исегездә тотыгыз",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "tatar": "адым",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "tatar": "иртә",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "tatar": "тоту",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "tatar": "көнбатыш",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "tatar": "җир",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "tatar": "кызыксыну",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "tatar": "барып җитү",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "tatar": "тиз",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "tatar": "фигыль",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "tatar": "җырла",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "tatar": "тыңла",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "tatar": "алты",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "tatar": "өстәл",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "tatar": "сәяхәт",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "tatar": "Кимрәк",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "tatar": "иртә",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "tatar": "ун",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "tatar": "гади",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "tatar": "берничә",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "tatar": "аваз",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "tatar": "ягына",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "tatar": "сугыш",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "tatar": "ята",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "tatar": "каршы",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "tatar": "үрнәк",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "tatar": "әкрен",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "tatar": "үзәк",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "tatar": "мәхәббәт",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "tatar": "кеше",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "tatar": "акча",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "tatar": "хезмәт ит",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "tatar": "пәйда була",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "tatar": "юл",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "tatar": "карта",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "tatar": "яңгыр",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "tatar": "кагыйдә",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "tatar": "идарә итү",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "tatar": "киеренкелек",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "tatar": "салкын",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "tatar": "белдерү",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "tatar": "тавыш",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "tatar": "энергия",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "tatar": "ау",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "tatar": "ихтимал",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "tatar": "карават",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "tatar": "абый",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "tatar": "йомырка",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "tatar": "йөртү",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "tatar": "күзәнәк",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "tatar": "ышан",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "tatar": "бәлки",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "tatar": "сайлау",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "tatar": "кинәт",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "tatar": "санагыз",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "tatar": "квадрат",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "tatar": "сәбәп",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "tatar": "озынлык",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "tatar": "вәкиллеге",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "tatar": "сәнгать",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "tatar": "тема",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "tatar": "Төбәк",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "tatar": "зурлыгы",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "tatar": "төрле",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "tatar": "урнаштыру",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "tatar": "сөйләш",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "tatar": "авырлык",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "tatar": "гомуми",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "tatar": "боз",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "tatar": "материя",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "tatar": "түгәрәк",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "tatar": "пар",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "tatar": "кертегез",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "tatar": "бүлү",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "tatar": "буын",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "tatar": "сизелде",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "tatar": "олы",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "tatar": "туп",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "tatar": "әле",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "tatar": "дулкын",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "tatar": "төшү",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "tatar": "йөрәк",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "tatar": "мин",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "tatar": "хәзерге",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "tatar": "авыр",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "tatar": "бию",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "tatar": "двигатель",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "tatar": "позиция",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "tatar": "кул",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "tatar": "киң",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "tatar": "җилкән",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "tatar": "материал",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "tatar": "фракция",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "tatar": "урман",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "tatar": "утыр",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "tatar": "узыш",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "tatar": "тәрәзә",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "tatar": "кибет",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "tatar": "җәй",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "tatar": "поезд",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "tatar": "йокы",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "tatar": "исбатлау",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "tatar": "ялгыз",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "tatar": "аягы",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "tatar": "күнегүләр",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "tatar": "дивар",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "tatar": "тоту",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "tatar": "монтаж",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "tatar": "теләк",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "tatar": "күк",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "tatar": "такта",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "tatar": "шатлык",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "tatar": "кыш",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "tatar": "утырды",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "tatar": "язылган",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "tatar": "кыргый",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "tatar": "корал",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "tatar": "сакланган",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "tatar": "пыяла",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "tatar": "үлән",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "tatar": "сыер",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "tatar": "эш",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "tatar": "кыр",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "tatar": "билге",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "tatar": "килү",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "tatar": "үткән",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "tatar": "йомшак",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "tatar": "күңелле",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "tatar": "якты",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "tatar": "газ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "tatar": "һава торышы",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "tatar": "ай",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "tatar": "миллион",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "tatar": "аю",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "tatar": "тәмамлау",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "tatar": "бәхетле",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "tatar": "өмет",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "tatar": "чәчәк",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "tatar": "киен",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "tatar": "сәер",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "tatar": "китте",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "tatar": "сәүдә",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "tatar": "көй",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "tatar": "сәяхәт",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "tatar": "офис",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "tatar": "алу",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "tatar": "рәт",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "tatar": "авыз",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "tatar": "төгәл",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "tatar": "символы",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "tatar": "үлә",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "tatar": "ким дигәндә",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "tatar": "проблема",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "tatar": "кычкыр",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "tatar": "башка",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "tatar": "язган",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "tatar": "орлык",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "tatar": "тон",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "tatar": "кушыл",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "tatar": "тәкъдим итегез",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "tatar": "чиста",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "tatar": "тәнәфес",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "tatar": "ханым",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "tatar": "ишегалды",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "tatar": "күтәрелү",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "tatar": "начар",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "tatar": "сугу",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "tatar": "нефть",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "tatar": "кан",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "tatar": "кагылу",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "tatar": "үсә",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "tatar": "цент",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "tatar": "катнаш",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "tatar": "команда",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "tatar": "чыбык",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "tatar": "бәясе",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "tatar": "югалды",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "tatar": "коңгырт",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "tatar": "кием",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "tatar": "бакча",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "tatar": "тигез",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "tatar": "җибәрелгән",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "tatar": "сайлау",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "tatar": "егылды",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "tatar": "туры килә",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "tatar": "агым",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "tatar": "ярминкә",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "tatar": "банк",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "tatar": "җыю",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "tatar": "саклагыз",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "tatar": "контроль",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "tatar": "дистә",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "tatar": "колак",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "tatar": "бүтән",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "tatar": "шактый",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "tatar": "ватылды",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "tatar": "очрак",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "tatar": "урта",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "tatar": "үтерү",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "tatar": "улы",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "tatar": "күл",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "tatar": "мизгел",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "tatar": "масштаб",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "tatar": "көчле",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "tatar": "яз",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "tatar": "күзәтегез",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "tatar": "бала",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "tatar": "Туры",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "tatar": "сузык аваз",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "tatar": "милләт",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "tatar": "сүзлек",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "tatar": "саварга",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "tatar": "тизлек",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "tatar": "ысулы",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "tatar": "орган",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "tatar": "түләү",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "tatar": "яшь",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "tatar": "бүлек",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "tatar": "кием",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "tatar": "болыт",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "tatar": "сюрприз",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "tatar": "тыныч",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "tatar": "таш",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "tatar": "кечкенә",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "tatar": "менү",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "tatar": "салкын",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "tatar": "дизайн",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "tatar": "ярлы",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "tatar": "күп",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "tatar": "эксперимент",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "tatar": "аста",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "tatar": "ачкыч",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "tatar": "тимер",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "tatar": "ялгыз",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "tatar": "таяк",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "tatar": "яссы",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "tatar": "егерме",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "tatar": "тире",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "tatar": "елмаеп кара",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "tatar": "эрү",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "tatar": "тишек",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "tatar": "сикерү",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "tatar": "сабый",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "tatar": "сигез",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "tatar": "авыл",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "tatar": "очрашу",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "tatar": "тамыр",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "tatar": "сатып ал",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "tatar": "күтәрү",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "tatar": "чишү",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "tatar": "металл",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "tatar": "буламы",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "tatar": "этәргеч",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "tatar": "Җиде",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "tatar": "абзац",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "tatar": "өченче",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "tatar": ".әр сүзнең",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "tatar": "үткәрелде",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "tatar": "чәч",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "tatar": "тасвирла",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "tatar": "пешерегез",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "tatar": "идән",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "tatar": "яисә",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "tatar": "Нәтиҗә",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "tatar": "яндыру",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "tatar": "калкулык",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "tatar": "куркынычсыз",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "tatar": "мәче",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "tatar": "гасыр",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "tatar": "карагыз",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "tatar": "тибы",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "tatar": "закон",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "tatar": "бераз",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "tatar": "яр",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "tatar": "күчереп алу",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "tatar": "гыйбарә",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "tatar": "эндәшми",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "tatar": "озын",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "tatar": "ком",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "tatar": "туфрак",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "tatar": "ролл",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "tatar": "температура",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "tatar": "бармак",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "tatar": "сәнәгате",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "tatar": "кыйммәт",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "tatar": "сугыш",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "tatar": "ялган",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "tatar": "кыйнау",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "tatar": "дулкынландыр",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "tatar": "табигый",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "tatar": "карау",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "tatar": "мәгънә",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "tatar": "капитал",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "tatar": "булмый",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "tatar": "урындык",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "tatar": "куркыныч",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "tatar": "җимеш",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "tatar": "бай",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "tatar": "калын",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "tatar": "солдат",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "tatar": "процесс",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "tatar": "эшлә",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "tatar": "практика",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "tatar": "аерым",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "tatar": "авыр",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "tatar": "табиб",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "tatar": "зинһар",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "tatar": "сакла",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "tatar": "төш",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "tatar": "уҗым культурасы",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "tatar": "заманча",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "tatar": "элемент",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "tatar": "хит",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "tatar": "студент",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "tatar": "почмак",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "tatar": "кичә",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "tatar": "тәэмин итү",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "tatar": "кем",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "tatar": "табу",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "tatar": "шыңгырау",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "tatar": "характер",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "tatar": "бөҗәк",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "tatar": "тотылды",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "tatar": "период",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "tatar": "күрсәтегез",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "tatar": "радио",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "tatar": "сөйләде",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "tatar": "атом",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "tatar": "кеше",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "tatar": "тарих",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "tatar": "эффект",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "tatar": "электр",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "tatar": "көтегез",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "tatar": "сөяк",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "tatar": "тимер юл",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "tatar": "күз алдыгызга китерегез",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "tatar": "тәэмин итү",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "tatar": "риза",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "tatar": "Шулай итеп",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "tatar": "йомшак",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "tatar": "хатын-кыз",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "tatar": "капитан",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "tatar": "фаразлау",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "tatar": "кирәк",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "tatar": "үткен",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "tatar": "канат",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "tatar": "булдыру",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "tatar": "күрше",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "tatar": "юу",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "tatar": "бат",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "tatar": "Киресенчә",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "tatar": "халык",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "tatar": "кукуруз",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "tatar": "чагыштырыгыз",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "tatar": "шигырь",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "tatar": "кыл",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "tatar": "кыңгырау",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "tatar": "бәйле",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "tatar": "ит",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "tatar": "сөртегез",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "tatar": "труба",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "tatar": "танылган",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "tatar": "доллар",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "tatar": "агым",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "tatar": "курку",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "tatar": "күрү",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "tatar": "нечкә",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "tatar": "өчпочмак",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "tatar": "планета",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "tatar": "ашык",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "tatar": "начальнигы",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "tatar": "колония",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "tatar": "сәгать",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "tatar": "минеке",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "tatar": "галстук",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "tatar": "керегез",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "tatar": "майор",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "tatar": "яңа",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "tatar": "эзләү",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "tatar": "җибәрү",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "tatar": "сары",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "tatar": "мылтык",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "tatar": "рөхсәт итегез",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "tatar": "бастыру",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "tatar": "үлде",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "tatar": "урын",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "tatar": "чүл",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "tatar": "костюм",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "tatar": "ток",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "tatar": "лифт",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "tatar": "роза",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "tatar": "килеп җит",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "tatar": "мастер",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "tatar": "трек",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "tatar": "ата-ана",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "tatar": "яр",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "tatar": "бүленү",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "tatar": "таблица",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "tatar": "матдә",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "tatar": "хуплау",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "tatar": "тоташу",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "tatar": "пост",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "tatar": "сарыф итү",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "tatar": "аккорд",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "tatar": "май",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "tatar": "шат",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "tatar": "оригиналь",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "tatar": "бүлешү",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "tatar": "станция",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "tatar": "әти",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "tatar": "икмәк",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "tatar": "заряд",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "tatar": "тиеш",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "tatar": "бар",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "tatar": "тәкъдим",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "tatar": "сегмент",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "tatar": "кол",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "tatar": "үрдәк",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "tatar": "мизгел",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "tatar": "базар",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "tatar": "дәрәҗәсе",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "tatar": "халык",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "tatar": "тавык",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "tatar": "кадерлем",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "tatar": "дошман",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "tatar": "җавап",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "tatar": "эч",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "tatar": "була",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "tatar": "ярдәм",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "tatar": "сөйләм",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "tatar": "табигать",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "tatar": "диапазоны",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "tatar": "пар",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "tatar": "хәрәкәт",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "tatar": "юл",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "tatar": "сыеклык",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "tatar": "бүрәнә",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "tatar": "дигән сүз",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "tatar": "квотиент",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "tatar": "тешләр",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "tatar": "кабыгы",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "tatar": "муен",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "tatar": "кислород",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "tatar": "шикәр",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "tatar": "үлем",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "tatar": "бик матур",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "tatar": "осталык",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "tatar": "хатын-кызлар",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "tatar": "Сезон",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "tatar": "чишелеш",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "tatar": "магнит",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "tatar": "көмеш",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "tatar": "рәхмәт",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "tatar": "филиал",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "tatar": "матч",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "tatar": "суффикс",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "tatar": "аеруча",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "tatar": "инҗир",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "tatar": "курка",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "tatar": "бик зур",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "tatar": "апа",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "tatar": "корыч",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "tatar": "фикер алышу",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "tatar": "FORWARD",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "tatar": "охшаш",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "tatar": "кулланма",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "tatar": "тәҗрибә",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "tatar": "Хисап",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "tatar": "Алма",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "tatar": "сатып алынган",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "tatar": "индикатор",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "tatar": "тишек",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "tatar": "пальто",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "tatar": "масса",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "tatar": "карточка",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "tatar": "төркем",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "tatar": "аркан",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "tatar": "тайгак",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "tatar": "җиңү",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "tatar": "хыял",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "tatar": "кич",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "tatar": "шарт",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "tatar": "туклану",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "tatar": "корал",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "tatar": "Барлыгы",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "tatar": "төп",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "tatar": "ис",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "tatar": "үзән",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "tatar": "һәм",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "tatar": "икеләтә",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "tatar": "урын",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "tatar": "дәвам итегез",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "tatar": "блок",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "tatar": "диаграмма",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "tatar": "шляпа",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "tatar": "сату",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "tatar": "уңыш",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "tatar": "компаниясе",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "tatar": "алу",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "tatar": "вакыйга",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "tatar": "аерым",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "tatar": "килешү",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "tatar": "йөзү",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "tatar": "термин",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "tatar": "киресенчә",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "tatar": "хатыны",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "tatar": "аяк киеме",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "tatar": "җилкә",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "tatar": "таралу",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "tatar": "тәртипкә китерегез",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "tatar": "лагерь",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "tatar": "уйлап табу",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "tatar": "мамык",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "tatar": "туган",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "tatar": "билгеләү",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "tatar": "квартал",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "tatar": "тугыз",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "tatar": "йөк машинасы",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "tatar": "шау-шу",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "tatar": "дәрәҗәсе",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "tatar": "мөмкинлек",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "tatar": "җыел",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "tatar": "кибет",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "tatar": "суз",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "tatar": "ыргыту",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "tatar": "балкып тор",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "tatar": "милек",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "tatar": "багана",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "tatar": "молекула",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "tatar": "сайлагыз",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "tatar": "ялгыш",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "tatar": "соры",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "tatar": "кабатлау",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "tatar": "таләп итә",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "tatar": "киң",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "tatar": "әзерлән",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "tatar": "тоз",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "tatar": "борын",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "tatar": "күплек",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "tatar": "ачу",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "tatar": "таләп",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "tatar": "континент",
+        "english": "continent"
+    }
+]

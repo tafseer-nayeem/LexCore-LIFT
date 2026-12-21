@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "nepali": "रूप",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "nepali": "म",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "nepali": "आफ्नो",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "nepali": "कि",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "nepali": "उहाँले",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "nepali": "थियो",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "nepali": "को लागि",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "nepali": "मा",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "nepali": "हो",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "nepali": "संग",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "nepali": "तिनीहरू",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "nepali": "हुन",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "nepali": "मा",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "nepali": "एक",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "nepali": "छ",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "nepali": "यो",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "nepali": "देखि",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "nepali": "द्वारा",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "nepali": "तातो",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "nepali": "शब्द",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "nepali": "तर",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "nepali": "के",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "nepali": "केही",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "nepali": "छ",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "nepali": "यो",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "nepali": "तपाईं",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "nepali": "वा",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "nepali": "थियो",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "nepali": "को",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "nepali": "को",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "nepali": "गर्न",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "nepali": "र",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "nepali": "एक",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "nepali": "मा",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "nepali": "हामी",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "nepali": "गर्न सक्छन्",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "nepali": "बाहिर",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "nepali": "अन्य",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "nepali": "थिए",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "nepali": "जो",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "nepali": "के",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "nepali": "आफ्नो",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "nepali": "समय",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "nepali": "यदि",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "nepali": "हुनेछ",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "nepali": "कसरी",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "nepali": "भने",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "nepali": "एक",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "nepali": "प्रत्येक",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "nepali": "भन्नु",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "nepali": "गर्छ",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "nepali": "सेट",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "nepali": "तीन",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "nepali": "चाहनुहुन्छ",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "nepali": "हावा",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "nepali": "राम्रो",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "nepali": "पनि",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "nepali": "खेल",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "nepali": "साना",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "nepali": "अन्त",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "nepali": "डाल",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "nepali": "घर",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "nepali": "पढ्न",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "nepali": "हात",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "nepali": "पोर्ट",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "nepali": "ठूलो",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "nepali": "हिज्जे",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "nepali": "जोड",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "nepali": "पनि",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "nepali": "भूमि",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "nepali": "यहाँ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "nepali": "पर्छ",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "nepali": "ठूलो",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "nepali": "उच्च",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "nepali": "यस्तो",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "nepali": "पछ्याउन",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "nepali": "काम",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "nepali": "किन",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "nepali": "सोध्न",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "nepali": "पुरुष",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "nepali": "परिवर्तन",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "nepali": "गए",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "nepali": "प्रकाश",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "nepali": "दयालु",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "nepali": "बन्द",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "nepali": "आवश्यक",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "nepali": "घर",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "nepali": "picture",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "nepali": "प्रयास",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "nepali": "हामीलाई",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "nepali": "फेरि",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "nepali": "पशु",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "nepali": "बिन्दु",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "nepali": "आमा",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "nepali": "संसार",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "nepali": "निकट",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "nepali": "निर्माण",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "nepali": "आत्म",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "nepali": "पृथ्वीमा",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "nepali": "पिता",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "nepali": "कुनै पनि",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "nepali": "नयाँ",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "nepali": "काम",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "nepali": "अंश",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "nepali": "ले",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "nepali": "प्राप्त",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "nepali": "ठाउँ",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "nepali": "गरे",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "nepali": "बाँच्न",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "nepali": "जहाँ",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "nepali": "पछि",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "nepali": "फिर्ता",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "nepali": "साना",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "nepali": "केवल",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "nepali": "गोल",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "nepali": "मानिस",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "nepali": "वर्ष",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "nepali": "आयो",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "nepali": "शो",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "nepali": "हरेक",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "nepali": "राम्रो",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "nepali": "मलाई",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "nepali": "दिन",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "nepali": "हाम्रो",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "nepali": "अन्तर्गत",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "nepali": "नाम",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "nepali": "धेरै",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "nepali": "माध्यम",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "nepali": "बस",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "nepali": "फारम",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "nepali": "सजाय",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "nepali": "ठूलो",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "nepali": "विचार",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "nepali": "भन्न",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "nepali": "मदत",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "nepali": "कम",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "nepali": "नयाँ",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "nepali": "फरक",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "nepali": "फलस्वरूप",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "nepali": "कारण",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "nepali": "धेरै",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "nepali": "अर्थ",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "nepali": "अघि",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "nepali": "कदम",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "nepali": "सही",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "nepali": "केटा",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "nepali": "पुराना",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "nepali": "पनि",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "nepali": "त्यसै",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "nepali": "त्यो",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "nepali": "सबै",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "nepali": "त्यहाँ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "nepali": "जब",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "nepali": "अप",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "nepali": "प्रयोग",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "nepali": "आफ्नो",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "nepali": "बाटो",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "nepali": "बारेमा",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "nepali": "धेरै",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "nepali": "त्यसपछि",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "nepali": "तिनीहरूलाई",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "nepali": "लेख्न",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "nepali": "हुनेछ",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "nepali": "जस्तै",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "nepali": "यति",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "nepali": "यी",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "nepali": "उनको",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "nepali": "लामो",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "nepali": "बनाउन",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "nepali": "कुरा",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "nepali": "हेर्नुहोस्",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "nepali": "तिनलाई",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "nepali": "दुई",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "nepali": "छ",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "nepali": "रुप",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "nepali": "थप",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "nepali": "दिन",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "nepali": "सकेजति",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "nepali": "जाने",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "nepali": "आउन",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "nepali": "गरे",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "nepali": "नम्बर",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "nepali": "sound",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "nepali": "कुनै",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "nepali": "सबैभन्दा",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "nepali": "मान्छे",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "nepali": "मेरो",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "nepali": "मा",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "nepali": "थाहा",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "nepali": "पानी",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "nepali": "भन्दा",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "nepali": "कल",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "nepali": "पहिलो",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "nepali": "जो",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "nepali": "may",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "nepali": "तल",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "nepali": "पक्ष",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "nepali": "भएको",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "nepali": "अब",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "nepali": "फेला",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "nepali": "टाउको",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "nepali": "खडा",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "nepali": "आफ्नै",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "nepali": "पृष्ठ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "nepali": "चाहिए",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "nepali": "देश",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "nepali": "फेला",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "nepali": "जवाफ",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "nepali": "स्कूल",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "nepali": "बढ्दै",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "nepali": "अध्ययन",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "nepali": "अझै पनि",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "nepali": "सिक्न",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "nepali": "बिरूवा",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "nepali": "आवरण",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "nepali": "खाना",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "nepali": "सूर्य",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "nepali": "चार",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "nepali": "बीच",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "nepali": "राज्य",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "nepali": "राखन",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "nepali": "आँखा",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "nepali": "कहिल्यै",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "nepali": "अन्तिम",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "nepali": "गरौं",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "nepali": "लाग्यो",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "nepali": "शहर",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "nepali": "रूख",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "nepali": "पार",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "nepali": "खेत",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "nepali": "कडा",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "nepali": "सुरु",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "nepali": "होस्",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "nepali": "कथा",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "nepali": "देख्यो",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "nepali": "टाढा",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "nepali": "समुद्र",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "nepali": "नजिक",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "nepali": "बायाँ",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "nepali": "लेट",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "nepali": "रन",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "nepali": "के छैन",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "nepali": "जबकि",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "nepali": "प्रेस",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "nepali": "नजिक",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "nepali": "रात",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "nepali": "वास्तविक",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "nepali": "जीवन",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "nepali": "केही",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "nepali": "उत्तर",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "nepali": "पुस्तक",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "nepali": "पूरा",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "nepali": "लिनुभयो",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "nepali": "विज्ञान",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "nepali": "खान",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "nepali": "कोठा",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "nepali": "मित्र",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "nepali": "सुरु",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "nepali": "विचार",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "nepali": "माछा",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "nepali": "पहाड",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "nepali": "बन्द",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "nepali": "एक पटक",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "nepali": "आधार",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "nepali": "सुन्छन्",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "nepali": "घोडा",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "nepali": "कटौती",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "nepali": "निश्चित",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "nepali": "घडी",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "nepali": "रङ",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "nepali": "अनुहार",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "nepali": "काठ",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "nepali": "मुख्य",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "nepali": "खुला",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "nepali": "जस्तो",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "nepali": "सँगै",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "nepali": "अर्को",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "nepali": "सेतो",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "nepali": "छोराछोरीको",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "nepali": "सुरु",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "nepali": "मिल्यो",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "nepali": "हिंड्न",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "nepali": "उदाहरणका",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "nepali": "कम",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "nepali": "कागज",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "nepali": "समूह",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "nepali": "सधैं",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "nepali": "संगीत",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "nepali": "ती",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "nepali": "दुवै",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "nepali": "मार्क",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "nepali": "अक्सर",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "nepali": "पत्र",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "nepali": "सम्म",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "nepali": "मील",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "nepali": "नदी",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "nepali": "कार",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "nepali": "खुट्टा",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "nepali": "हेरचाह",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "nepali": "दोस्रो",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "nepali": "पर्याप्त",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "nepali": "सादा",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "nepali": "केटी",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "nepali": "सामान्य",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "nepali": "जवान",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "nepali": "तयार",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "nepali": "माथि",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "nepali": "कहिल्यै",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "nepali": "रातो",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "nepali": "सूची",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "nepali": "यद्यपि",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "nepali": "महसुस",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "nepali": "भाषण",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "nepali": "चरा",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "nepali": "चाँडै",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "nepali": "निकाय",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "nepali": "कुकुर",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "nepali": "परिवार",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "nepali": "प्रत्यक्ष",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "nepali": "pose",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "nepali": "छोड",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "nepali": "गीत",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "nepali": "उपाय",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "nepali": "ढोका",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "nepali": "उत्पादन",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "nepali": "कालो",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "nepali": "छोटो",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "nepali": "सङ्ख्याको",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "nepali": "वर्ग",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "nepali": "हावा",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "nepali": "प्रश्न",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "nepali": "के",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "nepali": "पूर्ण",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "nepali": "जहाज",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "nepali": "क्षेत्र",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "nepali": "आधा",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "nepali": "चट्टान",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "nepali": "आदेश",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "nepali": "आगो",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "nepali": "दक्षिण",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "nepali": "समस्या",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "nepali": "टुक्रा",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "nepali": "यसो भने",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "nepali": "थाह थियो",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "nepali": "पारित",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "nepali": "पछि",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "nepali": "शीर्ष",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "nepali": "सारा",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "nepali": "राजा",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "nepali": "सडक",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "nepali": "इन्चको",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "nepali": "वृद्धि",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "nepali": "केही",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "nepali": "पाठ्यक्रम",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "nepali": "रहन",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "nepali": "पाङ्ग्रा",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "nepali": "पूर्ण",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "nepali": "बल",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "nepali": "नीलो",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "nepali": "वस्तु",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "nepali": "निर्णय",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "nepali": "सतह",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "nepali": "गहिरो",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "nepali": "चन्द्र",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "nepali": "द्वीप",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "nepali": "खुट्टा",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "nepali": "प्रणाली",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "nepali": "व्यस्त",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "nepali": "परीक्षण",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "nepali": "रेकर्ड",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "nepali": "डुङ्गा",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "nepali": "सामान्य",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "nepali": "सुन",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "nepali": "सम्भव",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "nepali": "विमान",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "nepali": "उनीपछि नयाँ",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "nepali": "सुक्खा",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "nepali": "आश्चर्य",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "nepali": "हाँसेको",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "nepali": "हजार",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "nepali": "पहिले",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "nepali": "भाग्यो",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "nepali": "जाँच",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "nepali": "खेल",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "nepali": "आकार",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "nepali": "समान मनाना",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "nepali": "तातो",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "nepali": "मिस",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "nepali": "ल्याए",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "nepali": "गर्मी",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "nepali": "हिउँ",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "nepali": "टायर",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "nepali": "ल्याउन",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "nepali": "हो",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "nepali": "टाढा",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "nepali": "भर्ने",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "nepali": "पूर्व",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "nepali": "उतार्न",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "nepali": "भाषा",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "nepali": "बीचमा",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "nepali": "एकाइ",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "nepali": "शक्ति",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "nepali": "शहर",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "nepali": "राम्रो",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "nepali": "निश्चित",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "nepali": "उड",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "nepali": "गिरावट",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "nepali": "नेतृत्व",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "nepali": "पुकारा",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "nepali": "अन्धकार",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "nepali": "मिसिन",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "nepali": "नोट",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "nepali": "प्रतीक्षा",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "nepali": "योजना",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "nepali": "आंकडा",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "nepali": "तारा",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "nepali": "बक्स",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "nepali": "संज्ञा",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "nepali": "क्षेत्र",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "nepali": "बाँकी",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "nepali": "सही",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "nepali": "सक्षम",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "nepali": "पाउन्ड",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "nepali": "डन",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "nepali": "सौन्दर्य",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "nepali": "ड्राइव",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "nepali": "उभिए",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "nepali": "समावेश",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "nepali": "अगाडि",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "nepali": "सिकाउँछन्",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "nepali": "हप्ता",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "nepali": "अन्तिम",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "nepali": "दिए",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "nepali": "हरियो",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "nepali": "हरे",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "nepali": "छिटो",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "nepali": "विकास",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "nepali": "सागर",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "nepali": "न्यानो",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "nepali": "निःशुल्क",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "nepali": "मिनेट",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "nepali": "बलियो",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "nepali": "विशेष",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "nepali": "मन",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "nepali": "पछि",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "nepali": "स्पष्ट",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "nepali": "पुच्छर",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "nepali": "उत्पादन",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "nepali": "वास्तवमा",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "nepali": "अन्तरिक्ष",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "nepali": "सुनेको",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "nepali": "सबै भन्दा राम्रो",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "nepali": "घण्टा",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "nepali": "राम्रो",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "nepali": "साँचो",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "nepali": "समयमा",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "nepali": "सय",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "nepali": "पाँच",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "nepali": "सम्झना",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "nepali": "कदम",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "nepali": "प्रारम्भिक",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "nepali": "पकड",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "nepali": "पश्चिम",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "nepali": "जमीन",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "nepali": "चासो",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "nepali": "पुग्न",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "nepali": "छिटो",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "nepali": "क्रिया",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "nepali": "गाउँछन्",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "nepali": "सुन्न",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "nepali": "छ",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "nepali": "तालिका",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "nepali": "यात्रा",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "nepali": "कम",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "nepali": "बिहान",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "nepali": "दस",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "nepali": "सरल",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "nepali": "धेरै",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "nepali": "स्वर",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "nepali": "तिर",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "nepali": "युद्ध",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "nepali": "सुते",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "nepali": "विरुद्ध",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "nepali": "नमुना",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "nepali": "ढिलो",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "nepali": "केन्द्र",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "nepali": "प्रेम",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "nepali": "व्यक्ति",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "nepali": "पैसा",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "nepali": "सेवा",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "nepali": "देखा",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "nepali": "सडक",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "nepali": "नक्शा",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "nepali": "वर्षा",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "nepali": "नियम",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "nepali": "शासन",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "nepali": "पुल",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "nepali": "चिसो",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "nepali": "सूचना",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "nepali": "आवाज",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "nepali": "ऊर्जा",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "nepali": "शिकार",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "nepali": "संभावित",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "nepali": "ओछ्यानमा",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "nepali": "भाइ",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "nepali": "अण्डा",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "nepali": "सवारी",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "nepali": "सेल",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "nepali": "विश्वास",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "nepali": "सायद",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "nepali": "लेने",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "nepali": "अचानक",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "nepali": "गणना",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "nepali": "वर्ग",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "nepali": "कारण",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "nepali": "लम्बाइ",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "nepali": "प्रतिनिधित्व",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "nepali": "कला",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "nepali": "विषयगत",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "nepali": "क्षेत्र",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "nepali": "आकार",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "nepali": "भिन्न",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "nepali": "सुल्झाउन",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "nepali": "बोल्न",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "nepali": "वजन",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "nepali": "सामान्य",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "nepali": "बरफ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "nepali": "कुरा",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "nepali": "सर्कल",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "nepali": "जोडी",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "nepali": "समावेश",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "nepali": "विभाजित",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "nepali": "शब्दांश",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "nepali": "महसुस",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "nepali": "महान्",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "nepali": "बल",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "nepali": "अझै",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "nepali": "लहर",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "nepali": "ड्रप",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "nepali": "हृदय",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "nepali": "छु",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "nepali": "वर्तमान",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "nepali": "भारी",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "nepali": "नृत्य",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "nepali": "इन्जिन",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "nepali": "स्थिति",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "nepali": "हात",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "nepali": "व्यापक",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "nepali": "पाल",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "nepali": "भौतिक",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "nepali": "अंश",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "nepali": "वन",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "nepali": "बस्न",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "nepali": "दौड",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "nepali": "सञ्झ्याल",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "nepali": "स्टोर",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "nepali": "गर्मी",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "nepali": "रेल",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "nepali": "निद्रामा",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "nepali": "प्रमाणित",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "nepali": "लोन",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "nepali": "खुट्टा",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "nepali": "व्यायाम",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "nepali": "पर्खाल",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "nepali": "जालो",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "nepali": "माउन्ट",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "nepali": "इच्छा",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "nepali": "आकाश",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "nepali": "बोर्ड",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "nepali": "आनन्द",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "nepali": "जाडो",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "nepali": "Sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "nepali": "लिखित",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "nepali": "जङ्गली",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "nepali": "साधन",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "nepali": "राखिएको",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "nepali": "ग्लास",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "nepali": "घाँस",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "nepali": "गाई",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "nepali": "काम",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "nepali": "किनारा",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "nepali": "साइन",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "nepali": "भ्रमण",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "nepali": "विगत",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "nepali": "नरम",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "nepali": "मजा",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "nepali": "उज्ज्वल",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "nepali": "ग्याँस",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "nepali": "मौसम",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "nepali": "महिना",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "nepali": "लाख",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "nepali": "फलाउन",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "nepali": "समाप्त",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "nepali": "खुसी",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "nepali": "आशा",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "nepali": "फूल",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "nepali": "लुगा लगाउनु",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "nepali": "अनौठो",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "nepali": "पाएकै",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "nepali": "व्यापार",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "nepali": "माधुर्य",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "nepali": "यात्रा",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "nepali": "कार्यालयको",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "nepali": "प्राप्त",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "nepali": "पङ्क्ति",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "nepali": "मुख",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "nepali": "सही",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "nepali": "प्रतीक",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "nepali": "मर्न",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "nepali": "कम से कम",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "nepali": "समस्या",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "nepali": "स्वरले",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "nepali": "बाहेक",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "nepali": "यस्तो लेखे",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "nepali": "बीउ",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "nepali": "टोन",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "nepali": "join",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "nepali": "सुझाव",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "nepali": "स्वच्छ",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "nepali": "ब्रेक",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "nepali": "महिला",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "nepali": "यार्ड",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "nepali": "उठ्नेछ",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "nepali": "खराब",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "nepali": "झटका",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "nepali": "तेल",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "nepali": "रगत",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "nepali": "छुन",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "nepali": "बढ्दै",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "nepali": "प्रतिशत",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "nepali": "मिश्रण",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "nepali": "टीम",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "nepali": "तार",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "nepali": "लागत",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "nepali": "गुमाए",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "nepali": "खैरो",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "nepali": "लगाउँछन्",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "nepali": "बगैंचामा",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "nepali": "बराबर",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "nepali": "पठाए",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "nepali": "चयन",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "nepali": "खसे",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "nepali": "फिट",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "nepali": "प्रवाह",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "nepali": "निष्पक्ष",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "nepali": "बैंक",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "nepali": "सङ्कलन",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "nepali": "बचत",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "nepali": "नियन्त्रण",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "nepali": "दशमलव",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "nepali": "कान",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "nepali": "अरू",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "nepali": "एकदम",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "nepali": "भत्केको",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "nepali": "मामला",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "nepali": "बीचमा",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "nepali": "मार्न",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "nepali": "छोरा",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "nepali": "ताल",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "nepali": "क्षण",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "nepali": "मात्रा",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "nepali": "चर्को",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "nepali": "वसन्त",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "nepali": "पालन",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "nepali": "बच्चा",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "nepali": "सीधा",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "nepali": "व्यञ्जनवर्ण",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "nepali": "राष्ट्र",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "nepali": "शब्दकोश",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "nepali": "दूध",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "nepali": "गति",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "nepali": "विधि",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "nepali": "अंग",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "nepali": "तिर्न",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "nepali": "उमेर",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "nepali": "खण्ड",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "nepali": "पहिरन",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "nepali": "बादल",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "nepali": "आश्चर्य",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "nepali": "शान्त",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "nepali": "ढुङ्गा",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "nepali": "साना",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "nepali": "उकालो",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "nepali": "सुन्दर",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "nepali": "डिजाइन",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "nepali": "गरिब",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "nepali": "धेरै",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "nepali": "प्रयोग",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "nepali": "तल",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "nepali": "प्रमुख",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "nepali": "फलाम",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "nepali": "एकल",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "nepali": "छडी",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "nepali": "तला",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "nepali": "बीस",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "nepali": "छाला",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "nepali": "मुस्कान",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "nepali": "क्रीज",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "nepali": "प्वाल",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "nepali": "हामफाल्नु",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "nepali": "बच्चा",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "nepali": "आठ",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "nepali": "गाउँमा",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "nepali": "बैठक",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "nepali": "मूल",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "nepali": "किन्न",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "nepali": "हुर्काउन",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "nepali": "समाधान",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "nepali": "धातु",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "nepali": "कि",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "nepali": "धक्का",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "nepali": "सात",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "nepali": "अनुच्छेद",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "nepali": "तेस्रो",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "nepali": "गर्छु",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "nepali": "धान",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "nepali": "कपाल",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "nepali": "वर्णन",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "nepali": "कुक",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "nepali": "तल्ला",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "nepali": "या त",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "nepali": "परिणाम",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "nepali": "बाल्न",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "nepali": "पहाडी",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "nepali": "सुरक्षित",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "nepali": "बिरालो",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "nepali": "शताब्दीमा",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "nepali": "विचार",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "nepali": "प्रकार",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "nepali": "व्यवस्था",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "nepali": "बिट",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "nepali": "तट",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "nepali": "प्रतिलिपि",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "nepali": "वाक्यांश",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "nepali": "मौन",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "nepali": "अग्लो",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "nepali": "बालुवा",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "nepali": "माटो",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "nepali": "रोल",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "nepali": "तापमान",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "nepali": "औंला",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "nepali": "उद्योग",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "nepali": "मूल्य",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "nepali": "लडाई",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "nepali": "झूट",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "nepali": "पिटे",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "nepali": "उत्तेजित",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "nepali": "प्राकृतिक",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "nepali": "दृष्टिकोण",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "nepali": "अर्थ",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "nepali": "राजधानी",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "nepali": "नहीं हुनेछ",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "nepali": "कुर्सी",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "nepali": "खतरा",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "nepali": "फल",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "nepali": "धनी",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "nepali": "बाक्लो",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "nepali": "सिपाही",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "nepali": "प्रक्रिया",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "nepali": "सञ्चालन",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "nepali": "अभ्यास",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "nepali": "अलग",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "nepali": "कठिन",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "nepali": "डाक्टर",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "nepali": "कृपया",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "nepali": "सुरक्षा",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "nepali": "दिउसो",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "nepali": "बाली",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "nepali": "आधुनिक",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "nepali": "तत्व",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "nepali": "मारा",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "nepali": "विद्यार्थीको",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "nepali": "कुना",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "nepali": "पार्टी",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "nepali": "आपूर्ति",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "nepali": "जसको",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "nepali": "तोक्न",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "nepali": "औंठी",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "nepali": "चरित्र",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "nepali": "कीरा",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "nepali": "समातिए",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "nepali": "अवधिमा",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "nepali": "सङ्केत",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "nepali": "रेडियो",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "nepali": "कुरा",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "nepali": "अणु",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "nepali": "मानव",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "nepali": "इतिहास",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "nepali": "प्रभाव",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "nepali": "बिजुली",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "nepali": "आशा",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "nepali": "हड्डी",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "nepali": "रेल",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "nepali": "कल्पना",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "nepali": "प्रदान",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "nepali": "सहमत",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "nepali": "यसरी",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "nepali": "कोमल",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "nepali": "महिला",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "nepali": "कप्तान",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "nepali": "अनुमान",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "nepali": "आवश्यक",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "nepali": "धारिलो",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "nepali": "भाग",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "nepali": "सिर्जना",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "nepali": "छिमेकीलाई",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "nepali": "धुनु",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "nepali": "bat",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "nepali": "बरु",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "nepali": "भीड",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "nepali": "मकै",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "nepali": "तुलना गर्नुहोस्",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "nepali": "कविता",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "nepali": "स्ट्रिङ",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "nepali": "घन्टी",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "nepali": "निर्भर",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "nepali": "मासु",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "nepali": "दल्नु",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "nepali": "ट्यूब",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "nepali": "प्रसिद्ध",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "nepali": "डलर",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "nepali": "प्रवाह",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "nepali": "डर",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "nepali": "दृष्टि",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "nepali": "पातलो",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "nepali": "त्रिकोण",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "nepali": "ग्रह",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "nepali": "हतार",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "nepali": "प्रमुख",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "nepali": "उपनिवेश",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "nepali": "घडी",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "nepali": "मेरो",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "nepali": "टाई",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "nepali": "प्रवेश",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "nepali": "प्रमुख",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "nepali": "ताजा",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "nepali": "खोज",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "nepali": "पठाउन",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "nepali": "पहेंलो",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "nepali": "बन्दूक",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "nepali": "अनुमति",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "nepali": "मुद्रण",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "nepali": "मृत्यु",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "nepali": "स्थान",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "nepali": "मरुभूमि",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "nepali": "सूट",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "nepali": "वर्तमान",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "nepali": "लिफ्ट",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "nepali": "गुलाब",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "nepali": "आइपुग्छन्",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "nepali": "मालिक",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "nepali": "ट्रयाक",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "nepali": "आमा",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "nepali": "किनारमा",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "nepali": "विभाजन",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "nepali": "पाना",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "nepali": "पदार्थ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "nepali": "कृपा",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "nepali": "जडान",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "nepali": "पोस्ट",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "nepali": "खर्च",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "nepali": "तार",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "nepali": "बोसो",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "nepali": "खुसी",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "nepali": "मूल",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "nepali": "शेयर",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "nepali": "स्टेशन",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "nepali": "पिताजी",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "nepali": "रोटी",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "nepali": "शुल्क",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "nepali": "उचित",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "nepali": "बार",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "nepali": "प्रस्ताव",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "nepali": "भाग",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "nepali": "दास",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "nepali": "धुनमा",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "nepali": "तत्काल",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "nepali": "बजार",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "nepali": "तह",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "nepali": "आबाद",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "nepali": "केटी",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "nepali": "प्रिय",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "nepali": "शत्रु",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "nepali": "जवाफ",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "nepali": "पिउने पानी",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "nepali": "हुन",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "nepali": "सहयोग",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "nepali": "बोली",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "nepali": "प्रकृति",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "nepali": "सीमा",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "nepali": "भाप",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "nepali": "गति",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "nepali": "बाटो",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "nepali": "तरल",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "nepali": "लग",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "nepali": "अर्थ",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "nepali": "भागफल",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "nepali": "दाँत",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "nepali": "खोल",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "nepali": "घाँटी",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "nepali": "अक्सिजन",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "nepali": "चिनी",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "nepali": "मृत्यु",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "nepali": "धेरै",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "nepali": "सीप",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "nepali": "महिला",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "nepali": "मौसम",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "nepali": "समाधान",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "nepali": "चुम्बक",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "nepali": "चाँदी",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "nepali": "धन्यवाद",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "nepali": "शाखा",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "nepali": "म्याच",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "nepali": "प्रत्यय",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "nepali": "विशेष गरी",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "nepali": "नेभाराको",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "nepali": "डर",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "nepali": "विशाल",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "nepali": "बहिनी",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "nepali": "स्टील",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "nepali": "छलफल",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "nepali": "अगाडी",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "nepali": "यस्तै",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "nepali": "डोऱ्याउन",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "nepali": "अनुभव",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "nepali": "स्कोर",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "nepali": "स्याउ",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "nepali": "किनेको",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "nepali": "नेतृत्व",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "nepali": "पिच",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "nepali": "कोट",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "nepali": "सामूहिक",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "nepali": "कार्ड",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "nepali": "दल",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "nepali": "डोरी",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "nepali": "पर्ची",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "nepali": "जीत",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "nepali": "सपना",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "nepali": "साँझ",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "nepali": "अवस्था",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "nepali": "फिड",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "nepali": "उपकरण",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "nepali": "कुल",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "nepali": "आधारभूत",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "nepali": "बास्ना",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "nepali": "उपत्यकामा",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "nepali": "न त",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "nepali": "डबल",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "nepali": "सीट",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "nepali": "जारी",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "nepali": "ब्लक",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "nepali": "चार्ट",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "nepali": "टोपी",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "nepali": "बेचन",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "nepali": "सफलता",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "nepali": "कम्पनी",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "nepali": "घटाउनुहोस्",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "nepali": "घटना",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "nepali": "विशेष",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "nepali": "सम्झौता",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "nepali": "पौडी",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "nepali": "अवधि",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "nepali": "विपरीत",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "nepali": "पत्नी",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "nepali": "जूता",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "nepali": "काँध",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "nepali": "फैलियो",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "nepali": "व्यवस्था",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "nepali": "शिविरमा",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "nepali": "आविष्कार",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "nepali": "कपास",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "nepali": "जन्म",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "nepali": "निर्धारित",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "nepali": "रमा",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "nepali": "नौ",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "nepali": "ट्रक",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "nepali": "शोर",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "nepali": "स्तर",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "nepali": "मौका",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "nepali": "भेला",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "nepali": "पसल",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "nepali": "तान्नु",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "nepali": "बिसाउन",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "nepali": "घाम लागोस्",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "nepali": "सम्पत्ति",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "nepali": "स्तम्भ",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "nepali": "अणु",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "nepali": "चयन",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "nepali": "गलत",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "nepali": "ग्रे",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "nepali": "फेरि",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "nepali": "आवश्यकता",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "nepali": "व्यापक",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "nepali": "तयार",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "nepali": "नुन",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "nepali": "नाक",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "nepali": "बहुवचन",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "nepali": "रिस",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "nepali": "दाबी",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "nepali": "महादेशमा",
+        "english": "continent"
+    }
+]

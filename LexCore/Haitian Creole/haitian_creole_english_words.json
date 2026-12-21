@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "haitian_creole": "kòm",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "haitian_creole": "mwen",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "haitian_creole": "l’",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "haitian_creole": "ki",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "haitian_creole": "li",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "haitian_creole": "te",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "haitian_creole": "pou",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "haitian_creole": "sou",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "haitian_creole": "yo se",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "haitian_creole": "ak",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "haitian_creole": "yo",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "haitian_creole": "gen",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "haitian_creole": "nan",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "haitian_creole": "yon sèl",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "haitian_creole": "gen",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "haitian_creole": "sa a",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "haitian_creole": "soti nan",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "haitian_creole": "pa",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "haitian_creole": "cho",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "haitian_creole": "mo",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "haitian_creole": "men",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "haitian_creole": "sa ki",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "haitian_creole": "kèk",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "haitian_creole": "se",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "haitian_creole": "li",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "haitian_creole": "ou",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "haitian_creole": "oswa",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "haitian_creole": "te gen",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "haitian_creole": "nan",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "haitian_creole": "nan",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "haitian_creole": "gen",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "haitian_creole": "ak",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "haitian_creole": "yon",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "haitian_creole": "nan",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "haitian_creole": "nou",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "haitian_creole": "kapab",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "haitian_creole": "soti",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "haitian_creole": "lòt",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "haitian_creole": "yo te",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "haitian_creole": "ki",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "haitian_creole": "fè",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "haitian_creole": "yo",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "haitian_creole": "tan",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "haitian_creole": "si",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "haitian_creole": "pral",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "haitian_creole": "ki jan",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "haitian_creole": "te di",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "haitian_creole": "yon",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "haitian_creole": "chak",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "haitian_creole": "di",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "haitian_creole": "fè",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "haitian_creole": "seri",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "haitian_creole": "twa",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "haitian_creole": "vle",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "haitian_creole": "lè",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "haitian_creole": "byen",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "haitian_creole": "tou",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "haitian_creole": "jwe",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "haitian_creole": "ti",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "haitian_creole": "fen",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "haitian_creole": "mete",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "haitian_creole": "lakay",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "haitian_creole": "li",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "haitian_creole": "men",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "haitian_creole": "pò",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "haitian_creole": "gwo",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "haitian_creole": "eple",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "haitian_creole": "ajoute",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "haitian_creole": "menm",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "haitian_creole": "peyi",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "haitian_creole": "isit la",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "haitian_creole": "dwe",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "haitian_creole": "gwo",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "haitian_creole": "segondè",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "haitian_creole": "sa yo",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "haitian_creole": "swiv",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "haitian_creole": "zak",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "haitian_creole": "poukisa",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "haitian_creole": "mande",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "haitian_creole": "moun",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "haitian_creole": "chanjman",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "haitian_creole": "te ale",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "haitian_creole": "limyè",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "haitian_creole": "kalite",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "haitian_creole": "koupe",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "haitian_creole": "bezwen",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "haitian_creole": "kay",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "haitian_creole": "foto",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "haitian_creole": "eseye",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "haitian_creole": "nou",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "haitian_creole": "ankò",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "haitian_creole": "bèt",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "haitian_creole": "pwen",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "haitian_creole": "manman",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "haitian_creole": "mond",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "haitian_creole": "tou pre",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "haitian_creole": "bati",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "haitian_creole": "pwòp tèt ou",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "haitian_creole": "latè",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "haitian_creole": "papa",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "haitian_creole": "nenpòt ki",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "haitian_creole": "nouvo",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "haitian_creole": "travay",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "haitian_creole": "pati",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "haitian_creole": "pran",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "haitian_creole": "jwenn",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "haitian_creole": "plas",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "haitian_creole": "te fè",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "haitian_creole": "ap viv",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "haitian_creole": "ki kote",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "haitian_creole": "apre",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "haitian_creole": "tounen",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "haitian_creole": "ti kras",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "haitian_creole": "sèlman",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "haitian_creole": "wonn",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "haitian_creole": "nonm",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "haitian_creole": "ane",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "haitian_creole": "te vin",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "haitian_creole": "montre",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "haitian_creole": "chak",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "haitian_creole": "bon",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "haitian_creole": "m ’",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "haitian_creole": "bay",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "haitian_creole": "nou an",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "haitian_creole": "anba",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "haitian_creole": "non",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "haitian_creole": "trè",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "haitian_creole": "atravè",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "haitian_creole": "jis",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "haitian_creole": "fòm",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "haitian_creole": "fraz",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "haitian_creole": "gwo",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "haitian_creole": "panse",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "haitian_creole": "di",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "haitian_creole": "ede",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "haitian_creole": "ki ba",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "haitian_creole": "liy",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "haitian_creole": "diferan",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "haitian_creole": "vire",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "haitian_creole": "kòz",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "haitian_creole": "anpil",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "haitian_creole": "vle di",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "haitian_creole": "anvan",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "haitian_creole": "deplase",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "haitian_creole": "dwa",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "haitian_creole": "ti gason",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "haitian_creole": "fin vye granmoun",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "haitian_creole": "twò",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "haitian_creole": "menm",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "haitian_creole": "li",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "haitian_creole": "tout",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "haitian_creole": "gen",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "haitian_creole": "lè",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "haitian_creole": "moute",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "haitian_creole": "itilize",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "haitian_creole": "ou",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "haitian_creole": "fason",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "haitian_creole": "sou",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "haitian_creole": "anpil",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "haitian_creole": "lè sa a,",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "haitian_creole": "yo",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "haitian_creole": "ekri",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "haitian_creole": "ta",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "haitian_creole": "tankou",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "haitian_creole": "se konsa,",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "haitian_creole": "sa yo",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "haitian_creole": "gen",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "haitian_creole": "lontan",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "haitian_creole": "fè",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "haitian_creole": "bagay",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "haitian_creole": "wè",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "haitian_creole": "l ’",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "haitian_creole": "de",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "haitian_creole": "gen",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "haitian_creole": "gade",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "haitian_creole": "plis",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "haitian_creole": "jou",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "haitian_creole": "te kapab",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "haitian_creole": "ale",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "haitian_creole": "vini",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "haitian_creole": "te fè",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "haitian_creole": "nimewo",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "haitian_creole": "son",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "haitian_creole": "pa gen okenn",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "haitian_creole": "pi",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "haitian_creole": "moun",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "haitian_creole": "mwen",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "haitian_creole": "sou",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "haitian_creole": "konnen",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "haitian_creole": "dlo",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "haitian_creole": "pase",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "haitian_creole": "apèl",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "haitian_creole": "premye",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "haitian_creole": "ki moun ki",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "haitian_creole": "kapab",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "haitian_creole": "desann",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "haitian_creole": "bò",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "haitian_creole": "te",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "haitian_creole": "kounye a",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "haitian_creole": "jwenn",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "haitian_creole": "tèt",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "haitian_creole": "kanpe",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "haitian_creole": "pwòp",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "haitian_creole": "paj",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "haitian_creole": "ta dwe",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "haitian_creole": "peyi",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "haitian_creole": "jwenn",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "haitian_creole": "repons",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "haitian_creole": "lekòl",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "haitian_creole": "grandi",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "haitian_creole": "etid",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "haitian_creole": "toujou",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "haitian_creole": "aprann",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "haitian_creole": "plant",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "haitian_creole": "kouvèti",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "haitian_creole": "manje",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "haitian_creole": "solèy",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "haitian_creole": "kat",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "haitian_creole": "ant",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "haitian_creole": "eta",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "haitian_creole": "kenbe",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "haitian_creole": "je",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "haitian_creole": "pa janm",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "haitian_creole": "dènye",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "haitian_creole": "kite",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "haitian_creole": "te panse",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "haitian_creole": "vil la",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "haitian_creole": "pyebwa",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "haitian_creole": "travèse",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "haitian_creole": "fèm",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "haitian_creole": "difisil",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "haitian_creole": "kòmansman",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "haitian_creole": "ta ka",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "haitian_creole": "istwa",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "haitian_creole": "te wè",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "haitian_creole": "byen lwen",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "haitian_creole": "lanmè",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "haitian_creole": "trase",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "haitian_creole": "kite",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "haitian_creole": "an reta",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "haitian_creole": "kouri",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "haitian_creole": "pa fè sa",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "haitian_creole": "pandan y ap",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "haitian_creole": "laprès",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "haitian_creole": "fèmen",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "haitian_creole": "lannwit",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "haitian_creole": "reyèl",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "haitian_creole": "lavi",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "haitian_creole": "kèk",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "haitian_creole": "nò",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "haitian_creole": "liv",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "haitian_creole": "pote",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "haitian_creole": "pran",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "haitian_creole": "syans",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "haitian_creole": "manje",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "haitian_creole": "chanm",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "haitian_creole": "zanmi",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "haitian_creole": "te kòmanse",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "haitian_creole": "lide",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "haitian_creole": "pwason",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "haitian_creole": "mòn",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "haitian_creole": "sispann",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "haitian_creole": "yon fwa",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "haitian_creole": "baz",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "haitian_creole": "tande",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "haitian_creole": "chwal",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "haitian_creole": "koupe",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "haitian_creole": "asire w",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "haitian_creole": "gade",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "haitian_creole": "koulè",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "haitian_creole": "figi",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "haitian_creole": "bwa",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "haitian_creole": "prensipal",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "haitian_creole": "louvri",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "haitian_creole": "sanble",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "haitian_creole": "ansanm",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "haitian_creole": "pwochen",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "haitian_creole": "blan",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "haitian_creole": "timoun",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "haitian_creole": "kòmanse",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "haitian_creole": "te resevwa",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "haitian_creole": "mache",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "haitian_creole": "egzanp",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "haitian_creole": "fasilite",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "haitian_creole": "papye",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "haitian_creole": "gwoup",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "haitian_creole": "toujou",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "haitian_creole": "mizik",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "haitian_creole": "moun",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "haitian_creole": "tou de",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "haitian_creole": "make",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "haitian_creole": "souvan",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "haitian_creole": "lèt",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "haitian_creole": "jiskaske",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "haitian_creole": "mil",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "haitian_creole": "gwo larivyè Lefrat",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "haitian_creole": "machin",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "haitian_creole": "pye",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "haitian_creole": "swen",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "haitian_creole": "dezyèm",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "haitian_creole": "ase",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "haitian_creole": "plenn",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "haitian_creole": "ti fi",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "haitian_creole": "nòmal",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "haitian_creole": "jèn",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "haitian_creole": "pare",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "haitian_creole": "pi wo a",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "haitian_creole": "tout tan tout tan",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "haitian_creole": "wouj",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "haitian_creole": "lis",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "haitian_creole": "menm si",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "haitian_creole": "santi",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "haitian_creole": "pale",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "haitian_creole": "zwazo",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "haitian_creole": "byento",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "haitian_creole": "kò",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "haitian_creole": "chen",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "haitian_creole": "fanmi",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "haitian_creole": "dirèk",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "haitian_creole": "poze",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "haitian_creole": "kite",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "haitian_creole": "chante",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "haitian_creole": "mezire",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "haitian_creole": "pòt",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "haitian_creole": "pwodwi",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "haitian_creole": "nwa",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "haitian_creole": "kout",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "haitian_creole": "a chif",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "haitian_creole": "klas",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "haitian_creole": "van",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "haitian_creole": "kesyon",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "haitian_creole": "rive",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "haitian_creole": "konplè",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "haitian_creole": "bato",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "haitian_creole": "zòn",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "haitian_creole": "mwatye",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "haitian_creole": "wòch",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "haitian_creole": "lòd",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "haitian_creole": "dife",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "haitian_creole": "sid",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "haitian_creole": "pwoblèm",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "haitian_creole": "moso",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "haitian_creole": "te di",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "haitian_creole": "te konnen",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "haitian_creole": "pase",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "haitian_creole": "depi",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "haitian_creole": "tèt",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "haitian_creole": "antye",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "haitian_creole": "wa",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "haitian_creole": "lari",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "haitian_creole": "pous",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "haitian_creole": "miltipliye",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "haitian_creole": "pa gen anyen",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "haitian_creole": "kou",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "haitian_creole": "rete",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "haitian_creole": "wou",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "haitian_creole": "plen",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "haitian_creole": "fòs",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "haitian_creole": "ble",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "haitian_creole": "objè",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "haitian_creole": "deside",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "haitian_creole": "sifas",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "haitian_creole": "gwo twou san fon",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "haitian_creole": "lalin",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "haitian_creole": "zile",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "haitian_creole": "pye",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "haitian_creole": "sistèm",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "haitian_creole": "okipe",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "haitian_creole": "tès",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "haitian_creole": "dosye",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "haitian_creole": "bato",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "haitian_creole": "komen",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "haitian_creole": "lò",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "haitian_creole": "posib",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "haitian_creole": "avyon",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "haitian_creole": "plas",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "haitian_creole": "sèk",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "haitian_creole": "mande",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "haitian_creole": "ri",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "haitian_creole": "mil",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "haitian_creole": "de sa",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "haitian_creole": "kouri",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "haitian_creole": "tcheke",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "haitian_creole": "jwèt",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "haitian_creole": "fòm",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "haitian_creole": "egalize",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "haitian_creole": "cho",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "haitian_creole": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "haitian_creole": "mennen l ’",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "haitian_creole": "chalè",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "haitian_creole": "nèj",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "haitian_creole": "kawotchou",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "haitian_creole": "pote",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "haitian_creole": "repons lan se wi",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "haitian_creole": "byen lwen",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "haitian_creole": "ranpli",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "haitian_creole": "bò solèy leve",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "haitian_creole": "penti",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "haitian_creole": "lang",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "haitian_creole": "nan mitan",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "haitian_creole": "inite",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "haitian_creole": "pouvwa",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "haitian_creole": "vil",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "haitian_creole": "amann",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "haitian_creole": "sèten",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "haitian_creole": "vole",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "haitian_creole": "tonbe",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "haitian_creole": "mennen",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "haitian_creole": "rèl",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "haitian_creole": "fè nwa",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "haitian_creole": "machin",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "haitian_creole": "nòt",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "haitian_creole": "rete tann",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "haitian_creole": "plan",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "haitian_creole": "figi",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "haitian_creole": "etwal",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "haitian_creole": "bwat",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "haitian_creole": "non",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "haitian_creole": "jaden",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "haitian_creole": "rès",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "haitian_creole": "kòrèk",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "haitian_creole": "kapab",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "haitian_creole": "liv",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "haitian_creole": "fè a",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "haitian_creole": "bote",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "haitian_creole": "kondwi",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "haitian_creole": "te kanpe",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "haitian_creole": "gen ladan",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "haitian_creole": "devan",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "haitian_creole": "anseye",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "haitian_creole": "semèn",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "haitian_creole": "final",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "haitian_creole": "te bay",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "haitian_creole": "vèt",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "haitian_creole": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "haitian_creole": "rapid",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "haitian_creole": "devlope",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "haitian_creole": "oseyan",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "haitian_creole": "cho",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "haitian_creole": "gratis",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "haitian_creole": "minit",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "haitian_creole": "fò",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "haitian_creole": "espesyal",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "haitian_creole": "lide",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "haitian_creole": "dèyè",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "haitian_creole": "klè",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "haitian_creole": "ke",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "haitian_creole": "pwodwi",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "haitian_creole": "reyalite",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "haitian_creole": "espas",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "haitian_creole": "tande",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "haitian_creole": "pi bon",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "haitian_creole": "èdtan",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "haitian_creole": "pi bon",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "haitian_creole": "vre",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "haitian_creole": "pandan",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "haitian_creole": "santèn",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "haitian_creole": "senk",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "haitian_creole": "sonje",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "haitian_creole": "etap",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "haitian_creole": "byen bonè",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "haitian_creole": "kenbe",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "haitian_creole": "lwès",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "haitian_creole": "tè",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "haitian_creole": "enterè",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "haitian_creole": "rive jwenn",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "haitian_creole": "vit",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "haitian_creole": "vèb",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "haitian_creole": "chante",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "haitian_creole": "koute",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "haitian_creole": "sis",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "haitian_creole": "tab",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "haitian_creole": "vwayaj",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "haitian_creole": "mwens",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "haitian_creole": "maten",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "haitian_creole": "dis",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "haitian_creole": "senp",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "haitian_creole": "plizyè",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "haitian_creole": "vwayèl",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "haitian_creole": "nan direksyon",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "haitian_creole": "lagè",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "haitian_creole": "kouche",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "haitian_creole": "kont",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "haitian_creole": "modèl",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "haitian_creole": "dousman",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "haitian_creole": "SANT",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "haitian_creole": "renmen",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "haitian_creole": "moun",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "haitian_creole": "lajan",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "haitian_creole": "sèvi",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "haitian_creole": "parèt",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "haitian_creole": "wout",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "haitian_creole": "kat jeyografik",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "haitian_creole": "lapli",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "haitian_creole": "règ",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "haitian_creole": "gouvène",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "haitian_creole": "rale",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "haitian_creole": "frèt",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "haitian_creole": "avi",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "haitian_creole": "vwa",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "haitian_creole": "enèji",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "haitian_creole": "lachas",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "haitian_creole": "pwobab",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "haitian_creole": "kabann",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "haitian_creole": "frè",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "haitian_creole": "ze",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "haitian_creole": "woulib",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "haitian_creole": "selil",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "haitian_creole": "kwè",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "haitian_creole": "petèt",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "haitian_creole": "chwazi",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "haitian_creole": "toudenkou",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "haitian_creole": "konte",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "haitian_creole": "kare",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "haitian_creole": "rezon",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "haitian_creole": "longè",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "haitian_creole": "reprezante",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "haitian_creole": "atizay",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "haitian_creole": "sijè",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "haitian_creole": "rejyon",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "haitian_creole": "gwosè",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "haitian_creole": "varye",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "haitian_creole": "rezoud",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "haitian_creole": "pale",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "haitian_creole": "pwa",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "haitian_creole": "jeneral",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "haitian_creole": "glas",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "haitian_creole": "pwoblèm",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "haitian_creole": "sèk",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "haitian_creole": "pè",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "haitian_creole": "gen ladan yo",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "haitian_creole": "divize",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "haitian_creole": "silab",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "haitian_creole": "te santi",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "haitian_creole": "Grand",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "haitian_creole": "boul",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "haitian_creole": "ankò",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "haitian_creole": "vag",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "haitian_creole": "gout",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "haitian_creole": "kè",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "haitian_creole": "menm",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "haitian_creole": "prezan",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "haitian_creole": "lou",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "haitian_creole": "dans",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "haitian_creole": "motè",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "haitian_creole": "pozisyon",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "haitian_creole": "bra",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "haitian_creole": "lajè",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "haitian_creole": "vwal",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "haitian_creole": "materyèl",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "haitian_creole": "fraksyon",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "haitian_creole": "forè",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "haitian_creole": "chita",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "haitian_creole": "ras",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "haitian_creole": "fenèt",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "haitian_creole": "magazen",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "haitian_creole": "ete",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "haitian_creole": "tren",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "haitian_creole": "dòmi",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "haitian_creole": "pwouve",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "haitian_creole": "Lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "haitian_creole": "janm",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "haitian_creole": "fè egzèsis",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "haitian_creole": "miray",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "haitian_creole": "trape",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "haitian_creole": "mòn",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "haitian_creole": "swete",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "haitian_creole": "syèl",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "haitian_creole": "tablo",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "haitian_creole": "kè kontan",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "haitian_creole": "sezon fredi",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "haitian_creole": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "haitian_creole": "ekri",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "haitian_creole": "sovaj",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "haitian_creole": "enstriman",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "haitian_creole": "kenbe",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "haitian_creole": "vè",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "haitian_creole": "zèb",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "haitian_creole": "bèf",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "haitian_creole": "travay",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "haitian_creole": "kwen",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "haitian_creole": "siy",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "haitian_creole": "vizit",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "haitian_creole": "sot pase",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "haitian_creole": "mou",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "haitian_creole": "plezi",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "haitian_creole": "klere",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "haitian_creole": "gaz",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "haitian_creole": "move tan",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "haitian_creole": "mwa",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "haitian_creole": "milyon dola",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "haitian_creole": "pote",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "haitian_creole": "fini",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "haitian_creole": "kontan",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "haitian_creole": "espere",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "haitian_creole": "flè",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "haitian_creole": "abiye",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "haitian_creole": "etranj",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "haitian_creole": "ale",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "haitian_creole": "komès",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "haitian_creole": "melodi",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "haitian_creole": "vwayaj",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "haitian_creole": "biwo",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "haitian_creole": "resevwa",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "haitian_creole": "ranje",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "haitian_creole": "bouch",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "haitian_creole": "egzak",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "haitian_creole": "senbòl",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "haitian_creole": "mouri",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "haitian_creole": "omwen",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "haitian_creole": "pwoblèm",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "haitian_creole": "sèl rèl byen",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "haitian_creole": "eksepte",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "haitian_creole": "ekri",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "haitian_creole": "pitit pitit",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "haitian_creole": "ton",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "haitian_creole": "rantre nan",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "haitian_creole": "sijere",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "haitian_creole": "pwòp",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "haitian_creole": "repo",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "haitian_creole": "dam",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "haitian_creole": "lakou",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "haitian_creole": "monte",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "haitian_creole": "move",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "haitian_creole": "souflèt",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "haitian_creole": "lwil oliv",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "haitian_creole": "san",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "haitian_creole": "manyen",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "haitian_creole": "te grandi",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "haitian_creole": "santim",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "haitian_creole": "melanje",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "haitian_creole": "ekip",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "haitian_creole": "fil",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "haitian_creole": "pri",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "haitian_creole": "pèdi",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "haitian_creole": "mawon",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "haitian_creole": "mete",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "haitian_creole": "jaden",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "haitian_creole": "egal",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "haitian_creole": "voye",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "haitian_creole": "chwazi",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "haitian_creole": "tonbe",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "haitian_creole": "anfòm",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "haitian_creole": "koule",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "haitian_creole": "ki jis",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "haitian_creole": "bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "haitian_creole": "kolekte",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "haitian_creole": "sove",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "haitian_creole": "kontwòl",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "haitian_creole": "desimal",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "haitian_creole": "zòrèy",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "haitian_creole": "lòt moun",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "haitian_creole": "byen",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "haitian_creole": "kase",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "haitian_creole": "ka",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "haitian_creole": "mitan",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "haitian_creole": "touye",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "haitian_creole": "pitit gason",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "haitian_creole": "lak",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "haitian_creole": "moman sa",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "haitian_creole": "echèl",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "haitian_creole": "byen fò",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "haitian_creole": "sezon prentan",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "haitian_creole": "obsève",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "haitian_creole": "pitit",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "haitian_creole": "tou dwat",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "haitian_creole": "konsòn",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "haitian_creole": "nasyon",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "haitian_creole": "diksyonè",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "haitian_creole": "lèt",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "haitian_creole": "vitès",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "haitian_creole": "metòd",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "haitian_creole": "ògàn",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "haitian_creole": "peye",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "haitian_creole": "laj",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "haitian_creole": "seksyon",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "haitian_creole": "rad",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "haitian_creole": "nwaj",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "haitian_creole": "sipriz",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "haitian_creole": "trankil",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "haitian_creole": "wòch",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "haitian_creole": "ti",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "haitian_creole": "grenpe",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "haitian_creole": "fre",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "haitian_creole": "konsepsyon",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "haitian_creole": "pòv",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "haitian_creole": "anpil",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "haitian_creole": "eksperyans",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "haitian_creole": "anba",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "haitian_creole": "kle",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "haitian_creole": "fè",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "haitian_creole": "sèl",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "haitian_creole": "bwa",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "haitian_creole": "plat",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "haitian_creole": "ven",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "haitian_creole": "po",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "haitian_creole": "souri",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "haitian_creole": "pli",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "haitian_creole": "twou",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "haitian_creole": "sote",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "haitian_creole": "ti bebe",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "haitian_creole": "uit",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "haitian_creole": "vilaj",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "haitian_creole": "satisfè",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "haitian_creole": "rasin",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "haitian_creole": "achte",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "haitian_creole": "ogmante",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "haitian_creole": "rezoud",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "haitian_creole": "metal",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "haitian_creole": "si wi ou non",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "haitian_creole": "pouse",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "haitian_creole": "sèt",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "haitian_creole": "paragraf",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "haitian_creole": "twazyèm",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "haitian_creole": "va",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "haitian_creole": "ki te fèt",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "haitian_creole": "tout cheve nan tèt",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "haitian_creole": "dekri",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "haitian_creole": "kwit manje",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "haitian_creole": "etaj",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "haitian_creole": "swa",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "haitian_creole": "rezilta",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "haitian_creole": "boule",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "haitian_creole": "mòn",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "haitian_creole": "ki san danje",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "haitian_creole": "chat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "haitian_creole": "syèk",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "haitian_creole": "konsidere",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "haitian_creole": "kalite",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "haitian_creole": "lalwa",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "haitian_creole": "ti jan",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "haitian_creole": "kòt",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "haitian_creole": "kopi",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "haitian_creole": "fraz",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "haitian_creole": "an silans",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "haitian_creole": "wotè",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "haitian_creole": "sab",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "haitian_creole": "tè",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "haitian_creole": "woulo liv",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "haitian_creole": "tanperati",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "haitian_creole": "dwèt",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "haitian_creole": "endistri",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "haitian_creole": "valè",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "haitian_creole": "batay",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "haitian_creole": "manti",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "haitian_creole": "bat",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "haitian_creole": "motive",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "haitian_creole": "natirèl",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "haitian_creole": "View",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "haitian_creole": "sans",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "haitian_creole": "kapital",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "haitian_creole": "pa pral",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "haitian_creole": "chèz",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "haitian_creole": "danje",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "haitian_creole": "fwi",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "haitian_creole": "moun rich",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "haitian_creole": "epè",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "haitian_creole": "sòlda",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "haitian_creole": "pwosesis",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "haitian_creole": "opere",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "haitian_creole": "pratik",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "haitian_creole": "separe",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "haitian_creole": "difisil",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "haitian_creole": "doktè",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "haitian_creole": "tanpri",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "haitian_creole": "pwoteje",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "haitian_creole": "midi",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "haitian_creole": "rekòt",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "haitian_creole": "modèn",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "haitian_creole": "eleman",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "haitian_creole": "frape",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "haitian_creole": "elèv",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "haitian_creole": "kwen",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "haitian_creole": "pati",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "haitian_creole": "ekipman pou",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "haitian_creole": "ki gen",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "haitian_creole": "lokalize",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "haitian_creole": "bag",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "haitian_creole": "karaktè",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "haitian_creole": "ensèk",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "haitian_creole": "kenbe",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "haitian_creole": "peryòd",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "haitian_creole": "endike",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "haitian_creole": "radyo",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "haitian_creole": "te pale",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "haitian_creole": "atòm",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "haitian_creole": "imen",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "haitian_creole": "istwa",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "haitian_creole": "efè",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "haitian_creole": "elektrik",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "haitian_creole": "espere",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "haitian_creole": "zo",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "haitian_creole": "tren",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "haitian_creole": "imajine",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "haitian_creole": "bay",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "haitian_creole": "dakò",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "haitian_creole": "konsa",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "haitian_creole": "dou",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "haitian_creole": "fanm",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "haitian_creole": "kòmandan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "haitian_creole": "devine",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "haitian_creole": "nesesè",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "haitian_creole": "byen file",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "haitian_creole": "zèl",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "haitian_creole": "kreye",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "haitian_creole": "frè parèy",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "haitian_creole": "lave",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "haitian_creole": "baton",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "haitian_creole": "olye",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "haitian_creole": "foul moun",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "haitian_creole": "mayi",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "haitian_creole": "konpare",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "haitian_creole": "powèm",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "haitian_creole": "fisèl",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "haitian_creole": "klòch",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "haitian_creole": "depann",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "haitian_creole": "vyann",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "haitian_creole": "fwote",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "haitian_creole": "tib",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "haitian_creole": "pi popilè",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "haitian_creole": "dola",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "haitian_creole": "kouran",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "haitian_creole": "pè",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "haitian_creole": "je",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "haitian_creole": "mens",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "haitian_creole": "triyang",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "haitian_creole": "planèt",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "haitian_creole": "prese",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "haitian_creole": "chèf",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "haitian_creole": "koloni",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "haitian_creole": "revèy",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "haitian_creole": "m ’",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "haitian_creole": "menm kantite vòt",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "haitian_creole": "antre nan",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "haitian_creole": "pi gwo",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "haitian_creole": "fre",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "haitian_creole": "rechèch",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "haitian_creole": "voye",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "haitian_creole": "jòn",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "haitian_creole": "zam",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "haitian_creole": "pèmèt",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "haitian_creole": "ekri an lèt detache",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "haitian_creole": "mouri",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "haitian_creole": "plas",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "haitian_creole": "dezè",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "haitian_creole": "kostim",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "haitian_creole": "aktyèl",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "haitian_creole": "leve",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "haitian_creole": "leve",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "haitian_creole": "rive",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "haitian_creole": "mèt",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "haitian_creole": "tras",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "haitian_creole": "paran",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "haitian_creole": "rivaj",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "haitian_creole": "divizyon",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "haitian_creole": "fèy",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "haitian_creole": "sibstans",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "haitian_creole": "favorize",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "haitian_creole": "konekte",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "haitian_creole": "pòs",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "haitian_creole": "depanse",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "haitian_creole": "kòd",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "haitian_creole": "grès",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "haitian_creole": "kontan",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "haitian_creole": "orijinal",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "haitian_creole": "pataje",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "haitian_creole": "estasyon",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "haitian_creole": "papa",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "haitian_creole": "pen",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "haitian_creole": "chaje",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "haitian_creole": "apwopriye",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "haitian_creole": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "haitian_creole": "òf",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "haitian_creole": "segman",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "haitian_creole": "esklav",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "haitian_creole": "kanna",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "haitian_creole": "enstantane",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "haitian_creole": "mache",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "haitian_creole": "degre",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "haitian_creole": "peple",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "haitian_creole": "Chick",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "haitian_creole": "mwen renmen anpil",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "haitian_creole": "lènmi",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "haitian_creole": "reponn",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "haitian_creole": "bwè",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "haitian_creole": "rive",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "haitian_creole": "sipò",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "haitian_creole": "diskou",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "haitian_creole": "nati",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "haitian_creole": "seri",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "haitian_creole": "vapè",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "haitian_creole": "mouvman",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "haitian_creole": "chemen",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "haitian_creole": "likid",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "haitian_creole": "journal",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "haitian_creole": "vle di",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "haitian_creole": "kosyan",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "haitian_creole": "dan",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "haitian_creole": "koki",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "haitian_creole": "kou",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "haitian_creole": "oksijèn",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "haitian_creole": "sik",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "haitian_creole": "lanmò",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "haitian_creole": "bèl",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "haitian_creole": "konpetans",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "haitian_creole": "fanm",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "haitian_creole": "sezon",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "haitian_creole": "solisyon",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "haitian_creole": "leman",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "haitian_creole": "ajan",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "haitian_creole": "mèsi",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "haitian_creole": "branch",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "haitian_creole": "matche ak",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "haitian_creole": "sIFIKS",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "haitian_creole": "espesyalman",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "haitian_creole": "fig frans",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "haitian_creole": "pè",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "haitian_creole": "gwo",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "haitian_creole": "sè",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "haitian_creole": "asye",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "haitian_creole": "diskite sou",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "haitian_creole": "pou pi devan",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "haitian_creole": "menm jan",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "haitian_creole": "gide",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "haitian_creole": "eksperyans",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "haitian_creole": "nòt",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "haitian_creole": "pòm",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "haitian_creole": "te achte",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "haitian_creole": "dirije",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "haitian_creole": "anplasman",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "haitian_creole": "rad",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "haitian_creole": "mas",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "haitian_creole": "kat",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "haitian_creole": "bann",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "haitian_creole": "kòd",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "haitian_creole": "glise",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "haitian_creole": "genyen",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "haitian_creole": "rèv",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "haitian_creole": "aswè",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "haitian_creole": "kondisyon",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "haitian_creole": "manje",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "haitian_creole": "zouti",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "haitian_creole": "manm",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "haitian_creole": "debaz",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "haitian_creole": "pran sant",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "haitian_creole": "fon",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "haitian_creole": "ni",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "haitian_creole": "doub",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "haitian_creole": "chèz",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "haitian_creole": "kontinye",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "haitian_creole": "blòk",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "haitian_creole": "tablo",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "haitian_creole": "chapo",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "haitian_creole": "vann",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "haitian_creole": "siksè",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "haitian_creole": "konpayi",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "haitian_creole": "fè soustraksyon",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "haitian_creole": "evènman",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "haitian_creole": "patikilye",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "haitian_creole": "kontra",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "haitian_creole": "naje",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "haitian_creole": "tèm",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "haitian_creole": "opoze",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "haitian_creole": "madanm",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "haitian_creole": "soulye",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "haitian_creole": "zepòl",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "haitian_creole": "gaye",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "haitian_creole": "fè aranjman pou",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "haitian_creole": "kan",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "haitian_creole": "envante",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "haitian_creole": "koton",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "haitian_creole": "Li te fèt",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "haitian_creole": "detèmine",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "haitian_creole": "lit edmi",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "haitian_creole": "nèf",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "haitian_creole": "kamyon",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "haitian_creole": "bri",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "haitian_creole": "nivo",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "haitian_creole": "chans",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "haitian_creole": "ranmase",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "haitian_creole": "boutik",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "haitian_creole": "detire",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "haitian_creole": "voye jete",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "haitian_creole": "klere",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "haitian_creole": "pwopriyete",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "haitian_creole": "kolòn",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "haitian_creole": "molekil",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "haitian_creole": "chwazi",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "haitian_creole": "mal",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "haitian_creole": "gri",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "haitian_creole": "repete",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "haitian_creole": "mande pou",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "haitian_creole": "laj",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "haitian_creole": "prepare",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "haitian_creole": "sèl",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "haitian_creole": "nen",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "haitian_creole": "pliryèl",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "haitian_creole": "kòlè",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "haitian_creole": "reklamasyon",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "haitian_creole": "kontinan",
+        "english": "continent"
+    }
+]

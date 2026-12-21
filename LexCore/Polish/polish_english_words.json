@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "polish": "jak",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "polish": "I",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "polish": "jego",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "polish": "że",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "polish": "on",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "polish": "było",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "polish": "dla",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "polish": "na",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "polish": "są",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "polish": "zespół",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "polish": "oni",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "polish": "być",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "polish": "w",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "polish": "jeden",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "polish": "mieć",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "polish": "tego",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "polish": "z",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "polish": "przez",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "polish": "gorący",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "polish": "słowo",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "polish": "ale",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "polish": "co",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "polish": "niektóre",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "polish": "jest",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "polish": "to",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "polish": "ty",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "polish": "lub",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "polish": "miał",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "polish": "kilka",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "polish": "stopa",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "polish": "do",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "polish": "i",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "polish": "ciągnąć",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "polish": "w",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "polish": "my",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "polish": "puszka",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "polish": "na zewnątrz",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "polish": "inne",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "polish": "były",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "polish": "który",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "polish": "zrobić",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "polish": "ich",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "polish": "czas",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "polish": "jeśli",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "polish": "będzie",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "polish": "jak",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "polish": "powiedział",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "polish": "próba",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "polish": "każda",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "polish": "powiedzieć",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "polish": "nie",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "polish": "zestaw",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "polish": "trzy",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "polish": "chcą",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "polish": "powietrze",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "polish": "dobrze",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "polish": "również",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "polish": "grać",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "polish": "mały",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "polish": "koniec",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "polish": "wkładać",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "polish": "Strona główna",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "polish": "czytaj",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "polish": "ręka",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "polish": "port",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "polish": "duży",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "polish": "zaklęcie",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "polish": "dodać",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "polish": "nawet",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "polish": "ziemia",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "polish": "tutaj",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "polish": "musi",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "polish": "duży",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "polish": "wysoki",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "polish": "takie",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "polish": "śledzić",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "polish": "akt",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "polish": "dlaczego",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "polish": "zapytaj",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "polish": "mężczyźni",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "polish": "zmiana",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "polish": "poszedł",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "polish": "światła",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "polish": "rodzaj",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "polish": "z",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "polish": "potrzeba",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "polish": "dom",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "polish": "obraz",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "polish": "spróbuj",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "polish": "nas",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "polish": "ponownie",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "polish": "zwierząt",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "polish": "punkt",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "polish": "matka",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "polish": "świat",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "polish": "blisko",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "polish": "budować",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "polish": "własny",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "polish": "ziemia",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "polish": "ojciec",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "polish": "dowolny",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "polish": "nowy",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "polish": "praca",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "polish": "część",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "polish": "wziąć",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "polish": "dostać",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "polish": "miejsce",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "polish": "wykonane",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "polish": "żyć",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "polish": "gdzie",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "polish": "później",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "polish": "z powrotem",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "polish": "mało",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "polish": "tylko",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "polish": "okrągły",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "polish": "mężczyzna",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "polish": "rok",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "polish": "spokojnie",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "polish": "pokaż",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "polish": "każdy",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "polish": "dobry",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "polish": "mnie",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "polish": "dać",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "polish": "nasze",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "polish": "pod",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "polish": "Nazwa",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "polish": "bardzo",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "polish": "przez",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "polish": "tylko",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "polish": "formularz",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "polish": "zdanie",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "polish": "wielki",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "polish": "myśleć",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "polish": "powiedzieć",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "polish": "pomoc",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "polish": "niski",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "polish": "linia",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "polish": "różnią",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "polish": "kolej",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "polish": "przyczyna",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "polish": "wiele",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "polish": "oznaczać",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "polish": "przed",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "polish": "ruch",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "polish": "prawo",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "polish": "chłopiec",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "polish": "stary",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "polish": "zbyt",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "polish": "sam",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "polish": "ona",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "polish": "wszystko",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "polish": "tam",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "polish": "kiedy",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "polish": "w górę",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "polish": "zastosowanie",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "polish": "Twój",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "polish": "sposób",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "polish": "o",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "polish": "wiele",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "polish": "następnie",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "polish": "im",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "polish": "pisać",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "polish": "byłoby",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "polish": "jak",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "polish": "tak",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "polish": "te",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "polish": "ją",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "polish": "długo",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "polish": "zrobić",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "polish": "rzecz",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "polish": "zobaczyć",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "polish": "mu",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "polish": "dwa",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "polish": "ma",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "polish": "szukać",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "polish": "więcej",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "polish": "dzień",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "polish": "może",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "polish": "iść",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "polish": "przyjść",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "polish": "nie",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "polish": "liczba",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "polish": "brzmieć",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "polish": "nie",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "polish": "najbardziej",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "polish": "ludzie",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "polish": "My",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "polish": "ponad",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "polish": "wiem",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "polish": "woda",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "polish": "niż",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "polish": "wezwanie",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "polish": "pierwszy",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "polish": "kto",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "polish": "może",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "polish": "w dół",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "polish": "bok",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "polish": "było",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "polish": "teraz",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "polish": "odnaleźć",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "polish": "głowa",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "polish": "stać",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "polish": "własna",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "polish": "strona",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "polish": "powinna",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "polish": "kraj",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "polish": "znaleziono",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "polish": "odpowiedź",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "polish": "szkoła",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "polish": "rosnąć",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "polish": "badanie",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "polish": "jeszcze",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "polish": "uczyć się",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "polish": "roślin",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "polish": "okładka",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "polish": "jedzenie",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "polish": "słońce",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "polish": "cztery",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "polish": "między",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "polish": "stan",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "polish": "zachować",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "polish": "oko",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "polish": "nigdy",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "polish": "ostatnia",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "polish": "niech",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "polish": "myśli",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "polish": "miasto",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "polish": "drzewo",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "polish": "krzyż",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "polish": "gospodarstwo",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "polish": "trudne",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "polish": "początek",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "polish": "moc",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "polish": "historia",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "polish": "piła",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "polish": "daleko",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "polish": "morze",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "polish": "rysować",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "polish": "w lewo",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "polish": "późno",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "polish": "Run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "polish": "nie",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "polish": "podczas",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "polish": "naciśnij",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "polish": "blisko",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "polish": "noc",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "polish": "prawdziwy",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "polish": "życie",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "polish": "kilka",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "polish": "północ",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "polish": "książka",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "polish": "nieść",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "polish": "wziął",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "polish": "nauka",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "polish": "jeść",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "polish": "pokój",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "polish": "przyjaciel",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "polish": "rozpoczął",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "polish": "pomysł",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "polish": "ryb",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "polish": "góra",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "polish": "zatrzymać",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "polish": "raz",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "polish": "podstawa",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "polish": "słyszeć",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "polish": "koń",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "polish": "cięcie",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "polish": "pewny",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "polish": "oglądać",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "polish": "kolor",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "polish": "twarz",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "polish": "drewna",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "polish": "głównym",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "polish": "otwarte",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "polish": "wydają",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "polish": "razem",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "polish": "następna",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "polish": "biały",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "polish": "dzieci",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "polish": "zacząć",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "polish": "got",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "polish": "chodzić",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "polish": "przykład",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "polish": "łatwość",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "polish": "papier",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "polish": "grupa",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "polish": "zawsze",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "polish": "muzyka",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "polish": "osób",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "polish": "zarówno",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "polish": "znak",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "polish": "często",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "polish": "list",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "polish": "do",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "polish": "km",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "polish": "rzeka",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "polish": "samochód",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "polish": "stopy",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "polish": "opieka",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "polish": "drugi",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "polish": "wystarczy",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "polish": "zwykły",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "polish": "dziewczyna",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "polish": "zwykły",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "polish": "młody",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "polish": "gotowe",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "polish": "powyżej",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "polish": "kiedykolwiek",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "polish": "czerwony",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "polish": "lista",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "polish": "chociaż",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "polish": "czuć",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "polish": "dyskusja",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "polish": "ptaka",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "polish": "wkrótce",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "polish": "ciało",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "polish": "pies",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "polish": "rodzina",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "polish": "bezpośrednie",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "polish": "stanowią",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "polish": "zostawić",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "polish": "piosenka",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "polish": "pomiaru",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "polish": "drzwi",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "polish": "Produkt",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "polish": "czarny",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "polish": "krótki",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "polish": "liczebnik",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "polish": "Klasa",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "polish": "wiatr",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "polish": "pytanie",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "polish": "stanie",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "polish": "pełna",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "polish": "statek",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "polish": "obszar",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "polish": "połowa",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "polish": "skalny",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "polish": "zamówienie",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "polish": "ogień",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "polish": "południe",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "polish": "problem",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "polish": "sztuk",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "polish": "powiedział",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "polish": "wiedział",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "polish": "przekazać",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "polish": "od",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "polish": "góry",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "polish": "cały",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "polish": "król",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "polish": "ulica",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "polish": "cal",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "polish": "mnożenie",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "polish": "nic",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "polish": "Oczywiście",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "polish": "pobyt",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "polish": "koło",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "polish": "pełna",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "polish": "siła",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "polish": "niebieski",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "polish": "obiekt",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "polish": "zdecydować",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "polish": "powierzchnia",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "polish": "głęboko",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "polish": "księżyc",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "polish": "wyspa",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "polish": "stopa",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "polish": "System",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "polish": "zajęty",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "polish": "próba",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "polish": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "polish": "łódź",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "polish": "wspólny",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "polish": "złota",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "polish": "możliwe",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "polish": "samolot",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "polish": "siona",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "polish": "suche",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "polish": "zastanawiam się,",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "polish": "śmiech",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "polish": "tysiąc",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "polish": "temu",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "polish": "Ran",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "polish": "sprawdź",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "polish": "gra",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "polish": "kształt",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "polish": "zrównać",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "polish": "gorący",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "polish": "panna",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "polish": "wniesiona",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "polish": "ciepło",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "polish": "śnieg",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "polish": "opon",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "polish": "przynieść",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "polish": "tak",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "polish": "odległy",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "polish": "napełniać",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "polish": "wschód",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "polish": "malować",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "polish": "język",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "polish": "między",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "polish": "jednostka",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "polish": "moc",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "polish": "miasto",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "polish": "dobrze",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "polish": "pewny",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "polish": "latać",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "polish": "spadek",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "polish": "prowadzić",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "polish": "krzyk",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "polish": "ciemny",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "polish": "maszyna",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "polish": "uwaga",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "polish": "czekać",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "polish": "planie",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "polish": "rysunek",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "polish": "gwiazda",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "polish": "Skrzynka",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "polish": "rzeczownik",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "polish": "pole",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "polish": "reszta",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "polish": "poprawny",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "polish": "zdolny",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "polish": "funt",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "polish": "gotowe",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "polish": "urody",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "polish": "napęd",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "polish": "stał",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "polish": "zawierają",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "polish": "z przodu",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "polish": "uczyć",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "polish": "tydzień",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "polish": "ostateczna",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "polish": "dał",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "polish": "zielony",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "polish": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "polish": "szybki",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "polish": "rozwijać",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "polish": "ocean",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "polish": "ciepły",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "polish": "za darmo",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "polish": "minut",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "polish": "silny",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "polish": "Specjalne",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "polish": "umysł",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "polish": "za",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "polish": "jasne",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "polish": "ogon",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "polish": "produkować",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "polish": "fakt",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "polish": "przestrzeń",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "polish": "słyszałem",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "polish": "najlepszy",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "polish": "godzina",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "polish": "lepiej",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "polish": "prawdziwy",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "polish": "podczas",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "polish": "sto",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "polish": "pięć",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "polish": "pamiętaj",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "polish": "krok",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "polish": "wcześnie",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "polish": "przytrzymaj",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "polish": "zachód",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "polish": "ziemia",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "polish": "odsetki",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "polish": "dotrzeć",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "polish": "szybko",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "polish": "czasownik",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "polish": "śpiewać",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "polish": "słuchać",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "polish": "sześć",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "polish": "stół",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "polish": "podróży",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "polish": "mniej",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "polish": "rano",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "polish": "dziesięć",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "polish": "proste",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "polish": "kilka",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "polish": "samogłoska",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "polish": "kierunku",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "polish": "wojna",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "polish": "świeckich",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "polish": "przed",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "polish": "wzór",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "polish": "powolny",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "polish": "centrum",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "polish": "miłość",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "polish": "osoba",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "polish": "pieniądze",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "polish": "służyć",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "polish": "pojawiają się",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "polish": "drogowego",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "polish": "Mapa",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "polish": "deszcz",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "polish": "reguła",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "polish": "rządzić",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "polish": "ciągnąć",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "polish": "zimno",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "polish": "ogłoszenie",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "polish": "głos",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "polish": "energii",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "polish": "polowanie",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "polish": "prawdopodobne",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "polish": "łóżko",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "polish": "brat",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "polish": "jajko",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "polish": "jazda",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "polish": "komórek",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "polish": "wierzyć",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "polish": "być może",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "polish": "wybrać",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "polish": "nagły",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "polish": "liczyć",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "polish": "plac",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "polish": "powodem",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "polish": "długość",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "polish": "stanowią",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "polish": "sztuka",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "polish": "Temat",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "polish": "Region",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "polish": "rozmiar",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "polish": "różnią",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "polish": "osiedlenie",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "polish": "mówić",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "polish": "waga",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "polish": "ogólnie",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "polish": "lód",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "polish": "względu na to,",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "polish": "krąg",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "polish": "para",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "polish": "zawierać",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "polish": "podzielić",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "polish": "sylaby",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "polish": "filc",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "polish": "wielki",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "polish": "piłka",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "polish": "jeszcze",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "polish": "fala",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "polish": "upuścić",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "polish": "serce",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "polish": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "polish": "Niniejszy",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "polish": "ciężki",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "polish": "taniec",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "polish": "silnik",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "polish": "stanowisko",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "polish": "ramię",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "polish": "szeroki",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "polish": "żagiel",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "polish": "materiał",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "polish": "frakcja",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "polish": "las",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "polish": "siedzieć",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "polish": "wyścig",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "polish": "okno",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "polish": "sklep",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "polish": "lato",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "polish": "pociąg",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "polish": "sen",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "polish": "dowieść",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "polish": "samotny",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "polish": "mecz",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "polish": "ćwiczenie",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "polish": "ściana",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "polish": "catch",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "polish": "mocowanie",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "polish": "chcieć",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "polish": "niebo",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "polish": "wyżywienie",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "polish": "radość",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "polish": "zima",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "polish": "nasyconym",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "polish": "napisane",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "polish": "dziki",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "polish": "instrument",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "polish": "utrzymane",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "polish": "szkła",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "polish": "trawka",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "polish": "krowa",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "polish": "praca",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "polish": "krawędź",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "polish": "znak",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "polish": "wizyta",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "polish": "przeszłość",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "polish": "miękkie",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "polish": "zabawy",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "polish": "jasny",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "polish": "gaz",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "polish": "pogoda",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "polish": "miesiąc",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "polish": "milion",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "polish": "niedźwiedź",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "polish": "wykończenie",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "polish": "szczęśliwy",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "polish": "nadzieję",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "polish": "kwiat",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "polish": "odziać",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "polish": "dziwny",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "polish": "Odszedł",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "polish": "handel",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "polish": "melodia",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "polish": "wycieczka",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "polish": "biuro",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "polish": "otrzymać",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "polish": "wiersz",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "polish": "usta",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "polish": "dokładny",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "polish": "symbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "polish": "śmierć",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "polish": "najmniej",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "polish": "kłopot",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "polish": "krzyk",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "polish": "z wyjątkiem",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "polish": "napisał",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "polish": "nasion",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "polish": "ton",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "polish": "dołączyć",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "polish": "sugerują,",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "polish": "czyste",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "polish": "przerwa",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "polish": "pani",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "polish": "stoczni",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "polish": "wzrosnąć",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "polish": "zły",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "polish": "cios",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "polish": "olej",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "polish": "krwi",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "polish": "dotknąć",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "polish": "wzrosła",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "polish": "centów",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "polish": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "polish": "zespół",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "polish": "drut",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "polish": "koszt",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "polish": "stracony",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "polish": "brązowy",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "polish": "nosić",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "polish": "ogród",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "polish": "równy",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "polish": "wysłany",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "polish": "wybrać",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "polish": "spadła",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "polish": "pasować",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "polish": "płynąć",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "polish": "sprawiedliwy",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "polish": "Bank",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "polish": "zbierać",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "polish": "oszczędzać",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "polish": "kontrola",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "polish": "dziesiętny",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "polish": "ucho",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "polish": "więcej",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "polish": "całkiem",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "polish": "złamał",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "polish": "sprawa",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "polish": "średniej",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "polish": "zabić",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "polish": "syn",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "polish": "jezioro",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "polish": "chwilę",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "polish": "skala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "polish": "głośno",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "polish": "wiosna",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "polish": "obserwować",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "polish": "dziecko",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "polish": "prosto",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "polish": "spółgłoska",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "polish": "naród",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "polish": "Słownik",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "polish": "mleko",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "polish": "prędkość",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "polish": "metoda",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "polish": "narząd",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "polish": "płacić",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "polish": "wiek",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "polish": "sekcja",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "polish": "sukienka",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "polish": "chmura",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "polish": "niespodzianka",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "polish": "cichy",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "polish": "kamień",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "polish": "małe",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "polish": "wznoszenia",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "polish": "chłodny",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "polish": "projekt",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "polish": "słaba",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "polish": "wiele",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "polish": "eksperyment",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "polish": "dolny",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "polish": "klucz",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "polish": "żelaza",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "polish": "pojedynczy",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "polish": "kij",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "polish": "mieszkanie",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "polish": "dwadzieścia",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "polish": "skóra",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "polish": "uśmiech",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "polish": "marszczyć",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "polish": "otwór",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "polish": "skok",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "polish": "dziecko",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "polish": "osiem",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "polish": "wieś",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "polish": "spotkać",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "polish": "korzeń",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "polish": "kupić",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "polish": "podnieść",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "polish": "rozwiązania",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "polish": "metalu",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "polish": "czy",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "polish": "pchnięcie",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "polish": "siedem",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "polish": "pkt",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "polish": "trzeci",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "polish": "powinien",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "polish": "held",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "polish": "włosy",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "polish": "opisania",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "polish": "kucharz",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "polish": "piętro",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "polish": "albo",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "polish": "wynik",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "polish": "palić",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "polish": "wzgórzu",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "polish": "bezpieczne",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "polish": "kot",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "polish": "wiek",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "polish": "rozważać",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "polish": "Typ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "polish": "prawo",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "polish": "kawałek",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "polish": "Wybrzeże",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "polish": "kopia",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "polish": "Zwrot",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "polish": "cichy",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "polish": "wysoki",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "polish": "piasek",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "polish": "gleby",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "polish": "rolki",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "polish": "temperatura",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "polish": "palec",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "polish": "przemysł",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "polish": "wartość",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "polish": "walka",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "polish": "kłamstwo",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "polish": "pokonać",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "polish": "podniecać",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "polish": "naturalne",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "polish": "widok",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "polish": "poczucie",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "polish": "kapitał",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "polish": "nie będzie",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "polish": "krzesło",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "polish": "niebezpieczeństwo",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "polish": "owoc",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "polish": "bogaty",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "polish": "gruby",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "polish": "żołnierz",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "polish": "proces",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "polish": "pracować",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "polish": "praktyka",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "polish": "oddzielne",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "polish": "trudne",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "polish": "lekarz",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "polish": "proszę",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "polish": "ochrony",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "polish": "południe",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "polish": "upraw",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "polish": "nowoczesny",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "polish": "elementu",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "polish": "uderzać",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "polish": "uczeń",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "polish": "narożnik",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "polish": "strona",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "polish": "Zasilanie",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "polish": "którego",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "polish": "lokalizować",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "polish": "pierścień",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "polish": "znaków",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "polish": "owad",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "polish": "złapany",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "polish": "okres",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "polish": "wskazują,",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "polish": "Radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "polish": "zabrał",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "polish": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "polish": "ludzki",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "polish": "Historia",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "polish": "efekt",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "polish": "elektryczny",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "polish": "oczekiwać",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "polish": "kości",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "polish": "szyna",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "polish": "wyobrazić",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "polish": "zapewniać",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "polish": "zgadzam się",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "polish": "tak więc",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "polish": "łagodny",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "polish": "kobieta",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "polish": "kapitan",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "polish": "odgadnąć",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "polish": "konieczne",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "polish": "ostry",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "polish": "skrzydło",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "polish": "stworzenia",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "polish": "sąsiad",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "polish": "myjnia",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "polish": "nietoperz",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "polish": "raczej",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "polish": "tłum",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "polish": "kukurydza",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "polish": "porównanie",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "polish": "poemat",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "polish": "sznur",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "polish": "dzwon",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "polish": "zależy",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "polish": "mięso",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "polish": "trzeć",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "polish": "rurka",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "polish": "słynny",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "polish": "dolar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "polish": "strumień",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "polish": "strach",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "polish": "widok",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "polish": "cienki",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "polish": "trójkąt",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "polish": "planeta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "polish": "pospiesz",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "polish": "szef",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "polish": "kolonia",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "polish": "Zegary",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "polish": "kopalnia",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "polish": "krawat",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "polish": "wejść",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "polish": "głównym",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "polish": "świeży",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "polish": "szukaj",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "polish": "wyślij",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "polish": "żółty",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "polish": "pistolet",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "polish": "dopuszczać",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "polish": "drukuj",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "polish": "martwy",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "polish": "miejsce",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "polish": "pustynia",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "polish": "garnitur",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "polish": "aktualny",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "polish": "wyciąg",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "polish": "róża",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "polish": "przyjazd",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "polish": "mistrz",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "polish": "tor",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "polish": "rodzic",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "polish": "brzeg",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "polish": "podział",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "polish": "arkusz",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "polish": "substancja",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "polish": "faworyzować",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "polish": "podłącz",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "polish": "po",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "polish": "wydać",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "polish": "akord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "polish": "tłuszcz",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "polish": "zadowolony",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "polish": "oryginalny",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "polish": "akcji",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "polish": "Stacja",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "polish": "tata",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "polish": "chleb",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "polish": "naładować",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "polish": "właściwy",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "polish": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "polish": "oferta",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "polish": "Segment",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "polish": "niewolnik",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "polish": "kaczka",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "polish": "błyskawicznej",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "polish": "rynku",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "polish": "stopień",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "polish": "wypełnić",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "polish": "pisklę",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "polish": "drogi",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "polish": "wróg",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "polish": "odpowiedz",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "polish": "pić",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "polish": "występują",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "polish": "wsparcie",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "polish": "mowy",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "polish": "natura",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "polish": "zakres",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "polish": "parowy",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "polish": "ruch",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "polish": "ścieżka",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "polish": "ciecz",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "polish": "zaloguj",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "polish": "oznaczało",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "polish": "iloraz",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "polish": "zęby",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "polish": "powłoki",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "polish": "szyi",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "polish": "tlenu",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "polish": "cukier",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "polish": "śmierć",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "polish": "dość",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "polish": "umiejętność",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "polish": "kobiety",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "polish": "sezon",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "polish": "rozwiązanie",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "polish": "magnes",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "polish": "srebrny",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "polish": "dziękuję",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "polish": "gałęzi",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "polish": "mecz",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "polish": "przyrostek",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "polish": "szczególnie",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "polish": "figa",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "polish": "boi",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "polish": "ogromny",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "polish": "siostra",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "polish": "stal",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "polish": "omówić",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "polish": "do przodu",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "polish": "podobne",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "polish": "przewodnik",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "polish": "doświadczenie",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "polish": "wynik",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "polish": "jabłko",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "polish": "kupiony",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "polish": "doprowadziło",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "polish": "boisko",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "polish": "płaszcz",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "polish": "masa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "polish": "karta",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "polish": "zespół",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "polish": "lina",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "polish": "poślizgu",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "polish": "zwycięstwo",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "polish": "śnić",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "polish": "wieczorem",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "polish": "Stan",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "polish": "RSS",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "polish": "narzędzie",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "polish": "całkowity",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "polish": "podstawowy",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "polish": "zapach",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "polish": "dolina",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "polish": "ani",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "polish": "podwójne",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "polish": "siedziba",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "polish": "dalej",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "polish": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "polish": "wykres",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "polish": "kapelusz",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "polish": "sprzedać",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "polish": "sukces",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "polish": "firma",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "polish": "odejmowanie",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "polish": "wydarzenie",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "polish": "szczególności",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "polish": "sprawa",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "polish": "pływać",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "polish": "termin",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "polish": "naprzeciwko",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "polish": "żona",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "polish": "buty",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "polish": "ramię",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "polish": "spread",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "polish": "zorganizować",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "polish": "obóz",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "polish": "wymyślać",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "polish": "bawełna",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "polish": "Urodzony",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "polish": "określenia",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "polish": "kwarta",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "polish": "dziewięć",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "polish": "ciężarówka",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "polish": "hałas",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "polish": "poziom",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "polish": "szansa",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "polish": "zbierać",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "polish": "Sklep",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "polish": "odcinek",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "polish": "rzucać",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "polish": "połysk",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "polish": "właściwość",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "polish": "kolumna",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "polish": "cząsteczka",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "polish": "wybierać",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "polish": "nie tak",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "polish": "szary",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "polish": "powtórz",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "polish": "wymagać",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "polish": "szeroki",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "polish": "przygotować",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "polish": "sól",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "polish": "nos",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "polish": "liczba mnoga",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "polish": "złość",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "polish": "oświadczenie",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "polish": "kontynent",
+        "english": "continent"
+    }
+]

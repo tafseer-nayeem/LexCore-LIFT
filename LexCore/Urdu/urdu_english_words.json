@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "urdu": "کے طور پر",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "urdu": "میں",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "urdu": "ان",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "urdu": "کہ",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "urdu": "وہ",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "urdu": "تھا",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "urdu": "کے لئے",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "urdu": "پر",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "urdu": "ہیں",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "urdu": "کے ساتھ",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "urdu": "وہ",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "urdu": "ہو",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "urdu": "میں",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "urdu": "ایک",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "urdu": "ہے",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "urdu": "اس",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "urdu": "سے",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "urdu": "کی طرف سے",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "urdu": "گرم، شہوت انگیز",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "urdu": "لفظ",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "urdu": "لیکن",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "urdu": "کیا",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "urdu": "کچھ",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "urdu": "ہے",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "urdu": "یہ",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "urdu": "آپ",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "urdu": "یا",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "urdu": "تھا",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "urdu": "فہرست",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "urdu": "کے",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "urdu": "کرنے کے لئے",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "urdu": "اور",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "urdu": "ایک",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "urdu": "میں",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "urdu": "ہم",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "urdu": "کر سکتے ہیں",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "urdu": "باہر",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "urdu": "دیگر",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "urdu": "تھے",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "urdu": "جس",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "urdu": "کر",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "urdu": "ان",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "urdu": "وقت",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "urdu": "اگر",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "urdu": "گا",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "urdu": "کس طرح",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "urdu": "انہوں نے کہا کہ",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "urdu": "ایک",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "urdu": "ہر ایک",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "urdu": "بتانا",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "urdu": "کرتا ہے",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "urdu": "سیٹ",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "urdu": "تین",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "urdu": "چاہتے ہیں",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "urdu": "ہوا",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "urdu": "اچھی طرح سے",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "urdu": "بھی",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "urdu": "ادا",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "urdu": "چھوٹے",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "urdu": "آخر",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "urdu": "ڈال",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "urdu": "گھر",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "urdu": "پڑھیں",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "urdu": "ہاتھ",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "urdu": "پورٹ",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "urdu": "بڑے",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "urdu": "جادو",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "urdu": "شامل",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "urdu": "بھی",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "urdu": "ملک",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "urdu": "یہاں",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "urdu": "ضروری",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "urdu": "بڑا",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "urdu": "اعلی",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "urdu": "اس طرح",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "urdu": "فالو کریں",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "urdu": "ایکٹ",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "urdu": "کیوں",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "urdu": "پوچھنا",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "urdu": "مردوں کے",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "urdu": "تبدیلی",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "urdu": "گیا",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "urdu": "روشنی",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "urdu": "قسم",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "urdu": "بند",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "urdu": "ضرورت",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "urdu": "گھر",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "urdu": "تصویر",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "urdu": "کوشش",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "urdu": "ہم",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "urdu": "پھر",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "urdu": "جانور",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "urdu": "نقطہ",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "urdu": "ماں",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "urdu": "دنیا",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "urdu": "قریب",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "urdu": "تعمیر",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "urdu": "خود",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "urdu": "زمین",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "urdu": "والد",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "urdu": "کوئی بھی",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "urdu": "نئے",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "urdu": "کام",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "urdu": "حصہ",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "urdu": "لے",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "urdu": "حاصل",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "urdu": "جگہ",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "urdu": "بنا",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "urdu": "رہتے",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "urdu": "جہاں",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "urdu": "کے بعد",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "urdu": "واپس",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "urdu": "تھوڑا",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "urdu": "صرف",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "urdu": "گول",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "urdu": "آدمی",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "urdu": "سال",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "urdu": "آیا",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "urdu": "شو",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "urdu": "ہر",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "urdu": "اچھا",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "urdu": "مجھے",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "urdu": "دے",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "urdu": "ہمارے",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "urdu": "کے تحت",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "urdu": "نام",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "urdu": "بہت",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "urdu": "کے ذریعے",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "urdu": "صرف",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "urdu": "فارم",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "urdu": "سزا",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "urdu": "عظیم",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "urdu": "لگتا ہے",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "urdu": "کا کہنا ہے کہ",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "urdu": "مدد",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "urdu": "کم",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "urdu": "لائن",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "urdu": "اختلاف",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "urdu": "باری",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "urdu": "وجہ",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "urdu": "زیادہ سے زیادہ",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "urdu": "مطلب",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "urdu": "پہلے",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "urdu": "اقدام",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "urdu": "حق",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "urdu": "لڑکے",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "urdu": "پرانے",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "urdu": "بھی",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "urdu": "ہی",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "urdu": "وہ",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "urdu": "تمام",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "urdu": "وہاں",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "urdu": "جب",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "urdu": "اپ",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "urdu": "استعمال",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "urdu": "آپ",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "urdu": "راستہ",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "urdu": "کے بارے میں",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "urdu": "بہت سے",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "urdu": "پھر",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "urdu": "ان",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "urdu": "لکھنا",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "urdu": "گا",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "urdu": "کی طرح",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "urdu": "تو",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "urdu": "ان",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "urdu": "اس",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "urdu": "طویل",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "urdu": "بنانے",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "urdu": "بات",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "urdu": "دیکھیں",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "urdu": "اس",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "urdu": "دو",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "urdu": "ہے",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "urdu": "نظر",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "urdu": "مزید",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "urdu": "دن",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "urdu": "کر سکتے ہیں",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "urdu": "جاؤ",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "urdu": "آئے",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "urdu": "کیا",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "urdu": "تعداد",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "urdu": "آواز",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "urdu": "کوئی",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "urdu": "سب سے زیادہ",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "urdu": "لوگ",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "urdu": "میرا",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "urdu": "پر",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "urdu": "جانتے ہیں",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "urdu": "پانی",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "urdu": "سے",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "urdu": "کال",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "urdu": "پہلے",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "urdu": "جو",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "urdu": "ہو سکتا ہے",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "urdu": "نیچے",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "urdu": "کی طرف",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "urdu": "رہا",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "urdu": "اب",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "urdu": "تلاش",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "urdu": "سر",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "urdu": "کھڑے",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "urdu": "اپنے",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "urdu": "صفحہ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "urdu": "چاہئے",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "urdu": "ملک",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "urdu": "پایا",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "urdu": "جواب",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "urdu": "اسکول",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "urdu": "اضافہ",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "urdu": "مطالعہ",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "urdu": "اب بھی",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "urdu": "جاننے کے",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "urdu": "پلانٹ",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "urdu": "کور",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "urdu": "کھانا",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "urdu": "سورج",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "urdu": "چار",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "urdu": "کے درمیان",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "urdu": "ریاست",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "urdu": "رکھنے کے",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "urdu": "آنکھ",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "urdu": "کبھی نہیں",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "urdu": "آخری",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "urdu": "دو",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "urdu": "سوچا",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "urdu": "شہر",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "urdu": "درخت",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "urdu": "پار",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "urdu": "فارم",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "urdu": "مشکل",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "urdu": "آغاز",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "urdu": "ہو سکتا ہے",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "urdu": "کہانی",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "urdu": "ص",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "urdu": "اب تک",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "urdu": "سمندر",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "urdu": "اپنی طرف متوجہ",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "urdu": "بائیں",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "urdu": "دیر سے",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "urdu": "رن",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "urdu": "نہیں",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "urdu": "جبکہ",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "urdu": "پریس",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "urdu": "بند کریں",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "urdu": "رات",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "urdu": "اصلی",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "urdu": "زندگی",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "urdu": "چند",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "urdu": "شمالی",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "urdu": "کتاب",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "urdu": "لے جانے کے",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "urdu": "لیا",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "urdu": "سائنس",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "urdu": "کھانے",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "urdu": "کمرے",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "urdu": "دوست",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "urdu": "شروع",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "urdu": "خیال",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "urdu": "مچھلی",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "urdu": "پہاڑ",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "urdu": "کو روکنے کے",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "urdu": "ایک بار",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "urdu": "بنیاد",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "urdu": "سن",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "urdu": "گھوڑا",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "urdu": "کٹ",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "urdu": "اس بات کا یقین",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "urdu": "گھڑی",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "urdu": "رنگین",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "urdu": "چہرے",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "urdu": "لکڑی",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "urdu": "اہم",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "urdu": "کھولیں",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "urdu": "لگتا ہے",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "urdu": "ایک ساتھ مل کر",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "urdu": "اگلا",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "urdu": "سفید",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "urdu": "بچوں",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "urdu": "شروع",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "urdu": "ملا",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "urdu": "چلنا",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "urdu": "مثال کے طور پر",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "urdu": "کم",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "urdu": "کاغذ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "urdu": "گروپ",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "urdu": "ہمیشہ",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "urdu": "موسیقی",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "urdu": "ان",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "urdu": "دونوں",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "urdu": "مارک",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "urdu": "اکثر",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "urdu": "خط",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "urdu": "جب تک",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "urdu": "میل",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "urdu": "دریا",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "urdu": "کار",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "urdu": "پاؤں",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "urdu": "دیکھ بھال",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "urdu": "دوسری",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "urdu": "کافی",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "urdu": "سادہ",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "urdu": "لڑکی",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "urdu": "معمول",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "urdu": "نوجوان",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "urdu": "تیار",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "urdu": "اوپر",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "urdu": "کبھی",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "urdu": "ریڈ",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "urdu": "فہرست",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "urdu": "اگرچہ",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "urdu": "محسوس",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "urdu": "بات",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "urdu": "برڈ",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "urdu": "جلد ہی",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "urdu": "جسم",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "urdu": "کتا",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "urdu": "خاندان",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "urdu": "براہ راست",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "urdu": "لاحق",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "urdu": "چھوڑ",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "urdu": "نغمہ",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "urdu": "پیمائش",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "urdu": "دروازہ",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "urdu": "مصنوعات",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "urdu": "سیاہ",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "urdu": "مختصر",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "urdu": "ہندسی",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "urdu": "کلاس",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "urdu": "ہوا",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "urdu": "سوال",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "urdu": "ہو",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "urdu": "مکمل",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "urdu": "جہاز",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "urdu": "علاقے",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "urdu": "نصف",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "urdu": "راک",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "urdu": "حکم",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "urdu": "آگ",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "urdu": "جنوبی",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "urdu": "مسئلہ",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "urdu": "ٹکڑا",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "urdu": "بتایا",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "urdu": "جانتا تھا",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "urdu": "پاس",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "urdu": "سے",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "urdu": "سب سے اوپر",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "urdu": "پورے",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "urdu": "بادشاہ",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "urdu": "سڑک",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "urdu": "انچ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "urdu": "ضرب",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "urdu": "کچھ بھی نہیں",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "urdu": "کورس",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "urdu": "رہنا",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "urdu": "وہیل",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "urdu": "مکمل",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "urdu": "طاقت",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "urdu": "بلیو",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "urdu": "اعتراض",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "urdu": "فیصلہ",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "urdu": "سطح",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "urdu": "گہری",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "urdu": "چاند",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "urdu": "جزائر",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "urdu": "پاؤں",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "urdu": "نظام",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "urdu": "مصروف",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "urdu": "ٹیسٹ",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "urdu": "ریکارڈ",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "urdu": "کشتی",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "urdu": "عام",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "urdu": "سونا",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "urdu": "ممکن",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "urdu": "ہوائی جہاز",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "urdu": "جگہ",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "urdu": "خشک",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "urdu": "حیرت ہے",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "urdu": "ہنسی",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "urdu": "ہزار",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "urdu": "پہلے",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "urdu": "بھاگ گیا",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "urdu": "چیک",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "urdu": "کھیل ہی کھیل میں",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "urdu": "شکل",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "urdu": "برابر",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "urdu": "گرم، شہوت انگیز",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "urdu": "مس",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "urdu": "لایا",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "urdu": "گرمی",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "urdu": "برف",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "urdu": "ٹائر",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "urdu": "لانے کے",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "urdu": "جی ہاں",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "urdu": "دور",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "urdu": "بھرنے",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "urdu": "وسطی",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "urdu": "پینٹ",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "urdu": "زبان",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "urdu": "میں",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "urdu": "یونٹ",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "urdu": "بجلی",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "urdu": "شہر",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "urdu": "ٹھیک",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "urdu": "کچھ",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "urdu": "پرواز",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "urdu": "گر",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "urdu": "قیادت",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "urdu": "رونا",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "urdu": "سیاہ",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "urdu": "مشین",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "urdu": "نوٹ",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "urdu": "انتظار",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "urdu": "منصوبہ بندی",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "urdu": "کے اعداد و شمار",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "urdu": "ستارہ",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "urdu": "باکس",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "urdu": "سنجشتھا",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "urdu": "میدان",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "urdu": "باقی",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "urdu": "صحیح",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "urdu": "قابل",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "urdu": "پونڈ",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "urdu": "ہو گیا",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "urdu": "خوبصورتی",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "urdu": "ڈرائیو",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "urdu": "کھڑا",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "urdu": "پر مشتمل ہے",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "urdu": "سامنے",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "urdu": "سکھانا",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "urdu": "ہفتے",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "urdu": "آخری",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "urdu": "دی",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "urdu": "سبز",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "urdu": "اوہ",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "urdu": "فوری",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "urdu": "ترقی",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "urdu": "سمندر",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "urdu": "گرم",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "urdu": "مفت",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "urdu": "منٹ",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "urdu": "مضبوط",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "urdu": "خصوصی",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "urdu": "ذہن",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "urdu": "پیچھے",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "urdu": "واضح",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "urdu": "دم",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "urdu": "پیداوار",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "urdu": "حقیقت یہ ہے",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "urdu": "خلائی",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "urdu": "سنا",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "urdu": "بہترین",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "urdu": "گھنٹے",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "urdu": "بہتر",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "urdu": "سچ",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "urdu": "کے دوران",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "urdu": "سو",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "urdu": "پانچ",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "urdu": "یاد",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "urdu": "قدم",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "urdu": "ابتدائی",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "urdu": "پکڑ",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "urdu": "مغرب",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "urdu": "زمین",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "urdu": "دلچسپی",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "urdu": "تک پہنچنے",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "urdu": "تیزی سے",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "urdu": "فعل",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "urdu": "گانا",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "urdu": "سننا",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "urdu": "چھ",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "urdu": "ٹیبل",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "urdu": "سفر",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "urdu": "کم",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "urdu": "صبح",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "urdu": "دس",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "urdu": "سادہ",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "urdu": "کئی",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "urdu": "سر",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "urdu": "کی طرف",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "urdu": "جنگ",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "urdu": "پوشیدہ",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "urdu": "کے خلاف",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "urdu": "پیٹرن",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "urdu": "سست",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "urdu": "مرکز",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "urdu": "محبت",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "urdu": "شخص",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "urdu": "پیسہ",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "urdu": "خدمت",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "urdu": "ظاہر",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "urdu": "سڑک",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "urdu": "نقشہ",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "urdu": "بارش",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "urdu": "اصول",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "urdu": "حکومت",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "urdu": "ھیںچو",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "urdu": "سرد",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "urdu": "نوٹس",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "urdu": "آواز",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "urdu": "توانائی",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "urdu": "ہنٹ",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "urdu": "ممکنہ",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "urdu": "بستر",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "urdu": "بھائی",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "urdu": "انڈے",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "urdu": "سواری",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "urdu": "سیل",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "urdu": "یقین",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "urdu": "شاید",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "urdu": "منتخب",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "urdu": "اچانک",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "urdu": "شمار",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "urdu": "چوک",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "urdu": "وجہ",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "urdu": "لمبائی",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "urdu": "کی نمائندگی",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "urdu": "فن",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "urdu": "موضوع",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "urdu": "خطے",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "urdu": "سائز",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "urdu": "مختلف",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "urdu": "حل",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "urdu": "بات",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "urdu": "وزن",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "urdu": "جنرل",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "urdu": "برف",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "urdu": "معاملہ",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "urdu": "دائرے",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "urdu": "جوڑی",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "urdu": "شامل",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "urdu": "تقسیم",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "urdu": "شبدانش",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "urdu": "محسوس",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "urdu": "گرینڈ",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "urdu": "گیند",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "urdu": "ابھی",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "urdu": "لہر",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "urdu": "ڈراپ",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "urdu": "دل",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "urdu": "صبح",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "urdu": "موجودہ",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "urdu": "بھاری",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "urdu": "رقص",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "urdu": "انجن",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "urdu": "پوزیشن",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "urdu": "بازو",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "urdu": "وسیع",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "urdu": "سیل",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "urdu": "مواد",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "urdu": "حصہ",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "urdu": "جنگل",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "urdu": "بیٹھ",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "urdu": "ریس",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "urdu": "ونڈو",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "urdu": "سٹور",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "urdu": "موسم گرما",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "urdu": "ٹرین",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "urdu": "نیند",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "urdu": "ثابت",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "urdu": "واحد",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "urdu": "ٹانگ",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "urdu": "ورزش",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "urdu": "دیوار",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "urdu": "کیچ",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "urdu": "پہاڑ",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "urdu": "خواہش",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "urdu": "آسمان",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "urdu": "بورڈ",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "urdu": "خوشی",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "urdu": "موسم سرما",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "urdu": "ہفتہ",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "urdu": "لکھا",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "urdu": "جنگلی",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "urdu": "آلہ",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "urdu": "رکھا",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "urdu": "گلاس",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "urdu": "گھاس",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "urdu": "گائے",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "urdu": "کام",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "urdu": "کنارے",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "urdu": "سائن ان کریں",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "urdu": "دورہ",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "urdu": "ماضی",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "urdu": "نرم",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "urdu": "مزہ",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "urdu": "روشن",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "urdu": "گیس",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "urdu": "موسم",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "urdu": "ماہ",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "urdu": "ملین",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "urdu": "برداشت",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "urdu": "ختم",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "urdu": "خوش",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "urdu": "امید",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "urdu": "پھول",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "urdu": "کپڑے",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "urdu": "عجیب",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "urdu": "چلا گیا",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "urdu": "تجارت",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "urdu": "میلوڈی",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "urdu": "سفر",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "urdu": "دفتر",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "urdu": "حاصل",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "urdu": "قطار",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "urdu": "منہ",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "urdu": "عین مطابق",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "urdu": "علامت",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "urdu": "مر",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "urdu": "کم از کم",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "urdu": "مصیبت",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "urdu": "چللاو",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "urdu": "سوائے",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "urdu": "لکھا",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "urdu": "بیج",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "urdu": "سر",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "urdu": "میں شامل",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "urdu": "مشورہ",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "urdu": "صاف",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "urdu": "وقفے",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "urdu": "لیڈی",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "urdu": "یارڈ",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "urdu": "اضافہ",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "urdu": "برا",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "urdu": "دھچکا",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "urdu": "تیل",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "urdu": "خون",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "urdu": "چھو",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "urdu": "اضافہ ہوا",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "urdu": "فیصد",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "urdu": "ملا",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "urdu": "ٹیم",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "urdu": "تار",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "urdu": "قیمت",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "urdu": "کھو",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "urdu": "براؤن",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "urdu": "پہننا",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "urdu": "باغ",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "urdu": "برابر",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "urdu": "بھیجا",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "urdu": "منتخب کریں",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "urdu": "گر",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "urdu": "فٹ",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "urdu": "بہاؤ",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "urdu": "منصفانہ",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "urdu": "بینک",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "urdu": "جمع",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "urdu": "کو بچانے کے",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "urdu": "کنٹرول",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "urdu": "دشملو",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "urdu": "کان",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "urdu": "اور",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "urdu": "بہت",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "urdu": "توڑ دیا",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "urdu": "کیس",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "urdu": "مشرق",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "urdu": "قتل",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "urdu": "بیٹا",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "urdu": "جھیل",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "urdu": "لمحے",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "urdu": "پیمانے",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "urdu": "بلند آواز",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "urdu": "موسم بہار",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "urdu": "کا مشاہدہ",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "urdu": "بچے",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "urdu": "براہ راست",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "urdu": "آواز",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "urdu": "قوم",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "urdu": "ڈکشنری",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "urdu": "دودھ",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "urdu": "رفتار",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "urdu": "طریقہ",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "urdu": "عضو",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "urdu": "ادائیگی",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "urdu": "عمر",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "urdu": "سیکشن",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "urdu": "کپڑے",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "urdu": "بادل",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "urdu": "تعجب کی بات",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "urdu": "پرسکون",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "urdu": "پتھر",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "urdu": "چھوٹے",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "urdu": "چڑھنے",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "urdu": "ڈاؤن لوڈ، اتارنا",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "urdu": "ڈیزائن",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "urdu": "غریب",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "urdu": "بہت",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "urdu": "تجربہ",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "urdu": "نیچے",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "urdu": "اہم",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "urdu": "لوہے",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "urdu": "ایک",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "urdu": "چسپاں",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "urdu": "فلیٹ",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "urdu": "بیس",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "urdu": "جلد",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "urdu": "مسکراہٹ",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "urdu": "کریج",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "urdu": "سوراخ",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "urdu": "کود",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "urdu": "بچے",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "urdu": "آٹھ",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "urdu": "گاؤں",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "urdu": "ملو",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "urdu": "جڑ",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "urdu": "خریدنے کے",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "urdu": "بلند",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "urdu": "حل",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "urdu": "دھات",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "urdu": "چاہے",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "urdu": "دھکا",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "urdu": "سات",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "urdu": "پیراگراف",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "urdu": "تیسری",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "urdu": "گے",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "urdu": "منعقد",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "urdu": "بال",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "urdu": "وضاحت",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "urdu": "کک",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "urdu": "منزل",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "urdu": "یا تو",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "urdu": "نتیجہ",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "urdu": "جلا",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "urdu": "پہاڑی",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "urdu": "محفوظ",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "urdu": "بلی",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "urdu": "صدی",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "urdu": "غور",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "urdu": "قسم",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "urdu": "قانون",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "urdu": "سا",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "urdu": "کوسٹ",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "urdu": "کاپی",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "urdu": "جملہ",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "urdu": "خاموش",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "urdu": "قد",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "urdu": "ریت",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "urdu": "مٹی",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "urdu": "رول",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "urdu": "درجہ حرارت",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "urdu": "انگلی",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "urdu": "صنعت",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "urdu": "قیمت",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "urdu": "جنگ",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "urdu": "جھوٹ",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "urdu": "شکست دی",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "urdu": "اتیجیت",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "urdu": "قدرتی",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "urdu": "دیکھیں",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "urdu": "احساس",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "urdu": "دارالحکومت",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "urdu": "نہیں",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "urdu": "کرسی",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "urdu": "خطرہ",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "urdu": "پھل",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "urdu": "امیر",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "urdu": "موٹی",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "urdu": "فوجی",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "urdu": "عمل",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "urdu": "کام",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "urdu": "پریکٹس",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "urdu": "علیحدہ",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "urdu": "مشکل",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "urdu": "ڈاکٹر",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "urdu": "براہ مہربانی",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "urdu": "حفاظت",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "urdu": "دوپہر",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "urdu": "فصل",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "urdu": "جدید",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "urdu": "عنصر",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "urdu": "مارا",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "urdu": "طالب علم",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "urdu": "کونے",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "urdu": "پارٹی",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "urdu": "فراہمی",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "urdu": "جن",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "urdu": "تلاش",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "urdu": "انگوٹی",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "urdu": "کردار",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "urdu": "کیڑے",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "urdu": "پکڑے",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "urdu": "مدت",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "urdu": "اس بات کی نشاندہی",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "urdu": "ریڈیو",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "urdu": "بات چیت",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "urdu": "ایٹم",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "urdu": "انسانی",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "urdu": "تاریخ",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "urdu": "اثر",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "urdu": "بجلی",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "urdu": "توقع",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "urdu": "ہڈی",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "urdu": "ریل",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "urdu": "تصور",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "urdu": "فراہم کرتے ہیں",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "urdu": "اتفاق",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "urdu": "اس طرح",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "urdu": "نرم",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "urdu": "عورت",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "urdu": "کیپٹن",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "urdu": "لگتا ہے",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "urdu": "ضروری",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "urdu": "تیز",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "urdu": "ونگ",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "urdu": "تخلیق",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "urdu": "پڑوسی",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "urdu": "واش",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "urdu": "بیٹ",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "urdu": "بلکہ",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "urdu": "بھیڑ",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "urdu": "مکئی",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "urdu": "موازنہ",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "urdu": "نظم",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "urdu": "تار",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "urdu": "گھنٹی",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "urdu": "انحصار",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "urdu": "گوشت",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "urdu": "مسح",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "urdu": "ٹیوب",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "urdu": "مشہور",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "urdu": "ڈالر",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "urdu": "ندی",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "urdu": "خوف",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "urdu": "نظر",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "urdu": "پتلی",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "urdu": "مثلث",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "urdu": "سیارے",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "urdu": "جلدی",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "urdu": "چیف",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "urdu": "کالونی",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "urdu": "گھڑی",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "urdu": "میرا",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "urdu": "ٹائی",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "urdu": "داخل",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "urdu": "اہم",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "urdu": "تازہ",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "urdu": "تلاش",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "urdu": "بھیجیں",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "urdu": "پیلے رنگ",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "urdu": "بندوق",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "urdu": "کی اجازت",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "urdu": "پرنٹ",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "urdu": "مردہ",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "urdu": "اسپاٹ",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "urdu": "صحرا",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "urdu": "سوٹ",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "urdu": "موجودہ",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "urdu": "لفٹ",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "urdu": "گلاب",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "urdu": "پہنچ",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "urdu": "ماسٹر",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "urdu": "ٹریک",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "urdu": "والدین",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "urdu": "کنارے",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "urdu": "ڈویژن",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "urdu": "شیٹ",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "urdu": "مادہ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "urdu": "کی حمایت",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "urdu": "مربوط",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "urdu": "پوسٹ",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "urdu": "خرچ",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "urdu": "راگ",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "urdu": "چربی",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "urdu": "خوشی",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "urdu": "اصل",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "urdu": "حصہ",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "urdu": "اسٹیشن",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "urdu": "والد",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "urdu": "روٹی",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "urdu": "چارج",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "urdu": "مناسب",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "urdu": "بار",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "urdu": "پیشکش",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "urdu": "طبقہ",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "urdu": "غلام",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "urdu": "بتھ",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "urdu": "فوری طور پر",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "urdu": "مارکیٹ",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "urdu": "ڈگری",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "urdu": "آباد",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "urdu": "لڑکی",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "urdu": "عزیز",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "urdu": "دشمن",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "urdu": "جواب",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "urdu": "ڈرنک",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "urdu": "پائے جاتے ہیں",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "urdu": "کی حمایت",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "urdu": "تقریر",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "urdu": "نوعیت",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "urdu": "رینج",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "urdu": "بھاپ",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "urdu": "تحریک",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "urdu": "راستہ",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "urdu": "مائع",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "urdu": "لاگ ان",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "urdu": "مطلب",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "urdu": "قسیم",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "urdu": "دانت",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "urdu": "شیل",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "urdu": "گردن",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "urdu": "آکسیجن",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "urdu": "چینی",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "urdu": "موت",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "urdu": "خوبصورت",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "urdu": "مہارت",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "urdu": "خواتین",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "urdu": "موسم",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "urdu": "حل",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "urdu": "مقناطیس",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "urdu": "چاندی",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "urdu": "شکریہ",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "urdu": "شاخ",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "urdu": "میچ",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "urdu": "لاحقہ",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "urdu": "خاص طور پر",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "urdu": "انجیر",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "urdu": "ڈر",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "urdu": "بہت بڑا",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "urdu": "بہن",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "urdu": "سٹیل",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "urdu": "بات چیت",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "urdu": "آگے",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "urdu": "اسی طرح",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "urdu": "رہنمائی",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "urdu": "تجربہ",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "urdu": "اسکور",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "urdu": "ایپل",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "urdu": "خریدا",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "urdu": "قیادت",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "urdu": "پچ",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "urdu": "کوٹ",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "urdu": "بڑے پیمانے پر",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "urdu": "کارڈ",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "urdu": "بینڈ",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "urdu": "رسی",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "urdu": "پرچی",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "urdu": "جیت",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "urdu": "خواب",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "urdu": "شام",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "urdu": "حالت",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "urdu": "فیڈ",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "urdu": "آلے",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "urdu": "کل",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "urdu": "بنیادی",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "urdu": "بو",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "urdu": "وادی",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "urdu": "اور نہ ہی",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "urdu": "ڈبل",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "urdu": "نشست",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "urdu": "جاری",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "urdu": "بلاک",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "urdu": "چارٹ",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "urdu": "ٹوپی",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "urdu": "فروخت",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "urdu": "کامیابی",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "urdu": "کمپنی",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "urdu": "منہا",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "urdu": "واقعہ",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "urdu": "خاص طور پر",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "urdu": "معاہدے",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "urdu": "تیر",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "urdu": "اصطلاح",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "urdu": "اس کے برعکس",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "urdu": "بیوی",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "urdu": "جوتا",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "urdu": "کندھے",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "urdu": "پھیلاؤ",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "urdu": "بندوبست",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "urdu": "کیمپ",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "urdu": "ایجاد",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "urdu": "کپاس",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "urdu": "پیدا ہوا",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "urdu": "کا تعین",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "urdu": "کرسٹل",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "urdu": "نو",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "urdu": "ٹرک",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "urdu": "شور",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "urdu": "سطح",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "urdu": "موقع",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "urdu": "جمع",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "urdu": "دکان",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "urdu": "مسلسل",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "urdu": "پھینک",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "urdu": "چمک",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "urdu": "جائیداد",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "urdu": "کالم",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "urdu": "انو",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "urdu": "منتخب کریں",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "urdu": "غلط",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "urdu": "بھوری رنگ",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "urdu": "دوبارہ",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "urdu": "کی ضرورت ہوتی ہے",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "urdu": "وسیع",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "urdu": "تیار",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "urdu": "نمک",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "urdu": "ناک",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "urdu": "جمع",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "urdu": "غصہ",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "urdu": "دعوی",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "urdu": "براعظم",
+        "english": "continent"
+    }
+]

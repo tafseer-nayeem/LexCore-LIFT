@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "malay": "sebagai",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "malay": "saya",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "malay": "beliau",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "malay": "yang",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "malay": "beliau",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "malay": "adalah",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "malay": "untuk",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "malay": "pada",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "malay": "adalah",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "malay": "dengan",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "malay": "mereka",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "malay": "menjadi",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "malay": "di",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "malay": "satu",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "malay": "mempunyai",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "malay": "ini",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "malay": "daripada",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "malay": "oleh",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "malay": "panas",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "malay": "perkataan",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "malay": "tetapi",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "malay": "apa",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "malay": "beberapa",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "malay": "adalah",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "malay": "ia",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "malay": "anda",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "malay": "atau",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "malay": "mempunyai",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "malay": "yang",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "malay": "daripada",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "malay": "kepada",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "malay": "dan",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "malay": "yang",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "malay": "dalam",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "malay": "kami",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "malay": "boleh",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "malay": "keluar",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "malay": "lain",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "malay": "adalah",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "malay": "yang",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "malay": "melakukan",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "malay": "mereka",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "malay": "masa",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "malay": "jika",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "malay": "akan",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "malay": "bagaimana",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "malay": "berkata",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "malay": "seorang",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "malay": "setiap",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "malay": "memberitahu",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "malay": "tidak",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "malay": "set",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "malay": "tiga",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "malay": "mahu",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "malay": "udara",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "malay": "baik",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "malay": "juga",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "malay": "bermain",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "malay": "kecil",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "malay": "akhir",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "malay": "meletakkan",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "malay": "rumah",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "malay": "membaca",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "malay": "tangan",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "malay": "pelabuhan",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "malay": "besar",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "malay": "mengeja",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "malay": "menambah",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "malay": "walaupun",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "malay": "tanah",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "malay": "di sini",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "malay": "mesti",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "malay": "besar",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "malay": "tinggi",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "malay": "seperti",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "malay": "mengikuti",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "malay": "tindakan",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "malay": "mengapa",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "malay": "meminta",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "malay": "lelaki",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "malay": "perubahan",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "malay": "pergi",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "malay": "cahaya",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "malay": "jenis",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "malay": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "malay": "perlu",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "malay": "rumah",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "malay": "gambar",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "malay": "cuba",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "malay": "kami",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "malay": "lagi",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "malay": "haiwan",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "malay": "titik",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "malay": "ibu",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "malay": "dunia",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "malay": "berhampiran",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "malay": "membina",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "malay": "diri",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "malay": "bumi",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "malay": "bapa",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "malay": "apa-apa",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "malay": "baru",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "malay": "kerja",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "malay": "sebahagian",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "malay": "mengambil",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "malay": "mendapatkan",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "malay": "tempat",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "malay": "dibuat",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "malay": "hidup",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "malay": "di mana",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "malay": "selepas",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "malay": "kembali",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "malay": "kecil",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "malay": "hanya",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "malay": "pusingan",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "malay": "lelaki",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "malay": "tahun",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "malay": "datang",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "malay": "persembahan",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "malay": "setiap",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "malay": "baik",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "malay": "saya",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "malay": "memberi",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "malay": "kami",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "malay": "di bawah",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "malay": "nama",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "malay": "sangat",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "malay": "melalui",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "malay": "hanya",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "malay": "bentuk",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "malay": "hukuman",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "malay": "besar",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "malay": "berfikir",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "malay": "mengatakan",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "malay": "membantu",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "malay": "rendah",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "malay": "talian",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "malay": "berbeza",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "malay": "seterusnya",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "malay": "punca",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "malay": "banyak",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "malay": "bermakna",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "malay": "sebelum",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "malay": "langkah",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "malay": "betul",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "malay": "budak",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "malay": "lama",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "malay": "terlalu",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "malay": "sama",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "malay": "dia",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "malay": "semua",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "malay": "ada",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "malay": "apabila",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "malay": "sehingga",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "malay": "penggunaan",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "malay": "anda",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "malay": "cara",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "malay": "mengenai",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "malay": "banyak",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "malay": "kemudian",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "malay": "mereka",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "malay": "menulis",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "malay": "akan",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "malay": "seperti",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "malay": "jadi",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "malay": "ini",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "malay": "beliau",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "malay": "lama",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "malay": "membuat",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "malay": "perkara",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "malay": "lihat",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "malay": "dia",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "malay": "dua",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "malay": "mempunyai",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "malay": "melihat",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "malay": "lebih",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "malay": "hari",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "malay": "boleh",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "malay": "pergi",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "malay": "datang",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "malay": "lakukan",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "malay": "bilangan",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "malay": "bunyi",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "malay": "ada",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "malay": "paling",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "malay": "orang",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "malay": "saya",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "malay": "lebih",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "malay": "tahu",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "malay": "air",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "malay": "daripada",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "malay": "panggilan",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "malay": "pertama",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "malay": "yang",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "malay": "boleh",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "malay": "turun",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "malay": "sebelah",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "malay": "telah",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "malay": "kini",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "malay": "mendapati",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "malay": "kepala",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "malay": "berdiri",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "malay": "sendiri",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "malay": "laman",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "malay": "perlu",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "malay": "negara",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "malay": "didapati",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "malay": "jawapan",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "malay": "sekolah",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "malay": "berkembang",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "malay": "kajian",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "malay": "masih",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "malay": "belajar",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "malay": "tumbuhan",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "malay": "perlindungan",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "malay": "makanan",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "malay": "matahari",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "malay": "empat",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "malay": "antara",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "malay": "negeri",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "malay": "menjaga",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "malay": "mata",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "malay": "tidak pernah",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "malay": "lalu",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "malay": "mari",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "malay": "fikir",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "malay": "bandar",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "malay": "pokok",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "malay": "menyeberangi",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "malay": "ladang",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "malay": "keras",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "malay": "permulaan",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "malay": "mungkin",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "malay": "cerita",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "malay": "saw",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "malay": "jauh",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "malay": "laut",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "malay": "menarik",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "malay": "meninggalkan",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "malay": "lewat",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "malay": "jangka",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "malay": "tidak",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "malay": "manakala",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "malay": "akhbar",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "malay": "rapat",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "malay": "malam",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "malay": "sebenar",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "malay": "kehidupan",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "malay": "beberapa",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "malay": "utara",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "malay": "buku",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "malay": "menjalankan",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "malay": "mengambil",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "malay": "sains",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "malay": "makan",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "malay": "bilik",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "malay": "rakan",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "malay": "bermula",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "malay": "idea",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "malay": "ikan",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "malay": "gunung",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "malay": "berhenti",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "malay": "sekali",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "malay": "asas",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "malay": "mendengar",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "malay": "kuda",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "malay": "dipotong",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "malay": "memastikan",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "malay": "menonton",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "malay": "warna",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "malay": "muka",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "malay": "kayu",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "malay": "utama",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "malay": "terbuka",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "malay": "seolah-olah",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "malay": "bersama-sama",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "malay": "seterusnya",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "malay": "putih",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "malay": "kanak-kanak",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "malay": "mula",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "malay": "mendapat",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "malay": "berjalan",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "malay": "contoh",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "malay": "meringankan",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "malay": "kertas",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "malay": "kumpulan",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "malay": "sentiasa",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "malay": "muzik",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "malay": "yang",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "malay": "kedua-dua",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "malay": "tanda",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "malay": "sering",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "malay": "surat",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "malay": "sehingga",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "malay": "batu",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "malay": "sungai",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "malay": "kereta",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "malay": "kaki",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "malay": "penjagaan",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "malay": "kedua",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "malay": "cukup",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "malay": "dataran",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "malay": "gadis",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "malay": "biasa",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "malay": "muda",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "malay": "bersedia",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "malay": "atas",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "malay": "pernah",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "malay": "merah",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "malay": "senarai",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "malay": "walaupun",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "malay": "berasa",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "malay": "bercakap",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "malay": "burung",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "malay": "tidak lama lagi",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "malay": "badan",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "malay": "anjing",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "malay": "keluarga",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "malay": "langsung",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "malay": "menimbulkan",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "malay": "meninggalkan",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "malay": "lagu",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "malay": "mengukur",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "malay": "pintu",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "malay": "produk",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "malay": "hitam",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "malay": "pendek",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "malay": "angka",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "malay": "kelas",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "malay": "angin",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "malay": "soalan",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "malay": "berlaku",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "malay": "lengkap",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "malay": "kapal",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "malay": "kawasan",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "malay": "setengah",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "malay": "batuan",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "malay": "perintah",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "malay": "api",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "malay": "selatan",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "malay": "masalah",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "malay": "sekeping",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "malay": "memberitahu",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "malay": "tahu",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "malay": "lulus",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "malay": "sejak",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "malay": "atas",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "malay": "keseluruhan",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "malay": "raja",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "malay": "jalan",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "malay": "inci",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "malay": "membiak",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "malay": "apa-apa",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "malay": "kursus",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "malay": "tinggal",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "malay": "roda",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "malay": "penuh",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "malay": "kuasa",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "malay": "biru",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "malay": "objek",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "malay": "membuat keputusan",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "malay": "permukaan",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "malay": "dalam",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "malay": "bulan",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "malay": "pulau",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "malay": "kaki",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "malay": "sistem",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "malay": "sibuk",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "malay": "ujian",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "malay": "rekod",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "malay": "bot",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "malay": "biasa",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "malay": "emas",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "malay": "mungkin",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "malay": "kapal terbang",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "malay": "kedudukan",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "malay": "kering",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "malay": "tertanya-tanya",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "malay": "ketawa",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "malay": "ribu",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "malay": "lalu",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "malay": "berlari",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "malay": "semak",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "malay": "permainan",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "malay": "bentuk",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "malay": "menyamakan",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "malay": "panas",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "malay": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "malay": "dibawa",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "malay": "haba",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "malay": "salji",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "malay": "tayar",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "malay": "membawa",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "malay": "ya",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "malay": "jauh",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "malay": "mengisi",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "malay": "timur",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "malay": "cat",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "malay": "bahasa",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "malay": "antara",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "malay": "unit",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "malay": "kuasa",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "malay": "bandar",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "malay": "denda",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "malay": "tertentu",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "malay": "terbang",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "malay": "jatuh",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "malay": "membawa",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "malay": "menangis",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "malay": "gelap",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "malay": "mesin",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "malay": "nota",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "malay": "tunggu",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "malay": "pelan",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "malay": "angka",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "malay": "bintang",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "malay": "kotak",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "malay": "kata nama",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "malay": "bidang",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "malay": "selebihnya",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "malay": "betul",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "malay": "dapat",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "malay": "pound",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "malay": "dilakukan",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "malay": "kecantikan",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "malay": "pemacu",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "malay": "berdiri",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "malay": "mengandungi",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "malay": "hadapan",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "malay": "mengajar",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "malay": "minggu",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "malay": "akhir",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "malay": "memberi",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "malay": "hijau",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "malay": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "malay": "cepat",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "malay": "membangunkan",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "malay": "lautan",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "malay": "panas",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "malay": "percuma",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "malay": "minit",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "malay": "kuat",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "malay": "khas",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "malay": "fikiran",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "malay": "di belakang",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "malay": "jelas",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "malay": "ekor",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "malay": "menghasilkan",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "malay": "fakta",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "malay": "ruang",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "malay": "mendengar",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "malay": "terbaik",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "malay": "jam",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "malay": "lebih baik",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "malay": "benar",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "malay": "semasa",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "malay": "ratus",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "malay": "lima",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "malay": "ingat",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "malay": "langkah",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "malay": "awal",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "malay": "memegang",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "malay": "barat",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "malay": "tanah",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "malay": "kepentingan",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "malay": "mencapai",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "malay": "cepat",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "malay": "kata kerja",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "malay": "menyanyi",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "malay": "mendengar",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "malay": "enam",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "malay": "jadual",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "malay": "perjalanan",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "malay": "kurang",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "malay": "pagi",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "malay": "sepuluh",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "malay": "mudah",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "malay": "beberapa",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "malay": "vokal",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "malay": "ke arah",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "malay": "perang",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "malay": "meletakkan",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "malay": "terhadap",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "malay": "corak",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "malay": "perlahan",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "malay": "pusat",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "malay": "suka",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "malay": "orang",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "malay": "wang",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "malay": "berkhidmat",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "malay": "muncul",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "malay": "jalan raya",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "malay": "peta",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "malay": "hujan",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "malay": "peraturan",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "malay": "mentadbir",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "malay": "menarik",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "malay": "sejuk",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "malay": "notis",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "malay": "suara",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "malay": "tenaga",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "malay": "memburu",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "malay": "kemungkinan",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "malay": "katil",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "malay": "saudara",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "malay": "telur",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "malay": "perjalanan",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "malay": "sel",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "malay": "percaya",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "malay": "mungkin",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "malay": "mengambil",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "malay": "secara tiba-tiba",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "malay": "mengira",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "malay": "persegi",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "malay": "sebab",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "malay": "panjang",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "malay": "mewakili",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "malay": "seni",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "malay": "tertakluk",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "malay": "rantau",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "malay": "saiz",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "malay": "berbeza-beza",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "malay": "menyelesaikan",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "malay": "bercakap",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "malay": "berat badan",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "malay": "umum",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "malay": "ais",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "malay": "perkara",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "malay": "bulatan",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "malay": "pasangan",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "malay": "termasuk",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "malay": "jurang",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "malay": "suku kata",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "malay": "merasakan",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "malay": "besar",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "malay": "bola",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "malay": "belum",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "malay": "gelombang",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "malay": "drop",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "malay": "jantung",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "malay": "saya",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "malay": "sekarang",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "malay": "berat",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "malay": "tarian",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "malay": "enjin",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "malay": "kedudukan",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "malay": "lengan",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "malay": "luas",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "malay": "belayar",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "malay": "bahan",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "malay": "pecahan",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "malay": "hutan",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "malay": "duduk",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "malay": "bangsa",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "malay": "tetingkap",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "malay": "kedai",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "malay": "musim panas",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "malay": "kereta api",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "malay": "tidur",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "malay": "membuktikan",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "malay": "tunggal",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "malay": "kaki",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "malay": "senaman",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "malay": "dinding",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "malay": "tangkapan",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "malay": "gunung",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "malay": "ingin",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "malay": "langit",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "malay": "lembaga",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "malay": "kegembiraan",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "malay": "musim sejuk",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "malay": "Sab",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "malay": "bertulis",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "malay": "liar",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "malay": "instrumen",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "malay": "disimpan",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "malay": "kaca",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "malay": "rumput",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "malay": "lembu",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "malay": "kerja",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "malay": "kelebihan",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "malay": "tanda",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "malay": "lawatan",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "malay": "lalu",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "malay": "lembut",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "malay": "menyeronokkan",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "malay": "terang",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "malay": "gas",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "malay": "cuaca",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "malay": "bulan",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "malay": "juta",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "malay": "menanggung",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "malay": "penamat",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "malay": "gembira",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "malay": "berharap",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "malay": "bunga",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "malay": "pakaian",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "malay": "pelik",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "malay": "pergi",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "malay": "perdagangan",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "malay": "melodi",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "malay": "perjalanan",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "malay": "pejabat",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "malay": "menerima",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "malay": "berturut-turut",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "malay": "mulut",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "malay": "tepat",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "malay": "simbol",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "malay": "mati",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "malay": "kurangnya",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "malay": "masalah",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "malay": "jeritan",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "malay": "kecuali",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "malay": "menulis",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "malay": "benih",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "malay": "nada",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "malay": "menyertai",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "malay": "mencadangkan",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "malay": "bersih",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "malay": "rehat",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "malay": "wanita",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "malay": "yard",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "malay": "naik",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "malay": "buruk",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "malay": "tamparan",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "malay": "minyak",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "malay": "darah",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "malay": "menyentuh",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "malay": "berkembang",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "malay": "peratus",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "malay": "campuran",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "malay": "pasukan",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "malay": "wayar",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "malay": "kos",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "malay": "hilang",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "malay": "coklat",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "malay": "memakai",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "malay": "taman",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "malay": "sama",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "malay": "dihantar",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "malay": "memilih",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "malay": "jatuh",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "malay": "muat",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "malay": "mengalir",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "malay": "adil",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "malay": "bank yang",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "malay": "mengumpul",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "malay": "menyelamatkan",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "malay": "kawalan",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "malay": "perpuluhan",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "malay": "telinga",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "malay": "lain",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "malay": "agak",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "malay": "patah",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "malay": "kes",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "malay": "pertengahan",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "malay": "membunuh",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "malay": "anak",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "malay": "tasik",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "malay": "masa",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "malay": "skala",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "malay": "kuat",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "malay": "musim bunga",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "malay": "memerhatikan",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "malay": "kanak-kanak",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "malay": "lurus",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "malay": "konsonan",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "malay": "negara",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "malay": "kamus",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "malay": "susu",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "malay": "kelajuan",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "malay": "kaedah",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "malay": "organ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "malay": "membayar",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "malay": "umur",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "malay": "seksyen",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "malay": "pakaian",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "malay": "awan",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "malay": "kejutan",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "malay": "tenang",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "malay": "batu",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "malay": "kecil",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "malay": "pendakian",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "malay": "sejuk",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "malay": "reka bentuk",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "malay": "miskin",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "malay": "banyak",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "malay": "eksperimen",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "malay": "bahagian bawah",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "malay": "utama",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "malay": "besi",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "malay": "tunggal",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "malay": "kayu",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "malay": "rata",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "malay": "dua puluh",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "malay": "kulit",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "malay": "senyuman",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "malay": "berkedut",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "malay": "lubang",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "malay": "melompat",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "malay": "bayi",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "malay": "lapan",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "malay": "kampung",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "malay": "memenuhi",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "malay": "akar",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "malay": "membeli",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "malay": "meningkatkan",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "malay": "menyelesaikan",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "malay": "logam",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "malay": "sama ada",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "malay": "push",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "malay": "tujuh",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "malay": "perenggan",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "malay": "ketiga",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "malay": "hendaklah",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "malay": "diadakan",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "malay": "rambut",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "malay": "menggambarkan",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "malay": "tukang masak",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "malay": "lantai",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "malay": "sama ada",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "malay": "hasil",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "malay": "membakar",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "malay": "bukit",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "malay": "selamat",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "malay": "kucing",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "malay": "abad",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "malay": "mempertimbangkan",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "malay": "Jenis",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "malay": "undang-undang",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "malay": "sedikit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "malay": "pantai",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "malay": "salinan",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "malay": "frasa",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "malay": "senyap",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "malay": "tinggi",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "malay": "pasir",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "malay": "tanah",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "malay": "daftar",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "malay": "suhu",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "malay": "jari",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "malay": "industri",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "malay": "nilai",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "malay": "perjuangan",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "malay": "dusta",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "malay": "menewaskan",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "malay": "merangsang",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "malay": "semula jadi",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "malay": "pandangan",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "malay": "rasa",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "malay": "modal",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "malay": "tidak akan",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "malay": "kerusi",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "malay": "bahaya",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "malay": "buah-buahan",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "malay": "kaya",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "malay": "tebal",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "malay": "askar",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "malay": "proses",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "malay": "beroperasi",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "malay": "amalan",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "malay": "berasingan",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "malay": "sukar",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "malay": "doktor",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "malay": "sila",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "malay": "melindungi",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "malay": "tengah hari",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "malay": "tanaman",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "malay": "moden",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "malay": "elemen",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "malay": "melanda",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "malay": "pelajar",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "malay": "sudut",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "malay": "pihak",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "malay": "bekalan",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "malay": "yang",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "malay": "mengesan",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "malay": "cincin",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "malay": "watak",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "malay": "serangga",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "malay": "ditangkap",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "malay": "tempoh",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "malay": "menunjukkan",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "malay": "sejuk",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "malay": "bercakap",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "malay": "debu",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "malay": "manusia",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "malay": "sejarah",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "malay": "kesan",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "malay": "elektrik",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "malay": "mengharapkan",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "malay": "tulang",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "malay": "kereta api",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "malay": "bayangkan",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "malay": "menyediakan",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "malay": "bersetuju",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "malay": "dengan itu",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "malay": "lembut",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "malay": "wanita",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "malay": "kapten",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "malay": "meneka",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "malay": "perlu",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "malay": "tajam",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "malay": "sayap",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "malay": "mewujudkan",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "malay": "jiran",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "malay": "mencuci",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "malay": "kelawar",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "malay": "bukan",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "malay": "orang ramai",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "malay": "jagung",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "malay": "membandingkan",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "malay": "puisi",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "malay": "rentetan",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "malay": "loceng",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "malay": "bergantung",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "malay": "daging",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "malay": "sapu",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "malay": "tiub",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "malay": "terkenal",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "malay": "dolar",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "malay": "aliran",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "malay": "ketakutan",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "malay": "penglihatan",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "malay": "nipis",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "malay": "segitiga",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "malay": "planet",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "malay": "terburu-buru",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "malay": "ketua",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "malay": "tanah jajahan",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "malay": "jam",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "malay": "saya",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "malay": "tali leher",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "malay": "memasukkan",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "malay": "utama",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "malay": "segar",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "malay": "carian",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "malay": "menghantar",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "malay": "kuning",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "malay": "pistol",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "malay": "membolehkan",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "malay": "cetak",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "malay": "mati",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "malay": "tempat",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "malay": "padang pasir",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "malay": "saman",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "malay": "semasa",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "malay": "lif",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "malay": "meningkat",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "malay": "tiba",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "malay": "induk",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "malay": "trek",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "malay": "ibu bapa",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "malay": "pantai",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "malay": "bahagian",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "malay": "lembaran",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "malay": "bahan",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "malay": "memihak kepada",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "malay": "menyambung",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "malay": "jawatan",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "malay": "menghabiskan",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "malay": "kord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "malay": "lemak",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "malay": "gembira",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "malay": "asal",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "malay": "saham",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "malay": "stesen",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "malay": "ayah",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "malay": "roti",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "malay": "caj",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "malay": "betul",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "malay": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "malay": "tawaran",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "malay": "segmen",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "malay": "hamba",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "malay": "itik",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "malay": "segera",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "malay": "pasaran",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "malay": "ijazah",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "malay": "mempopulasikan",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "malay": "anak ayam",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "malay": "sayang",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "malay": "musuh",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "malay": "membalas",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "malay": "minuman",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "malay": "berlaku",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "malay": "sokongan",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "malay": "ucapan",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "malay": "alam semula jadi",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "malay": "pelbagai",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "malay": "stim",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "malay": "gerakan",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "malay": "jalan",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "malay": "cecair",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "malay": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "malay": "bermakna",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "malay": "hasil bahagi",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "malay": "gigi",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "malay": "shell",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "malay": "leher",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "malay": "oksigen",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "malay": "gula",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "malay": "kematian",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "malay": "cantik",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "malay": "kemahiran",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "malay": "wanita",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "malay": "musim",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "malay": "penyelesaian",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "malay": "magnet",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "malay": "perak",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "malay": "terima",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "malay": "cawangan",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "malay": "perlawanan",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "malay": "akhiran",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "malay": "terutamanya",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "malay": "ara",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "malay": "takut",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "malay": "besar",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "malay": "kakak",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "malay": "keluli",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "malay": "membincangkan",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "malay": "ke hadapan",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "malay": "sama",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "malay": "membimbing",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "malay": "pengalaman",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "malay": "Perincian",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "malay": "epal",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "malay": "membeli",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "malay": "membawa",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "malay": "padang",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "malay": "kot",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "malay": "besar-besaran",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "malay": "kad",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "malay": "band",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "malay": "tali",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "malay": "slip",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "malay": "kemenangan",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "malay": "bermimpi",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "malay": "petang",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "malay": "keadaan",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "malay": "makanan",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "malay": "alat",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "malay": "jumlah",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "malay": "asas",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "malay": "bau",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "malay": "lembah",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "malay": "ataupun",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "malay": "dua",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "malay": "tempat duduk",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "malay": "terus",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "malay": "blok",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "malay": "carta",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "malay": "topi",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "malay": "menjual",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "malay": "kejayaan",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "malay": "syarikat",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "malay": "tolak",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "malay": "acara",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "malay": "tertentu",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "malay": "perjanjian",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "malay": "berenang",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "malay": "jangka",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "malay": "bertentangan",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "malay": "isteri",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "malay": "kasut",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "malay": "bahu",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "malay": "penyebaran",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "malay": "mengatur",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "malay": "kem",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "malay": "mengada-adakan",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "malay": "kapas",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "malay": "dilahirkan",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "malay": "menentukan",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "malay": "kuart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "malay": "sembilan",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "malay": "trak",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "malay": "bunyi",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "malay": "tahap",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "malay": "peluang",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "malay": "mengumpul",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "malay": "kedai",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "malay": "regangan",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "malay": "membuang",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "malay": "bersinar",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "malay": "harta",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "malay": "ruangan",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "malay": "molekul",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "malay": "pilih",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "malay": "salah",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "malay": "kelabu",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "malay": "ulangan",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "malay": "memerlukan",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "malay": "luas",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "malay": "menyediakan",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "malay": "garam",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "malay": "hidung",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "malay": "majmuk",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "malay": "kemarahan",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "malay": "tuntutan",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "malay": "benua",
+        "english": "continent"
+    }
+]

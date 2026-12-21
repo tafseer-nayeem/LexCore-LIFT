@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "burmese": "အဖြစ်",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "burmese": "ကျွန်တော်",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "burmese": "သူ၏",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "burmese": "ထို",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "burmese": "သူ",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "burmese": "ခဲ့",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "burmese": "အတွက်",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "burmese": "အပေါ်",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "burmese": "များမှာ",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "burmese": "နှင့်",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "burmese": "သူတို့",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "burmese": "ဖြစ်",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "burmese": "တွင်",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "burmese": "တစ်",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "burmese": "ရှိ",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "burmese": "ဤ",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "burmese": "မှ",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "burmese": "အားဖြင့်",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "burmese": "ပူသော",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "burmese": "စကားလုံး",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "burmese": "ဒါပေမဲ့",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "burmese": "ဘာလဲ",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "burmese": "အချို့သော",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "burmese": "ဖြစ်",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "burmese": "က",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "burmese": "ခင်ဗျား",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "burmese": "သို့မဟုတ်",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "burmese": "ရှိခဲ့",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "burmese": "ထို",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "burmese": "၏",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "burmese": "သို့",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "burmese": "နှင့်",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "burmese": "တစ်ဦး",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "burmese": "တွင်",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "burmese": "ကျွန်တော်တို့",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "burmese": "နိုင်",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "burmese": "ထုတ်",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "burmese": "အခြား",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "burmese": "ခဲ့ကြတယ်",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "burmese": "အရာ",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "burmese": "ပြုပါ",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "burmese": "သူတို့၏",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "burmese": "အချိန်",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "burmese": "အကယ်.",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "burmese": "လိမ့်မည်",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "burmese": "ဘယ်လိုလဲ",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "burmese": "ကပြောပါတယ်",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "burmese": "တစ်ခု",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "burmese": "တစ်ခုချင်းစီ",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "burmese": "ပြောပြ",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "burmese": "မ",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "burmese": "အစုံ",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "burmese": "သုံး",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "burmese": "အလိုရှိ",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "burmese": "လေ",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "burmese": "ကောင်းစွာ",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "burmese": "လည်း",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "burmese": "ကစား",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "burmese": "သေးငယ်သော",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "burmese": "အဆုံး",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "burmese": "ထား",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "burmese": "နေအိမ်",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "burmese": "ဖတ်",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "burmese": "လက်",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "burmese": "port ကို",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "burmese": "ကြီးမားတဲ့",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "burmese": "စာလုံးပေါင်း",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "burmese": "ပေါင်း",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "burmese": "ပင်",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "burmese": "မြေယာ",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "burmese": "ဒီမှာ",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "burmese": "ရ",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "burmese": "ကြီးမားသော",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "burmese": "မြင့်သော",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "burmese": "ထိုကဲ့သို့သော",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "burmese": "လိုက်",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "burmese": "လုပ်ရပ်",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "burmese": "အဘယ်ကြောင့်",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "burmese": "မေးမြန်း",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "burmese": "ယောက်ျား",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "burmese": "ပွောငျးလဲ",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "burmese": "သွားလေ၏",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "burmese": "အလင်း",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "burmese": "အမျိုးအစား",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "burmese": "သွား",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "burmese": "လိုအပ်",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "burmese": "အိမ်",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "burmese": "ရုပ်ပုံ",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "burmese": "ကြိုးစား",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "burmese": "ကျွန်တော်တို့ကို",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "burmese": "နောက်တဖန်အ",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "burmese": "တိရစ္ဆာန်အ",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "burmese": "အမှတ်",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "burmese": "မိခင်",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "burmese": "ကမ္ဘာ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "burmese": "အနား",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "burmese": "တည်ဆောက်",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "burmese": "မိမိ",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "burmese": "မြေကြီးပေါ်မှာ",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "burmese": "ဖခင်",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "burmese": "မည်သည့်",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "burmese": "အသစ်",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "burmese": "အလုပ်",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "burmese": "အပိုင်း",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "burmese": "ယူ",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "burmese": "ရယူ",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "burmese": "နေရာ",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "burmese": "ဖန်ဆင်းတော်",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "burmese": "အသက်ရှင်သော",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "burmese": "ဘယ်မှာ",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "burmese": "ပြီးနောက်",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "burmese": "ပြန်.",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "burmese": "အနည်းငယ်",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "burmese": "သာ",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "burmese": "လှည့်လည်",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "burmese": "ယောက်ျား",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "burmese": "ခုနှစ်",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "burmese": "လာကြ၏",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "burmese": "ပြသ",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "burmese": "တိုင်း",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "burmese": "ကောင်းသော",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "burmese": "အကြှနျုပျ",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "burmese": "ပေး",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "burmese": "ကျွန်တော်တို့၏",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "burmese": "အောက်",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "burmese": "နာမကို",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "burmese": "အလွန်",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "burmese": "ဖြတ်.",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "burmese": "့",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "burmese": "ပုံသဏ္ဌာန်",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "burmese": "ဝါကျ",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "burmese": "ကြီးမားသော",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "burmese": "ထင်",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "burmese": "ပြော",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "burmese": "ကူညီကြပါ",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "burmese": "နိမ့်ကျ",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "burmese": "လိုင်း",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "burmese": "ကွဲပြားခြားနား",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "burmese": "အလှည့်",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "burmese": "အကွောငျး",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "burmese": "အလွန်",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "burmese": "ဆိုလို",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "burmese": "ရှေ့က",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "burmese": "လှုပ်ရှား",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "burmese": "မှန်သော",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "burmese": "လူကလေး",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "burmese": "အဟောင်း",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "burmese": "လွန်း",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "burmese": "တူညီတဲ့",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "burmese": "သူမ",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "burmese": "အားလုံး",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "burmese": "ဟိုမှာ",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "burmese": "ဘယ်တော့လဲ",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "burmese": "တက်",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "burmese": "အသုံးပြု",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "burmese": "သင့်",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "burmese": "လမ်း",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "burmese": "အကွောငျး",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "burmese": "များသော",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "burmese": "ထိုအခါ",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "burmese": "သူတို့ကို",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "burmese": "ရေးသား",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "burmese": "အလိုတခုတည်း",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "burmese": "ကဲ့သို့",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "burmese": "ဒါကြောင့်",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "burmese": "ဤ",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "burmese": "သူမ၏",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "burmese": "ရှည်လျားသော",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "burmese": "အောင်",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "burmese": "အရာ",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "burmese": "မြင်",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "burmese": "သူ့ကို",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "burmese": "နှစ်",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "burmese": "ရှိပါတယ်",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "burmese": "ကြည့်ရှု",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "burmese": "နောက်ထပ်",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "burmese": "နေ့",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "burmese": "နိုင်",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "burmese": "သွား",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "burmese": "လာ",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "burmese": "ပြု.",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "burmese": "ဂဏန်း",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "burmese": "သံကို",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "burmese": "အဘယ်သူမျှမ",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "burmese": "အများဆုံး",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "burmese": "လူထု",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "burmese": "ငါ့",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "burmese": "ကျော်",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "burmese": "သိ",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "burmese": "ရေ",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "burmese": "ထက်",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "burmese": "ခေါ်ဝေါ်",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "burmese": "ပဌမ",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "burmese": "အဘယ်သူသည်",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "burmese": "နိုင်",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "burmese": "ဆင်း",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "burmese": "ဘက်",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "burmese": "ဖြစ်",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "burmese": "ယခု",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "burmese": "ရှာတွေ့",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "burmese": "ဦးခေါင်း",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "burmese": "ရပ်နေ",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "burmese": "ပိုင်ဆိုင်",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "burmese": "စာမျက်နှာ",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "burmese": "သင့်",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "burmese": "ပြည်",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "burmese": "တွေ့ရှိ",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "burmese": "အဖြေ",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "burmese": "ကြောငျး",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "burmese": "ကြီးထွား",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "burmese": "လေ့လာ",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "burmese": "ဆဲ",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "burmese": "သင်ကြား",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "burmese": "စက်ရုံ",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "burmese": "အဖုံး",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "burmese": "အစာ",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "burmese": "နေ",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "burmese": "လေး",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "burmese": "အကြား",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "burmese": "ပြည်နယ်",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "burmese": "သိုထား",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "burmese": "မျက်စိ",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "burmese": "ဘယ်တော့မှမ",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "burmese": "နောက်ဆုံး",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "burmese": "ကုန်အံ့",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "burmese": "စိတ်ထင်",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "burmese": "မြို့",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "burmese": "သစ်ပင်",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "burmese": "လက်ဝါးကပ်တိုင်",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "burmese": "လယ်ယာ",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "burmese": "ခိုင်မာသော",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "burmese": "စတင်",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "burmese": "အစွမ်းသတ္တိ",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "burmese": "ဇာတ်လမ်း",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "burmese": "လွှ",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "burmese": "ဝေးလံသော",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "burmese": "ပင်လယ်",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "burmese": "မဲ",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "burmese": "လက်ဝဲဘက်",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "burmese": "နောက်ကျ",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "burmese": "ပွေးသှား",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "burmese": "မလုပ်ပါနှင့်",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "burmese": "စဉ်",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "burmese": "စာနယ်ဇင်းများ",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "burmese": "ပိတ်",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "burmese": "ည",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "burmese": "စစ်မှန်သော",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "burmese": "အသက်",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "burmese": "နည်းသော",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "burmese": "မြောက်ဘက်သို့",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "burmese": "စာအုပ်",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "burmese": "သယ်",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "burmese": "ကိုယူ",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "burmese": "သိပ္ပံပညာရပ်",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "burmese": "စား",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "burmese": "အခန်း",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "burmese": "မိတ်ဆွေ",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "burmese": "စတင်ခဲ့သည်",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "burmese": "စိတ်ကူး",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "burmese": "ငါး",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "burmese": "တောင်",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "burmese": "ရပ်",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "burmese": "တခါ",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "burmese": "အခြေစိုက်စခန်း",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "burmese": "ကြား",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "burmese": "မြင်း",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "burmese": "ဖြတ်",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "burmese": "သေချာ",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "burmese": "အစောင့်",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "burmese": "အရောင်",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "burmese": "မျက်နှာ",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "burmese": "သစ်သား",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "burmese": "အဓိက",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "burmese": "ဖွင့်လှစ်",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "burmese": "ထင်ရ",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "burmese": "အတူတူ",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "burmese": "နောက်တစ်ခု",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "burmese": "အဖြူ",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "burmese": "ကလေးများ",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "burmese": "အစ",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "burmese": "တယ်",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "burmese": "လမျးလြှောကျသှား",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "burmese": "နမူနာ",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "burmese": "ငြိမ်ဝပ်စွာနေ",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "burmese": "စက္ကူ",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "burmese": "အစု",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "burmese": "အမြဲ",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "burmese": "ဂီတ",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "burmese": "ထို",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "burmese": "နှစ်ဦးစလုံး",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "burmese": "အမှတ်",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "burmese": "ခဏခဏ",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "burmese": "စာ",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "burmese": "သည်အထိ",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "burmese": "မိုင်",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "burmese": "မြစ်",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "burmese": "ကား",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "burmese": "ခြေဘဝါးတော်",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "burmese": "ပြုစုစောင့်ရှောက်မှု",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "burmese": "ဒုတိယ",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "burmese": "လုံလောက်သော",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "burmese": "လွင်ပြင်",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "burmese": "မိန်းကလေး",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "burmese": "ခါတိုင်းလို",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "burmese": "ငယ်ရွယ်",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "burmese": "အသင့်ရှိ",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "burmese": "အထက်",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "burmese": "အစဉ်",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "burmese": "နီသော",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "burmese": "စာရင်း",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "burmese": "သော်လည်း",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "burmese": "ခံစား",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "burmese": "ဆွေးနွေးချက်",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "burmese": "ငှက်",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "burmese": "မကြာမီ",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "burmese": "ကိုယ်ခန္ဓာ",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "burmese": "ခှေး",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "burmese": "မိသားစု",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "burmese": "ညွှန်ပြ",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "burmese": "ရှိုး",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "burmese": "ထွက်သွား",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "burmese": "သီချင်း",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "burmese": "တိုင်းတာ",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "burmese": "တံခါးပေါက်",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "burmese": "ထုတ်ကုန်",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "burmese": "အနက်ရောင်",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "burmese": "တိုတောင်းသော",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "burmese": "ဂဏန်း",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "burmese": "အမျိုးအစား",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "burmese": "လေတိုက်",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "burmese": "မေးခွန်း",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "burmese": "ဖြစ်ပျက်",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "burmese": "ပြည့်စုံသော",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "burmese": "သငေ်္ဘာ",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "burmese": "ဧရိယာ",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "burmese": "တဝက်",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "burmese": "ကျောက်လုံးကြီး",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "burmese": "အစီအစဉ်",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "burmese": "မီး",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "burmese": "တောင်",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "burmese": "ပြဿနာ",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "burmese": "အပိုင်းအစ",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "burmese": "သို့ပြောသည်",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "burmese": "သိ.",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "burmese": "သွား",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "burmese": "မှစ.",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "burmese": "ထိပ်တန်း",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "burmese": "အလုံးစုံ",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "burmese": "မင်းကြီးသည်",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "burmese": "လမ်း",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "burmese": "လက်မ",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "burmese": "များပြား",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "burmese": "အဘယ်အရာကိုမျှ",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "burmese": "သင်တန်း",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "burmese": "နေခြင်း",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "burmese": "ဘီး",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "burmese": "ပြည့်သော",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "burmese": "အင်အား",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "burmese": "ပြာသော",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "burmese": "ကန့်ကွက်",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "burmese": "ဆုံးဖြတ်",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "burmese": "မျက်နှာပြင်",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "burmese": "နက်သော",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "burmese": "လ",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "burmese": "ကျွန်း",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "burmese": "ခြေလျင်",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "burmese": "စံနစ်",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "burmese": "အလုပ်ရှုပ်သည်",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "burmese": "စမ်းသပ်",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "burmese": "စံချိန်",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "burmese": "လှေ",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "burmese": "ဘုံ",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "burmese": "ရွှေစင်",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "burmese": "ဖြစ်နိုင်သော",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "burmese": "လေယာဉ်သည်",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "burmese": "ခမည်းတော်အရာ၌",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "burmese": "ခြောက်သွေ့သော",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "burmese": "အံ့ဘွယ်သောအမှု",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "burmese": "ရယ်မော",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "burmese": "တထောင်",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "burmese": "လွန်ခဲ့တဲ့",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "burmese": "ပြေး",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "burmese": "စစ်ဆေးခြင်း",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "burmese": "ဂိမ်း",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "burmese": "ပုံသဏ္ဌာန်",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "burmese": "တူညီနေသည်",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "burmese": "ပူသော",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "burmese": "လွမ်း",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "burmese": "သို့ဆောင် ခဲ့.",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "burmese": "အပူ",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "burmese": "မိုးပွင့်",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "burmese": "တာယာ",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "burmese": "ယူလာ",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "burmese": "ဟုတ်ကဲ့",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "burmese": "ဝေးကွာသော",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "burmese": "ဖြည့်",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "burmese": "အရှေ့",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "burmese": "ဆေးသုတ်",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "burmese": "ဘာသာစကား",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "burmese": "အနက်",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "burmese": "ယူနစ်",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "burmese": "စွမ်းအား",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "burmese": "မြို့",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "burmese": "ကောင်းသော",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "burmese": "အချို့",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "burmese": "ယင်ကောင်",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "burmese": "ကျ",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "burmese": "ခဲ",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "burmese": "အော်ဟစ်",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "burmese": "မှောင်မိုက်",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "burmese": "စက်ယန္တရား",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "burmese": "မှတ်ချက်",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "burmese": "စောင့်",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "burmese": "စီမံကိန်း",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "burmese": "ဂဏန်း",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "burmese": "ကြယ်",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "burmese": "သေတ္တာ",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "burmese": "နာမ်",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "burmese": "လယ်ယာ",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "burmese": "အနားယူ",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "burmese": "မှန်ကန်သော",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "burmese": "နိုင်",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "burmese": "ပေါင်",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "burmese": "အဖေပြီးအောင်",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "burmese": "လှပမှု",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "burmese": "မောင်း",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "burmese": "ရပ်နေကြ၏",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "burmese": "ပါဝင်",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "burmese": "ရှေ့",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "burmese": "သင်ပေး",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "burmese": "ရက်သတ္တပတ်",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "burmese": "ဖိုင်နယ်",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "burmese": "ကိုပေး၏",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "burmese": "စိမ်းလန်းသော",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "burmese": "Oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "burmese": "မြန်ဆန်ပြီး",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "burmese": "တိုးတက်",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "burmese": "သမုဒ္ဒရာ",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "burmese": "ပူနွေးသော",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "burmese": "အခမဲ့",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "burmese": "မိနစ်",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "burmese": "အားကြီးသော",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "burmese": "အထူး",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "burmese": "စိတ်ကို",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "burmese": "နောက်တွင်",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "burmese": "ရှင်းလင်းသော",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "burmese": "အမြီး",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "burmese": "ဟင်းသီးဟင်းရွက်",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "burmese": "အချက်အလက်",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "burmese": "အာကာသ",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "burmese": "ကြားလျှင်",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "burmese": "အကောင်းဆုံး",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "burmese": "နာရီ",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "burmese": "ပိုကောင်း",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "burmese": "စစ်မှန်တဲ့",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "burmese": "စဉ်အတွင်း",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "burmese": "တရာ",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "burmese": "ငါး",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "burmese": "သတိရ",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "burmese": "လှမ်း",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "burmese": "စောစော",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "burmese": "ကိုင်",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "burmese": "အနောက်",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "burmese": "မြေပြင်",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "burmese": "ဝါသနာ",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "burmese": "ရောက်ရှိ",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "burmese": "လျင်မြန်စွာ",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "burmese": "ကြိယာ",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "burmese": "Sing",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "burmese": "နားထောင်",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "burmese": "ခွောကျ",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "burmese": "စားပှဲ",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "burmese": "ခရီးသွား",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "burmese": "နည်းသော",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "burmese": "နံနက်",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "burmese": "ဆယ်",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "burmese": "လွယ်ကူသော",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "burmese": "အတော်ကြာ",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "burmese": "သရသံ",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "burmese": "ကို",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "burmese": "စစ်",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "burmese": "ချထား",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "burmese": "ဆန့်ကျင်",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "burmese": "ပုံစံ",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "burmese": "နှေးသော",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "burmese": "အလယ်ဗဟို",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "burmese": "ချစ်ခြင်းမေတ္တာ",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "burmese": "လူ",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "burmese": "ပိုက်ဆံ",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "burmese": "အစေခံ",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "burmese": "ပေါ်လာ",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "burmese": "လမ်း",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "burmese": "မြေပုံကို",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "burmese": "မိုးရေ",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "burmese": "အုပ်ချုပ်",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "burmese": "အုပ်ချုပ်",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "burmese": "ဆွဲပါ",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "burmese": "အအေး",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "burmese": "အသိပေးစာ",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "burmese": "အသံ",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "burmese": "အင်အား",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "burmese": "အမဲလိုက်ခြင်း",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "burmese": "ဖြစ်နိုင်ခြေ",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "burmese": "အိပ်ရာ",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "burmese": "အစ်ကို",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "burmese": "ကြက်ဥ",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "burmese": "စီးနင်း",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "burmese": "ကလာပ်စည်း",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "burmese": "ယုံကြည်",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "burmese": "ဖြစ်ကောင်းဖြစ်နိုင်",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "burmese": "ခူး",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "burmese": "ရုတ်တရက်",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "burmese": "ရေတွက်",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "burmese": "စတုရန်းလေးထောင့",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "burmese": "အကွောငျးရငျး",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "burmese": "အရှည်",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "burmese": "ကိုယ်စားပြု",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "burmese": "အတတ်ပညာ",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "burmese": "ဘာသာရပ်",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "burmese": "ဒေသ",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "burmese": "အရွယ်",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "burmese": "ကွဲပြားခြားနား",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "burmese": "စေ့စပ်",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "burmese": "စကားပြော",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "burmese": "အလေးချိန်",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "burmese": "ယေဘုယျ",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "burmese": "ရေခဲ",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "burmese": "ကိစ္စ",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "burmese": "အဝိုင်း",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "burmese": "လင်မယား",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "burmese": "ပါဝင်",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "burmese": "သွေးခွဲ",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "burmese": "syllable",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "burmese": "ခံစားခဲ့ရ",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "burmese": "ခမ်းနားကြီးကျယ်",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "burmese": "အလုံး",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "burmese": "သေး",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "burmese": "လှိုငျး",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "burmese": "တစ်စက်",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "burmese": "နှလုံး",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "burmese": "နံနက်",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "burmese": "လက်ဆောင်",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "burmese": "လေးလံသော",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "burmese": "အကအခုန်",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "burmese": "အင်ဂျင်ကို",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "burmese": "အနေအထား",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "burmese": "လက်",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "burmese": "ကျယ်ဝန်းသော",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "burmese": "ရွက်",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "burmese": "ပစ္စည်း",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "burmese": "အစိတ်အပိုင်း",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "burmese": "သစ်တော",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "burmese": "ထိုင်",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "burmese": "လူမျိုး",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "burmese": "ပြတင်းပေါက်",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "burmese": "စတိုးဆိုင်",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "burmese": "နွေရာသီ",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "burmese": "မီးရထား",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "burmese": "အိပ်",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "burmese": "သက်သေပြ",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "burmese": "Lone",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "burmese": "ခြေထောက်",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "burmese": "လေ့ကျင့်",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "burmese": "နံရံ",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "burmese": "ဖမ်း",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "burmese": "တောင်ပေါ်မှာ",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "burmese": "အလို",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "burmese": "မိုးကောင်းကင်",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "burmese": "ပျဉ်ပြား",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "burmese": "ဝမ်းမြောက်သောစိတ်",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "burmese": "ဆောင်းတွင်း",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "burmese": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "burmese": "ကျမ်းစာ၌လာသည်",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "burmese": "ရိုင်းသော",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "burmese": "တူရိယာ",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "burmese": "ထားရှိမည်",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "burmese": "ဖန်ခွက်",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "burmese": "မြက်",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "burmese": "နွားမ",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "burmese": "အလုပ်",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "burmese": "အစပ်",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "burmese": "အမှတ်လက္ခဏာ",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "burmese": "အလည်အပတ်",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "burmese": "အတိတ်",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "burmese": "ပျော့ပျောင်း",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "burmese": "ပျော်စရာ",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "burmese": "ပြောင်လက်တောက်ပသော",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "burmese": "ဓာတ်ငွေ့",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "burmese": "ရာသီဥတုက",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "burmese": "လ",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "burmese": "သန်း",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "burmese": "ဝက်ဝံ",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "burmese": "အပြီးသတ်",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "burmese": "မင်္ဂလာရှိသော",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "burmese": "မျှော်လင့်ချက်",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "burmese": "ပန်း",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "burmese": "အဝတ်နှင့်ဖုံးလွှမ်း",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "burmese": "ထူးဆန်းတဲ့",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "burmese": "သွားကြောင်း",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "burmese": "ကုန်သွယ်",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "burmese": "တေးသွား",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "burmese": "ခရီးစဉ်",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "burmese": "ရုံး",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "burmese": "ခံယူ",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "burmese": "အတန်း",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "burmese": "ပါးစပ်",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "burmese": "အတိအကျ",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "burmese": "အထိမ်းအမှတ်",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "burmese": "သေဆုံး",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "burmese": "အနည်းဆုံး",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "burmese": "ဒုက္ခ",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "burmese": "အော်",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "burmese": "မှတပါး",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "burmese": "ရေးသားခဲ့သည်",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "burmese": "အစေ့",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "burmese": "အသံ",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "burmese": "ပူးပေါင်း",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "burmese": "အကြံပြု",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "burmese": "သန့်ရှင်းသော",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "burmese": "ချိုး",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "burmese": "အမျိုးသမီး",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "burmese": "ခြံထဲမှာ",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "burmese": "တက်",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "burmese": "ဆိုးသော",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "burmese": "ထိုးနှက်",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "burmese": "ဆီ",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "burmese": "သှေး",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "burmese": "တို့",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "burmese": "ကြီးပြင်းလာ",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "burmese": "ရာခိုင်",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "burmese": "ရောနှော",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "burmese": "အဖွဲ့",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "burmese": "ဝါယာကြိုး",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "burmese": "ကုန်ကျစရိတ်",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "burmese": "ပျောက်ဆုံး",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "burmese": "ညိုသော",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "burmese": "ဝတ်ဆင်",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "burmese": "ဥယျာဉ်",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "burmese": "တူညီသော",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "burmese": "စေလွှတ်",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "burmese": "ရှေးခယျြ",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "burmese": "လဲကျ",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "burmese": "မထိုက်မတန်",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "burmese": "စီးဆင်း",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "burmese": "တရားမျှတတဲ့",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "burmese": "ကမ်း",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "burmese": "စုဝေး",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "burmese": "ကယ်ဆယ်",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "burmese": "ထိန်းချုပ်မှု",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "burmese": "ဆယ်လီ",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "burmese": "နား",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "burmese": "အခြားမည်",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "burmese": "လုံးလုံး",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "burmese": "ချိုးဖဲ့",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "burmese": "အမှု",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "burmese": "အလယ်",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "burmese": "သတ်ဖြတ်",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "burmese": "သား",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "burmese": "အင်းအိုင်",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "burmese": "တခဏ",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "burmese": "စကေး",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "burmese": "အသံကျယ်သော",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "burmese": "စိမ့်စမ်း",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "burmese": "စောင့်ရှောက်",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "burmese": "ကလေး",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "burmese": "တည့်တည့်",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "burmese": "ဗျည်း",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "burmese": "လူမျိုးသည်",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "burmese": "အဘိဓါန်",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "burmese": "နို့",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "burmese": "အရှိန်",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "burmese": "နည်းလမ်း",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "burmese": "ကိုယ်အင်္ဂါ",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "burmese": "အခပေး",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "burmese": "အသက်အရွယ်",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "burmese": "အပိုင်း",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "burmese": "အဝတ်အစား",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "burmese": "မိုဃ်းတိမ်သည်",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "burmese": "အံ့သြ",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "burmese": "တိတ်ဆိတ်သော",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "burmese": "ကျောက်သည်",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "burmese": "အလွန်သေးငယ်သော",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "burmese": "တက်",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "burmese": "အေးချမ်းသော",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "burmese": "ပုံစံ",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "burmese": "ဆင်းရဲသော",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "burmese": "အများကြီး",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "burmese": "စမ်းသပ်မှု",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "burmese": "အောက်ခြေ",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "burmese": "သော့",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "burmese": "သံ",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "burmese": "တခုတည်းသော",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "burmese": "တုတ်",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "burmese": "ပြားချပ်ချပ်",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "burmese": "နှစ်ဆယ်",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "burmese": "အသားအရေ",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "burmese": "ပွုံးရယျ",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "burmese": "တွန့်",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "burmese": "အပေါက်",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "burmese": "ခုန်",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "burmese": "ကလေး",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "burmese": "ရှစ်",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "burmese": "ရွာ",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "burmese": "ဆုံ",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "burmese": "အမြစ်",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "burmese": "မဝယ်",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "burmese": "မြှင့်တင်",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "burmese": "ဖြေရှင်းပေး",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "burmese": "သတ္တုဒြပ်စင်",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "burmese": "ဖြစ်စေ",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "burmese": "တွန်း",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "burmese": "ခုနှစ်",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "burmese": "စာပိုဒ်",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "burmese": "တတိယ",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "burmese": "မည်",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "burmese": "ကျင်းပ",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "burmese": "ဆံပင်",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "burmese": "ဖေါ်ပြ",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "burmese": "ချက်ပြုတ်",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "burmese": "အထပ်",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "burmese": "ဖြစ်စေ",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "burmese": "ရလဒ်",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "burmese": "မီးလောင်",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "burmese": "တောင်တော်",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "burmese": "ဘေးကင်းလုံခြုံ",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "burmese": "ကြောင်",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "burmese": "ရာစု",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "burmese": "စဉ်းစားပါ",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "burmese": "ပုံစံ",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "burmese": "ပညတ္တိကျမ်း",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "burmese": "bit နဲ့",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "burmese": "ပင်လယ်ကမ်း",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "burmese": "မိတ္တူ",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "burmese": "ထားသောစာပိုဒ်တိုများ",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "burmese": "အသံတိတ်",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "burmese": "မြင့်သော",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "burmese": "သဲ",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "burmese": "မြေဆီလွှာ",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "burmese": "အလိပ်",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "burmese": "အပူအအေး",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "burmese": "လက်ညှိုးထိုး",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "burmese": "စက်မှုလုပ်ငန်း",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "burmese": "အဘိုး",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "burmese": "တိုကျပှဲ",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "burmese": "မုသား",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "burmese": "ရိုက်",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "burmese": "excite",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "burmese": "သဘာဝက",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "burmese": "အမြင်",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "burmese": "အာရုံ",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "burmese": "မြို့တော်",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "burmese": "မသွားဘူး",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "burmese": "ကုလားထိုင်",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "burmese": "အန္တရာယ်",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "burmese": "အသီး",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "burmese": "ကြွယ်ဝသော",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "burmese": "ထူသော",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "burmese": "စစ်သား",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "burmese": "ဖြစ်စဉ်",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "burmese": "လည်ပတ်",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "burmese": "အလေ့အကျင့်",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "burmese": "သီးခြား",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "burmese": "ခက်ခဲ",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "burmese": "ဆရာဝန်",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "burmese": "ကျေးဇူးပြု",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "burmese": "ကာကွယ်",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "burmese": "မွန်းတည့်",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "burmese": "အသီးအနှံ",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "burmese": "ခေတ်သစ်",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "burmese": "ဓါတ်",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "burmese": "ထိုး",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "burmese": "ကျောင်းသား",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "burmese": "ထောင့်",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "burmese": "ပါတီ",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "burmese": "ပေးသွင်း",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "burmese": "မည်သူ၏",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "burmese": "နေရာချထား",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "burmese": "လက်စွပ်",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "burmese": "ဇာတ်ကောင်စရိုက်",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "burmese": "ပိုးကောင်",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "burmese": "ဖမ်းမိ",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "burmese": "ကာလ",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "burmese": "ညွှန်ပြ",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "burmese": "ရေဒီယို",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "burmese": "စကားပြော",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "burmese": "အက်တမ်",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "burmese": "လူ့",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "burmese": "သမိုင်း",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "burmese": "အကျိုး",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "burmese": "လျှပ်စစ်",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "burmese": "မြျှောလငျ့",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "burmese": "အရိုး",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "burmese": "ရထားလမ်း",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "burmese": "စိတ်ကူး",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "burmese": "ပေး",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "burmese": "သဘောတူ",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "burmese": "ထိုသို့",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "burmese": "နူးညံ့သိမ်မွေ့",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "burmese": "မိန်းမ",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "burmese": "ကပ္ပတိန်",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "burmese": "တှေးဆ",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "burmese": "လိုအပ်သော",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "burmese": "ထက်သော",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "burmese": "အတောင်",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "burmese": "ဖန်တီး",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "burmese": "အိမ်နီးချင်း",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "burmese": "ရေချိုး",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "burmese": "လင်းနို့",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "burmese": "ထက်",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "burmese": "လူစုလူဝေး",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "burmese": "ပြောင်းဖူး",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "burmese": "နှိုင်းယှဉ်ကြည့်",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "burmese": "ကဗျာတစ်ပုဒ်",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "burmese": "ကြိုး",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "burmese": "ခေါင်းလောင်း",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "burmese": "မှီခို",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "burmese": "အသား",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "burmese": "ပွတ်တိုက်",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "burmese": "ပြွန်",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "burmese": "ကျော်ကြား",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "burmese": "ဒေါ်လာစျေး",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "burmese": "စမ်းချောင်း",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "burmese": "ကြောက်လန့်",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "burmese": "မျက်မှောက်",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "burmese": "ပိန်သော",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "burmese": "တြိဂံ",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "burmese": "ဂြိုဟ်",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "burmese": "အလျင်စလို",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "burmese": "ကာကွယ်ရေးဦးစီးချုပ်",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "burmese": "ကိုလိုနီ",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "burmese": "နာရီ",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "burmese": "သတ္တုတွင်း",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "burmese": "လည်စည်း",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "burmese": "ဝင်ရောက်",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "burmese": "ဗိုလ်မှူး",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "burmese": "လတ်ဆတ်သော",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "burmese": "ရှာဖွေရေး",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "burmese": "ပေးပို့",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "burmese": "ဝါသော",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "burmese": "သေနတ်",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "burmese": "ခွင့်ပြု",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "burmese": "ပုံနှိပ်",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "burmese": "သေသော",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "burmese": "အစက်",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "burmese": "သဲကန္တာရ",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "burmese": "ဝတ်စုံ",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "burmese": "ယခု",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "burmese": "ဓာတ်လှေကား",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "burmese": "နှင်းဆီ",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "burmese": "ရောက်လာ",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "burmese": "မာစတာ",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "burmese": "အရာ",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "burmese": "မိဘတစ်",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "burmese": "ကမ်း",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "burmese": "အချင်းချင်းကွဲပြားခြင်း",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "burmese": "စာရွက်",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "burmese": "ပစ္စည်းဥစ္စာ",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "burmese": "ကြေးဇူး",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "burmese": "ဆက်",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "burmese": "တိုင်",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "burmese": "သုံးစှဲ",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "burmese": "ကြိုး",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "burmese": "ဆီ",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "burmese": "ဝမ်းမြောက်ခြင်း",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "burmese": "မူရင်း",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "burmese": "ဝေစု",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "burmese": "ဘူတာရုံ",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "burmese": "အဖေ",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "burmese": "ပေါင်မုန့်",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "burmese": "တာဝန်ခံ",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "burmese": "သင့်လျော်သော",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "burmese": "bar မှာ",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "burmese": "ပေးကမ်း",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "burmese": "မြွှာ",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "burmese": "ကျွန်",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "burmese": "ဘဲ",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "burmese": "ခဏ",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "burmese": "ဈေးကွက်",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "burmese": "ဒီဂရီ",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "burmese": "နေထိုင်စေ",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "burmese": "ယင်း",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "burmese": "ချစ်လှစွာသော",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "burmese": "ရန်သူ",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "burmese": "ပြန်ကြားချက်",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "burmese": "သောက်စရာ",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "burmese": "ဖြစ်ပျက်",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "burmese": "ထောက်ပံ့",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "burmese": "မိန့်ခွန်း",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "burmese": "သဘာဝ",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "burmese": "အကွာအဝေး",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "burmese": "ရေနွေးငွေ့",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "burmese": "ရွေ့လျားမှု",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "burmese": "လမ်းကြောင်းကို",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "burmese": "အရည်",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "burmese": "တုံး",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "burmese": "ရည်ရွယ်",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "burmese": "လဒ်",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "burmese": "အံသွားခဲ",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "burmese": "shell ကို",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "burmese": "လည်ပင်း",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "burmese": "အောက်စီဂျင်",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "burmese": "သကြား",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "burmese": "သေဆုံးခြင်း",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "burmese": "လှပသော",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "burmese": "ကျွမ်းကျင်မှု",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "burmese": "အမျိုးသမီးများ",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "burmese": "ရာသီ",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "burmese": "ဖြေရှင်းချက်",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "burmese": "သံလိုက်",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "burmese": "ငွေကို",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "burmese": "ကျေးဇူးတင်",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "burmese": "အကိုင်း",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "burmese": "မီးခြစ်",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "burmese": "နောက်ဆက်",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "burmese": "အထူးသဖြင့်",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "burmese": "သဖန်းသီး",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "burmese": "ကြောက်လန့်",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "burmese": "ကြီးမားသော",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "burmese": "အစ်မ",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "burmese": "သံမဏိ",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "burmese": "ဆွေးနွေး",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "burmese": "ရှေ့သို့",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "burmese": "အလားတူ",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "burmese": "လမ်းညွှန်",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "burmese": "အတွေ့အကြုံ",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "burmese": "နိုင်ပြီ",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "burmese": "ပန်းသီး",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "burmese": "ကိုဝယ်ယူ",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "burmese": "အယ်လ်အီးဒီ",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "burmese": "ကတ္တရာစေး",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "burmese": "ကုတ်အင်္ကျီ",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "burmese": "အစုလိုက်အပြုံလိုက်",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "burmese": "ကဒ်",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "burmese": "တီးဝိုင်း",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "burmese": "ကြိုး",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "burmese": "စလစ်",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "burmese": "အောင်မြင်",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "burmese": "အိပ်မက်",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "burmese": "ညနေ",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "burmese": "အခြေအနေ",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "burmese": "အစာ",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "burmese": "ဒီ tool",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "burmese": "စုစုပေါင်း",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "burmese": "အခြေခံပညာ",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "burmese": "အနံ့",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "burmese": "တောင်ကြား",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "burmese": "မသာ",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "burmese": "ကို double",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "burmese": "ထိုင်ခုံ",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "burmese": "ဆက်ပြီး",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "burmese": "ပိတ်ဆို့",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "burmese": "ဇယား",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "burmese": "ဦးထုပ်",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "burmese": "ရောင်းချ",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "burmese": "အောင်မြင်ခြင်း",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "burmese": "ကုမ္ပဏီ",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "burmese": "အနုတ်",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "burmese": "အဖြစ်အပျက်",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "burmese": "အထူးသဖြင့်",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "burmese": "စာချုပ်",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "burmese": "ရေကူး",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "burmese": "သက်တမ်း",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "burmese": "ဆန့်ကျင်ဘက်",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "burmese": "ဇနီး",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "burmese": "ဖိနပ်",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "burmese": "ပခုံး",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "burmese": "ပျံ့နှံ့",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "burmese": "စီစဉ်",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "burmese": "စခန်း",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "burmese": "တီထွင်",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "burmese": "ဝါ",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "burmese": "မွေးဖွားလာ",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "burmese": "သတ်မှတ်",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "burmese": "ဆေးမြီးတို",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "burmese": "ကိုး",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "burmese": "ထရပ်ကား",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "burmese": "ဆူညံသံ",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "burmese": "အဆင့်",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "burmese": "အခွင့်အလမ်း",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "burmese": "စုရုံး",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "burmese": "ကုန်ဆိုင်",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "burmese": "ဆန့်",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "burmese": "ပစ်",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "burmese": "တောက်ပ",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "burmese": "ပစ္စည်းဥစ္စာပိုင်ဆိုင်မှု",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "burmese": "ကော်လံ",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "burmese": "မော်လီကျူး",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "burmese": "ကိုရွေးပါ",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "burmese": "မှားသော",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "burmese": "မီးခိုးရောင်",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "burmese": "ထပ်",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "burmese": "တောင်းဆို",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "burmese": "ကျယ်ပြန့်",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "burmese": "ပြင်ဆင်ထား",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "burmese": "ဆား",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "burmese": "နှာခေါင်း",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "burmese": "၏အများကိန်း",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "burmese": "အမျက်ဒေါသ",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "burmese": "တောင်းဆိုမှု",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "burmese": "တိုက်",
+        "english": "continent"
+    }
+]

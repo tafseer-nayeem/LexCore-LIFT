@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "hungarian": "mint",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "hungarian": "I",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "hungarian": "övé",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "hungarian": "hogy",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "hungarian": "ő",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "hungarian": "volt",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "hungarian": "a",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "hungarian": "szóló",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "hungarian": "vannak",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "hungarian": "-val",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "hungarian": "ők",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "hungarian": "lehet",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "hungarian": "meg",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "hungarian": "egy",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "hungarian": "van",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "hungarian": "ezt",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "hungarian": "a",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "hungarian": "által",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "hungarian": "forró",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "hungarian": "szó",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "hungarian": "de",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "hungarian": "milyen",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "hungarian": "néhány",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "hungarian": "az",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "hungarian": "azt",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "hungarian": "Ön",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "hungarian": "vagy",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "hungarian": "volt",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "hungarian": "az",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "hungarian": "a",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "hungarian": "hogy",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "hungarian": "és",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "hungarian": "ügynökség",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "hungarian": "itt",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "hungarian": "mi",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "hungarian": "lehet",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "hungarian": "ki",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "hungarian": "más",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "hungarian": "voltak",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "hungarian": "amely",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "hungarian": "csinálni",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "hungarian": "ezek",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "hungarian": "idő",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "hungarian": "ha",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "hungarian": "fog",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "hungarian": "hogyan",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "hungarian": "mondta",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "hungarian": "egy",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "hungarian": "minden",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "hungarian": "mondd meg",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "hungarian": "nem",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "hungarian": "készlet",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "hungarian": "három",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "hungarian": "akar",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "hungarian": "levegő",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "hungarian": "jól",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "hungarian": "is",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "hungarian": "játék",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "hungarian": "kicsi",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "hungarian": "end",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "hungarian": "tesz",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "hungarian": "otthon",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "hungarian": "olvas",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "hungarian": "kézi",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "hungarian": "porton",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "hungarian": "nagy",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "hungarian": "varázslat",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "hungarian": "hozzáad",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "hungarian": "még",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "hungarian": "föld",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "hungarian": "itt",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "hungarian": "kell",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "hungarian": "nagy",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "hungarian": "nagy",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "hungarian": "ilyen",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "hungarian": "kövesse",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "hungarian": "felvonás",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "hungarian": "miért",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "hungarian": "kér",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "hungarian": "férfiak",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "hungarian": "változás",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "hungarian": "ment",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "hungarian": "fény",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "hungarian": "kedves",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "hungarian": "le",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "hungarian": "szükség",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "hungarian": "ház",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "hungarian": "kép",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "hungarian": "próbálja",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "hungarian": "nekünk",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "hungarian": "újra",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "hungarian": "állat",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "hungarian": "pont",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "hungarian": "anya",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "hungarian": "világ",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "hungarian": "közel",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "hungarian": "épít",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "hungarian": "self",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "hungarian": "Föld",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "hungarian": "apa",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "hungarian": "bármilyen",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "hungarian": "új",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "hungarian": "munka",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "hungarian": "rész",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "hungarian": "hogy",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "hungarian": "kap",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "hungarian": "hely",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "hungarian": "készült",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "hungarian": "él",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "hungarian": "ahol",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "hungarian": "után",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "hungarian": "vissza",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "hungarian": "kis",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "hungarian": "csak",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "hungarian": "kerek",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "hungarian": "férfi",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "hungarian": "év",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "hungarian": "jött",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "hungarian": "előadás",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "hungarian": "minden",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "hungarian": "jó",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "hungarian": "nekem",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "hungarian": "ad",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "hungarian": "mi",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "hungarian": "alatt",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "hungarian": "név",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "hungarian": "nagyon",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "hungarian": "keresztül",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "hungarian": "csak",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "hungarian": "űrlap",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "hungarian": "mondat",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "hungarian": "nagy",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "hungarian": "gondol",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "hungarian": "mondjuk",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "hungarian": "segítség",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "hungarian": "alacsony",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "hungarian": "vonal",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "hungarian": "különböznek",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "hungarian": "viszont",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "hungarian": "ok",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "hungarian": "sokkal",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "hungarian": "átlagos",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "hungarian": "előtt",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "hungarian": "lépés",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "hungarian": "jobb",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "hungarian": "fiú",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "hungarian": "régi",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "hungarian": "túl",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "hungarian": "ugyanaz",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "hungarian": "ő",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "hungarian": "minden",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "hungarian": "ott",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "hungarian": "amikor",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "hungarian": "up",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "hungarian": "használat",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "hungarian": "Ön",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "hungarian": "út",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "hungarian": "körülbelül",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "hungarian": "sok",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "hungarian": "akkor",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "hungarian": "őket",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "hungarian": "ír",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "hungarian": "lenne",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "hungarian": "hasonló",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "hungarian": "így",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "hungarian": "ezeket",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "hungarian": "ő",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "hungarian": "hosszú",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "hungarian": "hogy",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "hungarian": "dolog",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "hungarian": "lásd",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "hungarian": "neki",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "hungarian": "két",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "hungarian": "van",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "hungarian": "néz",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "hungarian": "több",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "hungarian": "nap",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "hungarian": "tudott",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "hungarian": "megy",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "hungarian": "jön",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "hungarian": "tett",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "hungarian": "szám",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "hungarian": "hang",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "hungarian": "nincs",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "hungarian": "legtöbb",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "hungarian": "emberek",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "hungarian": "én",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "hungarian": "át",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "hungarian": "tudja",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "hungarian": "víz",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "hungarian": "mint",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "hungarian": "hívás",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "hungarian": "első",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "hungarian": "aki",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "hungarian": "lehet",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "hungarian": "lefelé",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "hungarian": "oldal",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "hungarian": "volt",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "hungarian": "jelenleg",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "hungarian": "talál",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "hungarian": "fej",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "hungarian": "állvány",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "hungarian": "saját",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "hungarian": "oldal",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "hungarian": "kellene",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "hungarian": "ország",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "hungarian": "talált",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "hungarian": "válasz",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "hungarian": "iskola",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "hungarian": "nő",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "hungarian": "tanulmány",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "hungarian": "még mindig",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "hungarian": "tanul",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "hungarian": "növény",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "hungarian": "fedél",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "hungarian": "étel",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "hungarian": "nap",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "hungarian": "négy",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "hungarian": "között",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "hungarian": "állami",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "hungarian": "tart",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "hungarian": "szem",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "hungarian": "soha",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "hungarian": "utolsó",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "hungarian": "legyen",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "hungarian": "gondolat",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "hungarian": "város",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "hungarian": "fa",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "hungarian": "kereszt",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "hungarian": "gazdasági",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "hungarian": "kemény",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "hungarian": "kezdet",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "hungarian": "talán",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "hungarian": "történet",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "hungarian": "fűrész",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "hungarian": "messze",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "hungarian": "tenger",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "hungarian": "felhívni",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "hungarian": "balra",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "hungarian": "késő",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "hungarian": "fuss",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "hungarian": "nem",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "hungarian": "míg",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "hungarian": "sajtó",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "hungarian": "szoros",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "hungarian": "éjszaka",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "hungarian": "valóságos",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "hungarian": "élet",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "hungarian": "kevés",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "hungarian": "északi",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "hungarian": "könyv",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "hungarian": "visz",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "hungarian": "vett",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "hungarian": "tudomány",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "hungarian": "eszik",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "hungarian": "szoba",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "hungarian": "barát",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "hungarian": "kezdődött",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "hungarian": "ötlet",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "hungarian": "hal",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "hungarian": "hegyi",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "hungarian": "megáll",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "hungarian": "egyszer",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "hungarian": "alap",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "hungarian": "hall",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "hungarian": "ló",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "hungarian": "vágás",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "hungarian": "biztos",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "hungarian": "karóra",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "hungarian": "szín",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "hungarian": "arc",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "hungarian": "fa",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "hungarian": "fő",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "hungarian": "nyitott",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "hungarian": "látszik",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "hungarian": "együtt",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "hungarian": "következő",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "hungarian": "fehér",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "hungarian": "gyerekek",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "hungarian": "kezdődik",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "hungarian": "kapott",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "hungarian": "séta",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "hungarian": "példa",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "hungarian": "könnyű",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "hungarian": "papír",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "hungarian": "csoport",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "hungarian": "mindig",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "hungarian": "zene",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "hungarian": "azok",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "hungarian": "mindkét",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "hungarian": "jel",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "hungarian": "gyakran",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "hungarian": "levél",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "hungarian": "míg",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "hungarian": "mérföld",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "hungarian": "folyó",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "hungarian": "autó",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "hungarian": "láb",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "hungarian": "gondoskodás",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "hungarian": "második",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "hungarian": "elég",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "hungarian": "sima",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "hungarian": "lány",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "hungarian": "szokásos",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "hungarian": "fiatal",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "hungarian": "kész",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "hungarian": "felett",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "hungarian": "valaha",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "hungarian": "piros",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "hungarian": "lista",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "hungarian": "bár",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "hungarian": "úgy érzi,",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "hungarian": "beszélgetés",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "hungarian": "madár",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "hungarian": "hamar",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "hungarian": "test",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "hungarian": "kutya",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "hungarian": "család",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "hungarian": "közvetlen",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "hungarian": "jelent",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "hungarian": "elhagy",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "hungarian": "dal",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "hungarian": "intézkedés",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "hungarian": "ajtó",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "hungarian": "termék",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "hungarian": "fekete",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "hungarian": "rövid",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "hungarian": "szám",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "hungarian": "osztály",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "hungarian": "szél",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "hungarian": "kérdés",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "hungarian": "történik",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "hungarian": "teljes",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "hungarian": "hajó",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "hungarian": "terület",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "hungarian": "fél",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "hungarian": "kő",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "hungarian": "rendelés",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "hungarian": "tűz",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "hungarian": "délre",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "hungarian": "probléma",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "hungarian": "darab",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "hungarian": "mondta",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "hungarian": "tudta",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "hungarian": "át",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "hungarian": "óta",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "hungarian": "felső",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "hungarian": "egész",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "hungarian": "király",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "hungarian": "utca",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "hungarian": "hüvelyk",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "hungarian": "szaporodnak",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "hungarian": "semmi",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "hungarian": "tanfolyam",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "hungarian": "marad",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "hungarian": "kerék",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "hungarian": "teljes",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "hungarian": "erő",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "hungarian": "kék",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "hungarian": "tárgy",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "hungarian": "dönt",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "hungarian": "felület",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "hungarian": "mély",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "hungarian": "hold",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "hungarian": "sziget",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "hungarian": "láb",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "hungarian": "rendszer",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "hungarian": "elfoglalt",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "hungarian": "teszt",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "hungarian": "rekord",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "hungarian": "hajó",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "hungarian": "közös",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "hungarian": "arany",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "hungarian": "lehetséges",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "hungarian": "repülőgép",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "hungarian": "helyett",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "hungarian": "száraz",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "hungarian": "csoda",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "hungarian": "nevetés",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "hungarian": "ezer",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "hungarian": "ezelőtt",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "hungarian": "futott",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "hungarian": "ellenőrizze",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "hungarian": "játék",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "hungarian": "forma",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "hungarian": "egyenlővé",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "hungarian": "forró",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "hungarian": "miss",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "hungarian": "hozott",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "hungarian": "hő",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "hungarian": "hóban",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "hungarian": "gumiabroncs",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "hungarian": "hoz",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "hungarian": "igen",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "hungarian": "távoli",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "hungarian": "töltse",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "hungarian": "Kelet",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "hungarian": "festék",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "hungarian": "nyelv",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "hungarian": "között",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "hungarian": "egység",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "hungarian": "teljesítmény",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "hungarian": "város",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "hungarian": "finom",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "hungarian": "bizonyos",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "hungarian": "légy",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "hungarian": "esik",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "hungarian": "vezet",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "hungarian": "kiáltás",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "hungarian": "sötét",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "hungarian": "gép",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "hungarian": "hangjegy",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "hungarian": "várjon",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "hungarian": "terv",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "hungarian": "ábra",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "hungarian": "csillag",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "hungarian": "doboz",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "hungarian": "főnév",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "hungarian": "mező",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "hungarian": "pihenés",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "hungarian": "helyes",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "hungarian": "képes",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "hungarian": "font",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "hungarian": "Kész",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "hungarian": "szépség",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "hungarian": "meghajtó",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "hungarian": "állt",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "hungarian": "tartalmaz",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "hungarian": "első",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "hungarian": "tanít",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "hungarian": "hét",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "hungarian": "utolsó",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "hungarian": "adott",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "hungarian": "zöld",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "hungarian": "oh",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "hungarian": "gyors",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "hungarian": "fejleszt",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "hungarian": "óceán",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "hungarian": "meleg",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "hungarian": "ingyenes",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "hungarian": "perc",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "hungarian": "erős",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "hungarian": "speciális",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "hungarian": "elme",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "hungarian": "mögött",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "hungarian": "világos",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "hungarian": "farok",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "hungarian": "termel",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "hungarian": "tény",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "hungarian": "hely",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "hungarian": "hallott",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "hungarian": "legjobb",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "hungarian": "óra",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "hungarian": "jobb",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "hungarian": "igaz",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "hungarian": "alatt",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "hungarian": "száz",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "hungarian": "öt",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "hungarian": "emlékezik",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "hungarian": "lépés",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "hungarian": "korai",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "hungarian": "tartsa",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "hungarian": "west",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "hungarian": "föld",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "hungarian": "kamat",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "hungarian": "elérni",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "hungarian": "gyors",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "hungarian": "ige",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "hungarian": "énekel",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "hungarian": "hallgat",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "hungarian": "hat",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "hungarian": "táblázat",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "hungarian": "utazás",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "hungarian": "kevesebb",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "hungarian": "reggel",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "hungarian": "tíz",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "hungarian": "egyszerű",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "hungarian": "több",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "hungarian": "magánhangzó",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "hungarian": "felé",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "hungarian": "háború",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "hungarian": "világi",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "hungarian": "ellen",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "hungarian": "minta",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "hungarian": "lassú",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "hungarian": "központ",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "hungarian": "szerelem",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "hungarian": "személy",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "hungarian": "pénz",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "hungarian": "szolgál",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "hungarian": "jelenik meg",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "hungarian": "út",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "hungarian": "térkép",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "hungarian": "eső",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "hungarian": "szabály",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "hungarian": "kormány",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "hungarian": "húzza",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "hungarian": "hideg",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "hungarian": "értesítés",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "hungarian": "hang",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "hungarian": "energia",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "hungarian": "vadászat",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "hungarian": "valószínű",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "hungarian": "ágy",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "hungarian": "testvér",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "hungarian": "tojás",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "hungarian": "út",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "hungarian": "sejt",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "hungarian": "hisz",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "hungarian": "talán",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "hungarian": "vegye",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "hungarian": "hirtelen",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "hungarian": "számol",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "hungarian": "tér",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "hungarian": "ok",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "hungarian": "hossz",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "hungarian": "képviseli",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "hungarian": "művészet",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "hungarian": "téma",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "hungarian": "terület",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "hungarian": "méret",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "hungarian": "változik",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "hungarian": "rendezni",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "hungarian": "beszél",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "hungarian": "súly",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "hungarian": "általános",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "hungarian": "jég",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "hungarian": "kérdés",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "hungarian": "kör",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "hungarian": "pár",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "hungarian": "többek között",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "hungarian": "szakadék",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "hungarian": "szótag",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "hungarian": "úgy érezte,",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "hungarian": "nagy",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "hungarian": "labda",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "hungarian": "még",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "hungarian": "hullám",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "hungarian": "csepp",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "hungarian": "szív",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "hungarian": "am",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "hungarian": "jelenlegi",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "hungarian": "nehéz",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "hungarian": "tánc",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "hungarian": "motor",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "hungarian": "pozíció",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "hungarian": "kar",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "hungarian": "széles",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "hungarian": "vitorla",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "hungarian": "anyagi",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "hungarian": "frakció",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "hungarian": "erdő",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "hungarian": "ül",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "hungarian": "verseny",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "hungarian": "ablak",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "hungarian": "üzlet",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "hungarian": "nyár",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "hungarian": "vonat",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "hungarian": "alvás",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "hungarian": "bizonyít",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "hungarian": "magányos",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "hungarian": "láb",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "hungarian": "gyakorlat",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "hungarian": "fal",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "hungarian": "fogás",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "hungarian": "tartó",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "hungarian": "szeretnék",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "hungarian": "ég",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "hungarian": "tábla",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "hungarian": "öröm",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "hungarian": "tél",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "hungarian": "ült",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "hungarian": "írott",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "hungarian": "vad",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "hungarian": "eszköz",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "hungarian": "tartott",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "hungarian": "üveg",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "hungarian": "fű",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "hungarian": "tehén",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "hungarian": "munka",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "hungarian": "él",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "hungarian": "jel",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "hungarian": "látogatás",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "hungarian": "múlt",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "hungarian": "puha",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "hungarian": "tréfa",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "hungarian": "fényes",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "hungarian": "gáz",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "hungarian": "Időjárás",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "hungarian": "hónap",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "hungarian": "millió",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "hungarian": "medve",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "hungarian": "befejez",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "hungarian": "boldog",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "hungarian": "remény",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "hungarian": "virág",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "hungarian": "öltöztet",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "hungarian": "furcsa",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "hungarian": "elmúlt",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "hungarian": "kereskedelem",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "hungarian": "dallam",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "hungarian": "utazás",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "hungarian": "iroda",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "hungarian": "kap",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "hungarian": "sor",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "hungarian": "száj",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "hungarian": "pontos",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "hungarian": "szimbólum",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "hungarian": "meghal",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "hungarian": "legkevésbé",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "hungarian": "baj",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "hungarian": "kiáltás",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "hungarian": "kivéve",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "hungarian": "írta",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "hungarian": "mag",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "hungarian": "tónus",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "hungarian": "csatlakozik",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "hungarian": "javasol",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "hungarian": "tiszta",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "hungarian": "szünet",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "hungarian": "hölgy",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "hungarian": "udvar",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "hungarian": "emelkedik",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "hungarian": "rossz",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "hungarian": "csapás",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "hungarian": "olaj",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "hungarian": "vér",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "hungarian": "érintés",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "hungarian": "nőtt",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "hungarian": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "hungarian": "mix",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "hungarian": "csapat",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "hungarian": "drót",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "hungarian": "költség",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "hungarian": "elveszett",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "hungarian": "barna",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "hungarian": "kopás",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "hungarian": "kert",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "hungarian": "egyenlő",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "hungarian": "küldött",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "hungarian": "választani",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "hungarian": "esett",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "hungarian": "megfelelő",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "hungarian": "folyik",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "hungarian": "vásár",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "hungarian": "bankot",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "hungarian": "gyűjt",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "hungarian": "kivéve",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "hungarian": "vezérlés",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "hungarian": "decimális",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "hungarian": "fül",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "hungarian": "más",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "hungarian": "egészen",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "hungarian": "tört",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "hungarian": "ügy",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "hungarian": "középső",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "hungarian": "megöl",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "hungarian": "fiú",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "hungarian": "tó",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "hungarian": "pillanat",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "hungarian": "skála",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "hungarian": "hangos",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "hungarian": "tavasz",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "hungarian": "tartsa",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "hungarian": "gyermek",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "hungarian": "egyenes",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "hungarian": "mássalhangzó",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "hungarian": "nemzet",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "hungarian": "szótár",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "hungarian": "tej",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "hungarian": "sebesség",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "hungarian": "módszer",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "hungarian": "orgona",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "hungarian": "fizet",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "hungarian": "életkor",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "hungarian": "rész",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "hungarian": "ruha",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "hungarian": "felhő",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "hungarian": "meglepetés",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "hungarian": "csendes",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "hungarian": "kő",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "hungarian": "apró",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "hungarian": "mászás",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "hungarian": "hűvös",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "hungarian": "tervezés",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "hungarian": "szegény",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "hungarian": "sok",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "hungarian": "kísérlet",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "hungarian": "alsó",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "hungarian": "kulcs",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "hungarian": "vas",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "hungarian": "egyetlen",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "hungarian": "bot",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "hungarian": "lapos",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "hungarian": "húsz",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "hungarian": "bőr",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "hungarian": "mosoly",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "hungarian": "ránc",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "hungarian": "lyuk",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "hungarian": "ugrás",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "hungarian": "baba",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "hungarian": "nyolc",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "hungarian": "falu",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "hungarian": "találkozik",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "hungarian": "gyökér",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "hungarian": "vásárolni",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "hungarian": "fel",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "hungarian": "megoldani",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "hungarian": "fém",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "hungarian": "akár",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "hungarian": "nyomja",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "hungarian": "hét",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "hungarian": "bekezdés",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "hungarian": "harmadik",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "hungarian": "kell",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "hungarian": "tartotta",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "hungarian": "haj",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "hungarian": "leírni",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "hungarian": "szakács",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "hungarian": "emelet",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "hungarian": "vagy",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "hungarian": "eredmény",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "hungarian": "éget",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "hungarian": "hegy",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "hungarian": "biztonságos",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "hungarian": "macska",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "hungarian": "század",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "hungarian": "figyelembe",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "hungarian": "típus",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "hungarian": "törvény",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "hungarian": "bit",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "hungarian": "tengerpart",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "hungarian": "másolat",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "hungarian": "kifejezés",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "hungarian": "csendes",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "hungarian": "magas",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "hungarian": "homok",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "hungarian": "talaj",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "hungarian": "tekercs",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "hungarian": "hőmérséklet",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "hungarian": "ujj",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "hungarian": "ipar",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "hungarian": "érték",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "hungarian": "harc",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "hungarian": "hazugság",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "hungarian": "üt",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "hungarian": "gerjeszti",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "hungarian": "természetes",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "hungarian": "nézet",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "hungarian": "értelme",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "hungarian": "tőke",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "hungarian": "nem fog",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "hungarian": "szék",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "hungarian": "veszély",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "hungarian": "gyümölcs",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "hungarian": "gazdag",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "hungarian": "vastag",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "hungarian": "katona",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "hungarian": "folyamat",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "hungarian": "működik",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "hungarian": "gyakorlat",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "hungarian": "külön",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "hungarian": "nehéz",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "hungarian": "orvos",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "hungarian": "kérem",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "hungarian": "védelme",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "hungarian": "dél",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "hungarian": "termés",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "hungarian": "modern",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "hungarian": "elem",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "hungarian": "hit",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "hungarian": "diák",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "hungarian": "sarok",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "hungarian": "fél",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "hungarian": "ellátás",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "hungarian": "akinek",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "hungarian": "elhelyez",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "hungarian": "gyűrű",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "hungarian": "betű",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "hungarian": "rovar",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "hungarian": "fogott",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "hungarian": "időszak",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "hungarian": "azt mutatják,",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "hungarian": "rádió",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "hungarian": "küllős",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "hungarian": "atomnak",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "hungarian": "emberi",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "hungarian": "történelem",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "hungarian": "hatás",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "hungarian": "elektromos",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "hungarian": "vár",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "hungarian": "csont",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "hungarian": "sín",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "hungarian": "képzelni",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "hungarian": "hogy",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "hungarian": "egyetért",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "hungarian": "így",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "hungarian": "szelíd",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "hungarian": "nő",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "hungarian": "kapitány",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "hungarian": "gondolom",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "hungarian": "szükséges",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "hungarian": "éles",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "hungarian": "szárny",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "hungarian": "teremt",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "hungarian": "szomszéd",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "hungarian": "mosás",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "hungarian": "denevér",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "hungarian": "inkább",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "hungarian": "tömeg",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "hungarian": "kukorica",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "hungarian": "összehasonlítása",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "hungarian": "vers",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "hungarian": "húr",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "hungarian": "Bell",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "hungarian": "függ",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "hungarian": "hús",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "hungarian": "dörzsölje",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "hungarian": "cső",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "hungarian": "híres",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "hungarian": "dollárral",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "hungarian": "folyam",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "hungarian": "félelem",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "hungarian": "látvány",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "hungarian": "vékony",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "hungarian": "háromszög",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "hungarian": "bolygó",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "hungarian": "siess",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "hungarian": "főnök",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "hungarian": "kolónia",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "hungarian": "óra",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "hungarian": "az enyém",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "hungarian": "nyakkendő",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "hungarian": "be",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "hungarian": "nagyobb",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "hungarian": "friss",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "hungarian": "keresés",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "hungarian": "küld",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "hungarian": "sárga",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "hungarian": "pisztoly",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "hungarian": "hogy",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "hungarian": "nyomtatás",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "hungarian": "halott",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "hungarian": "folt",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "hungarian": "sivatag",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "hungarian": "öltöny",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "hungarian": "jelenlegi",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "hungarian": "lift",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "hungarian": "rózsa",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "hungarian": "megérkezik",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "hungarian": "gazda",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "hungarian": "pálya",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "hungarian": "szülő",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "hungarian": "part",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "hungarian": "osztás",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "hungarian": "ív",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "hungarian": "anyag",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "hungarian": "előnyben",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "hungarian": "összekapcsol",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "hungarian": "posta",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "hungarian": "költ",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "hungarian": "akkord",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "hungarian": "zsír",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "hungarian": "boldog",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "hungarian": "eredeti",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "hungarian": "részvény",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "hungarian": "állomás",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "hungarian": "apa",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "hungarian": "kenyér",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "hungarian": "díj",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "hungarian": "megfelelő",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "hungarian": "bár",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "hungarian": "kínálat",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "hungarian": "szegmens",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "hungarian": "rabszolga",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "hungarian": "kacsa",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "hungarian": "azonnali",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "hungarian": "piac",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "hungarian": "fok",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "hungarian": "benépesít",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "hungarian": "csaj",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "hungarian": "kedves",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "hungarian": "ellenség",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "hungarian": "válasz",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "hungarian": "ital",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "hungarian": "előfordul",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "hungarian": "támogatás",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "hungarian": "beszéd",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "hungarian": "természet",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "hungarian": "tartomány",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "hungarian": "gőz",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "hungarian": "mozgás",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "hungarian": "út",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "hungarian": "folyadék",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "hungarian": "log",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "hungarian": "jelentett",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "hungarian": "hányados",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "hungarian": "fogak",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "hungarian": "kagyló",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "hungarian": "nyak",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "hungarian": "oxigén",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "hungarian": "cukor",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "hungarian": "halál",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "hungarian": "szép",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "hungarian": "készség",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "hungarian": "nők",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "hungarian": "szezon",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "hungarian": "megoldás",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "hungarian": "mágnes",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "hungarian": "ezüst",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "hungarian": "köszönöm",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "hungarian": "ág",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "hungarian": "mérkőzés",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "hungarian": "utótag",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "hungarian": "különösen",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "hungarian": "füge",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "hungarian": "fél",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "hungarian": "hatalmas",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "hungarian": "nővére",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "hungarian": "acél",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "hungarian": "megvitassák",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "hungarian": "előre",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "hungarian": "hasonló",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "hungarian": "útmutató",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "hungarian": "tapasztalat",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "hungarian": "pontszám",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "hungarian": "alma",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "hungarian": "vásárolt",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "hungarian": "vezetett",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "hungarian": "pályán",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "hungarian": "kabát",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "hungarian": "tömeg",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "hungarian": "kártya",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "hungarian": "zenekar",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "hungarian": "kötél",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "hungarian": "csúszás",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "hungarian": "győzelem",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "hungarian": "álom",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "hungarian": "este",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "hungarian": "állapot",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "hungarian": "etet",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "hungarian": "eszköz",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "hungarian": "teljes",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "hungarian": "alapvető",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "hungarian": "szag",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "hungarian": "völgy",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "hungarian": "sem",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "hungarian": "dupla",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "hungarian": "ülés",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "hungarian": "tovább",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "hungarian": "blokk",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "hungarian": "chart",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "hungarian": "kalap",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "hungarian": "elad",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "hungarian": "siker",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "hungarian": "társaság",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "hungarian": "levon",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "hungarian": "esemény",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "hungarian": "különös",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "hungarian": "üzlet",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "hungarian": "úszás",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "hungarian": "kifejezés",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "hungarian": "szemben",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "hungarian": "feleség",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "hungarian": "cipő",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "hungarian": "váll",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "hungarian": "terjedését",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "hungarian": "intézkedik",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "hungarian": "tábor",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "hungarian": "feltalál",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "hungarian": "pamut",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "hungarian": "születése",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "hungarian": "határozza meg",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "hungarian": "liter",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "hungarian": "kilenc",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "hungarian": "teherautó",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "hungarian": "zaj",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "hungarian": "szint",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "hungarian": "esély",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "hungarian": "gyűjt",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "hungarian": "üzlet",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "hungarian": "szakaszon",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "hungarian": "dobja",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "hungarian": "ragyog",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "hungarian": "ingatlan",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "hungarian": "oszlop",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "hungarian": "molekula",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "hungarian": "válassza",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "hungarian": "rossz",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "hungarian": "szürke",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "hungarian": "ismétlés",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "hungarian": "szükség",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "hungarian": "széles",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "hungarian": "előkészítése",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "hungarian": "só",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "hungarian": "orr",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "hungarian": "többes",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "hungarian": "harag",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "hungarian": "igény",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "hungarian": "kontinens",
+        "english": "continent"
+    }
+]

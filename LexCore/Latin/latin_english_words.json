@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "latin": "ut",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "latin": "sum",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "latin": "eius",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "latin": "quod",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "latin": "ipse",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "latin": "fuit",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "latin": "nam",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "latin": "in",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "latin": "sunt,",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "latin": "cum",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "latin": "illi",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "latin": "esse",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "latin": "at",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "latin": "unum",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "latin": "habent",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "latin": "hoc",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "latin": "de",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "latin": "by",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "latin": "calidum",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "latin": "verbo,",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "latin": "sed",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "latin": "quod",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "latin": "aliqua",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "latin": "est",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "latin": "quod",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "latin": "vos,",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "latin": "vel",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "latin": "quod",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "latin": "in",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "latin": "de",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "latin": "ut",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "latin": "et",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "latin": "a",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "latin": "in",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "latin": "nos",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "latin": "potest",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "latin": "ex",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "latin": "alia",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "latin": "erant",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "latin": "quibus",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "latin": "facite",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "latin": "eorum",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "latin": "tempore",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "latin": "si",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "latin": "voluntas",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "latin": "quam",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "latin": "Dixitque",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "latin": "an",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "latin": "quisque",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "latin": "indica",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "latin": "quod",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "latin": "set",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "latin": "tribus",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "latin": "volo",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "latin": "aer,",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "latin": "etiam",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "latin": "etiam",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "latin": "fabula",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "latin": "parva",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "latin": "finem",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "latin": "posuit",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "latin": "domum",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "latin": "lego",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "latin": "manibus",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "latin": "portus,",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "latin": "magna",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "latin": "eamque",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "latin": "addunt",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "latin": "etiam",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "latin": "terra,",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "latin": "hic",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "latin": "necesse",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "latin": "magnum",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "latin": "princeps",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "latin": "talis",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "latin": "sequitur",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "latin": "actum,",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "latin": "quid",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "latin": "quaeris",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "latin": "homines",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "latin": "mutatio",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "latin": "abiit",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "latin": "lucem",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "latin": "quaedam",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "latin": "off",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "latin": "opus",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "latin": "domus",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "latin": "ipsum",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "latin": "tentant",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "latin": "nos",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "latin": "rursus",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "latin": "pecus",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "latin": "punctum",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "latin": "mater,",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "latin": "orbis",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "latin": "prope",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "latin": "ædificabis",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "latin": "ipsum",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "latin": "terra,",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "latin": "pater,",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "latin": "aliqua",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "latin": "novum",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "latin": "opus",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "latin": "pars,",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "latin": "accipe",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "latin": "adepto",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "latin": "pro eo",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "latin": "factum",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "latin": "vivo",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "latin": "ubi",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "latin": "postquam",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "latin": "rursus",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "latin": "parum",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "latin": "nisi",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "latin": "per",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "latin": "hominis",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "latin": "anno",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "latin": "factum",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "latin": "ostende",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "latin": "omnis",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "latin": "bonum,",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "latin": "me",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "latin": "dabit",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "latin": "nostrum",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "latin": "sub",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "latin": "nomen",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "latin": "ipsum",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "latin": "per",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "latin": "iustus",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "latin": "forma,",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "latin": "sententia",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "latin": "magna",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "latin": "puto",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "latin": "dicunt",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "latin": "adiuva",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "latin": "humilis,",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "latin": "line",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "latin": "differunt,",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "latin": "vicissim",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "latin": "causa,",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "latin": "tantum",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "latin": "significant",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "latin": "antequam",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "latin": "movemur",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "latin": "ius",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "latin": "puer,",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "latin": "Vetus",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "latin": "etiam",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "latin": "idem",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "latin": "quae",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "latin": "omnes",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "latin": "ibi",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "latin": "cum",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "latin": "ascendit",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "latin": "usus,",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "latin": "tuus",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "latin": "modo",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "latin": "de",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "latin": "multis",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "latin": "tunc",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "latin": "eorum",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "latin": "scribo",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "latin": "utinam",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "latin": "sicut",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "latin": "ita",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "latin": "haec",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "latin": "eius",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "latin": "longis",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "latin": "fac",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "latin": "aliquid",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "latin": "video",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "latin": "eo",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "latin": "duobus",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "latin": "habet",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "latin": "respice",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "latin": "more",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "latin": "die,",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "latin": "potuit",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "latin": "vade,",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "latin": "venit",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "latin": "Feceruntque",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "latin": "numerus",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "latin": "tuba canerent",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "latin": "nulla",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "latin": "maxime",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "latin": "populus,",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "latin": "mea",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "latin": "supra",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "latin": "scitis",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "latin": "aquam",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "latin": "quam",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "latin": "call",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "latin": "prima",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "latin": "qui,",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "latin": "ut",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "latin": "descendit",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "latin": "latere",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "latin": "fuit",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "latin": "nunc",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "latin": "invenies",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "latin": "caput,",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "latin": "stant",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "latin": "ipse",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "latin": "page",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "latin": "ut",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "latin": "patriae",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "latin": "invenit",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "latin": "dicendum,",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "latin": "scholae",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "latin": "crescat",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "latin": "studiorum",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "latin": "etiam",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "latin": "discant",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "latin": "herba",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "latin": "Cover",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "latin": "cibum",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "latin": "solis",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "latin": "quatuor,",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "latin": "inter",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "latin": "status",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "latin": "custodi",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "latin": "oculus",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "latin": "numquam",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "latin": "novissime",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "latin": "dimitte",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "latin": "cogitavit",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "latin": "urbem",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "latin": "lignum",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "latin": "transire",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "latin": "fundum",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "latin": "difficile",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "latin": "initium",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "latin": "ut",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "latin": "fabula",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "latin": "Viderunt omnes",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "latin": "tantum",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "latin": "mare,",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "latin": "hauriret",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "latin": "reliquit",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "latin": "quondam",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "latin": "currunt",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "latin": "non",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "latin": "cum",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "latin": "turba",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "latin": "proxime",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "latin": "noctis",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "latin": "ipsum",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "latin": "vita,",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "latin": "pauci",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "latin": "aquilonem",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "latin": "liber",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "latin": "ferte",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "latin": "tulit",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "latin": "scientia,",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "latin": "manducare",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "latin": "locus",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "latin": "amicitia",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "latin": "coeperunt",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "latin": "idea",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "latin": "pisces,",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "latin": "montem",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "latin": "subsisto",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "latin": "quondam",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "latin": "basi",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "latin": "audite",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "latin": "equo",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "latin": "sectis",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "latin": "certus",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "latin": "vigilate",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "latin": "colorem",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "latin": "faciem",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "latin": "lignum",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "latin": "main",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "latin": "aperi",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "latin": "videtur",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "latin": "simul",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "latin": "postero",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "latin": "album",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "latin": "filii",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "latin": "incipe",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "latin": "obtinuit",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "latin": "ambulate",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "latin": "exemplum",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "latin": "relevare",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "latin": "cartam",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "latin": "group",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "latin": "semper",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "latin": "musica",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "latin": "eorum",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "latin": "et",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "latin": "caracterem",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "latin": "saepe",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "latin": "litteris",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "latin": "usque",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "latin": "mille passuum",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "latin": "fluvio",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "latin": "car",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "latin": "pedes,",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "latin": "cura,",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "latin": "secundo",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "latin": "sufficit",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "latin": "patet,",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "latin": "puella",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "latin": "more",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "latin": "adulescens",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "latin": "parata",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "latin": "supra",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "latin": "in perpetuum",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "latin": "red",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "latin": "album",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "latin": "tametsi",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "latin": "sentio",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "latin": "Disputatio",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "latin": "avem",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "latin": "mox",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "latin": "corpus,",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "latin": "canem",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "latin": "familia",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "latin": "dirige",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "latin": "aut statum,",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "latin": "relinquo",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "latin": "canticum",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "latin": "metiretur",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "latin": "ostium",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "latin": "Vestibulum",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "latin": "nigrum",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "latin": "breves",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "latin": "numerales",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "latin": "class",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "latin": "spiritus",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "latin": "quaestio",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "latin": "fieri",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "latin": "completum",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "latin": "navem",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "latin": "area",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "latin": "dimidiam",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "latin": "petræ",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "latin": "ut",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "latin": "ignis,",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "latin": "austri",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "latin": "forsit",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "latin": "frustrum",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "latin": "nuntiavit",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "latin": "cognovit",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "latin": "factum",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "latin": "cum",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "latin": "top",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "latin": "omnis",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "latin": "rex,",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "latin": "platea",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "latin": "inch",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "latin": "multiplicabo",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "latin": "aliquid",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "latin": "scilicet",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "latin": "manete",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "latin": "rotam",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "latin": "pleni",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "latin": "vi",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "latin": "hyacintho",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "latin": "obiectum",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "latin": "decernere",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "latin": "superficies",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "latin": "abyssus",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "latin": "lunam",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "latin": "insulam,",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "latin": "pede",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "latin": "ratio",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "latin": "occupatus",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "latin": "aliquam",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "latin": "testimonium",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "latin": "navicula",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "latin": "commune",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "latin": "aurum,",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "latin": "potest",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "latin": "planum",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "latin": "pro eo",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "latin": "siccum",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "latin": "admiramini,",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "latin": "rideat",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "latin": "milia",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "latin": "ago",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "latin": "cucurrit,",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "latin": "reprehendo",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "latin": "ludum",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "latin": "figura",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "latin": "aequat",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "latin": "calidum",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "latin": "requisierit",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "latin": "adduxerunt",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "latin": "calor",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "latin": "nix,",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "latin": "piget",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "latin": "adducet",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "latin": "etiam",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "latin": "distant",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "latin": "imple",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "latin": "orientem",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "latin": "pingere,",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "latin": "lingua",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "latin": "in",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "latin": "unitas",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "latin": "potestatem",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "latin": "urbem",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "latin": "Postremo",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "latin": "quaedam",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "latin": "fuge",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "latin": "ceciderit",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "latin": "ducit",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "latin": "clamor",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "latin": "obscuro",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "latin": "apparatus",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "latin": "note",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "latin": "exspecta",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "latin": "consilium",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "latin": "figura,",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "latin": "stella,",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "latin": "box",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "latin": "noun",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "latin": "agro,",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "latin": "Reliqua",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "latin": "recte",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "latin": "potest",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "latin": "libra",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "latin": "factum",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "latin": "pulchritudo",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "latin": "coegi",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "latin": "stetit",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "latin": "continent,",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "latin": "ante",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "latin": "docebit",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "latin": "week",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "latin": "ultima",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "latin": "deditque",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "latin": "viridem",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "latin": "o",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "latin": "acutus",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "latin": "evolvere",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "latin": "oceanus",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "latin": "calidum",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "latin": "absque",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "latin": "minute",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "latin": "confortare",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "latin": "peculiarem",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "latin": "animus",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "latin": "retro,",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "latin": "patet,",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "latin": "caudae",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "latin": "producere",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "latin": "eo",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "latin": "locus",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "latin": "audivit",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "latin": "optimum",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "latin": "hora,",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "latin": "melius",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "latin": "verum",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "latin": "per",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "latin": "centum",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "latin": "quinque,",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "latin": "memores",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "latin": "step",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "latin": "mane",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "latin": "tenent",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "latin": "occasu",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "latin": "terra,",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "latin": "interest",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "latin": "attingere",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "latin": "ieiunium,",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "latin": "verbo,",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "latin": "cantabo",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "latin": "audite",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "latin": "sex,",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "latin": "mensamque",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "latin": "peregrinationes",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "latin": "minor",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "latin": "mane,",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "latin": "decem",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "latin": "simplex,",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "latin": "plures",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "latin": "vocali,",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "latin": "in",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "latin": "bellum,",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "latin": "dormivitque",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "latin": "contra",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "latin": "exemplar,",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "latin": "tardus",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "latin": "centrum",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "latin": "amant",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "latin": "aliquis",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "latin": "pecuniam,",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "latin": "serviant",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "latin": "appareant",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "latin": "via,",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "latin": "tabula",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "latin": "pluviae",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "latin": "imperium",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "latin": "regunt",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "latin": "attrahendam",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "latin": "frigus,",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "latin": "Observate",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "latin": "vox",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "latin": "navitas",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "latin": "hunt",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "latin": "probabile",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "latin": "cubili",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "latin": "frater,",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "latin": "ovum",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "latin": "ride",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "latin": "cell",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "latin": "Credere",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "latin": "forsan",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "latin": "colligunt",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "latin": "repentino",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "latin": "Numerabitis",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "latin": "quadratum",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "latin": "ideo",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "latin": "longitudinis",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "latin": "repraesentant,",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "latin": "art",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "latin": "subiectum",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "latin": "regionem",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "latin": "amplitudo",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "latin": "variant",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "latin": "habita",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "latin": "dicere",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "latin": "pondus,",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "latin": "generalis",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "latin": "glaciem,",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "latin": "materia",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "latin": "circulus",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "latin": "par",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "latin": "comprehendo",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "latin": "divide",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "latin": "syllabae",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "latin": "sensi",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "latin": "magnificum",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "latin": "pila,",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "latin": "sed",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "latin": "unda,",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "latin": "concrescunt",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "latin": "cor",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "latin": "sum",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "latin": "praesens",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "latin": "magna",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "latin": "chorea",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "latin": "engine",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "latin": "locus",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "latin": "brachium",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "latin": "wide",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "latin": "vela",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "latin": "material",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "latin": "fractionem",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "latin": "saltus",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "latin": "sedebitis",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "latin": "generis",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "latin": "fenestram",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "latin": "store",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "latin": "aestas",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "latin": "erant",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "latin": "somnum",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "latin": "probant",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "latin": "agitur,",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "latin": "leg",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "latin": "exercitium",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "latin": "murum",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "latin": "captiones",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "latin": "montem",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "latin": "volunt",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "latin": "caelum",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "latin": "tabulam",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "latin": "gaudium,",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "latin": "winter",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "latin": "sat",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "latin": "scriptum",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "latin": "fera",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "latin": "instrumentum,",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "latin": "custodivit",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "latin": "vitro",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "latin": "fœnum",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "latin": "vitulus",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "latin": "officium",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "latin": "ore",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "latin": "signum",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "latin": "visit",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "latin": "past",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "latin": "molli",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "latin": "fun",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "latin": "splendidum",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "latin": "Vestibulum",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "latin": "tempestas",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "latin": "mense",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "latin": "million",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "latin": "ferre",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "latin": "peroratum",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "latin": "beati",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "latin": "spero",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "latin": "flos",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "latin": "induere",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "latin": "mirum",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "latin": "abiit",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "latin": "commercia",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "latin": "melodiam",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "latin": "trinus",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "latin": "officium",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "latin": "accipiet",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "latin": "row",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "latin": "os,",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "latin": "exactam",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "latin": "signum",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "latin": "mortuus",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "latin": "minimus",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "latin": "angustia",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "latin": "jubila",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "latin": "nisi",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "latin": "scripsit",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "latin": "semen,",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "latin": "tone",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "latin": "iungere",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "latin": "suadeant",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "latin": "mundi",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "latin": "aspiret",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "latin": "dominae",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "latin": "navale",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "latin": "surgere",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "latin": "malum",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "latin": "ictus",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "latin": "olei",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "latin": "sanguis,",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "latin": "tangerent",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "latin": "crevit",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "latin": "cent",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "latin": "miscere,",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "latin": "bigas",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "latin": "wire",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "latin": "cost",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "latin": "perierat,",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "latin": "brunneis",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "latin": "induere",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "latin": "hortum",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "latin": "aequales",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "latin": "misit",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "latin": "elige",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "latin": "cecidit",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "latin": "apta",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "latin": "influunt",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "latin": "pulchrae",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "latin": "ripam",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "latin": "colligunt",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "latin": "salvum",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "latin": "imperium",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "latin": "decimales",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "latin": "aurem",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "latin": "aliud",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "latin": "prorsus",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "latin": "fregit,",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "latin": "ita",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "latin": "mediam",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "latin": "occides",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "latin": "filius,",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "latin": "stagnum",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "latin": "momento",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "latin": "statera",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "latin": "magna",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "latin": "ver",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "latin": "observa",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "latin": "puer",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "latin": "rectas",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "latin": "consonans",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "latin": "gentem",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "latin": "dictionary",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "latin": "lac,",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "latin": "celeritate",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "latin": "methodo",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "latin": "organo,",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "latin": "redde",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "latin": "saeculi",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "latin": "section",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "latin": "habitus",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "latin": "nubes,",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "latin": "mirantique",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "latin": "quietum",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "latin": "lapis,",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "latin": "vegrandis",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "latin": "ascenditur",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "latin": "frigus",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "latin": "consilium",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "latin": "pauper,",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "latin": "multum",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "latin": "experimento",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "latin": "imo,",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "latin": "key",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "latin": "ferrum,",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "latin": "una",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "latin": "lignum",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "latin": "flat",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "latin": "viginti",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "latin": "pelle",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "latin": "risu",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "latin": "rimula",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "latin": "violet,",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "latin": "salire",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "latin": "Praesent",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "latin": "octo,",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "latin": "villa",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "latin": "concurrunt",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "latin": "radix",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "latin": "emptum",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "latin": "resuscitabo",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "latin": "solve",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "latin": "ferrum",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "latin": "sive",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "latin": "dis",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "latin": "septem,",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "latin": "paragraph",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "latin": "tertia",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "latin": "numquid",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "latin": "Posside",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "latin": "capillum",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "latin": "describere",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "latin": "cocus",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "latin": "pavimentum",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "latin": "aut",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "latin": "ex",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "latin": "comburet",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "latin": "tumulus",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "latin": "salvum",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "latin": "cat",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "latin": "century",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "latin": "considerate",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "latin": "type",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "latin": "legem",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "latin": "aliquam",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "latin": "litore",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "latin": "rescriptum",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "latin": "phrase",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "latin": "silentium",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "latin": "tall",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "latin": "arenam,",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "latin": "solum",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "latin": "volumen",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "latin": "temperatus",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "latin": "digitus",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "latin": "industria",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "latin": "value",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "latin": "pugna",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "latin": "mendacium",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "latin": "percute",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "latin": "excitant,",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "latin": "naturalis",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "latin": "visum",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "latin": "sensum",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "latin": "capitale",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "latin": "nolo",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "latin": "cathedra",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "latin": "periculum,",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "latin": "fructus",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "latin": "dives",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "latin": "densa",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "latin": "miles,",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "latin": "aliquid",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "latin": "operantur,",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "latin": "praxi",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "latin": "separatum",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "latin": "difficile",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "latin": "medicus",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "latin": "obsecro,",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "latin": "protegat",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "latin": "meridies",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "latin": "seges,",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "latin": "modern",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "latin": "aliquid",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "latin": "ictus",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "latin": "discipulo",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "latin": "anguli",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "latin": "pars",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "latin": "copia",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "latin": "cuius",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "latin": "locant",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "latin": "orbis",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "latin": "character",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "latin": "insect",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "latin": "captus",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "latin": "tempus",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "latin": "indica",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "latin": "radio",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "latin": "Locutusque",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "latin": "atom",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "latin": "hominis",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "latin": "rerum",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "latin": "effectus",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "latin": "electrica",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "latin": "sperare",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "latin": "osse",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "latin": "cogitis",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "latin": "imaginari",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "latin": "praestare",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "latin": "conveniunt",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "latin": "ita",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "latin": "mitis",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "latin": "mulier,",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "latin": "dux",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "latin": "Suspicor",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "latin": "necesse",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "latin": "acutum,",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "latin": "alae",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "latin": "partum",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "latin": "proximus,",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "latin": "lava",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "latin": "Biblia",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "latin": "potius,",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "latin": "turba,",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "latin": "frumentum,",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "latin": "compare",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "latin": "poem",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "latin": "nervo",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "latin": "tintinnabulum",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "latin": "ex",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "latin": "cibum",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "latin": "fricabis",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "latin": "tube",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "latin": "celebre",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "latin": "pupa",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "latin": "fluvius",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "latin": "timore",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "latin": "visum",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "latin": "tenuis",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "latin": "triangulo",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "latin": "planeta",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "latin": "festinate",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "latin": "princeps",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "latin": "coloniam",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "latin": "horologium",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "latin": "mea",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "latin": "tatem",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "latin": "intrant",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "latin": "major",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "latin": "recentes",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "latin": "quaerere",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "latin": "mitto",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "latin": "flavis",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "latin": "gun",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "latin": "sino",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "latin": "print",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "latin": "mortuus,",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "latin": "locum",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "latin": "deserto",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "latin": "sectam",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "latin": "current",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "latin": "vitae",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "latin": "surrexit",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "latin": "perveniunt",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "latin": "magister",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "latin": "semita",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "latin": "parente",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "latin": "litore",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "latin": "divisione",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "latin": "linteum",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "latin": "substantia",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "latin": "gratiam",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "latin": "Pertinent",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "latin": "post",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "latin": "expendas",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "latin": "chorda",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "latin": "adipem",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "latin": "gavisus",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "latin": "original",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "latin": "share",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "latin": "statio",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "latin": "Pater",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "latin": "panem",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "latin": "Testificor",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "latin": "proprium",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "latin": "bar",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "latin": "offer",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "latin": "segmentum",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "latin": "servus",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "latin": "anas,",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "latin": "instant",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "latin": "ipsum",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "latin": "gradum",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "latin": "frequentare",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "latin": "pullus",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "latin": "carissimi,",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "latin": "hostem",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "latin": "respondeo",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "latin": "potum",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "latin": "incididunt",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "latin": "auxilium",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "latin": "oratio",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "latin": "natura",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "latin": "range",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "latin": "vapor",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "latin": "motus",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "latin": "semita",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "latin": "liquidum",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "latin": "stipes",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "latin": "intelligantur",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "latin": "quotus",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "latin": "dentium",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "latin": "testa",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "latin": "cervicibus",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "latin": "dolor",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "latin": "sugar",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "latin": "mortem",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "latin": "bellum",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "latin": "peritia",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "latin": "mulieres,",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "latin": "tempore",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "latin": "solutio",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "latin": "magnes",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "latin": "argentum,",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "latin": "gratias",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "latin": "ramum",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "latin": "par",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "latin": "etiamne",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "latin": "maxime",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "latin": "fig",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "latin": "timere",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "latin": "ingenti",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "latin": "soror",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "latin": "ferrum,",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "latin": "disputant",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "latin": "et deinceps",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "latin": "simile",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "latin": "dirige",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "latin": "experientiam,",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "latin": "Octoginta",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "latin": "pupillam",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "latin": "emptum",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "latin": "ductus",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "latin": "picem",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "latin": "tunica",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "latin": "missa",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "latin": "pecto",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "latin": "cohors",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "latin": "fune",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "latin": "labente",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "latin": "vincere",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "latin": "somniatis",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "latin": "ad vesperum",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "latin": "condicionis",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "latin": "pascuntur",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "latin": "ferramentum",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "latin": "totalis",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "latin": "prima",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "latin": "olfactus",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "latin": "vallis",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "latin": "neque",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "latin": "duplex",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "latin": "cathedra",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "latin": "perseverant",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "latin": "clausus",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "latin": "cursus",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "latin": "hat",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "latin": "vende,",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "latin": "successu",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "latin": "comitatu",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "latin": "Auferatur",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "latin": "eventus",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "latin": "particularis",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "latin": "multum",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "latin": "natant",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "latin": "term",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "latin": "oppositi",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "latin": "uxorem",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "latin": "calceum",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "latin": "umero",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "latin": "expandit",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "latin": "disponere,",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "latin": "castra",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "latin": "confingunt",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "latin": "bombicis",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "latin": "natus,",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "latin": "statuere",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "latin": "quart",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "latin": "novem,",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "latin": "dolor",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "latin": "sonus",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "latin": "plana",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "latin": "forte",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "latin": "congregate",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "latin": "taberna",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "latin": "tractum",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "latin": "mittite",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "latin": "luceat",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "latin": "proprietate",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "latin": "column",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "latin": "moleculo",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "latin": "eligere,",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "latin": "iniuriam",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "latin": "gray",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "latin": "iterum",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "latin": "requirunt",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "latin": "lata,",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "latin": "praeparabit",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "latin": "sal,",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "latin": "nasum",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "latin": "plural",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "latin": "iratus",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "latin": "clamium",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "latin": "continentem,",
+        "english": "continent"
+    }
+]

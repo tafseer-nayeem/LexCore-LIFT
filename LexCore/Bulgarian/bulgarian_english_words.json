@@ -1,0 +1,5002 @@
+[
+    {
+        "number": 1,
+        "bulgarian": "като",
+        "english": "as"
+    },
+    {
+        "number": 2,
+        "bulgarian": "I",
+        "english": "I"
+    },
+    {
+        "number": 3,
+        "bulgarian": "си",
+        "english": "his"
+    },
+    {
+        "number": 4,
+        "bulgarian": "че",
+        "english": "that"
+    },
+    {
+        "number": 5,
+        "bulgarian": "той",
+        "english": "he"
+    },
+    {
+        "number": 6,
+        "bulgarian": "е",
+        "english": "was"
+    },
+    {
+        "number": 7,
+        "bulgarian": "за",
+        "english": "for"
+    },
+    {
+        "number": 8,
+        "bulgarian": "на",
+        "english": "on"
+    },
+    {
+        "number": 9,
+        "bulgarian": "са",
+        "english": "are"
+    },
+    {
+        "number": 10,
+        "bulgarian": "с",
+        "english": "with"
+    },
+    {
+        "number": 11,
+        "bulgarian": "те",
+        "english": "they"
+    },
+    {
+        "number": 12,
+        "bulgarian": "бъде",
+        "english": "be"
+    },
+    {
+        "number": 13,
+        "bulgarian": "в",
+        "english": "at"
+    },
+    {
+        "number": 14,
+        "bulgarian": "един",
+        "english": "one"
+    },
+    {
+        "number": 15,
+        "bulgarian": "имат",
+        "english": "have"
+    },
+    {
+        "number": 16,
+        "bulgarian": "тази",
+        "english": "this"
+    },
+    {
+        "number": 17,
+        "bulgarian": "от",
+        "english": "from"
+    },
+    {
+        "number": 18,
+        "bulgarian": "от",
+        "english": "by"
+    },
+    {
+        "number": 19,
+        "bulgarian": "горещ",
+        "english": "hot"
+    },
+    {
+        "number": 20,
+        "bulgarian": "дума",
+        "english": "word"
+    },
+    {
+        "number": 21,
+        "bulgarian": "но",
+        "english": "but"
+    },
+    {
+        "number": 22,
+        "bulgarian": "какво",
+        "english": "what"
+    },
+    {
+        "number": 23,
+        "bulgarian": "някои",
+        "english": "some"
+    },
+    {
+        "number": 24,
+        "bulgarian": "е",
+        "english": "is"
+    },
+    {
+        "number": 25,
+        "bulgarian": "тя",
+        "english": "it"
+    },
+    {
+        "number": 26,
+        "bulgarian": "ви",
+        "english": "you"
+    },
+    {
+        "number": 27,
+        "bulgarian": "или",
+        "english": "or"
+    },
+    {
+        "number": 28,
+        "bulgarian": "имаше",
+        "english": "had"
+    },
+    {
+        "number": 29,
+        "bulgarian": "на",
+        "english": "the"
+    },
+    {
+        "number": 30,
+        "bulgarian": "от",
+        "english": "of"
+    },
+    {
+        "number": 31,
+        "bulgarian": "да",
+        "english": "to"
+    },
+    {
+        "number": 32,
+        "bulgarian": "и",
+        "english": "and"
+    },
+    {
+        "number": 33,
+        "bulgarian": "а",
+        "english": "a"
+    },
+    {
+        "number": 34,
+        "bulgarian": "в",
+        "english": "in"
+    },
+    {
+        "number": 35,
+        "bulgarian": "ние",
+        "english": "we"
+    },
+    {
+        "number": 36,
+        "bulgarian": "може",
+        "english": "can"
+    },
+    {
+        "number": 37,
+        "bulgarian": "от",
+        "english": "out"
+    },
+    {
+        "number": 38,
+        "bulgarian": "други",
+        "english": "other"
+    },
+    {
+        "number": 39,
+        "bulgarian": "бяха",
+        "english": "were"
+    },
+    {
+        "number": 40,
+        "bulgarian": "които",
+        "english": "which"
+    },
+    {
+        "number": 41,
+        "bulgarian": "правя",
+        "english": "do"
+    },
+    {
+        "number": 42,
+        "bulgarian": "си",
+        "english": "their"
+    },
+    {
+        "number": 43,
+        "bulgarian": "време",
+        "english": "time"
+    },
+    {
+        "number": 44,
+        "bulgarian": "ако",
+        "english": "if"
+    },
+    {
+        "number": 45,
+        "bulgarian": "ще",
+        "english": "will"
+    },
+    {
+        "number": 46,
+        "bulgarian": "как",
+        "english": "how"
+    },
+    {
+        "number": 47,
+        "bulgarian": "каза",
+        "english": "said"
+    },
+    {
+        "number": 48,
+        "bulgarian": "един",
+        "english": "an"
+    },
+    {
+        "number": 49,
+        "bulgarian": "всеки",
+        "english": "each"
+    },
+    {
+        "number": 50,
+        "bulgarian": "кажете",
+        "english": "tell"
+    },
+    {
+        "number": 51,
+        "bulgarian": "прави",
+        "english": "does"
+    },
+    {
+        "number": 52,
+        "bulgarian": "комплект",
+        "english": "set"
+    },
+    {
+        "number": 53,
+        "bulgarian": "три",
+        "english": "three"
+    },
+    {
+        "number": 54,
+        "bulgarian": "искам",
+        "english": "want"
+    },
+    {
+        "number": 55,
+        "bulgarian": "въздух",
+        "english": "air"
+    },
+    {
+        "number": 56,
+        "bulgarian": "добре",
+        "english": "well"
+    },
+    {
+        "number": 57,
+        "bulgarian": "също",
+        "english": "also"
+    },
+    {
+        "number": 58,
+        "bulgarian": "играе",
+        "english": "play"
+    },
+    {
+        "number": 59,
+        "bulgarian": "малък",
+        "english": "small"
+    },
+    {
+        "number": 60,
+        "bulgarian": "край",
+        "english": "end"
+    },
+    {
+        "number": 61,
+        "bulgarian": "постави",
+        "english": "put"
+    },
+    {
+        "number": 62,
+        "bulgarian": "Начало",
+        "english": "home"
+    },
+    {
+        "number": 63,
+        "bulgarian": "Прочети",
+        "english": "read"
+    },
+    {
+        "number": 64,
+        "bulgarian": "ръка",
+        "english": "hand"
+    },
+    {
+        "number": 65,
+        "bulgarian": "порт",
+        "english": "port"
+    },
+    {
+        "number": 66,
+        "bulgarian": "голям",
+        "english": "large"
+    },
+    {
+        "number": 67,
+        "bulgarian": "правописа",
+        "english": "spell"
+    },
+    {
+        "number": 68,
+        "bulgarian": "добави",
+        "english": "add"
+    },
+    {
+        "number": 69,
+        "bulgarian": "още",
+        "english": "even"
+    },
+    {
+        "number": 70,
+        "bulgarian": "земя",
+        "english": "land"
+    },
+    {
+        "number": 71,
+        "bulgarian": "тук",
+        "english": "here"
+    },
+    {
+        "number": 72,
+        "bulgarian": "трябва",
+        "english": "must"
+    },
+    {
+        "number": 73,
+        "bulgarian": "голям",
+        "english": "big"
+    },
+    {
+        "number": 74,
+        "bulgarian": "високо",
+        "english": "high"
+    },
+    {
+        "number": 75,
+        "bulgarian": "като",
+        "english": "such"
+    },
+    {
+        "number": 76,
+        "bulgarian": "следвайте",
+        "english": "follow"
+    },
+    {
+        "number": 77,
+        "bulgarian": "акт",
+        "english": "act"
+    },
+    {
+        "number": 78,
+        "bulgarian": "защо",
+        "english": "why"
+    },
+    {
+        "number": 79,
+        "bulgarian": "попитайте",
+        "english": "ask"
+    },
+    {
+        "number": 80,
+        "bulgarian": "мъже",
+        "english": "men"
+    },
+    {
+        "number": 81,
+        "bulgarian": "промяна",
+        "english": "change"
+    },
+    {
+        "number": 82,
+        "bulgarian": "Отидох",
+        "english": "went"
+    },
+    {
+        "number": 83,
+        "bulgarian": "светлина",
+        "english": "light"
+    },
+    {
+        "number": 84,
+        "bulgarian": "вид",
+        "english": "kind"
+    },
+    {
+        "number": 85,
+        "bulgarian": "разстояние",
+        "english": "off"
+    },
+    {
+        "number": 86,
+        "bulgarian": "трябва",
+        "english": "need"
+    },
+    {
+        "number": 87,
+        "bulgarian": "къща",
+        "english": "house"
+    },
+    {
+        "number": 88,
+        "bulgarian": "снимка",
+        "english": "picture"
+    },
+    {
+        "number": 89,
+        "bulgarian": "опитайте",
+        "english": "try"
+    },
+    {
+        "number": 90,
+        "bulgarian": "нас",
+        "english": "us"
+    },
+    {
+        "number": 91,
+        "bulgarian": "отново",
+        "english": "again"
+    },
+    {
+        "number": 92,
+        "bulgarian": "животните",
+        "english": "animal"
+    },
+    {
+        "number": 93,
+        "bulgarian": "точка",
+        "english": "point"
+    },
+    {
+        "number": 94,
+        "bulgarian": "майка",
+        "english": "mother"
+    },
+    {
+        "number": 95,
+        "bulgarian": "свят",
+        "english": "world"
+    },
+    {
+        "number": 96,
+        "bulgarian": "в близост",
+        "english": "near"
+    },
+    {
+        "number": 97,
+        "bulgarian": "изграждане",
+        "english": "build"
+    },
+    {
+        "number": 98,
+        "bulgarian": "самостоятелно",
+        "english": "self"
+    },
+    {
+        "number": 99,
+        "bulgarian": "Земята",
+        "english": "earth"
+    },
+    {
+        "number": 100,
+        "bulgarian": "баща",
+        "english": "father"
+    },
+    {
+        "number": 101,
+        "bulgarian": "всеки",
+        "english": "any"
+    },
+    {
+        "number": 102,
+        "bulgarian": "нова",
+        "english": "new"
+    },
+    {
+        "number": 103,
+        "bulgarian": "работа",
+        "english": "work"
+    },
+    {
+        "number": 104,
+        "bulgarian": "част",
+        "english": "part"
+    },
+    {
+        "number": 105,
+        "bulgarian": "предприеме",
+        "english": "take"
+    },
+    {
+        "number": 106,
+        "bulgarian": "получите",
+        "english": "get"
+    },
+    {
+        "number": 107,
+        "bulgarian": "място",
+        "english": "place"
+    },
+    {
+        "number": 108,
+        "bulgarian": "направи",
+        "english": "made"
+    },
+    {
+        "number": 109,
+        "bulgarian": "живея",
+        "english": "live"
+    },
+    {
+        "number": 110,
+        "bulgarian": "където",
+        "english": "where"
+    },
+    {
+        "number": 111,
+        "bulgarian": "след",
+        "english": "after"
+    },
+    {
+        "number": 112,
+        "bulgarian": "обратно",
+        "english": "back"
+    },
+    {
+        "number": 113,
+        "bulgarian": "малко",
+        "english": "little"
+    },
+    {
+        "number": 114,
+        "bulgarian": "само",
+        "english": "only"
+    },
+    {
+        "number": 115,
+        "bulgarian": "кръг",
+        "english": "round"
+    },
+    {
+        "number": 116,
+        "bulgarian": "мъж",
+        "english": "man"
+    },
+    {
+        "number": 117,
+        "bulgarian": "година",
+        "english": "year"
+    },
+    {
+        "number": 118,
+        "bulgarian": "дойде",
+        "english": "came"
+    },
+    {
+        "number": 119,
+        "bulgarian": "Покажи",
+        "english": "show"
+    },
+    {
+        "number": 120,
+        "bulgarian": "всеки",
+        "english": "every"
+    },
+    {
+        "number": 121,
+        "bulgarian": "добър",
+        "english": "good"
+    },
+    {
+        "number": 122,
+        "bulgarian": "мен",
+        "english": "me"
+    },
+    {
+        "number": 123,
+        "bulgarian": "даде",
+        "english": "give"
+    },
+    {
+        "number": 124,
+        "bulgarian": "ни",
+        "english": "our"
+    },
+    {
+        "number": 125,
+        "bulgarian": "под",
+        "english": "under"
+    },
+    {
+        "number": 126,
+        "bulgarian": "име",
+        "english": "name"
+    },
+    {
+        "number": 127,
+        "bulgarian": "много",
+        "english": "very"
+    },
+    {
+        "number": 128,
+        "bulgarian": "чрез",
+        "english": "through"
+    },
+    {
+        "number": 129,
+        "bulgarian": "просто",
+        "english": "just"
+    },
+    {
+        "number": 130,
+        "bulgarian": "форма",
+        "english": "form"
+    },
+    {
+        "number": 131,
+        "bulgarian": "изречение",
+        "english": "sentence"
+    },
+    {
+        "number": 132,
+        "bulgarian": "голям",
+        "english": "great"
+    },
+    {
+        "number": 133,
+        "bulgarian": "мисля",
+        "english": "think"
+    },
+    {
+        "number": 134,
+        "bulgarian": "каже",
+        "english": "say"
+    },
+    {
+        "number": 135,
+        "bulgarian": "помогне",
+        "english": "help"
+    },
+    {
+        "number": 136,
+        "bulgarian": "ниска",
+        "english": "low"
+    },
+    {
+        "number": 137,
+        "bulgarian": "Онлайн",
+        "english": "line"
+    },
+    {
+        "number": 138,
+        "bulgarian": "различава",
+        "english": "differ"
+    },
+    {
+        "number": 139,
+        "bulgarian": "ред",
+        "english": "turn"
+    },
+    {
+        "number": 140,
+        "bulgarian": "кауза",
+        "english": "cause"
+    },
+    {
+        "number": 141,
+        "bulgarian": "много",
+        "english": "much"
+    },
+    {
+        "number": 142,
+        "bulgarian": "означава",
+        "english": "mean"
+    },
+    {
+        "number": 143,
+        "bulgarian": "преди",
+        "english": "before"
+    },
+    {
+        "number": 144,
+        "bulgarian": "ход",
+        "english": "move"
+    },
+    {
+        "number": 145,
+        "bulgarian": "полето",
+        "english": "right"
+    },
+    {
+        "number": 146,
+        "bulgarian": "момче",
+        "english": "boy"
+    },
+    {
+        "number": 147,
+        "bulgarian": "стар",
+        "english": "old"
+    },
+    {
+        "number": 148,
+        "bulgarian": "твърде",
+        "english": "too"
+    },
+    {
+        "number": 149,
+        "bulgarian": "същата",
+        "english": "same"
+    },
+    {
+        "number": 150,
+        "bulgarian": "тя",
+        "english": "she"
+    },
+    {
+        "number": 151,
+        "bulgarian": "всички",
+        "english": "all"
+    },
+    {
+        "number": 152,
+        "bulgarian": "там",
+        "english": "there"
+    },
+    {
+        "number": 153,
+        "bulgarian": "когато",
+        "english": "when"
+    },
+    {
+        "number": 154,
+        "bulgarian": "нагоре",
+        "english": "up"
+    },
+    {
+        "number": 155,
+        "bulgarian": "употреба",
+        "english": "use"
+    },
+    {
+        "number": 156,
+        "bulgarian": "си",
+        "english": "your"
+    },
+    {
+        "number": 157,
+        "bulgarian": "начин",
+        "english": "way"
+    },
+    {
+        "number": 158,
+        "bulgarian": "за",
+        "english": "about"
+    },
+    {
+        "number": 159,
+        "bulgarian": "много",
+        "english": "many"
+    },
+    {
+        "number": 160,
+        "bulgarian": "след това",
+        "english": "then"
+    },
+    {
+        "number": 161,
+        "bulgarian": "тях",
+        "english": "them"
+    },
+    {
+        "number": 162,
+        "bulgarian": "напиши",
+        "english": "write"
+    },
+    {
+        "number": 163,
+        "bulgarian": "би",
+        "english": "would"
+    },
+    {
+        "number": 164,
+        "bulgarian": "като",
+        "english": "like"
+    },
+    {
+        "number": 165,
+        "bulgarian": "така",
+        "english": "so"
+    },
+    {
+        "number": 166,
+        "bulgarian": "тези",
+        "english": "these"
+    },
+    {
+        "number": 167,
+        "bulgarian": "си",
+        "english": "her"
+    },
+    {
+        "number": 168,
+        "bulgarian": "дълго",
+        "english": "long"
+    },
+    {
+        "number": 169,
+        "bulgarian": "направи",
+        "english": "make"
+    },
+    {
+        "number": 170,
+        "bulgarian": "нещо",
+        "english": "thing"
+    },
+    {
+        "number": 171,
+        "bulgarian": "виждам",
+        "english": "see"
+    },
+    {
+        "number": 172,
+        "bulgarian": "го",
+        "english": "him"
+    },
+    {
+        "number": 173,
+        "bulgarian": "две",
+        "english": "two"
+    },
+    {
+        "number": 174,
+        "bulgarian": "има",
+        "english": "has"
+    },
+    {
+        "number": 175,
+        "bulgarian": "потърсите",
+        "english": "look"
+    },
+    {
+        "number": 176,
+        "bulgarian": "още",
+        "english": "more"
+    },
+    {
+        "number": 177,
+        "bulgarian": "дни",
+        "english": "day"
+    },
+    {
+        "number": 178,
+        "bulgarian": "може",
+        "english": "could"
+    },
+    {
+        "number": 179,
+        "bulgarian": "отидете",
+        "english": "go"
+    },
+    {
+        "number": 180,
+        "bulgarian": "дойде",
+        "english": "come"
+    },
+    {
+        "number": 181,
+        "bulgarian": "направих",
+        "english": "did"
+    },
+    {
+        "number": 182,
+        "bulgarian": "брой",
+        "english": "number"
+    },
+    {
+        "number": 183,
+        "bulgarian": "звучи",
+        "english": "sound"
+    },
+    {
+        "number": 184,
+        "bulgarian": "не",
+        "english": "no"
+    },
+    {
+        "number": 185,
+        "bulgarian": "най-",
+        "english": "most"
+    },
+    {
+        "number": 186,
+        "bulgarian": "хора",
+        "english": "people"
+    },
+    {
+        "number": 187,
+        "bulgarian": "ми",
+        "english": "my"
+    },
+    {
+        "number": 188,
+        "bulgarian": "над",
+        "english": "over"
+    },
+    {
+        "number": 189,
+        "bulgarian": "знаете",
+        "english": "know"
+    },
+    {
+        "number": 190,
+        "bulgarian": "вода",
+        "english": "water"
+    },
+    {
+        "number": 191,
+        "bulgarian": "от",
+        "english": "than"
+    },
+    {
+        "number": 192,
+        "bulgarian": "повикване",
+        "english": "call"
+    },
+    {
+        "number": 193,
+        "bulgarian": "първи",
+        "english": "first"
+    },
+    {
+        "number": 194,
+        "bulgarian": "които",
+        "english": "who"
+    },
+    {
+        "number": 195,
+        "bulgarian": "може",
+        "english": "may"
+    },
+    {
+        "number": 196,
+        "bulgarian": "надолу",
+        "english": "down"
+    },
+    {
+        "number": 197,
+        "bulgarian": "страна",
+        "english": "side"
+    },
+    {
+        "number": 198,
+        "bulgarian": "бил",
+        "english": "been"
+    },
+    {
+        "number": 199,
+        "bulgarian": "сега",
+        "english": "now"
+    },
+    {
+        "number": 200,
+        "bulgarian": "намерите",
+        "english": "find"
+    },
+    {
+        "number": 201,
+        "bulgarian": "главата",
+        "english": "head"
+    },
+    {
+        "number": 202,
+        "bulgarian": "стоя",
+        "english": "stand"
+    },
+    {
+        "number": 203,
+        "bulgarian": "собствена",
+        "english": "own"
+    },
+    {
+        "number": 204,
+        "bulgarian": "страница",
+        "english": "page"
+    },
+    {
+        "number": 205,
+        "bulgarian": "трябва",
+        "english": "should"
+    },
+    {
+        "number": 206,
+        "bulgarian": "страна",
+        "english": "country"
+    },
+    {
+        "number": 207,
+        "bulgarian": "Намерени",
+        "english": "found"
+    },
+    {
+        "number": 208,
+        "bulgarian": "отговор",
+        "english": "answer"
+    },
+    {
+        "number": 209,
+        "bulgarian": "училище",
+        "english": "school"
+    },
+    {
+        "number": 210,
+        "bulgarian": "растат",
+        "english": "grow"
+    },
+    {
+        "number": 211,
+        "bulgarian": "проучване",
+        "english": "study"
+    },
+    {
+        "number": 212,
+        "bulgarian": "още",
+        "english": "still"
+    },
+    {
+        "number": 213,
+        "bulgarian": "научат",
+        "english": "learn"
+    },
+    {
+        "number": 214,
+        "bulgarian": "растителна",
+        "english": "plant"
+    },
+    {
+        "number": 215,
+        "bulgarian": "капак",
+        "english": "cover"
+    },
+    {
+        "number": 216,
+        "bulgarian": "храна",
+        "english": "food"
+    },
+    {
+        "number": 217,
+        "bulgarian": "слънце",
+        "english": "sun"
+    },
+    {
+        "number": 218,
+        "bulgarian": "четири",
+        "english": "four"
+    },
+    {
+        "number": 219,
+        "bulgarian": "между",
+        "english": "between"
+    },
+    {
+        "number": 220,
+        "bulgarian": "състояние",
+        "english": "state"
+    },
+    {
+        "number": 221,
+        "bulgarian": "запази",
+        "english": "keep"
+    },
+    {
+        "number": 222,
+        "bulgarian": "око",
+        "english": "eye"
+    },
+    {
+        "number": 223,
+        "bulgarian": "Никога не",
+        "english": "never"
+    },
+    {
+        "number": 224,
+        "bulgarian": "последно",
+        "english": "last"
+    },
+    {
+        "number": 225,
+        "bulgarian": "нека",
+        "english": "let"
+    },
+    {
+        "number": 226,
+        "bulgarian": "Мислех",
+        "english": "thought"
+    },
+    {
+        "number": 227,
+        "bulgarian": "град",
+        "english": "city"
+    },
+    {
+        "number": 228,
+        "bulgarian": "дърво",
+        "english": "tree"
+    },
+    {
+        "number": 229,
+        "bulgarian": "пресекат",
+        "english": "cross"
+    },
+    {
+        "number": 230,
+        "bulgarian": "ферма",
+        "english": "farm"
+    },
+    {
+        "number": 231,
+        "bulgarian": "Трудно",
+        "english": "hard"
+    },
+    {
+        "number": 232,
+        "bulgarian": "начало",
+        "english": "start"
+    },
+    {
+        "number": 233,
+        "bulgarian": "мощ",
+        "english": "might"
+    },
+    {
+        "number": 234,
+        "bulgarian": "история",
+        "english": "story"
+    },
+    {
+        "number": 235,
+        "bulgarian": "трион",
+        "english": "saw"
+    },
+    {
+        "number": 236,
+        "bulgarian": "Доколкото",
+        "english": "far"
+    },
+    {
+        "number": 237,
+        "bulgarian": "море",
+        "english": "sea"
+    },
+    {
+        "number": 238,
+        "bulgarian": "изготвя",
+        "english": "draw"
+    },
+    {
+        "number": 239,
+        "bulgarian": "наляво",
+        "english": "left"
+    },
+    {
+        "number": 240,
+        "bulgarian": "късно",
+        "english": "late"
+    },
+    {
+        "number": 241,
+        "bulgarian": "Run",
+        "english": "run"
+    },
+    {
+        "number": 242,
+        "bulgarian": "не",
+        "english": "don’t"
+    },
+    {
+        "number": 243,
+        "bulgarian": "докато",
+        "english": "while"
+    },
+    {
+        "number": 244,
+        "bulgarian": "натиснете",
+        "english": "press"
+    },
+    {
+        "number": 245,
+        "bulgarian": "в близост",
+        "english": "close"
+    },
+    {
+        "number": 246,
+        "bulgarian": "нощ",
+        "english": "night"
+    },
+    {
+        "number": 247,
+        "bulgarian": "недвижими",
+        "english": "real"
+    },
+    {
+        "number": 248,
+        "bulgarian": "живот",
+        "english": "life"
+    },
+    {
+        "number": 249,
+        "bulgarian": "малцина",
+        "english": "few"
+    },
+    {
+        "number": 250,
+        "bulgarian": "на север",
+        "english": "north"
+    },
+    {
+        "number": 251,
+        "bulgarian": "книга",
+        "english": "book"
+    },
+    {
+        "number": 252,
+        "bulgarian": "извършване",
+        "english": "carry"
+    },
+    {
+        "number": 253,
+        "bulgarian": "взе",
+        "english": "took"
+    },
+    {
+        "number": 254,
+        "bulgarian": "науката",
+        "english": "science"
+    },
+    {
+        "number": 255,
+        "bulgarian": "яде",
+        "english": "eat"
+    },
+    {
+        "number": 256,
+        "bulgarian": "стая",
+        "english": "room"
+    },
+    {
+        "number": 257,
+        "bulgarian": "приятел",
+        "english": "friend"
+    },
+    {
+        "number": 258,
+        "bulgarian": "започна",
+        "english": "began"
+    },
+    {
+        "number": 259,
+        "bulgarian": "идея",
+        "english": "idea"
+    },
+    {
+        "number": 260,
+        "bulgarian": "риба",
+        "english": "fish"
+    },
+    {
+        "number": 261,
+        "bulgarian": "планина",
+        "english": "mountain"
+    },
+    {
+        "number": 262,
+        "bulgarian": "спрете",
+        "english": "stop"
+    },
+    {
+        "number": 263,
+        "bulgarian": "веднъж",
+        "english": "once"
+    },
+    {
+        "number": 264,
+        "bulgarian": "база",
+        "english": "base"
+    },
+    {
+        "number": 265,
+        "bulgarian": "Слушайте",
+        "english": "hear"
+    },
+    {
+        "number": 266,
+        "bulgarian": "кон",
+        "english": "horse"
+    },
+    {
+        "number": 267,
+        "bulgarian": "нарязани",
+        "english": "cut"
+    },
+    {
+        "number": 268,
+        "bulgarian": "сигурен",
+        "english": "sure"
+    },
+    {
+        "number": 269,
+        "bulgarian": "гледате",
+        "english": "watch"
+    },
+    {
+        "number": 270,
+        "bulgarian": "цвят",
+        "english": "color"
+    },
+    {
+        "number": 271,
+        "bulgarian": "Лицето",
+        "english": "face"
+    },
+    {
+        "number": 272,
+        "bulgarian": "дърво",
+        "english": "wood"
+    },
+    {
+        "number": 273,
+        "bulgarian": "Основната",
+        "english": "main"
+    },
+    {
+        "number": 274,
+        "bulgarian": "отворен",
+        "english": "open"
+    },
+    {
+        "number": 275,
+        "bulgarian": "изглежда",
+        "english": "seem"
+    },
+    {
+        "number": 276,
+        "bulgarian": "заедно",
+        "english": "together"
+    },
+    {
+        "number": 277,
+        "bulgarian": "Следващата",
+        "english": "next"
+    },
+    {
+        "number": 278,
+        "bulgarian": "бяло",
+        "english": "white"
+    },
+    {
+        "number": 279,
+        "bulgarian": "деца",
+        "english": "children"
+    },
+    {
+        "number": 280,
+        "bulgarian": "започне",
+        "english": "begin"
+    },
+    {
+        "number": 281,
+        "bulgarian": "имам",
+        "english": "got"
+    },
+    {
+        "number": 282,
+        "bulgarian": "ходи",
+        "english": "walk"
+    },
+    {
+        "number": 283,
+        "bulgarian": "Например",
+        "english": "example"
+    },
+    {
+        "number": 284,
+        "bulgarian": "облекчи",
+        "english": "ease"
+    },
+    {
+        "number": 285,
+        "bulgarian": "хартия",
+        "english": "paper"
+    },
+    {
+        "number": 286,
+        "bulgarian": "група",
+        "english": "group"
+    },
+    {
+        "number": 287,
+        "bulgarian": "винаги",
+        "english": "always"
+    },
+    {
+        "number": 288,
+        "bulgarian": "музика",
+        "english": "music"
+    },
+    {
+        "number": 289,
+        "bulgarian": "тези",
+        "english": "those"
+    },
+    {
+        "number": 290,
+        "bulgarian": "и двете",
+        "english": "both"
+    },
+    {
+        "number": 291,
+        "bulgarian": "марка",
+        "english": "mark"
+    },
+    {
+        "number": 292,
+        "bulgarian": "често",
+        "english": "often"
+    },
+    {
+        "number": 293,
+        "bulgarian": "писмо",
+        "english": "letter"
+    },
+    {
+        "number": 294,
+        "bulgarian": "докато",
+        "english": "until"
+    },
+    {
+        "number": 295,
+        "bulgarian": "мили",
+        "english": "mile"
+    },
+    {
+        "number": 296,
+        "bulgarian": "река",
+        "english": "river"
+    },
+    {
+        "number": 297,
+        "bulgarian": "кола",
+        "english": "car"
+    },
+    {
+        "number": 298,
+        "bulgarian": "фута",
+        "english": "feet"
+    },
+    {
+        "number": 299,
+        "bulgarian": "грижи",
+        "english": "care"
+    },
+    {
+        "number": 300,
+        "bulgarian": "втора",
+        "english": "second"
+    },
+    {
+        "number": 301,
+        "bulgarian": "достатъчно",
+        "english": "enough"
+    },
+    {
+        "number": 302,
+        "bulgarian": "обикновен",
+        "english": "plain"
+    },
+    {
+        "number": 303,
+        "bulgarian": "момиче",
+        "english": "girl"
+    },
+    {
+        "number": 304,
+        "bulgarian": "Обичайната",
+        "english": "usual"
+    },
+    {
+        "number": 305,
+        "bulgarian": "млад",
+        "english": "young"
+    },
+    {
+        "number": 306,
+        "bulgarian": "готова",
+        "english": "ready"
+    },
+    {
+        "number": 307,
+        "bulgarian": "горе",
+        "english": "above"
+    },
+    {
+        "number": 308,
+        "bulgarian": "някога",
+        "english": "ever"
+    },
+    {
+        "number": 309,
+        "bulgarian": "червено",
+        "english": "red"
+    },
+    {
+        "number": 310,
+        "bulgarian": "списък",
+        "english": "list"
+    },
+    {
+        "number": 311,
+        "bulgarian": "макар",
+        "english": "though"
+    },
+    {
+        "number": 312,
+        "bulgarian": "почувствате",
+        "english": "feel"
+    },
+    {
+        "number": 313,
+        "bulgarian": "приказки",
+        "english": "talk"
+    },
+    {
+        "number": 314,
+        "bulgarian": "птица",
+        "english": "bird"
+    },
+    {
+        "number": 315,
+        "bulgarian": "скоро",
+        "english": "soon"
+    },
+    {
+        "number": 316,
+        "bulgarian": "тяло",
+        "english": "body"
+    },
+    {
+        "number": 317,
+        "bulgarian": "куче",
+        "english": "dog"
+    },
+    {
+        "number": 318,
+        "bulgarian": "семейство",
+        "english": "family"
+    },
+    {
+        "number": 319,
+        "bulgarian": "директен",
+        "english": "direct"
+    },
+    {
+        "number": 320,
+        "bulgarian": "представляват",
+        "english": "pose"
+    },
+    {
+        "number": 321,
+        "bulgarian": "напусне",
+        "english": "leave"
+    },
+    {
+        "number": 322,
+        "bulgarian": "песен",
+        "english": "song"
+    },
+    {
+        "number": 323,
+        "bulgarian": "измерва",
+        "english": "measure"
+    },
+    {
+        "number": 324,
+        "bulgarian": "врата",
+        "english": "door"
+    },
+    {
+        "number": 325,
+        "bulgarian": "продукт",
+        "english": "product"
+    },
+    {
+        "number": 326,
+        "bulgarian": "черен",
+        "english": "black"
+    },
+    {
+        "number": 327,
+        "bulgarian": "кратко",
+        "english": "short"
+    },
+    {
+        "number": 328,
+        "bulgarian": "цифра",
+        "english": "numeral"
+    },
+    {
+        "number": 329,
+        "bulgarian": "клас",
+        "english": "class"
+    },
+    {
+        "number": 330,
+        "bulgarian": "вятър",
+        "english": "wind"
+    },
+    {
+        "number": 331,
+        "bulgarian": "въпрос",
+        "english": "question"
+    },
+    {
+        "number": 332,
+        "bulgarian": "се случи",
+        "english": "happen"
+    },
+    {
+        "number": 333,
+        "bulgarian": "пълен",
+        "english": "complete"
+    },
+    {
+        "number": 334,
+        "bulgarian": "кораб",
+        "english": "ship"
+    },
+    {
+        "number": 335,
+        "bulgarian": "област",
+        "english": "area"
+    },
+    {
+        "number": 336,
+        "bulgarian": "половината",
+        "english": "half"
+    },
+    {
+        "number": 337,
+        "bulgarian": "рок",
+        "english": "rock"
+    },
+    {
+        "number": 338,
+        "bulgarian": "За",
+        "english": "order"
+    },
+    {
+        "number": 339,
+        "bulgarian": "пожар",
+        "english": "fire"
+    },
+    {
+        "number": 340,
+        "bulgarian": "на юг",
+        "english": "south"
+    },
+    {
+        "number": 341,
+        "bulgarian": "проблем",
+        "english": "problem"
+    },
+    {
+        "number": 342,
+        "bulgarian": "парче",
+        "english": "piece"
+    },
+    {
+        "number": 343,
+        "bulgarian": "каза",
+        "english": "told"
+    },
+    {
+        "number": 344,
+        "bulgarian": "Знаех",
+        "english": "knew"
+    },
+    {
+        "number": 345,
+        "bulgarian": "мине",
+        "english": "pass"
+    },
+    {
+        "number": 346,
+        "bulgarian": "тъй като",
+        "english": "since"
+    },
+    {
+        "number": 347,
+        "bulgarian": "отгоре",
+        "english": "top"
+    },
+    {
+        "number": 348,
+        "bulgarian": "Цялата",
+        "english": "whole"
+    },
+    {
+        "number": 349,
+        "bulgarian": "цар",
+        "english": "king"
+    },
+    {
+        "number": 350,
+        "bulgarian": "улица",
+        "english": "street"
+    },
+    {
+        "number": 351,
+        "bulgarian": "инч",
+        "english": "inch"
+    },
+    {
+        "number": 352,
+        "bulgarian": "размножават",
+        "english": "multiply"
+    },
+    {
+        "number": 353,
+        "bulgarian": "нищо",
+        "english": "nothing"
+    },
+    {
+        "number": 354,
+        "bulgarian": "курс",
+        "english": "course"
+    },
+    {
+        "number": 355,
+        "bulgarian": "престой",
+        "english": "stay"
+    },
+    {
+        "number": 356,
+        "bulgarian": "колело",
+        "english": "wheel"
+    },
+    {
+        "number": 357,
+        "bulgarian": "пълен",
+        "english": "full"
+    },
+    {
+        "number": 358,
+        "bulgarian": "сила",
+        "english": "force"
+    },
+    {
+        "number": 359,
+        "bulgarian": "син",
+        "english": "blue"
+    },
+    {
+        "number": 360,
+        "bulgarian": "обект",
+        "english": "object"
+    },
+    {
+        "number": 361,
+        "bulgarian": "реши",
+        "english": "decide"
+    },
+    {
+        "number": 362,
+        "bulgarian": "повърхност",
+        "english": "surface"
+    },
+    {
+        "number": 363,
+        "bulgarian": "дълбоко",
+        "english": "deep"
+    },
+    {
+        "number": 364,
+        "bulgarian": "луна",
+        "english": "moon"
+    },
+    {
+        "number": 365,
+        "bulgarian": "остров",
+        "english": "island"
+    },
+    {
+        "number": 366,
+        "bulgarian": "крак",
+        "english": "foot"
+    },
+    {
+        "number": 367,
+        "bulgarian": "система",
+        "english": "system"
+    },
+    {
+        "number": 368,
+        "bulgarian": "зает",
+        "english": "busy"
+    },
+    {
+        "number": 369,
+        "bulgarian": "тест",
+        "english": "test"
+    },
+    {
+        "number": 370,
+        "bulgarian": "рекорд",
+        "english": "record"
+    },
+    {
+        "number": 371,
+        "bulgarian": "лодка",
+        "english": "boat"
+    },
+    {
+        "number": 372,
+        "bulgarian": "обща",
+        "english": "common"
+    },
+    {
+        "number": 373,
+        "bulgarian": "злато",
+        "english": "gold"
+    },
+    {
+        "number": 374,
+        "bulgarian": "възможно",
+        "english": "possible"
+    },
+    {
+        "number": 375,
+        "bulgarian": "самолет",
+        "english": "plane"
+    },
+    {
+        "number": 376,
+        "bulgarian": "вместо",
+        "english": "stead"
+    },
+    {
+        "number": 377,
+        "bulgarian": "сухо",
+        "english": "dry"
+    },
+    {
+        "number": 378,
+        "bulgarian": "Чудя",
+        "english": "wonder"
+    },
+    {
+        "number": 379,
+        "bulgarian": "смях",
+        "english": "laugh"
+    },
+    {
+        "number": 380,
+        "bulgarian": "хиляди",
+        "english": "thousand"
+    },
+    {
+        "number": 381,
+        "bulgarian": "преди",
+        "english": "ago"
+    },
+    {
+        "number": 382,
+        "bulgarian": "завтече",
+        "english": "ran"
+    },
+    {
+        "number": 383,
+        "bulgarian": "проверите",
+        "english": "check"
+    },
+    {
+        "number": 384,
+        "bulgarian": "игра",
+        "english": "game"
+    },
+    {
+        "number": 385,
+        "bulgarian": "форма",
+        "english": "shape"
+    },
+    {
+        "number": 386,
+        "bulgarian": "приравняват",
+        "english": "equate"
+    },
+    {
+        "number": 387,
+        "bulgarian": "горещ",
+        "english": "hot"
+    },
+    {
+        "number": 388,
+        "bulgarian": "Мис",
+        "english": "miss"
+    },
+    {
+        "number": 389,
+        "bulgarian": "предявен",
+        "english": "brought"
+    },
+    {
+        "number": 390,
+        "bulgarian": "топлина",
+        "english": "heat"
+    },
+    {
+        "number": 391,
+        "bulgarian": "сняг",
+        "english": "snow"
+    },
+    {
+        "number": 392,
+        "bulgarian": "гума",
+        "english": "tire"
+    },
+    {
+        "number": 393,
+        "bulgarian": "донесе",
+        "english": "bring"
+    },
+    {
+        "number": 394,
+        "bulgarian": "Да",
+        "english": "yes"
+    },
+    {
+        "number": 395,
+        "bulgarian": "далечен",
+        "english": "distant"
+    },
+    {
+        "number": 396,
+        "bulgarian": "попълнете",
+        "english": "fill"
+    },
+    {
+        "number": 397,
+        "bulgarian": "изток",
+        "english": "east"
+    },
+    {
+        "number": 398,
+        "bulgarian": "боя",
+        "english": "paint"
+    },
+    {
+        "number": 399,
+        "bulgarian": "език",
+        "english": "language"
+    },
+    {
+        "number": 400,
+        "bulgarian": "сред",
+        "english": "among"
+    },
+    {
+        "number": 401,
+        "bulgarian": "единица",
+        "english": "unit"
+    },
+    {
+        "number": 402,
+        "bulgarian": "мощност",
+        "english": "power"
+    },
+    {
+        "number": 403,
+        "bulgarian": "град",
+        "english": "town"
+    },
+    {
+        "number": 404,
+        "bulgarian": "глоба",
+        "english": "fine"
+    },
+    {
+        "number": 405,
+        "bulgarian": "определен",
+        "english": "certain"
+    },
+    {
+        "number": 406,
+        "bulgarian": "лети",
+        "english": "fly"
+    },
+    {
+        "number": 407,
+        "bulgarian": "падне",
+        "english": "fall"
+    },
+    {
+        "number": 408,
+        "bulgarian": "доведе",
+        "english": "lead"
+    },
+    {
+        "number": 409,
+        "bulgarian": "вик",
+        "english": "cry"
+    },
+    {
+        "number": 410,
+        "bulgarian": "тъмно",
+        "english": "dark"
+    },
+    {
+        "number": 411,
+        "bulgarian": "машина",
+        "english": "machine"
+    },
+    {
+        "number": 412,
+        "bulgarian": "бележка",
+        "english": "note"
+    },
+    {
+        "number": 413,
+        "bulgarian": "изчакайте",
+        "english": "wait"
+    },
+    {
+        "number": 414,
+        "bulgarian": "план",
+        "english": "plan"
+    },
+    {
+        "number": 415,
+        "bulgarian": "фигура",
+        "english": "figure"
+    },
+    {
+        "number": 416,
+        "bulgarian": "звезда",
+        "english": "star"
+    },
+    {
+        "number": 417,
+        "bulgarian": "кутия",
+        "english": "box"
+    },
+    {
+        "number": 418,
+        "bulgarian": "съществително",
+        "english": "noun"
+    },
+    {
+        "number": 419,
+        "bulgarian": "поле",
+        "english": "field"
+    },
+    {
+        "number": 420,
+        "bulgarian": "почивка",
+        "english": "rest"
+    },
+    {
+        "number": 421,
+        "bulgarian": "правилно",
+        "english": "correct"
+    },
+    {
+        "number": 422,
+        "bulgarian": "състояние",
+        "english": "able"
+    },
+    {
+        "number": 423,
+        "bulgarian": "лира",
+        "english": "pound"
+    },
+    {
+        "number": 424,
+        "bulgarian": "Готово",
+        "english": "done"
+    },
+    {
+        "number": 425,
+        "bulgarian": "красота",
+        "english": "beauty"
+    },
+    {
+        "number": 426,
+        "bulgarian": "диск",
+        "english": "drive"
+    },
+    {
+        "number": 427,
+        "bulgarian": "стоеше",
+        "english": "stood"
+    },
+    {
+        "number": 428,
+        "bulgarian": "съдържа",
+        "english": "contain"
+    },
+    {
+        "number": 429,
+        "bulgarian": "пред",
+        "english": "front"
+    },
+    {
+        "number": 430,
+        "bulgarian": "преподават",
+        "english": "teach"
+    },
+    {
+        "number": 431,
+        "bulgarian": "седмица",
+        "english": "week"
+    },
+    {
+        "number": 432,
+        "bulgarian": "окончателния",
+        "english": "final"
+    },
+    {
+        "number": 433,
+        "bulgarian": "даде",
+        "english": "gave"
+    },
+    {
+        "number": 434,
+        "bulgarian": "зелено",
+        "english": "green"
+    },
+    {
+        "number": 435,
+        "bulgarian": "о",
+        "english": "oh"
+    },
+    {
+        "number": 436,
+        "bulgarian": "бърз",
+        "english": "quick"
+    },
+    {
+        "number": 437,
+        "bulgarian": "разработят",
+        "english": "develop"
+    },
+    {
+        "number": 438,
+        "bulgarian": "океана",
+        "english": "ocean"
+    },
+    {
+        "number": 439,
+        "bulgarian": "топло",
+        "english": "warm"
+    },
+    {
+        "number": 440,
+        "bulgarian": "безплатно",
+        "english": "free"
+    },
+    {
+        "number": 441,
+        "bulgarian": "минути",
+        "english": "minute"
+    },
+    {
+        "number": 442,
+        "bulgarian": "силен",
+        "english": "strong"
+    },
+    {
+        "number": 443,
+        "bulgarian": "специален",
+        "english": "special"
+    },
+    {
+        "number": 444,
+        "bulgarian": "ума",
+        "english": "mind"
+    },
+    {
+        "number": 445,
+        "bulgarian": "зад",
+        "english": "behind"
+    },
+    {
+        "number": 446,
+        "bulgarian": "ясно",
+        "english": "clear"
+    },
+    {
+        "number": 447,
+        "bulgarian": "опашка",
+        "english": "tail"
+    },
+    {
+        "number": 448,
+        "bulgarian": "производство",
+        "english": "produce"
+    },
+    {
+        "number": 449,
+        "bulgarian": "Всъщност",
+        "english": "fact"
+    },
+    {
+        "number": 450,
+        "bulgarian": "пространство",
+        "english": "space"
+    },
+    {
+        "number": 451,
+        "bulgarian": "Чух",
+        "english": "heard"
+    },
+    {
+        "number": 452,
+        "bulgarian": "Най-добрият",
+        "english": "best"
+    },
+    {
+        "number": 453,
+        "bulgarian": "часа",
+        "english": "hour"
+    },
+    {
+        "number": 454,
+        "bulgarian": "по-добре",
+        "english": "better"
+    },
+    {
+        "number": 455,
+        "bulgarian": "вярно",
+        "english": "true"
+    },
+    {
+        "number": 456,
+        "bulgarian": "по време на",
+        "english": "during"
+    },
+    {
+        "number": 457,
+        "bulgarian": "сто",
+        "english": "hundred"
+    },
+    {
+        "number": 458,
+        "bulgarian": "пет",
+        "english": "five"
+    },
+    {
+        "number": 459,
+        "bulgarian": "Спомням си",
+        "english": "remember"
+    },
+    {
+        "number": 460,
+        "bulgarian": "стъпка",
+        "english": "step"
+    },
+    {
+        "number": 461,
+        "bulgarian": "началото",
+        "english": "early"
+    },
+    {
+        "number": 462,
+        "bulgarian": "държа",
+        "english": "hold"
+    },
+    {
+        "number": 463,
+        "bulgarian": "west",
+        "english": "west"
+    },
+    {
+        "number": 464,
+        "bulgarian": "земята",
+        "english": "ground"
+    },
+    {
+        "number": 465,
+        "bulgarian": "интерес",
+        "english": "interest"
+    },
+    {
+        "number": 466,
+        "bulgarian": "достигне",
+        "english": "reach"
+    },
+    {
+        "number": 467,
+        "bulgarian": "бързо",
+        "english": "fast"
+    },
+    {
+        "number": 468,
+        "bulgarian": "глагол",
+        "english": "verb"
+    },
+    {
+        "number": 469,
+        "bulgarian": "пея",
+        "english": "sing"
+    },
+    {
+        "number": 470,
+        "bulgarian": "слушате",
+        "english": "listen"
+    },
+    {
+        "number": 471,
+        "bulgarian": "шест",
+        "english": "six"
+    },
+    {
+        "number": 472,
+        "bulgarian": "маса",
+        "english": "table"
+    },
+    {
+        "number": 473,
+        "bulgarian": "пътуване",
+        "english": "travel"
+    },
+    {
+        "number": 474,
+        "bulgarian": "по-малко",
+        "english": "less"
+    },
+    {
+        "number": 475,
+        "bulgarian": "сутрин",
+        "english": "morning"
+    },
+    {
+        "number": 476,
+        "bulgarian": "десет",
+        "english": "ten"
+    },
+    {
+        "number": 477,
+        "bulgarian": "прост",
+        "english": "simple"
+    },
+    {
+        "number": 478,
+        "bulgarian": "няколко",
+        "english": "several"
+    },
+    {
+        "number": 479,
+        "bulgarian": "гласна",
+        "english": "vowel"
+    },
+    {
+        "number": 480,
+        "bulgarian": "към",
+        "english": "toward"
+    },
+    {
+        "number": 481,
+        "bulgarian": "война",
+        "english": "war"
+    },
+    {
+        "number": 482,
+        "bulgarian": "лежеше",
+        "english": "lay"
+    },
+    {
+        "number": 483,
+        "bulgarian": "срещу",
+        "english": "against"
+    },
+    {
+        "number": 484,
+        "bulgarian": "модел",
+        "english": "pattern"
+    },
+    {
+        "number": 485,
+        "bulgarian": "бавен",
+        "english": "slow"
+    },
+    {
+        "number": 486,
+        "bulgarian": "център",
+        "english": "center"
+    },
+    {
+        "number": 487,
+        "bulgarian": "обичам",
+        "english": "love"
+    },
+    {
+        "number": 488,
+        "bulgarian": "човек",
+        "english": "person"
+    },
+    {
+        "number": 489,
+        "bulgarian": "пари",
+        "english": "money"
+    },
+    {
+        "number": 490,
+        "bulgarian": "послужи",
+        "english": "serve"
+    },
+    {
+        "number": 491,
+        "bulgarian": "се появи",
+        "english": "appear"
+    },
+    {
+        "number": 492,
+        "bulgarian": "път",
+        "english": "road"
+    },
+    {
+        "number": 493,
+        "bulgarian": "Карта",
+        "english": "map"
+    },
+    {
+        "number": 494,
+        "bulgarian": "дъжд",
+        "english": "rain"
+    },
+    {
+        "number": 495,
+        "bulgarian": "правило",
+        "english": "rule"
+    },
+    {
+        "number": 496,
+        "bulgarian": "управлява",
+        "english": "govern"
+    },
+    {
+        "number": 497,
+        "bulgarian": "дръпнете",
+        "english": "pull"
+    },
+    {
+        "number": 498,
+        "bulgarian": "студено",
+        "english": "cold"
+    },
+    {
+        "number": 499,
+        "bulgarian": "предизвестие",
+        "english": "notice"
+    },
+    {
+        "number": 500,
+        "bulgarian": "глас",
+        "english": "voice"
+    },
+    {
+        "number": 501,
+        "bulgarian": "енергия",
+        "english": "energy"
+    },
+    {
+        "number": 502,
+        "bulgarian": "лов",
+        "english": "hunt"
+    },
+    {
+        "number": 503,
+        "bulgarian": "вероятен",
+        "english": "probable"
+    },
+    {
+        "number": 504,
+        "bulgarian": "легло",
+        "english": "bed"
+    },
+    {
+        "number": 505,
+        "bulgarian": "брат",
+        "english": "brother"
+    },
+    {
+        "number": 506,
+        "bulgarian": "яйце",
+        "english": "egg"
+    },
+    {
+        "number": 507,
+        "bulgarian": "езда",
+        "english": "ride"
+    },
+    {
+        "number": 508,
+        "bulgarian": "клетка",
+        "english": "cell"
+    },
+    {
+        "number": 509,
+        "bulgarian": "Вярвам",
+        "english": "believe"
+    },
+    {
+        "number": 510,
+        "bulgarian": "може би",
+        "english": "perhaps"
+    },
+    {
+        "number": 511,
+        "bulgarian": "вземете",
+        "english": "pick"
+    },
+    {
+        "number": 512,
+        "bulgarian": "внезапна",
+        "english": "sudden"
+    },
+    {
+        "number": 513,
+        "bulgarian": "брои",
+        "english": "count"
+    },
+    {
+        "number": 514,
+        "bulgarian": "квадрат",
+        "english": "square"
+    },
+    {
+        "number": 515,
+        "bulgarian": "причина",
+        "english": "reason"
+    },
+    {
+        "number": 516,
+        "bulgarian": "дължина",
+        "english": "length"
+    },
+    {
+        "number": 517,
+        "bulgarian": "представляват",
+        "english": "represent"
+    },
+    {
+        "number": 518,
+        "bulgarian": "изкуство",
+        "english": "art"
+    },
+    {
+        "number": 519,
+        "bulgarian": "Заглавие",
+        "english": "subject"
+    },
+    {
+        "number": 520,
+        "bulgarian": "област",
+        "english": "region"
+    },
+    {
+        "number": 521,
+        "bulgarian": "размер",
+        "english": "size"
+    },
+    {
+        "number": 522,
+        "bulgarian": "варира",
+        "english": "vary"
+    },
+    {
+        "number": 523,
+        "bulgarian": "уредят",
+        "english": "settle"
+    },
+    {
+        "number": 524,
+        "bulgarian": "говори",
+        "english": "speak"
+    },
+    {
+        "number": 525,
+        "bulgarian": "тегло",
+        "english": "weight"
+    },
+    {
+        "number": 526,
+        "bulgarian": "общо",
+        "english": "general"
+    },
+    {
+        "number": 527,
+        "bulgarian": "лед",
+        "english": "ice"
+    },
+    {
+        "number": 528,
+        "bulgarian": "материя",
+        "english": "matter"
+    },
+    {
+        "number": 529,
+        "bulgarian": "кръг",
+        "english": "circle"
+    },
+    {
+        "number": 530,
+        "bulgarian": "двойка",
+        "english": "pair"
+    },
+    {
+        "number": 531,
+        "bulgarian": "включва",
+        "english": "include"
+    },
+    {
+        "number": 532,
+        "bulgarian": "разделяй",
+        "english": "divide"
+    },
+    {
+        "number": 533,
+        "bulgarian": "сричка",
+        "english": "syllable"
+    },
+    {
+        "number": 534,
+        "bulgarian": "чувствах",
+        "english": "felt"
+    },
+    {
+        "number": 535,
+        "bulgarian": "бона",
+        "english": "grand"
+    },
+    {
+        "number": 536,
+        "bulgarian": "топка",
+        "english": "ball"
+    },
+    {
+        "number": 537,
+        "bulgarian": "още",
+        "english": "yet"
+    },
+    {
+        "number": 538,
+        "bulgarian": "вълна",
+        "english": "wave"
+    },
+    {
+        "number": 539,
+        "bulgarian": "пуснете",
+        "english": "drop"
+    },
+    {
+        "number": 540,
+        "bulgarian": "сърце",
+        "english": "heart"
+    },
+    {
+        "number": 541,
+        "bulgarian": "съм",
+        "english": "am"
+    },
+    {
+        "number": 542,
+        "bulgarian": "настоящото",
+        "english": "present"
+    },
+    {
+        "number": 543,
+        "bulgarian": "тежък",
+        "english": "heavy"
+    },
+    {
+        "number": 544,
+        "bulgarian": "танц",
+        "english": "dance"
+    },
+    {
+        "number": 545,
+        "bulgarian": "двигател",
+        "english": "engine"
+    },
+    {
+        "number": 546,
+        "bulgarian": "позиция",
+        "english": "position"
+    },
+    {
+        "number": 547,
+        "bulgarian": "ръка",
+        "english": "arm"
+    },
+    {
+        "number": 548,
+        "bulgarian": "широк",
+        "english": "wide"
+    },
+    {
+        "number": 549,
+        "bulgarian": "платно",
+        "english": "sail"
+    },
+    {
+        "number": 550,
+        "bulgarian": "материали",
+        "english": "material"
+    },
+    {
+        "number": 551,
+        "bulgarian": "фракция",
+        "english": "fraction"
+    },
+    {
+        "number": 552,
+        "bulgarian": "гора",
+        "english": "forest"
+    },
+    {
+        "number": 553,
+        "bulgarian": "седя",
+        "english": "sit"
+    },
+    {
+        "number": 554,
+        "bulgarian": "раса",
+        "english": "race"
+    },
+    {
+        "number": 555,
+        "bulgarian": "прозорец",
+        "english": "window"
+    },
+    {
+        "number": 556,
+        "bulgarian": "магазин",
+        "english": "store"
+    },
+    {
+        "number": 557,
+        "bulgarian": "лято",
+        "english": "summer"
+    },
+    {
+        "number": 558,
+        "bulgarian": "влак",
+        "english": "train"
+    },
+    {
+        "number": 559,
+        "bulgarian": "сън",
+        "english": "sleep"
+    },
+    {
+        "number": 560,
+        "bulgarian": "докаже",
+        "english": "prove"
+    },
+    {
+        "number": 561,
+        "bulgarian": "самотен",
+        "english": "lone"
+    },
+    {
+        "number": 562,
+        "bulgarian": "крак",
+        "english": "leg"
+    },
+    {
+        "number": 563,
+        "bulgarian": "упражнение",
+        "english": "exercise"
+    },
+    {
+        "number": 564,
+        "bulgarian": "стена",
+        "english": "wall"
+    },
+    {
+        "number": 565,
+        "bulgarian": "улова",
+        "english": "catch"
+    },
+    {
+        "number": 566,
+        "bulgarian": "монтиране",
+        "english": "mount"
+    },
+    {
+        "number": 567,
+        "bulgarian": "Иска",
+        "english": "wish"
+    },
+    {
+        "number": 568,
+        "bulgarian": "небе",
+        "english": "sky"
+    },
+    {
+        "number": 569,
+        "bulgarian": "борда",
+        "english": "board"
+    },
+    {
+        "number": 570,
+        "bulgarian": "радост",
+        "english": "joy"
+    },
+    {
+        "number": 571,
+        "bulgarian": "зимата",
+        "english": "winter"
+    },
+    {
+        "number": 572,
+        "bulgarian": "сб",
+        "english": "sat"
+    },
+    {
+        "number": 573,
+        "bulgarian": "писмен",
+        "english": "written"
+    },
+    {
+        "number": 574,
+        "bulgarian": "див",
+        "english": "wild"
+    },
+    {
+        "number": 575,
+        "bulgarian": "инструмент",
+        "english": "instrument"
+    },
+    {
+        "number": 576,
+        "bulgarian": "съхраняват",
+        "english": "kept"
+    },
+    {
+        "number": 577,
+        "bulgarian": "стъкло",
+        "english": "glass"
+    },
+    {
+        "number": 578,
+        "bulgarian": "трева",
+        "english": "grass"
+    },
+    {
+        "number": 579,
+        "bulgarian": "крава",
+        "english": "cow"
+    },
+    {
+        "number": 580,
+        "bulgarian": "работа",
+        "english": "job"
+    },
+    {
+        "number": 581,
+        "bulgarian": "ръб",
+        "english": "edge"
+    },
+    {
+        "number": 582,
+        "bulgarian": "знак",
+        "english": "sign"
+    },
+    {
+        "number": 583,
+        "bulgarian": "посещение",
+        "english": "visit"
+    },
+    {
+        "number": 584,
+        "bulgarian": "минало",
+        "english": "past"
+    },
+    {
+        "number": 585,
+        "bulgarian": "мека",
+        "english": "soft"
+    },
+    {
+        "number": 586,
+        "bulgarian": "забавно",
+        "english": "fun"
+    },
+    {
+        "number": 587,
+        "bulgarian": "ярък",
+        "english": "bright"
+    },
+    {
+        "number": 588,
+        "bulgarian": "газ",
+        "english": "gas"
+    },
+    {
+        "number": 589,
+        "bulgarian": "Прогноза за времето",
+        "english": "weather"
+    },
+    {
+        "number": 590,
+        "bulgarian": "месеца",
+        "english": "month"
+    },
+    {
+        "number": 591,
+        "bulgarian": "милиона",
+        "english": "million"
+    },
+    {
+        "number": 592,
+        "bulgarian": "понесе",
+        "english": "bear"
+    },
+    {
+        "number": 593,
+        "bulgarian": "завършеност",
+        "english": "finish"
+    },
+    {
+        "number": 594,
+        "bulgarian": "щастлив",
+        "english": "happy"
+    },
+    {
+        "number": 595,
+        "bulgarian": "Надявам се,",
+        "english": "hope"
+    },
+    {
+        "number": 596,
+        "bulgarian": "цвете",
+        "english": "flower"
+    },
+    {
+        "number": 597,
+        "bulgarian": "облече",
+        "english": "clothe"
+    },
+    {
+        "number": 598,
+        "bulgarian": "странен",
+        "english": "strange"
+    },
+    {
+        "number": 599,
+        "bulgarian": "изчезнал",
+        "english": "gone"
+    },
+    {
+        "number": 600,
+        "bulgarian": "търговия",
+        "english": "trade"
+    },
+    {
+        "number": 601,
+        "bulgarian": "мелодия",
+        "english": "melody"
+    },
+    {
+        "number": 602,
+        "bulgarian": "пътуване",
+        "english": "trip"
+    },
+    {
+        "number": 603,
+        "bulgarian": "офис",
+        "english": "office"
+    },
+    {
+        "number": 604,
+        "bulgarian": "получавате",
+        "english": "receive"
+    },
+    {
+        "number": 605,
+        "bulgarian": "ред",
+        "english": "row"
+    },
+    {
+        "number": 606,
+        "bulgarian": "устата",
+        "english": "mouth"
+    },
+    {
+        "number": 607,
+        "bulgarian": "Точната",
+        "english": "exact"
+    },
+    {
+        "number": 608,
+        "bulgarian": "символ",
+        "english": "symbol"
+    },
+    {
+        "number": 609,
+        "bulgarian": "умре",
+        "english": "die"
+    },
+    {
+        "number": 610,
+        "bulgarian": "-малко",
+        "english": "least"
+    },
+    {
+        "number": 611,
+        "bulgarian": "беда",
+        "english": "trouble"
+    },
+    {
+        "number": 612,
+        "bulgarian": "вик",
+        "english": "shout"
+    },
+    {
+        "number": 613,
+        "bulgarian": "с изключение на",
+        "english": "except"
+    },
+    {
+        "number": 614,
+        "bulgarian": "пише",
+        "english": "wrote"
+    },
+    {
+        "number": 615,
+        "bulgarian": "семена",
+        "english": "seed"
+    },
+    {
+        "number": 616,
+        "bulgarian": "тон",
+        "english": "tone"
+    },
+    {
+        "number": 617,
+        "bulgarian": "присъединят",
+        "english": "join"
+    },
+    {
+        "number": 618,
+        "bulgarian": "Предлагам",
+        "english": "suggest"
+    },
+    {
+        "number": 619,
+        "bulgarian": "чиста",
+        "english": "clean"
+    },
+    {
+        "number": 620,
+        "bulgarian": "почивка",
+        "english": "break"
+    },
+    {
+        "number": 621,
+        "bulgarian": "дама",
+        "english": "lady"
+    },
+    {
+        "number": 622,
+        "bulgarian": "двор",
+        "english": "yard"
+    },
+    {
+        "number": 623,
+        "bulgarian": "покачва",
+        "english": "rise"
+    },
+    {
+        "number": 624,
+        "bulgarian": "лошо",
+        "english": "bad"
+    },
+    {
+        "number": 625,
+        "bulgarian": "удар",
+        "english": "blow"
+    },
+    {
+        "number": 626,
+        "bulgarian": "масло",
+        "english": "oil"
+    },
+    {
+        "number": 627,
+        "bulgarian": "кръв",
+        "english": "blood"
+    },
+    {
+        "number": 628,
+        "bulgarian": "докосвайте",
+        "english": "touch"
+    },
+    {
+        "number": 629,
+        "bulgarian": "израснал",
+        "english": "grew"
+    },
+    {
+        "number": 630,
+        "bulgarian": "сто",
+        "english": "cent"
+    },
+    {
+        "number": 631,
+        "bulgarian": "смесвам",
+        "english": "mix"
+    },
+    {
+        "number": 632,
+        "bulgarian": "екип",
+        "english": "team"
+    },
+    {
+        "number": 633,
+        "bulgarian": "тел",
+        "english": "wire"
+    },
+    {
+        "number": 634,
+        "bulgarian": "цена",
+        "english": "cost"
+    },
+    {
+        "number": 635,
+        "bulgarian": "загубени",
+        "english": "lost"
+    },
+    {
+        "number": 636,
+        "bulgarian": "кафяв",
+        "english": "brown"
+    },
+    {
+        "number": 637,
+        "bulgarian": "износване",
+        "english": "wear"
+    },
+    {
+        "number": 638,
+        "bulgarian": "градина",
+        "english": "garden"
+    },
+    {
+        "number": 639,
+        "bulgarian": "равен",
+        "english": "equal"
+    },
+    {
+        "number": 640,
+        "bulgarian": "изпрати",
+        "english": "sent"
+    },
+    {
+        "number": 641,
+        "bulgarian": "избирам",
+        "english": "choose"
+    },
+    {
+        "number": 642,
+        "bulgarian": "падна",
+        "english": "fell"
+    },
+    {
+        "number": 643,
+        "bulgarian": "поберат",
+        "english": "fit"
+    },
+    {
+        "number": 644,
+        "bulgarian": "дебит",
+        "english": "flow"
+    },
+    {
+        "number": 645,
+        "bulgarian": "справедлив",
+        "english": "fair"
+    },
+    {
+        "number": 646,
+        "bulgarian": "банка",
+        "english": "bank"
+    },
+    {
+        "number": 647,
+        "bulgarian": "събира",
+        "english": "collect"
+    },
+    {
+        "number": 648,
+        "bulgarian": "запишете",
+        "english": "save"
+    },
+    {
+        "number": 649,
+        "bulgarian": "контрол",
+        "english": "control"
+    },
+    {
+        "number": 650,
+        "bulgarian": "десетични",
+        "english": "decimal"
+    },
+    {
+        "number": 651,
+        "bulgarian": "ухото",
+        "english": "ear"
+    },
+    {
+        "number": 652,
+        "bulgarian": "другаде",
+        "english": "else"
+    },
+    {
+        "number": 653,
+        "bulgarian": "съвсем",
+        "english": "quite"
+    },
+    {
+        "number": 654,
+        "bulgarian": "проби",
+        "english": "broke"
+    },
+    {
+        "number": 655,
+        "bulgarian": "случай",
+        "english": "case"
+    },
+    {
+        "number": 656,
+        "bulgarian": "средна",
+        "english": "middle"
+    },
+    {
+        "number": 657,
+        "bulgarian": "убие",
+        "english": "kill"
+    },
+    {
+        "number": 658,
+        "bulgarian": "син",
+        "english": "son"
+    },
+    {
+        "number": 659,
+        "bulgarian": "езеро",
+        "english": "lake"
+    },
+    {
+        "number": 660,
+        "bulgarian": "момент",
+        "english": "moment"
+    },
+    {
+        "number": 661,
+        "bulgarian": "мащаб",
+        "english": "scale"
+    },
+    {
+        "number": 662,
+        "bulgarian": "силен",
+        "english": "loud"
+    },
+    {
+        "number": 663,
+        "bulgarian": "пролетта",
+        "english": "spring"
+    },
+    {
+        "number": 664,
+        "bulgarian": "спазвайте",
+        "english": "observe"
+    },
+    {
+        "number": 665,
+        "bulgarian": "дете",
+        "english": "child"
+    },
+    {
+        "number": 666,
+        "bulgarian": "направо",
+        "english": "straight"
+    },
+    {
+        "number": 667,
+        "bulgarian": "съгласна",
+        "english": "consonant"
+    },
+    {
+        "number": 668,
+        "bulgarian": "нация",
+        "english": "nation"
+    },
+    {
+        "number": 669,
+        "bulgarian": "речник",
+        "english": "dictionary"
+    },
+    {
+        "number": 670,
+        "bulgarian": "мляко",
+        "english": "milk"
+    },
+    {
+        "number": 671,
+        "bulgarian": "скорост",
+        "english": "speed"
+    },
+    {
+        "number": 672,
+        "bulgarian": "метод",
+        "english": "method"
+    },
+    {
+        "number": 673,
+        "bulgarian": "органна",
+        "english": "organ"
+    },
+    {
+        "number": 674,
+        "bulgarian": "заплати",
+        "english": "pay"
+    },
+    {
+        "number": 675,
+        "bulgarian": "възраст",
+        "english": "age"
+    },
+    {
+        "number": 676,
+        "bulgarian": "раздел",
+        "english": "section"
+    },
+    {
+        "number": 677,
+        "bulgarian": "рокля",
+        "english": "dress"
+    },
+    {
+        "number": 678,
+        "bulgarian": "облак",
+        "english": "cloud"
+    },
+    {
+        "number": 679,
+        "bulgarian": "изненада",
+        "english": "surprise"
+    },
+    {
+        "number": 680,
+        "bulgarian": "тих",
+        "english": "quiet"
+    },
+    {
+        "number": 681,
+        "bulgarian": "камък",
+        "english": "stone"
+    },
+    {
+        "number": 682,
+        "bulgarian": "мъничък",
+        "english": "tiny"
+    },
+    {
+        "number": 683,
+        "bulgarian": "изкачване",
+        "english": "climb"
+    },
+    {
+        "number": 684,
+        "bulgarian": "готино",
+        "english": "cool"
+    },
+    {
+        "number": 685,
+        "bulgarian": "дизайн",
+        "english": "design"
+    },
+    {
+        "number": 686,
+        "bulgarian": "лошо",
+        "english": "poor"
+    },
+    {
+        "number": 687,
+        "bulgarian": "много",
+        "english": "lot"
+    },
+    {
+        "number": 688,
+        "bulgarian": "експеримент",
+        "english": "experiment"
+    },
+    {
+        "number": 689,
+        "bulgarian": "дъно",
+        "english": "bottom"
+    },
+    {
+        "number": 690,
+        "bulgarian": "ключ",
+        "english": "key"
+    },
+    {
+        "number": 691,
+        "bulgarian": "желязо",
+        "english": "iron"
+    },
+    {
+        "number": 692,
+        "bulgarian": "единичен",
+        "english": "single"
+    },
+    {
+        "number": 693,
+        "bulgarian": "стик",
+        "english": "stick"
+    },
+    {
+        "number": 694,
+        "bulgarian": "плосък",
+        "english": "flat"
+    },
+    {
+        "number": 695,
+        "bulgarian": "двадесет",
+        "english": "twenty"
+    },
+    {
+        "number": 696,
+        "bulgarian": "кожата",
+        "english": "skin"
+    },
+    {
+        "number": 697,
+        "bulgarian": "усмивка",
+        "english": "smile"
+    },
+    {
+        "number": 698,
+        "bulgarian": "гънки",
+        "english": "crease"
+    },
+    {
+        "number": 699,
+        "bulgarian": "дупка",
+        "english": "hole"
+    },
+    {
+        "number": 700,
+        "bulgarian": "скочи",
+        "english": "jump"
+    },
+    {
+        "number": 701,
+        "bulgarian": "бебе",
+        "english": "baby"
+    },
+    {
+        "number": 702,
+        "bulgarian": "осем",
+        "english": "eight"
+    },
+    {
+        "number": 703,
+        "bulgarian": "село",
+        "english": "village"
+    },
+    {
+        "number": 704,
+        "bulgarian": "Запознайте",
+        "english": "meet"
+    },
+    {
+        "number": 705,
+        "bulgarian": "корен",
+        "english": "root"
+    },
+    {
+        "number": 706,
+        "bulgarian": "Купува",
+        "english": "buy"
+    },
+    {
+        "number": 707,
+        "bulgarian": "повишаване на",
+        "english": "raise"
+    },
+    {
+        "number": 708,
+        "bulgarian": "решаване",
+        "english": "solve"
+    },
+    {
+        "number": 709,
+        "bulgarian": "метал",
+        "english": "metal"
+    },
+    {
+        "number": 710,
+        "bulgarian": "дали",
+        "english": "whether"
+    },
+    {
+        "number": 711,
+        "bulgarian": "тласък",
+        "english": "push"
+    },
+    {
+        "number": 712,
+        "bulgarian": "седем",
+        "english": "seven"
+    },
+    {
+        "number": 713,
+        "bulgarian": "параграф",
+        "english": "paragraph"
+    },
+    {
+        "number": 714,
+        "bulgarian": "трети",
+        "english": "third"
+    },
+    {
+        "number": 715,
+        "bulgarian": "трябва",
+        "english": "shall"
+    },
+    {
+        "number": 716,
+        "bulgarian": "задържано",
+        "english": "held"
+    },
+    {
+        "number": 717,
+        "bulgarian": "коса",
+        "english": "hair"
+    },
+    {
+        "number": 718,
+        "bulgarian": "опише",
+        "english": "describe"
+    },
+    {
+        "number": 719,
+        "bulgarian": "готвач",
+        "english": "cook"
+    },
+    {
+        "number": 720,
+        "bulgarian": "етаж",
+        "english": "floor"
+    },
+    {
+        "number": 721,
+        "bulgarian": "или",
+        "english": "either"
+    },
+    {
+        "number": 722,
+        "bulgarian": "резултат",
+        "english": "result"
+    },
+    {
+        "number": 723,
+        "bulgarian": "горят",
+        "english": "burn"
+    },
+    {
+        "number": 724,
+        "bulgarian": "хълм",
+        "english": "hill"
+    },
+    {
+        "number": 725,
+        "bulgarian": "безопасно",
+        "english": "safe"
+    },
+    {
+        "number": 726,
+        "bulgarian": "котка",
+        "english": "cat"
+    },
+    {
+        "number": 727,
+        "bulgarian": "век",
+        "english": "century"
+    },
+    {
+        "number": 728,
+        "bulgarian": "помисли",
+        "english": "consider"
+    },
+    {
+        "number": 729,
+        "bulgarian": "тип",
+        "english": "type"
+    },
+    {
+        "number": 730,
+        "bulgarian": "закон",
+        "english": "law"
+    },
+    {
+        "number": 731,
+        "bulgarian": "малко",
+        "english": "bit"
+    },
+    {
+        "number": 732,
+        "bulgarian": "крайбрежие",
+        "english": "coast"
+    },
+    {
+        "number": 733,
+        "bulgarian": "копие",
+        "english": "copy"
+    },
+    {
+        "number": 734,
+        "bulgarian": "фрази",
+        "english": "phrase"
+    },
+    {
+        "number": 735,
+        "bulgarian": "мълчалив",
+        "english": "silent"
+    },
+    {
+        "number": 736,
+        "bulgarian": "висок",
+        "english": "tall"
+    },
+    {
+        "number": 737,
+        "bulgarian": "пясък",
+        "english": "sand"
+    },
+    {
+        "number": 738,
+        "bulgarian": "почвата",
+        "english": "soil"
+    },
+    {
+        "number": 739,
+        "bulgarian": "ролка",
+        "english": "roll"
+    },
+    {
+        "number": 740,
+        "bulgarian": "температура",
+        "english": "temperature"
+    },
+    {
+        "number": 741,
+        "bulgarian": "пръста",
+        "english": "finger"
+    },
+    {
+        "number": 742,
+        "bulgarian": "промишленост",
+        "english": "industry"
+    },
+    {
+        "number": 743,
+        "bulgarian": "стойност",
+        "english": "value"
+    },
+    {
+        "number": 744,
+        "bulgarian": "борба",
+        "english": "fight"
+    },
+    {
+        "number": 745,
+        "bulgarian": "лъжа",
+        "english": "lie"
+    },
+    {
+        "number": 746,
+        "bulgarian": "победи",
+        "english": "beat"
+    },
+    {
+        "number": 747,
+        "bulgarian": "възбуди",
+        "english": "excite"
+    },
+    {
+        "number": 748,
+        "bulgarian": "естествено",
+        "english": "natural"
+    },
+    {
+        "number": 749,
+        "bulgarian": "Предвид",
+        "english": "view"
+    },
+    {
+        "number": 750,
+        "bulgarian": "смисъл",
+        "english": "sense"
+    },
+    {
+        "number": 751,
+        "bulgarian": "капитал",
+        "english": "capital"
+    },
+    {
+        "number": 752,
+        "bulgarian": "не ще",
+        "english": "won’t"
+    },
+    {
+        "number": 753,
+        "bulgarian": "стол",
+        "english": "chair"
+    },
+    {
+        "number": 754,
+        "bulgarian": "опасност",
+        "english": "danger"
+    },
+    {
+        "number": 755,
+        "bulgarian": "плодове",
+        "english": "fruit"
+    },
+    {
+        "number": 756,
+        "bulgarian": "богат",
+        "english": "rich"
+    },
+    {
+        "number": 757,
+        "bulgarian": "дебела",
+        "english": "thick"
+    },
+    {
+        "number": 758,
+        "bulgarian": "войник",
+        "english": "soldier"
+    },
+    {
+        "number": 759,
+        "bulgarian": "процес",
+        "english": "process"
+    },
+    {
+        "number": 760,
+        "bulgarian": "работи",
+        "english": "operate"
+    },
+    {
+        "number": 761,
+        "bulgarian": "практика",
+        "english": "practice"
+    },
+    {
+        "number": 762,
+        "bulgarian": "отделно",
+        "english": "separate"
+    },
+    {
+        "number": 763,
+        "bulgarian": "трудно",
+        "english": "difficult"
+    },
+    {
+        "number": 764,
+        "bulgarian": "лекар",
+        "english": "doctor"
+    },
+    {
+        "number": 765,
+        "bulgarian": "моля",
+        "english": "please"
+    },
+    {
+        "number": 766,
+        "bulgarian": "защитавам",
+        "english": "protect"
+    },
+    {
+        "number": 767,
+        "bulgarian": "обяд",
+        "english": "noon"
+    },
+    {
+        "number": 768,
+        "bulgarian": "култура",
+        "english": "crop"
+    },
+    {
+        "number": 769,
+        "bulgarian": "модерна",
+        "english": "modern"
+    },
+    {
+        "number": 770,
+        "bulgarian": "елемент",
+        "english": "element"
+    },
+    {
+        "number": 771,
+        "bulgarian": "хит",
+        "english": "hit"
+    },
+    {
+        "number": 772,
+        "bulgarian": "студент",
+        "english": "student"
+    },
+    {
+        "number": 773,
+        "bulgarian": "ъгъл",
+        "english": "corner"
+    },
+    {
+        "number": 774,
+        "bulgarian": "парти",
+        "english": "party"
+    },
+    {
+        "number": 775,
+        "bulgarian": "доставка",
+        "english": "supply"
+    },
+    {
+        "number": 776,
+        "bulgarian": "чиято",
+        "english": "whose"
+    },
+    {
+        "number": 777,
+        "bulgarian": "намерете",
+        "english": "locate"
+    },
+    {
+        "number": 778,
+        "bulgarian": "пръстен",
+        "english": "ring"
+    },
+    {
+        "number": 779,
+        "bulgarian": "характер",
+        "english": "character"
+    },
+    {
+        "number": 780,
+        "bulgarian": "насекоми",
+        "english": "insect"
+    },
+    {
+        "number": 781,
+        "bulgarian": "уловени",
+        "english": "caught"
+    },
+    {
+        "number": 782,
+        "bulgarian": "период",
+        "english": "period"
+    },
+    {
+        "number": 783,
+        "bulgarian": "посочете",
+        "english": "indicate"
+    },
+    {
+        "number": 784,
+        "bulgarian": "радио",
+        "english": "radio"
+    },
+    {
+        "number": 785,
+        "bulgarian": "Говорих",
+        "english": "spoke"
+    },
+    {
+        "number": 786,
+        "bulgarian": "атом",
+        "english": "atom"
+    },
+    {
+        "number": 787,
+        "bulgarian": "човешкото",
+        "english": "human"
+    },
+    {
+        "number": 788,
+        "bulgarian": "история",
+        "english": "history"
+    },
+    {
+        "number": 789,
+        "bulgarian": "ефект",
+        "english": "effect"
+    },
+    {
+        "number": 790,
+        "bulgarian": "електрически",
+        "english": "electric"
+    },
+    {
+        "number": 791,
+        "bulgarian": "очаквайте",
+        "english": "expect"
+    },
+    {
+        "number": 792,
+        "bulgarian": "костна",
+        "english": "bone"
+    },
+    {
+        "number": 793,
+        "bulgarian": "железопътния",
+        "english": "rail"
+    },
+    {
+        "number": 794,
+        "bulgarian": "представете си",
+        "english": "imagine"
+    },
+    {
+        "number": 795,
+        "bulgarian": "предоставят",
+        "english": "provide"
+    },
+    {
+        "number": 796,
+        "bulgarian": "Съгласен",
+        "english": "agree"
+    },
+    {
+        "number": 797,
+        "bulgarian": "по този начин",
+        "english": "thus"
+    },
+    {
+        "number": 798,
+        "bulgarian": "нежен",
+        "english": "gentle"
+    },
+    {
+        "number": 799,
+        "bulgarian": "жена",
+        "english": "woman"
+    },
+    {
+        "number": 800,
+        "bulgarian": "капитан",
+        "english": "captain"
+    },
+    {
+        "number": 801,
+        "bulgarian": "Предполагам, че",
+        "english": "guess"
+    },
+    {
+        "number": 802,
+        "bulgarian": "необходимо",
+        "english": "necessary"
+    },
+    {
+        "number": 803,
+        "bulgarian": "рязък",
+        "english": "sharp"
+    },
+    {
+        "number": 804,
+        "bulgarian": "крило",
+        "english": "wing"
+    },
+    {
+        "number": 805,
+        "bulgarian": "създадете",
+        "english": "create"
+    },
+    {
+        "number": 806,
+        "bulgarian": "съсед",
+        "english": "neighbor"
+    },
+    {
+        "number": 807,
+        "bulgarian": "измиване",
+        "english": "wash"
+    },
+    {
+        "number": 808,
+        "bulgarian": "прилеп",
+        "english": "bat"
+    },
+    {
+        "number": 809,
+        "bulgarian": "по-скоро",
+        "english": "rather"
+    },
+    {
+        "number": 810,
+        "bulgarian": "тълпа",
+        "english": "crowd"
+    },
+    {
+        "number": 811,
+        "bulgarian": "царевица",
+        "english": "corn"
+    },
+    {
+        "number": 812,
+        "bulgarian": "сравни",
+        "english": "compare"
+    },
+    {
+        "number": 813,
+        "bulgarian": "стихотворение",
+        "english": "poem"
+    },
+    {
+        "number": 814,
+        "bulgarian": "низ",
+        "english": "string"
+    },
+    {
+        "number": 815,
+        "bulgarian": "звънец",
+        "english": "bell"
+    },
+    {
+        "number": 816,
+        "bulgarian": "зависи",
+        "english": "depend"
+    },
+    {
+        "number": 817,
+        "bulgarian": "месо",
+        "english": "meat"
+    },
+    {
+        "number": 818,
+        "bulgarian": "RUB",
+        "english": "rub"
+    },
+    {
+        "number": 819,
+        "bulgarian": "тръба",
+        "english": "tube"
+    },
+    {
+        "number": 820,
+        "bulgarian": "Известният",
+        "english": "famous"
+    },
+    {
+        "number": 921,
+        "bulgarian": "долар",
+        "english": "dollar"
+    },
+    {
+        "number": 822,
+        "bulgarian": "поток",
+        "english": "stream"
+    },
+    {
+        "number": 823,
+        "bulgarian": "страх",
+        "english": "fear"
+    },
+    {
+        "number": 284,
+        "bulgarian": "зрението",
+        "english": "sight"
+    },
+    {
+        "number": 825,
+        "bulgarian": "тънък",
+        "english": "thin"
+    },
+    {
+        "number": 826,
+        "bulgarian": "триъгълник",
+        "english": "triangle"
+    },
+    {
+        "number": 827,
+        "bulgarian": "планета",
+        "english": "planet"
+    },
+    {
+        "number": 828,
+        "bulgarian": "побързайте",
+        "english": "hurry"
+    },
+    {
+        "number": 829,
+        "bulgarian": "главен",
+        "english": "chief"
+    },
+    {
+        "number": 830,
+        "bulgarian": "колония",
+        "english": "colony"
+    },
+    {
+        "number": 831,
+        "bulgarian": "часовник",
+        "english": "clock"
+    },
+    {
+        "number": 832,
+        "bulgarian": "мина",
+        "english": "mine"
+    },
+    {
+        "number": 833,
+        "bulgarian": "вратовръзка",
+        "english": "tie"
+    },
+    {
+        "number": 834,
+        "bulgarian": "въведете",
+        "english": "enter"
+    },
+    {
+        "number": 835,
+        "bulgarian": "основен",
+        "english": "major"
+    },
+    {
+        "number": 836,
+        "bulgarian": "пресен",
+        "english": "fresh"
+    },
+    {
+        "number": 837,
+        "bulgarian": "търсене",
+        "english": "search"
+    },
+    {
+        "number": 838,
+        "bulgarian": "изпрати",
+        "english": "send"
+    },
+    {
+        "number": 839,
+        "bulgarian": "жълт",
+        "english": "yellow"
+    },
+    {
+        "number": 840,
+        "bulgarian": "пистолет",
+        "english": "gun"
+    },
+    {
+        "number": 841,
+        "bulgarian": "позволи",
+        "english": "allow"
+    },
+    {
+        "number": 842,
+        "bulgarian": "печат",
+        "english": "print"
+    },
+    {
+        "number": 843,
+        "bulgarian": "мъртъв",
+        "english": "dead"
+    },
+    {
+        "number": 844,
+        "bulgarian": "място",
+        "english": "spot"
+    },
+    {
+        "number": 845,
+        "bulgarian": "пустиня",
+        "english": "desert"
+    },
+    {
+        "number": 846,
+        "bulgarian": "костюм",
+        "english": "suit"
+    },
+    {
+        "number": 847,
+        "bulgarian": "ток",
+        "english": "current"
+    },
+    {
+        "number": 848,
+        "bulgarian": "повдигане",
+        "english": "lift"
+    },
+    {
+        "number": 840,
+        "bulgarian": "роза",
+        "english": "rose"
+    },
+    {
+        "number": 850,
+        "bulgarian": "пристигнете",
+        "english": "arrive"
+    },
+    {
+        "number": 851,
+        "bulgarian": "майстор",
+        "english": "master"
+    },
+    {
+        "number": 852,
+        "bulgarian": "песен",
+        "english": "track"
+    },
+    {
+        "number": 853,
+        "bulgarian": "родител",
+        "english": "parent"
+    },
+    {
+        "number": 854,
+        "bulgarian": "брега",
+        "english": "shore"
+    },
+    {
+        "number": 855,
+        "bulgarian": "разделение",
+        "english": "division"
+    },
+    {
+        "number": 856,
+        "bulgarian": "лист",
+        "english": "sheet"
+    },
+    {
+        "number": 857,
+        "bulgarian": "вещество",
+        "english": "substance"
+    },
+    {
+        "number": 858,
+        "bulgarian": "благоприятства",
+        "english": "favor"
+    },
+    {
+        "number": 859,
+        "bulgarian": "свържете",
+        "english": "connect"
+    },
+    {
+        "number": 860,
+        "bulgarian": "Мнение",
+        "english": "post"
+    },
+    {
+        "number": 861,
+        "bulgarian": "прекарат",
+        "english": "spend"
+    },
+    {
+        "number": 862,
+        "bulgarian": "акорд",
+        "english": "chord"
+    },
+    {
+        "number": 863,
+        "bulgarian": "мазнини",
+        "english": "fat"
+    },
+    {
+        "number": 864,
+        "bulgarian": "Радвам",
+        "english": "glad"
+    },
+    {
+        "number": 865,
+        "bulgarian": "първоначалното",
+        "english": "original"
+    },
+    {
+        "number": 866,
+        "bulgarian": "акции",
+        "english": "share"
+    },
+    {
+        "number": 867,
+        "bulgarian": "станция",
+        "english": "station"
+    },
+    {
+        "number": 868,
+        "bulgarian": "Баща",
+        "english": "dad"
+    },
+    {
+        "number": 869,
+        "bulgarian": "хляб",
+        "english": "bread"
+    },
+    {
+        "number": 870,
+        "bulgarian": "зареждане",
+        "english": "charge"
+    },
+    {
+        "number": 871,
+        "bulgarian": "правилното",
+        "english": "proper"
+    },
+    {
+        "number": 872,
+        "bulgarian": "бар",
+        "english": "bar"
+    },
+    {
+        "number": 873,
+        "bulgarian": "оферта",
+        "english": "offer"
+    },
+    {
+        "number": 874,
+        "bulgarian": "сегмент",
+        "english": "segment"
+    },
+    {
+        "number": 875,
+        "bulgarian": "роб",
+        "english": "slave"
+    },
+    {
+        "number": 876,
+        "bulgarian": "патица",
+        "english": "duck"
+    },
+    {
+        "number": 877,
+        "bulgarian": "миг",
+        "english": "instant"
+    },
+    {
+        "number": 878,
+        "bulgarian": "пазар",
+        "english": "market"
+    },
+    {
+        "number": 879,
+        "bulgarian": "степен",
+        "english": "degree"
+    },
+    {
+        "number": 880,
+        "bulgarian": "пренесат",
+        "english": "populate"
+    },
+    {
+        "number": 881,
+        "bulgarian": "мацка",
+        "english": "chick"
+    },
+    {
+        "number": 882,
+        "bulgarian": "Уважаеми",
+        "english": "dear"
+    },
+    {
+        "number": 883,
+        "bulgarian": "враг",
+        "english": "enemy"
+    },
+    {
+        "number": 884,
+        "bulgarian": "отговаряте",
+        "english": "reply"
+    },
+    {
+        "number": 885,
+        "bulgarian": "питие",
+        "english": "drink"
+    },
+    {
+        "number": 886,
+        "bulgarian": "възникне",
+        "english": "occur"
+    },
+    {
+        "number": 887,
+        "bulgarian": "подкрепа",
+        "english": "support"
+    },
+    {
+        "number": 888,
+        "bulgarian": "реч",
+        "english": "speech"
+    },
+    {
+        "number": 889,
+        "bulgarian": "природата",
+        "english": "nature"
+    },
+    {
+        "number": 890,
+        "bulgarian": "диапазон",
+        "english": "range"
+    },
+    {
+        "number": 891,
+        "bulgarian": "пара",
+        "english": "steam"
+    },
+    {
+        "number": 892,
+        "bulgarian": "Предложение",
+        "english": "motion"
+    },
+    {
+        "number": 893,
+        "bulgarian": "път",
+        "english": "path"
+    },
+    {
+        "number": 894,
+        "bulgarian": "течност",
+        "english": "liquid"
+    },
+    {
+        "number": 895,
+        "bulgarian": "влезете",
+        "english": "log"
+    },
+    {
+        "number": 896,
+        "bulgarian": "означаваше",
+        "english": "meant"
+    },
+    {
+        "number": 897,
+        "bulgarian": "коефициент",
+        "english": "quotient"
+    },
+    {
+        "number": 898,
+        "bulgarian": "зъби",
+        "english": "teeth"
+    },
+    {
+        "number": 899,
+        "bulgarian": "черупка",
+        "english": "shell"
+    },
+    {
+        "number": 900,
+        "bulgarian": "шията",
+        "english": "neck"
+    },
+    {
+        "number": 901,
+        "bulgarian": "кислород",
+        "english": "oxygen"
+    },
+    {
+        "number": 902,
+        "bulgarian": "захар",
+        "english": "sugar"
+    },
+    {
+        "number": 903,
+        "bulgarian": "смърт",
+        "english": "death"
+    },
+    {
+        "number": 904,
+        "bulgarian": "доста",
+        "english": "pretty"
+    },
+    {
+        "number": 905,
+        "bulgarian": "умения",
+        "english": "skill"
+    },
+    {
+        "number": 906,
+        "bulgarian": "жените",
+        "english": "women"
+    },
+    {
+        "number": 907,
+        "bulgarian": "сезон",
+        "english": "season"
+    },
+    {
+        "number": 908,
+        "bulgarian": "разтвор",
+        "english": "solution"
+    },
+    {
+        "number": 909,
+        "bulgarian": "магнит",
+        "english": "magnet"
+    },
+    {
+        "number": 910,
+        "bulgarian": "сребро",
+        "english": "silver"
+    },
+    {
+        "number": 911,
+        "bulgarian": "благодаря",
+        "english": "thank"
+    },
+    {
+        "number": 912,
+        "bulgarian": "клон",
+        "english": "branch"
+    },
+    {
+        "number": 913,
+        "bulgarian": "мач",
+        "english": "match"
+    },
+    {
+        "number": 914,
+        "bulgarian": "наставка",
+        "english": "suffix"
+    },
+    {
+        "number": 915,
+        "bulgarian": "особено",
+        "english": "especially"
+    },
+    {
+        "number": 916,
+        "bulgarian": "фиг",
+        "english": "fig"
+    },
+    {
+        "number": 917,
+        "bulgarian": "Страхувам се",
+        "english": "afraid"
+    },
+    {
+        "number": 918,
+        "bulgarian": "огромен",
+        "english": "huge"
+    },
+    {
+        "number": 919,
+        "bulgarian": "сестра",
+        "english": "sister"
+    },
+    {
+        "number": 920,
+        "bulgarian": "стомана",
+        "english": "steel"
+    },
+    {
+        "number": 921,
+        "bulgarian": "обсъдят",
+        "english": "discuss"
+    },
+    {
+        "number": 922,
+        "bulgarian": "напред",
+        "english": "forward"
+    },
+    {
+        "number": 923,
+        "bulgarian": "Подобна",
+        "english": "similar"
+    },
+    {
+        "number": 924,
+        "bulgarian": "ръководят",
+        "english": "guide"
+    },
+    {
+        "number": 925,
+        "bulgarian": "опит",
+        "english": "experience"
+    },
+    {
+        "number": 926,
+        "bulgarian": "резултат",
+        "english": "score"
+    },
+    {
+        "number": 927,
+        "bulgarian": "ябълка",
+        "english": "apple"
+    },
+    {
+        "number": 928,
+        "bulgarian": "Купих",
+        "english": "bought"
+    },
+    {
+        "number": 929,
+        "bulgarian": "водена",
+        "english": "led"
+    },
+    {
+        "number": 930,
+        "bulgarian": "Стъпка",
+        "english": "pitch"
+    },
+    {
+        "number": 931,
+        "bulgarian": "палто",
+        "english": "coat"
+    },
+    {
+        "number": 932,
+        "bulgarian": "маса",
+        "english": "mass"
+    },
+    {
+        "number": 933,
+        "bulgarian": "карта",
+        "english": "card"
+    },
+    {
+        "number": 934,
+        "bulgarian": "лента",
+        "english": "band"
+    },
+    {
+        "number": 935,
+        "bulgarian": "въже",
+        "english": "rope"
+    },
+    {
+        "number": 936,
+        "bulgarian": "приплъзване",
+        "english": "slip"
+    },
+    {
+        "number": 937,
+        "bulgarian": "победа",
+        "english": "win"
+    },
+    {
+        "number": 938,
+        "bulgarian": "мечтая",
+        "english": "dream"
+    },
+    {
+        "number": 939,
+        "bulgarian": "вечер",
+        "english": "evening"
+    },
+    {
+        "number": 940,
+        "bulgarian": "състояние",
+        "english": "condition"
+    },
+    {
+        "number": 941,
+        "bulgarian": "фуражи",
+        "english": "feed"
+    },
+    {
+        "number": 942,
+        "bulgarian": "инструмент",
+        "english": "tool"
+    },
+    {
+        "number": 943,
+        "bulgarian": "Общият брой на",
+        "english": "total"
+    },
+    {
+        "number": 944,
+        "bulgarian": "основен",
+        "english": "basic"
+    },
+    {
+        "number": 945,
+        "bulgarian": "миризма",
+        "english": "smell"
+    },
+    {
+        "number": 946,
+        "bulgarian": "долина",
+        "english": "valley"
+    },
+    {
+        "number": 947,
+        "bulgarian": "нито",
+        "english": "nor"
+    },
+    {
+        "number": 948,
+        "bulgarian": "двойно",
+        "english": "double"
+    },
+    {
+        "number": 949,
+        "bulgarian": "седалка",
+        "english": "seat"
+    },
+    {
+        "number": 950,
+        "bulgarian": "продължи",
+        "english": "continue"
+    },
+    {
+        "number": 951,
+        "bulgarian": "блок",
+        "english": "block"
+    },
+    {
+        "number": 952,
+        "bulgarian": "диаграма",
+        "english": "chart"
+    },
+    {
+        "number": 953,
+        "bulgarian": "шапка",
+        "english": "hat"
+    },
+    {
+        "number": 954,
+        "bulgarian": "продават",
+        "english": "sell"
+    },
+    {
+        "number": 955,
+        "bulgarian": "успех",
+        "english": "success"
+    },
+    {
+        "number": 956,
+        "bulgarian": "компанията",
+        "english": "company"
+    },
+    {
+        "number": 957,
+        "bulgarian": "изважда",
+        "english": "subtract"
+    },
+    {
+        "number": 958,
+        "bulgarian": "събитие",
+        "english": "event"
+    },
+    {
+        "number": 959,
+        "bulgarian": "специално",
+        "english": "particular"
+    },
+    {
+        "number": 960,
+        "bulgarian": "сделка",
+        "english": "deal"
+    },
+    {
+        "number": 961,
+        "bulgarian": "плуване",
+        "english": "swim"
+    },
+    {
+        "number": 962,
+        "bulgarian": "Терминът",
+        "english": "term"
+    },
+    {
+        "number": 963,
+        "bulgarian": "противоположна",
+        "english": "opposite"
+    },
+    {
+        "number": 964,
+        "bulgarian": "жена",
+        "english": "wife"
+    },
+    {
+        "number": 965,
+        "bulgarian": "обувки",
+        "english": "shoe"
+    },
+    {
+        "number": 966,
+        "bulgarian": "рамото",
+        "english": "shoulder"
+    },
+    {
+        "number": 967,
+        "bulgarian": "разпространение",
+        "english": "spread"
+    },
+    {
+        "number": 968,
+        "bulgarian": "организира",
+        "english": "arrange"
+    },
+    {
+        "number": 969,
+        "bulgarian": "лагер",
+        "english": "camp"
+    },
+    {
+        "number": 970,
+        "bulgarian": "измислят",
+        "english": "invent"
+    },
+    {
+        "number": 971,
+        "bulgarian": "памук",
+        "english": "cotton"
+    },
+    {
+        "number": 972,
+        "bulgarian": "Роден",
+        "english": "born"
+    },
+    {
+        "number": 973,
+        "bulgarian": "определи",
+        "english": "determine"
+    },
+    {
+        "number": 974,
+        "bulgarian": "кварта",
+        "english": "quart"
+    },
+    {
+        "number": 975,
+        "bulgarian": "девет",
+        "english": "nine"
+    },
+    {
+        "number": 976,
+        "bulgarian": "камион",
+        "english": "truck"
+    },
+    {
+        "number": 977,
+        "bulgarian": "шум",
+        "english": "noise"
+    },
+    {
+        "number": 978,
+        "bulgarian": "ниво",
+        "english": "level"
+    },
+    {
+        "number": 979,
+        "bulgarian": "шанс",
+        "english": "chance"
+    },
+    {
+        "number": 980,
+        "bulgarian": "събират",
+        "english": "gather"
+    },
+    {
+        "number": 981,
+        "bulgarian": "магазин",
+        "english": "shop"
+    },
+    {
+        "number": 982,
+        "bulgarian": "участък",
+        "english": "stretch"
+    },
+    {
+        "number": 983,
+        "bulgarian": "хвърлят",
+        "english": "throw"
+    },
+    {
+        "number": 984,
+        "bulgarian": "блясък",
+        "english": "shine"
+    },
+    {
+        "number": 985,
+        "bulgarian": "имот",
+        "english": "property"
+    },
+    {
+        "number": 986,
+        "bulgarian": "колона",
+        "english": "column"
+    },
+    {
+        "number": 987,
+        "bulgarian": "молекула",
+        "english": "molecule"
+    },
+    {
+        "number": 988,
+        "bulgarian": "изберете",
+        "english": "select"
+    },
+    {
+        "number": 989,
+        "bulgarian": "Грешна",
+        "english": "wrong"
+    },
+    {
+        "number": 990,
+        "bulgarian": "сив",
+        "english": "gray"
+    },
+    {
+        "number": 991,
+        "bulgarian": "повторете",
+        "english": "repeat"
+    },
+    {
+        "number": 992,
+        "bulgarian": "изисква",
+        "english": "require"
+    },
+    {
+        "number": 993,
+        "bulgarian": "широк",
+        "english": "broad"
+    },
+    {
+        "number": 994,
+        "bulgarian": "подготви",
+        "english": "prepare"
+    },
+    {
+        "number": 995,
+        "bulgarian": "сол",
+        "english": "salt"
+    },
+    {
+        "number": 996,
+        "bulgarian": "носа",
+        "english": "nose"
+    },
+    {
+        "number": 997,
+        "bulgarian": "множествено число",
+        "english": "plural"
+    },
+    {
+        "number": 998,
+        "bulgarian": "гнева",
+        "english": "anger"
+    },
+    {
+        "number": 999,
+        "bulgarian": "твърдение",
+        "english": "claim"
+    },
+    {
+        "number": 1000,
+        "bulgarian": "континент",
+        "english": "continent"
+    }
+]
