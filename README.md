@@ -1,94 +1,94 @@
-# LexCore-LIFT: Back to the Roots
+<h1 align="center">LexCore + LIFT</h1>
 
-This repository accompanies the anonymous submission *Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary*. It contains LexCore and the code for the tokenizer, lexical-retrieval, and LIFT experiments.
+<p align="center"><strong>Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary</strong></p>
 
-## Contents
+<p align="center">
+  <a href="https://tafseer-nayeem.github.io/">Mir Tafseer Nayeem</a> ·
+  <a href="https://webdocs.cs.ualberta.ca/~drafiei/">Davood Rafiei</a><br>
+  Department of Computing Science, University of Alberta
+</p>
 
-- `LexCore/`: 105 English-target learner-vocabulary lexicons, the 53-language experimental catalog, and learner-resource validation files.
-- `tokenizer_evaluation/`: Single-Token Retention Rate (STRR), token-length distributions, and Tokenizer Efficiency (TE).
-- `subword_composition/`: embedding-only bilingual retrieval with SUM, MEAN, MAX, and PROD composition.
-- `LIFT_injection/`: LIFT vocabulary selection, embedding initialization, corpus preparation, and tokenizer evaluation on FLORES+ and FineWeb2.
-- `results/`: compact CSV and JSON results used to check the reported aggregate values.
+<p align="center">
+  <img alt="ICLR 2027" src="https://img.shields.io/badge/ICLR-2027-302B72">
+  <a href="https://tafseer-nayeem.github.io/LexCore/"><img alt="Project Website" src="https://img.shields.io/badge/Project-Website-302B72"></a>
+  <a href="https://github.com/tafseer-nayeem/LexCore-LIFT"><img alt="Code" src="https://img.shields.io/badge/GitHub-Code-30363D"></a>
+  <a href="https://github.com/tafseer-nayeem/LexCore-LIFT/tree/main/LexCore"><img alt="LexCore Lexicon" src="https://img.shields.io/badge/LexCore-Lexicon-90550D"></a>
+  <a href="LICENSE"><img alt="Code license: Apache 2.0" src="https://img.shields.io/badge/Code-Apache_2.0-52616B"></a>
+</p>
 
-Scripts write new files under `outputs/` unless an output path is supplied.
+<p align="center"><a href="#quick-start">Quick start</a> · <a href="results/">Results</a> · <a href="#citation">Citation</a></p>
 
-## Setup
+## Which words should a multilingual model keep whole?
 
-Python 3.10 or newer is recommended.
+A common word like *water* may take one token in one language and several in another. We use the words people encounter early in language learning to study how multilingual models represent everyday concepts.
+
+**[LexCore](LexCore/)** brings together 104,972 English–target vocabulary pairs across 105 languages. **[LIFT](LIFT_injection/)** uses these lists to choose new tokens. Given a limited vocabulary budget, it prioritizes the language that would otherwise see the smallest relative reduction in fragmentation.
+
+<p align="center">
+  <a href="assets/lexcore-overview.webp"><img src="assets/lexcore-overview.webp" width="800" alt="Four stages of the study: tokenizer fragmentation, bilingual lexical retrieval, LIFT vocabulary selection and downstream evaluation"></a>
+</p>
+
+## Key findings
+
+- **Tokenization.** Across 53 languages, the highest mean single-token retention rate among ten tokenizers was **19.62%** (Gemma-3). Even this tokenizer split roughly four out of five learner words on average.
+- **Lexical retrieval.** Among low-frequency words, the correct English translation ranked first **38.55%** of the time for single-token words and **0.60%** for words split into five or more tokens. [Retrieval analysis](https://tafseer-nayeem.github.io/LexCore/#grounding)
+- **Vocabulary design.** On FLORES+, adding every eligible word increased Gemma-3’s average token count from 87.1K to 92.3K. LIFT with 5,000 slots kept it near **87.4K** while reducing the disparity in token costs across languages.
+- **Downstream performance.** After two billion training tokens, Gemma-3 4B with LIFT-3K improved mean translation quality from **39.3 to 40.1 chrF** over continued pretraining alone. [Training results](https://tafseer-nayeem.github.io/LexCore/#results)
+
+## Quick start
+
+Run these commands from the repository root. The first example reads the released results with Python’s standard library. It requires no GPU, model downloads or account.
+
+```bash
+git clone https://github.com/tafseer-nayeem/LexCore-LIFT.git
+cd LexCore-LIFT
+```
+
+```python
+import csv
+
+with open("results/tokenizer_evaluation/strr_summary.csv", encoding="utf-8") as file:
+    scores = list(csv.DictReader(file))
+
+for row in sorted(scores, key=lambda r: float(r["mean_strr"]), reverse=True):
+    print(f"{row['tokenizer']:<45} {float(row['mean_strr']):.2f}%")
+```
+
+To run the experiments, use Python 3.10 or newer in a virtual environment:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Some Hugging Face repositories require account approval. The scripts read access credentials from the environment:
-
-```bash
-export HF_TOKEN=hf_your_token_here
-```
-
-## Tokenizer evaluation
-
-The default command evaluates the ten tokenizers reported in the paper over the 53-language study subset:
-
-```bash
-python tokenizer_evaluation/evaluate_strr.py
-```
-
-A small public-tokenizer run is useful for checking the installation:
-
-```bash
+python -m pip install -r requirements.txt
 python tokenizer_evaluation/evaluate_strr.py \
   --tokenizers tiktoken:gpt-4 tiktoken:o200k_base
 ```
 
-Target words are lowercased before tokenization, matching the paper's evaluation. The Hugging Face tokenizer revisions are pinned in the script. The main outputs are `strr_by_language.csv`, with one row per tokenizer-language pair, `strr_summary.csv`, with macro STRR and TE, and `evaluation_metadata.json`, with the library versions and model revisions.
+This CPU run evaluates two tokenizers across the 53 study languages. The first run downloads encoding files. Check `outputs/tokenizer_evaluation/strr_summary.csv` and `failures.csv`. For gated models and datasets, obtain access on Hugging Face and set `HF_TOKEN` in your environment.
 
-## Subword composition
+## Reproducing the experiments
 
-The retrieval script uses input embeddings only. It removes exact English-target string matches, composes subword embeddings, and evaluates cosine-similarity retrieval over each language's full candidate set.
+| Research question | Guide and code | What to inspect |
+| --- | --- | --- |
+| Which words do learners encounter? | [LexCore lexicon](LexCore/) | Language files, study catalog and learner-resource validation |
+| Which words stay whole? | [Tokenizer evaluation](tokenizer_evaluation/) | Single-token retention, token lengths and vocabulary efficiency |
+| Can a model recover a translation from fragments? | [Subword composition](subword_composition/) | Top-1 accuracy and reciprocal rank across 18 models |
+| Which words should we add? | [LIFT injection](LIFT_injection/) | Selection, initialization and evaluation on FLORES+ and FineWeb2 |
+| Where are the reported scores? | [Results guide](results/) | CSV and JSON files organized by experiment |
 
-```bash
-python subword_composition/run_retrieval.py \
-  --models google/gemma-3-1b-pt \
-  --device cuda
+The [language mappings](data/) connect the study catalog to each corpus. Retrieval and vocabulary expansion load model weights; start with one small checkpoint. The repository covers the tokenizer, retrieval and vocabulary expansion experiments. The [project website](https://tafseer-nayeem.github.io/LexCore/) also presents the downstream training study.
+
+## Citation
+
+```bibtex
+@inproceedings{nayeem2027lexcore,
+  title = {Back to the Roots? Rethinking Multilingual {LLMs} through Foundational Learner Vocabulary},
+  author = {Nayeem, Mir Tafseer and Rafiei, Davood},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year = {2027}
+}
 ```
 
-Omit `--models` to run the full model list. Each model is processed separately and released from memory before the next model is loaded.
+## License and acknowledgments
 
-## LIFT
-
-The following command runs maximin LIFT for the three intrinsic-evaluation models and the paper's vocabulary budgets:
-
-```bash
-python LIFT_injection/run_lift.py \
-  --models google/gemma-3-1b-pt CohereLabs/aya-expanse-8b Qwen/Qwen3-4B \
-  --budgets 5000 10000 20000 30000 \
-  --init_modes subword_mean \
-  --selection_mode milp
-```
-
-The unconstrained comparison is available with `--selection_mode greedy`. New embeddings can be initialized with `subword_mean`, `subword_sum`, `hf_mean`, or `random`.
-
-## FLORES+ and FineWeb2
-
-Prepare the aligned FLORES+ dev/devtest data and the 40,000-document-per-language FineWeb2 sample with:
-
-```bash
-python LIFT_injection/prepare_datasets.py --dataset both --max-fineweb-docs 40000
-```
-
-Then evaluate base and injected tokenizers:
-
-```bash
-python LIFT_injection/evaluate_tokenizers.py \
-  --datasets flores,fineweb \
-  --max_docs_per_language 40000
-```
-
-FLORES+ is aligned by the intersection of `(split, id)` across the available study languages. FineWeb2 uses the first 40,000 streamed training documents for each available language; the paper reports 48 FineWeb2 languages. Japanese, Thai, and Burmese use language-specific word segmentation for word-level fertility and fragmentation metrics.
-
-## Expected scale
-
-Tokenizer-only experiments run on CPU. Retrieval and LIFT model expansion require enough memory for the selected model; the full model list includes checkpoints up to 32B parameters. The compact results are included so individual models and metrics can be checked without rerunning every large checkpoint.
+The code is released under the [Apache License 2.0](LICENSE). LexCore draws on [1000 Most Common Words](https://1000mostcommonwords.com/). Please credit that source alongside the paper when using the lexicon. See the [resource notes](LexCore/README.md) for the validation lists. Third-party resources, corpora and checkpoints retain their respective terms.

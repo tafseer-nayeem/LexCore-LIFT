@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use LexCore or LIFT, please cite the ICLR 2027 paper below."
+title: "LexCore + LIFT"
+type: software
+authors:
+  - family-names: Nayeem
+    given-names: Mir Tafseer
+    affiliation: University of Alberta
+  - family-names: Rafiei
+    given-names: Davood
+    affiliation: University of Alberta
+repository-code: https://github.com/tafseer-nayeem/LexCore-LIFT
+url: https://tafseer-nayeem.github.io/LexCore/
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary"
+  authors:
+    - family-names: Nayeem
+      given-names: Mir Tafseer
+    - family-names: Rafiei
+      given-names: Davood
+  collection-title: "The Fifteenth International Conference on Learning Representations"
+  year: 2027
+  url: https://tafseer-nayeem.github.io/LexCore/

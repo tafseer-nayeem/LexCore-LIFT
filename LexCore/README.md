@@ -20,4 +20,26 @@ The lexicons were collected from the learner-vocabulary lists at [1000 Most Comm
 
 `validation_resources/` contains the NGSL and CEFR-J resources used for the learner-vocabulary coverage check. The corresponding per-language and aggregate results are in `../results/tokenizer_evaluation/`.
 
-When using LexCore, please cite the accompanying anonymous paper and the original learner-vocabulary source.
+## A concept across languages
+
+| English | [Arabic](Arabic/) | [Bengali](Bengali/) | [French](French/) | [Hindi](Hindi/) | [Japanese](Japanese/) | [Spanish](Spanish/) |
+| --- | --- | --- | --- | --- | --- | --- |
+| house | منزل | ঘর | maison | घर | 家 | casa |
+| water | ماء | জল | eau | पानी | 水 | agua |
+| book | كتاب | বই | livre | किताब | ブック | libro |
+
+These examples preserve the forms in the released lists. [Compare more languages on the project website](https://tafseer-nayeem.github.io/LexCore/#lexicon).
+
+## Learner vocabulary coverage
+
+We checked how often the English counterparts in LexCore appear in two independent learning resources. Each language contributes equally to the mean.
+
+| Resource | Mean coverage across 105 languages |
+| --- | ---: |
+| [CEFR-J Vocabulary Profile](validation_resources/cefrj-vocabulary-profile-1.5.csv) | 94.52% |
+| [New General Service List](validation_resources/ngsl_headwords_frequency_order.txt) | 87.10% |
+| **Average across both lists** | **90.81%** |
+
+[Per-language results](../results/tokenizer_evaluation/lexcore_learner_resource_per_language_validation_summary.csv) · [Summary](../results/tokenizer_evaluation/lexcore_learner_resource_compact_summary.json)
+
+When using LexCore, please cite [Nayeem and Rafiei, ICLR 2027](../README.md#citation) and credit [1000 Most Common Words](https://1000mostcommonwords.com/).
