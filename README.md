@@ -22,7 +22,9 @@
 
 ## Can human language learning guide multilingual model design?
 
-People learn to connect new words with familiar concepts. For someone learning French, *maison* may bring *house* to mind. We study how well multilingual models recover these connections and use vocabulary drawn from language-learning resources to decide which words to add to a tokenizer.
+Many multilingual adaptation methods start after the tokenizer has chosen the model’s basic units. We ask which words deserve a place in that vocabulary in the first place.
+
+Learners often connect a word in a second language (L2), such as *maison*, to a meaning they know through their first language (L1), such as *house* for an English speaker. This analogy motivates our lexical retrieval test. We use English as the reference and ask whether the model’s embeddings recover the translation when a learner word splits into several tokens.
 
 **[LexCore](LexCore/)** brings together 104,972 English–target vocabulary pairs across 105 languages. **[LIFT](LIFT_injection/)** uses these lists to choose new tokens. Given a limited vocabulary budget, it prioritizes the language that would otherwise see the smallest relative reduction in fragmentation.
 
@@ -36,6 +38,12 @@ People learn to connect new words with familiar concepts. For someone learning F
 - **Lexical retrieval.** Among low-frequency words, the correct English translation ranked first **38.55%** of the time for single-token words and **0.60%** for words split into five or more tokens. [Retrieval analysis](https://tafseer-nayeem.github.io/LexCore/#grounding)
 - **Vocabulary design.** On FLORES+, adding every eligible word increased Gemma-3’s average token count from 87.1K to 92.3K. LIFT with 5,000 slots kept it near **87.4K** while reducing the disparity in token costs across languages.
 - **Downstream performance.** After two billion training tokens, Gemma-3 4B with LIFT-3K improved mean translation quality from **39.3 to 40.1 chrF** over continued pretraining alone. [Training results](https://tafseer-nayeem.github.io/LexCore/#results)
+
+### Who benefits from a vocabulary slot?
+
+Extra tokens consume context space and can increase the time and cost of processing the same message. Across the 53 evaluation languages, Gemma-3 kept **27.88%** of learner words whole in high-resource languages, **19.77%** in mid-resource languages and **13.43%** in low-resource languages. Across 18 models, each additional piece was associated with a 1.09 percentage point drop in first-choice translation accuracy after accounting for language, model and word frequency (Table 7).
+
+The [LIFT experiments](LIFT_injection/) track both how widely the new entries are used and how much text they cover. Of the 5,000 entries added to Gemma-3, 91.4% appeared in FineWeb2 and 61.3% in FLORES+. They accounted for 1.2% and 1.3% of tokens, respectively (Table 3).
 
 ## Quick start
 
