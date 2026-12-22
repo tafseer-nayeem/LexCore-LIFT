@@ -42,4 +42,4 @@ We checked how often the English counterparts in LexCore appear in two independe
 
 [Per-language results](../results/tokenizer_evaluation/lexcore_learner_resource_per_language_validation_summary.csv) · [Summary](../results/tokenizer_evaluation/lexcore_learner_resource_compact_summary.json)
 
-When using LexCore, please cite [Nayeem and Rafiei, ICLR 2027](../README.md#citation) and credit [1000 Most Common Words](https://1000mostcommonwords.com/).
+When using LexCore, please cite [Nayeem and Rafiei, ICLR 2027](https://arxiv.org/abs/2612.33806) ([BibTeX](../README.md#citation)) and credit [1000 Most Common Words](https://1000mostcommonwords.com/).

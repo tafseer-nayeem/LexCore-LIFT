@@ -1,6 +1,6 @@
 <h1 align="center">LexCore + LIFT</h1>
 
-<p align="center"><strong>Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary</strong></p>
+<p align="center"><strong><a href="https://arxiv.org/abs/2612.33806">Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary</a></strong></p>
 
 <p align="center">
   <a href="https://tafseer-nayeem.github.io/">Mir Tafseer Nayeem</a> ·
@@ -10,8 +10,10 @@
 
 <p align="center">
   <img alt="ICLR 2027" src="https://img.shields.io/badge/ICLR-2027-302B72">
+  <a href="https://arxiv.org/abs/2612.33806"><img alt="Paper on arXiv" src="https://img.shields.io/badge/arXiv-2612.33806-B31B1B"></a>
   <a href="https://tafseer-nayeem.github.io/LexCore/"><img alt="Project Website" src="https://img.shields.io/badge/Project-Website-302B72"></a>
   <a href="https://github.com/tafseer-nayeem/LexCore-LIFT"><img alt="Code" src="https://img.shields.io/badge/GitHub-Code-30363D"></a>
+  <a href="https://huggingface.co/datasets/tafseer-nayeem/LexCore"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/Hugging_Face-Dataset-08736B"></a>
   <a href="https://github.com/tafseer-nayeem/LexCore-LIFT/tree/main/LexCore"><img alt="LexCore Lexicon" src="https://img.shields.io/badge/LexCore-Lexicon-90550D"></a>
   <a href="LICENSE"><img alt="Code license: Apache 2.0" src="https://img.shields.io/badge/Code-Apache_2.0-52616B"></a>
 </p>
@@ -85,7 +87,11 @@ The [language mappings](data/) connect the study catalog to each corpus. Retriev
   title = {Back to the Roots? Rethinking Multilingual {LLMs} through Foundational Learner Vocabulary},
   author = {Nayeem, Mir Tafseer and Rafiei, Davood},
   booktitle = {The Fifteenth International Conference on Learning Representations},
-  year = {2027}
+  year = {2027},
+  eprint = {2612.33806},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CL},
+  url = {https://arxiv.org/abs/2612.33806}
 }
 ```
 
