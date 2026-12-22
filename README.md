@@ -22,9 +22,9 @@
 
 ## Can human language learning guide multilingual model design?
 
-Many multilingual adaptation methods start after the tokenizer has chosen the model’s basic units. We ask which words deserve a place in that vocabulary in the first place.
+By the time a model undergoes continued pretraining or instruction tuning, its tokenizer has already determined which words stay whole. Could the vocabulary people learn first guide that earlier design decision?
 
-Learners often connect a word in a second language (L2), such as *maison*, to a meaning they know through their first language (L1), such as *house* for an English speaker. This analogy motivates our lexical retrieval test. We use English as the reference and ask whether the model’s embeddings recover the translation when a learner word splits into several tokens.
+People often connect unfamiliar words in a **second language (L2)** to concepts they know through their **first language (L1)**. Inspired by this connection, we study how multilingual models represent foundational words, how well they connect forms to meanings across languages and how to distribute limited vocabulary space more equitably.
 
 **[LexCore](LexCore/)** brings together 104,972 English–target vocabulary pairs across 105 languages. **[LIFT](LIFT_injection/)** uses these lists to choose new tokens. Given a limited vocabulary budget, it prioritizes the language that would otherwise see the smallest relative reduction in fragmentation.
 
@@ -35,9 +35,9 @@ Learners often connect a word in a second language (L2), such as *maison*, to a 
 ## Key findings
 
 - **Tokenization.** Across 53 languages, the highest mean single-token retention rate among ten tokenizers was **19.62%** (Gemma-3). Even this tokenizer split roughly four out of five learner words on average.
-- **Lexical retrieval.** Among low-frequency words, the correct English translation ranked first **38.55%** of the time for single-token words and **0.60%** for words split into five or more tokens. [Retrieval analysis](https://tafseer-nayeem.github.io/LexCore/#grounding)
+- **Lexical grounding.** Given an English word, we rank candidate words in the target language by embedding similarity. Among low-frequency target words, the correct translation ranked first **38.55%** of the time when it stayed whole and **0.60%** when it split into five or more tokens. [Retrieval analysis](https://tafseer-nayeem.github.io/LexCore/#grounding)
 - **Vocabulary design.** On FLORES+, adding every eligible word increased Gemma-3’s average token count from 87.1K to 92.3K. LIFT with 5,000 slots kept it near **87.4K** while reducing the disparity in token costs across languages.
-- **Downstream performance.** After two billion training tokens, Gemma-3 4B with LIFT-3K improved mean translation quality from **39.3 to 40.1 chrF** over continued pretraining alone. [Training results](https://tafseer-nayeem.github.io/LexCore/#results)
+- **Downstream performance.** We evaluate multilingual question answering, bidirectional translation, information parity and generation speed. With two billion training tokens, LIFT-3K gave Gemma-3 4B the best balance of quality, parity and efficiency. With three billion tokens, LIFT-5K achieved the highest question-answering, translation and parity scores among the runs. [Training results](https://tafseer-nayeem.github.io/LexCore/#results)
 
 ### Who benefits from a vocabulary slot?
 

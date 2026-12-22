@@ -2,9 +2,9 @@
 
 [LexCore + LIFT](../README.md) · [Lexical grounding results](https://tafseer-nayeem.github.io/LexCore/#grounding)
 
-The [retrieval experiment](run_retrieval.py) uses input embeddings without generating text. It combines the pieces of a word by summing, averaging, taking the elementwise maximum or multiplying. It then ranks candidate translations by cosine similarity.
+The [retrieval experiment](run_retrieval.py) asks how closely a model connects words across languages using its input embeddings. For example, given the English query *house*, where does *maison* rank among the French candidates? We combine the pieces of each word by summing, averaging, taking the elementwise maximum or multiplying. We then rank target-language candidates by cosine similarity to the English query.
 
-We exclude multiword forms and target words that exactly match an English candidate. Each query is ranked against the full candidate set for its language before results are grouped by token count.
+We exclude multiword forms and target words that exactly match any word in the English list. Each English query is compared with the full set of eligible target-language candidates before results are grouped by token count.
 
 ## Example: Gemma-3 1B
 
