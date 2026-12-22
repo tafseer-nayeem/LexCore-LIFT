@@ -20,9 +20,9 @@
 
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="results/">Results</a> · <a href="#citation">Citation</a></p>
 
-## Which words should a multilingual model keep whole?
+## Can human language learning guide multilingual model design?
 
-A common word like *water* may take one token in one language and several in another. We use the words people encounter early in language learning to study how multilingual models represent everyday concepts.
+People learn to connect new words with familiar concepts. For someone learning French, *maison* may bring *house* to mind. We study how well multilingual models recover these connections and use vocabulary drawn from language-learning resources to decide which words to add to a tokenizer.
 
 **[LexCore](LexCore/)** brings together 104,972 English–target vocabulary pairs across 105 languages. **[LIFT](LIFT_injection/)** uses these lists to choose new tokens. Given a limited vocabulary budget, it prioritizes the language that would otherwise see the smallest relative reduction in fragmentation.
 
